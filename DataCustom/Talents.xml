@@ -443,7 +443,7 @@
   <Talent>
     <Key>BLACKMAIL</Key>
     <Name>Blackmail</Name>
-    <Description>When an NPC exceeds his strain threshold, may spend 1 Destiny Point to convince that NPC to perform a single task of choice instead.</Description>
+    <Description>When an NPC exceeds their strain threshold outside a combat check, spend 1 Destiny Point as an out-of-turn incidental to compel one immediate simple task before they become incapacitated. You must be able to communicate with the NPC and explain the blackmail. In structured play, the task must fit within one turn. It cannot be obviously suicidal or violate the NPC's core principles. The GM decides what is possible.</Description>
     <Source Page="32">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
@@ -772,7 +772,7 @@
     <Name>Clanker Killer (Improved)</Name>
     <Description>Decrease the critical rating of Brawl and melee attacks targeting droids by 1 per rank of Clanker Killer, to a minimum of 1.</Description>
     <Source Page="37">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -1065,8 +1065,8 @@
       <Source Page="32">Far Horizons</Source>
       <Source Page="34">No Disintegrations</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>CORSEND</Key>
@@ -1575,10 +1575,10 @@
   <Talent>
     <Key>DOUBLEORNOTHING</Key>
     <Name>Double or Nothing</Name>
-    <Description>Suffer 2 strain to perform the Double or Nothing incidental to increase the difficulty of the next check by one. Then, after canceling opposing symbols, double the amount of remaining [AD]</Description>
+    <Description>Once per check, suffer 2 strain as an incidental to increase that check's difficulty by one. After canceling opposing symbols, double the remaining [AD].</Description>
     <Source Page="32">Fly Casual</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taPassive</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
     <Key>DOUBLEORNOTHINGIMP</Key>
@@ -1632,17 +1632,17 @@
   <Talent>
     <Key>DROIDCOMMIMP</Key>
     <Name>Droid Commander (Improved)</Name>
-    <Description>Droid Commander maneuver affects droid allies equal to double Presence, and may spend [TR] to allow allies to suffer 1 strain and perform 1 free action instead.</Description>
+    <Description>NPC talent listed for a Super Tactical Droid. As an action, make an [B]Average ([DI][DI]) Leadership check[b]. Six allies may immediately suffer 1 strain each to perform a free maneuver. Spend [TR] to let one ally perform an action instead. Once per encounter, perform this talent as a maneuver and affect only droid allies.</Description>
     <Source Page="144">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
-    <ActivationValue>taPassive</ActivationValue>
+    <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
     <Key>DEATHABOVE</Key>
     <Name>Death from Above</Name>
     <Description>Once per encounter while using a jetpack, the character may take the Death from Above action, inflicting 1 system strain on their jetpack and making a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b]. If the check is successful, for each [SU], one adversary of silhouette 0 or 1 within short range is knocked prone. The character may spend [TR] from the check to stagger one affected adversary until the end of the adversary's next turn.</Description>
-    <Source Page="40">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="38">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -1928,8 +1928,7 @@
     <Sources>
       <Source Page="30">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <Ranked>true</Ranked>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -2035,10 +2034,10 @@
   <Talent>
     <Key>FIRECON</Key>
     <Name>Fire Control</Name>
-    <Description>Take the Fire Control action; all combat checks made from current starship or vehicle count their target's silhouette as one higher than normal until the beginning of next turn. Does not stack.</Description>
+    <Description>While aboard a starship or vehicle, take the Fire Control maneuver. Attacks from that craft count their targets' silhouettes as one higher until your next turn begins. Multiple uses do not stack.</Description>
     <Source Page="147">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taAction</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
     <Key>FIREREADY</Key>
@@ -2102,7 +2101,7 @@
     <Description>Once per round, the character may perform the Flows through all Things maneuver to recover strain equal to their Force rating.</Description>
     <Source Page="39">Collapse of the Republic</Source>
     <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <ActivationValue>taManeuver</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
   <Talent>
@@ -2204,9 +2203,11 @@
     <Key>FOREWARN</Key>
     <Name>Forewarning</Name>
     <Description>Perform the Forewarning action. All allies within medium range increase defense by character's Force rating until they act in the encounter.</Description>
-    <Source Page="143">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <Ranked>true</Ranked>
+    <Sources>
+      <Source Page="143">Force and Destiny Core Rulebook</Source>
+      <Source Page="39">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -2240,10 +2241,10 @@
   <Talent>
     <Key>FORTFAVORBOLD</Key>
     <Name>Fortune Favors the Bold</Name>
-    <Description>Once per session as an incidental, suffer 2 strain to flip one dark side Destiny Point to light side.</Description>
+    <Description>Once per session, suffer 2 strain as an out-of-turn incidental to flip one dark side Destiny Point to light side. This cannot interrupt the spending of a Destiny Point.</Description>
     <Source Page="32">Fly Casual</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>FORTVAC</Key>
@@ -2325,8 +2326,8 @@
       <Source Page="148">Age of Rebellion Core Rulebook</Source>
       <Source Page="30">Endless Vigil</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taAction</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
     <Key>FULLTHSUP</Key>
@@ -2504,8 +2505,7 @@
     <Name>Hawk Bat Swoop</Name>
     <Description>Take the Hawk Bat Swoop action. Perform a Lightsaber (Agility) combat check against target within short range, adding [FO] no greater than Force rating. Spend [FP] to engage target and spend [FP] to add [AD] to check.</Description>
     <Source Page="144">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <Ranked>true</Ranked>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -2552,7 +2552,7 @@
   <Talent>
     <Key>HEIGHT</Key>
     <Name>Heightened Awareness</Name>
-    <Description>Allies within close range add [BO] to Perception or Vigilance checks. Engaged allies add [BO][BO].</Description>
+    <Description>Allies within close range in Edge of the Empire, or short range in Age of Rebellion and Force and Destiny, add [BO] to Perception or Vigilance checks. Engaged allies add [BO][BO] instead.</Description>
     <Sources>
       <Source Page="136">Edge of the Empire Core Rulebook</Source>
       <Source Page="148">Age of Rebellion Core Rulebook</Source>
@@ -2581,8 +2581,8 @@
       <Source Page="32">Dangerous Covenants</Source>
       <Source Page="35">Forged in Battle</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>HIDD</Key>
@@ -2614,9 +2614,9 @@
       <Source Page="32">Stay on Target</Source>
       <Source Page="39">Rise of the Separatists</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
-    <ActivationValue>taIncidental</ActivationValue>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>HINDERSHOT</Key>
@@ -2637,13 +2637,13 @@
   <Talent>
     <Key>HOLDTOG</Key>
     <Name>Hold Together</Name>
-    <Description>Spend 1 Destiny Point to perform a Hold Together incidental immediately after vehicle or starship takes damage to turn it into system strain.</Description>
+    <Description>Spend 1 Destiny Point as an out-of-turn incidental immediately after a vehicle or starship you repaired this encounter takes damage. Convert that damage to system strain. In Age of Rebellion, the damage must result in hull trauma.</Description>
     <Sources>
       <Source Page="137">Edge of the Empire Core Rulebook</Source>
       <Source Page="149">Age of Rebellion Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>HOLNAV</Key>
@@ -2735,7 +2735,7 @@
   <Talent>
     <Key>IDEALIST</Key>
     <Name>Idealist</Name>
-    <Description>Spend 1 stain to add an [AD] on a skill check.</Description>
+    <Description>Spend 1 strain to add an [AD] to a skill check.</Description>
     <Source Page="62">Jewel of Yavin</Source>
     <Custom>DescOnly</Custom>
     <Ranked>true</Ranked>
@@ -3222,10 +3222,10 @@
   <Talent>
     <Key>ITSNOTTHATBAD</Key>
     <Name>It's Not that Bad</Name>
-    <Description>Once per session when an ally would suffer a Critical Injury, may take an It's Not That Bad action; make a [B]Hard ([DI][DI][DI]) Medicine check[b] to stop the ally from gaining the Critical Injury.</Description>
+    <Description>Once per session, when an ally is about to suffer a Critical Injury, make a [B]Hard ([DI][DI][DI]) Medicine check[b] as an out-of-turn incidental. On success, the ally avoids the injury and its effects.</Description>
     <Source Page="150">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taAction</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>JETPEXP</Key>
@@ -3264,10 +3264,10 @@
   <Talent>
     <Key>JUSTKID</Key>
     <Name>Just Kidding!</Name>
-    <Description>Once per round as an incidental spend 1 Destiny Point to ignore [DE] generated on a social check by the character or any ally in short range.</Description>
+    <Description>Once per round, when you or an ally within short range rolls [DE] on a social check, spend 1 Destiny Point as an out-of-turn incidental to turn one [DE] into [FA]. Explain how you smooth over the verbal misstep.</Description>
     <Source Page="33">Fly Casual</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>JUYOSAV</Key>
@@ -3510,6 +3510,7 @@
     <Description>After succeeding on a Leadership check or other check to inspire, lead, or rally an audience, the character may spend 1 Destiny Point to upgrade the ability of the next combat check made by each ally within short range once.</Description>
     <Source Page="41">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
+    <Ranked>true</Ranked>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -3654,18 +3655,18 @@
   <Talent>
     <Key>MARTIALGRACE</Key>
     <Name>Martial Grace</Name>
-    <Description>Once per round, suffers 2 strain to add damage equal to ranks in Coordination to next Brawl check made this turn.</Description>
+    <Description>Once per round, suffer 2 strain to add damage equal to your Coordination ranks to one hit of a successful Brawl check.</Description>
     <Sources>
+      <Source Page="35">No Disintegrations</Source>
+      <Source Page="31">Knights of Fate</Source>
     </Sources>
-    <Source Page="35">No Disintegrations</Source>
-    <Source Page="31">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
     <Key>MASDOC</Key>
     <Name>Master Doctor</Name>
-    <Description>Once per round, suffer 2 strain to decrease the difficulty of a Medicine check by 1.</Description>
+    <Description>Once per round, suffer 2 strain to decrease the difficulty of your next Medicine check by 1, to a minimum of [B]Easy ([DI])[b].</Description>
     <Sources>
       <Source Page="138">Edge of the Empire Core Rulebook</Source>
       <Source Page="151">Age of Rebellion Core Rulebook</Source>
@@ -3695,7 +3696,7 @@
   <Talent>
     <Key>MASINST</Key>
     <Name>Master Instructor</Name>
-    <Description>Once per round as an out of turn incidental, may suffer 2 strain to allow ally to use character's ranks in Discipline for next Discipline check an ally makes.</Description>
+    <Description>Once per round, suffer 2 strain as an out-of-turn incidental to let an ally within short range use your ranks in Discipline for their next Discipline check.</Description>
     <Sources>
       <Source Page="33">Lead by Example</Source>
       <Source Page="29">Disciples of Harmony</Source>
@@ -3795,8 +3796,8 @@
     <Sources>
       <Source Page="31">Fully Operational</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taAction</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
     <Key>MASTORDER</Key>
@@ -3872,7 +3873,7 @@
   <Talent>
     <Key>MINDMAT</Key>
     <Name>Mind Over Matter</Name>
-    <Description>The character may spend one Destiny Point to recover strain equal to to his Willpower rating.</Description>
+    <Description>Spend one Destiny Point to recover strain equal to your Willpower rating.</Description>
     <Sources>
       <Source Page="31">Savage Spirits</Source>
       <Source Page="35">No Disintegrations</Source>
@@ -3896,7 +3897,7 @@
     <Name>Momentum</Name>
     <Description>When making a melee attack, the character deals additional damage equal to the number of range bands they moved during the current round.</Description>
     <Source Page="41">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -4291,10 +4292,10 @@
   <Talent>
     <Key>NOTTODAY</Key>
     <Name>Not Today</Name>
-    <Description>Once per session, spend a Destiny Point to save Signature Vehicle from destruction.</Description>
+    <Description>Once per session, when your Signature Vehicle would be destroyed, spend 1 Destiny Point as an out-of-turn incidental to save it. If a Critical Hit would destroy it, the vehicle still suffers the hit and ignores its effect. For other causes, work out how the vehicle survives with the GM.</Description>
     <Source Page="33">Stay on Target</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>NOWMAST</Key>
@@ -4476,7 +4477,7 @@
   <Talent>
     <Key>OVEREM</Key>
     <Name>Overwhelm Emotions</Name>
-    <Description>May add [FO] per Force Rating to Charm, Coercion, or Deception checks. [LI] and [DA] add [SU] to some checks and [FA] to others.</Description>
+    <Description>May add [FO] equal to Force rating to a Charm, Coercion, or Deception check. On Charm checks, each [LI] adds [SU] and every two [DA] add [FA]. On Coercion or Deception checks, each [DA] adds [SU] and every two [LI] add [FA]. This has no effect on targets immune to Force powers.</Description>
     <Source Page="141">Edge of the Empire Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <ActivationValue>taPassive</ActivationValue>
@@ -4789,7 +4790,7 @@
     <Name>Preemptive Intervention</Name>
     <Description>Immediately after an opponent moves to engage an ally within short range of the character, the character may spend one Destiny Point to engage with that opponent as an out-of-turn incidental.</Description>
     <Source Page="42">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -5121,8 +5122,8 @@
     <Sources>
       <Source Page="42">Rise of the Separatists</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taPassive</ActivationValue>
     <ForceTalent>true</ForceTalent>
     <Conflict>1</Conflict>
     <SkillChars>
@@ -6033,7 +6034,7 @@
     <Name>Stand Firm! (Improved)</Name>
     <Description>Allies affected by Stand Firm! also increase their strain threshold by an amount equal to the character's Presence rating. (Multiple uses of this talent are not cumulative.)</Description>
     <Source Page="44">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -6456,8 +6457,8 @@
     <Name>Terrify</Name>
     <Description>Take the Terrify action; make a [B]Hard ([DI][DI][DI]) Coercion check[b], adding [FO] no greater than Force rating. Disorient one target within medium range per [SU]. Spend [AD][AD] to extend duration and spend [FP] to immobilize affected target.</Description>
     <Source Page="153">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taManeuver</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taAction</ActivationValue>
     <ForceTalent>true</ForceTalent>
     <Conflict>1</Conflict>
   </Talent>
@@ -6517,18 +6518,18 @@
   <Talent>
     <Key>TIME2GO</Key>
     <Name>Time to Go</Name>
-    <Description>The character may spend 1 Destiny Point to perform a Move maneuver as an incidental to attempt to move into cover or out of the blast range of a weapon or explosion.</Description>
+    <Description>After determining that a blast would hit you and before taking damage, spend 1 Destiny Point to perform a Move maneuver as an out-of-turn incidental to try to reach cover or leave the blast area.</Description>
     <Source Page="158">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taManeuver</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>TIME2GOIMP</Key>
     <Name>Time to Go (Improved)</Name>
-    <Description>When activating Time to Go, allow 1 engaged ally to also perform an out of turn Move maneuver as an incidental to attempt to move into cover or out of the blast range of a weapon or explosion.</Description>
+    <Description>When using Time to Go, allow one engaged ally who would be hit by the blast to perform a Move maneuver as an out-of-turn incidental before damage is applied. The ally can try to reach cover or leave the blast area.</Description>
     <Source Page="158">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taManeuver</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>TINK</Key>
@@ -6653,6 +6654,7 @@
     <Description>May take the Trust the Captain action by making a [B]Hard ([DI][DI][DI]) Leadership check[b]. If successful, for the rest of the encounter allies within short range increase their ranks in Discipline by an amount equal to ranks in Trust the Captain.</Description>
     <Source Page="116">Dawn of Rebellion</Source>
     <Custom>AddedItem</Custom>
+    <Ranked>true</Ranked>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -6767,8 +6769,8 @@
     <Name>Unrelenting Skeptic (Improved)</Name>
     <Description>When targeted by a Deception check that fails, may spend 1 Destiny Point to add [DE] to results.</Description>
     <Source Page="33">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
-    <ActivationValue>taIncidental</ActivationValue>
+    <Custom>CustomItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
     <Key>UNSTOP</Key>
@@ -6990,5 +6992,29 @@
     </Sources>
     <Custom>DescOnly</Custom>
     <ActivationValue>taIncidental</ActivationValue>
+  </Talent>
+  <Talent>
+    <Key>ANATOMICALEXPERTISE</Key>
+    <Name>Anatomical Expertise</Name>
+    <Description>NPC talent listed for Cratala. Once per session, after succeeding on a combat check, add 4 damage to the result.</Description>
+    <Source Page="64">Beyond the Rim</Source>
+    <Custom>AddedItem</Custom>
+    <ActivationValue>taIncidental</ActivationValue>
+  </Talent>
+  <Talent>
+    <Key>RITUALCASTER</Key>
+    <Name>Ritual Caster</Name>
+    <Description>NPC talent listed for Skyholme Astromancers and Lucites. Spend a maneuver before using any Force power. Foresee can be used only outdoors at night.</Description>
+    <Source Page="37">Nexus of Power</Source>
+    <Custom>AddedItem</Custom>
+    <ActivationValue>taPassive</ActivationValue>
+  </Talent>
+  <Talent>
+    <Key>SUREFOOTED</Key>
+    <Name>Surefooted</Name>
+    <Description>NPC talent listed for a mamien. It moves through difficult terrain without penalties.</Description>
+    <Source Page="59">Strongholds of Resistance</Source>
+    <Custom>AddedItem</Custom>
+    <ActivationValue>taPassive</ActivationValue>
   </Talent>
 </Talents>
