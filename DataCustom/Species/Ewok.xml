@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Species>
   <Key>EWOK</Key>
-  <Name>Ewok</Name>
+  <Name>Ewok (Unofficial)</Name>
   <Description>
     [H4]Ewok[h4]
 
@@ -21,7 +21,7 @@ Ewoks are sentient diminutive furry bipeds native to the forest moon of Endor. T
 
 [P][B]Language:[b] Ewokese is the language spoken by the Ewoks. Ewoks are able to learn and speak other languages, including Basic. Ewokese is related to other tongues on the Forest Moon of Endor. Many linguists suggest that the language developed from the Yuzzum language, which was taught off-world, and which suggests a possible relationship between the Ewoks and Yuzzums. Most Ewoks understand Yuzzum and have no difficulty communicating with Duloks, suggesting that the Dulok language may be a dialect of Ewokese.</Description>
   <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>

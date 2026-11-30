@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Species>
+  <Key>EWOKOFFICIAL</Key>
+  <Name>Ewok</Name>
+  <Description>[H4]Ewok[h4]
+Ewoks are short, furry bipeds native to the forest moon of Endor. Their coats range from white and tan to brown and black, sometimes with patches or stripes. They are strong for their size, and experienced hunters can overcome much larger opponents.
+[P][B]Society:[b] Ewok communities live in large villages built high in the forest canopy. Skilled builders make platforms, bridges, and huts among the trunks and branches. Some Ewoks also make gliders from leather and vines. Art, religion, and social life bring the community together through frequent festivals and rituals.
+[P][B]Tools and Hunting:[b] Ewok hunters use spears, axes, bows, knives, nets, and slings. Working with materials from the forest, Ewoks also build larger devices such as battering rams and catapults.
+[P][B]Endor in the Galactic Civil War:[b] Outsiders descended from the sky, destroyed an Ewok village, and began building an enormous metal platform. A skeletal gray moon with an ominous eye later appeared overhead. For Ewok communities watching from the forest, the visitors and the strange object in the sky were signs of a danger they had yet to understand.</Description>
+  <Source Page="119">Allies and Adversaries</Source>
+  <Custom>AddedItem</Custom>
+  <StartingChars>
+    <Brawn>1</Brawn>
+    <Agility>2</Agility>
+    <Intellect>2</Intellect>
+    <Cunning>3</Cunning>
+    <Willpower>1</Willpower>
+    <Presence>2</Presence>
+  </StartingChars>
+  <StartingAttrs>
+    <WoundThreshold>9</WoundThreshold>
+    <StrainThreshold>11</StrainThreshold>
+    <Experience>120</Experience>
+  </StartingAttrs>
+  <OptionChoices>
+    <OptionChoice>
+      <Key>EWOKOFFICIALSKILLS</Key>
+      <Name>Skills</Name>
+      <Options>
+        <Option>
+          <Key>EWOKOFFICIALSKILLSTEAL</Key>
+          <Name>One Rank in Stealth</Name>
+          <Description>Start with one rank in Stealth.</Description>
+          <SkillModifiers>
+            <SkillModifier>
+              <Key>STEAL</Key>
+              <RankStart>1</RankStart>
+              <RankLimit>2</RankLimit>
+            </SkillModifier>
+          </SkillModifiers>
+        </Option>
+        <Option>
+          <Key>EWOKOFFICIALSKILLSURV</Key>
+          <Name>One Rank in Survival</Name>
+          <Description>Start with one rank in Survival.</Description>
+          <SkillModifiers>
+            <SkillModifier>
+              <Key>SURV</Key>
+              <RankStart>1</RankStart>
+              <RankLimit>2</RankLimit>
+            </SkillModifier>
+          </SkillModifiers>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>EWOKOFFICIALCH1</Key>
+      <Name>Size</Name>
+      <Options>
+        <Option>
+          <Key>EWOKOFFICIALCH1OP1</Key>
+          <Name>Reduced Silhouette</Name>
+          <Description>Ewoks have a silhouette of 0.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>EWOKOFFICIALCH2</Key>
+      <Name>Senses</Name>
+      <Options>
+        <Option>
+          <Key>EWOKOFFICIALCH2OP1</Key>
+          <Name>Acute Senses</Name>
+          <Description>Add [BO] to Perception and Vigilance checks.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>EWOKOFFICIALCH3</Key>
+      <Name>Technology</Name>
+      <Options>
+        <Option>
+          <Key>EWOKOFFICIALCH3OP1</Key>
+          <Name>Low-Tech Users</Name>
+          <Description>Upgrade the difficulty of checks involving advanced technology unavailable on the Ewok's homeworld once. After extended use of a particular piece of technology, the GM may waive this rule for that item. With the GM's approval, the player may spend 10 XP to remove this disadvantage.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+  </OptionChoices>
+</Species>
