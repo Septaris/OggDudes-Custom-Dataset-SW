@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Species>
+  <Key>HARCH</Key>
+  <Name>Harch</Name>
+  <Description>[H4]Harch[h4]
+Harches evolved from arachnids and developed many different cultures as individuals and small groups spread beyond their homeworld. The Andoan Wars brought many of them together under a common cause. By the Clone Wars, the ruling nests of Secundus Ando had turned that new solidarity into political influence and an alliance with the Separatists.
+[P][B]Physiology:[b] A Harch has six fully functional arms and two legs. Two large eyes provide their main vision, while four smaller ones above them are particularly sensitive to movement and changes in light. Their body hair ranges from brown to pale gray, and a pair of prominent jaws, or chelicerae, projects from the face. Harches are generally shorter and stockier than humans and weigh about as much because of their tough exoskeletons.
+[P]Harches are related to the Aqualish. Some retain ancestral traits such as spinnerets or venom. They can eat meat and vegetation, though they prefer liquefied proteins. Their lifespans are rumored to extend for centuries.
+[P][B]Society:[b] Harches traditionally organized in small groups. Those who made their fortunes offworld often felt as much loyalty to local friends as to other Harches, and communities incorporated customs from the worlds where they settled. On Secundus Ando, Harches more inclined to cooperate built an intelligence network around the ruling nests. Offworld Harches now sell information and contacts to the nests, which use that knowledge at home and to support Harches abroad.
+[P][B]Ruling Nests:[b] The families that lead the nests trace their lineages back generations and cultivate diplomacy, negotiation, and leadership. During the Andoan Wars they backed the Aqualish Spiverelda government against the Andoan Free Colonies. Secundus Ando expanded its wartime industry. The Republic intervened on behalf of the Free Colonies, and the nests kept building and selling weapons in defiance of Republic restrictions. They later negotiated the terms of their alliance with the Separatists. The nests seek a Harch empire and hope to establish themselves as its ruling dynasties.
+[P][B]Homeworld:[b] Secundus Ando is a temperate Mid Rim world with extensive caverns and varied ecosystems. The wealthy ruling nests occupy enormous trees in protected parks. Most Harches live in industrial megacities where towers and cloudcutters vent waste from the factories below. Artificial islands have extended that industry into the oceans, where seawater cools machinery and receives waste.
+[P][B]Language:[b] Harches speak Harchic, Aqualish, and Basic. Their Basic and Aqualish carry an accent of rapid clicks. Aqualish was long the most widely used language, followed by Basic. In the years leading up to the Clone Wars, Harchic became the homeworld's official language. Many younger Harches speak Harchic exclusively.
+[P][B]The Uncertain Future:[b] The Separatist alliance has helped Harches gain wealth and political standing and has made figures such as Admiral Trench objects of near-reverence. Many Harches see the alliance as a partnership of equals and would turn against it if they thought the Separatists were working against them. The ruling nests have imperial ambitions. Many other Harches chiefly want the prestige, profit, and recognition that come with greater influence in galactic politics.</Description>
+  <Source Page="14">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+  <StartingChars>
+    <Brawn>2</Brawn>
+    <Agility>2</Agility>
+    <Intellect>2</Intellect>
+    <Cunning>3</Cunning>
+    <Willpower>2</Willpower>
+    <Presence>1</Presence>
+  </StartingChars>
+  <StartingAttrs>
+    <WoundThreshold>11</WoundThreshold>
+    <StrainThreshold>11</StrainThreshold>
+    <Experience>75</Experience>
+  </StartingAttrs>
+  <SkillModifiers>
+    <SkillModifier>
+      <Key>PERC</Key>
+      <RankStart>1</RankStart>
+      <RankLimit>2</RankLimit>
+    </SkillModifier>
+  </SkillModifiers>
+  <OptionChoices>
+    <OptionChoice>
+      <Key>HARCHCH1</Key>
+      <Name>Combat</Name>
+      <Options>
+        <Option>
+          <Key>HARCHCH1OP1</Key>
+          <Name>Additional Limbs</Name>
+          <Description>Harches have multiple sets of arms.  As a result, they gain an additional free maneuver per turn, though they still may not perform more than two maneuvers per turn.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>HARCHCH2</Key>
+      <Name>Offensive</Name>
+      <Options>
+        <Option>
+          <Key>HARCHCH2OP1</Key>
+          <Name>Venomous Fangs</Name>
+          <Description>When a Harch makes a Brawl check to deal damage to an opponent, the attack gains the Stun 3 item quality.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+  </OptionChoices>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <AllSkillKey>BRAWL</AllSkillKey>
+      <Qualities>
+        <Quality>
+          <Key>STUN</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <RangeValue>wrNoRange</RangeValue>
+      <Range>None</Range>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Species>
