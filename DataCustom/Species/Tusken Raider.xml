@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Species>
+  <Key>TUSKENRAIDER</Key>
+  <Name>Tusken Raider</Name>
+  <Description>[H4]Tusken Raider[h4]
+Tusken Raiders, also called Sand People, are desert nomads on Tatooine. Robes and wrappings cover their bodies, and water-reclamation masks hide their faces. These masks recycle moisture from the wearer's breath and collect more through chilled spikes projecting from the head wrappings.
+[P][B]Life in the Desert:[b] Tusken groups follow underground water sources and the plants and animals found near them. They sometimes attack small moisture farms for emergency supplies or to mark their territory, and generally leave Jawas alone.
+[P][B]Banthas and Settlements:[b] Banthas are companions and mounts, and provide both milk and meat. Large tents called urtya are traditionally made from bantha hide supported by rib bones or, according to some accounts, ancient Tatooine wood passed down over generations. Tusken villages are guarded by experienced warriors, often accompanied by trained massiffs.
+[P][B]Raiding and Defense:[b] Tusken Raiders tend to attack when they believe they have the advantage. They rarely gather in groups larger than a few dozen, so they generally choose small targets. In an ambush, warriors with cycler rifles fire from high cover while mounted warriors close in with gaffi sticks. A group may withdraw quickly if the fight turns against it, then return with reinforcements.</Description>
+  <Source Page="105">Allies and Adversaries</Source>
+  <Custom>AddedItem</Custom>
+  <StartingChars>
+    <Brawn>3</Brawn>
+    <Agility>2</Agility>
+    <Intellect>2</Intellect>
+    <Cunning>2</Cunning>
+    <Willpower>2</Willpower>
+    <Presence>1</Presence>
+  </StartingChars>
+  <StartingAttrs>
+    <WoundThreshold>11</WoundThreshold>
+    <StrainThreshold>11</StrainThreshold>
+    <Experience>105</Experience>
+  </StartingAttrs>
+  <SkillModifiers>
+    <SkillModifier>
+      <Key>SURV</Key>
+      <RankStart>1</RankStart>
+      <RankLimit>2</RankLimit>
+    </SkillModifier>
+  </SkillModifiers>
+  <OptionChoices>
+    <OptionChoice>
+      <Key>TUSKENRAIDERCH1</Key>
+      <Name>Bantha Riders</Name>
+      <Options>
+        <Option>
+          <Key>TUSKENRAIDERCH1OP1</Key>
+          <Name>Bantha Riders</Name>
+          <Description>Add one automatic [SU] to Athletics or Survival checks to handle a bantha.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>TUSKENRAIDERCH2</Key>
+      <Name>Water Reclamator</Name>
+      <Options>
+        <Option>
+          <Key>TUSKENRAIDERCH2OP1</Key>
+          <Name>Water Reclamator</Name>
+          <Description>Reduce the difficulty of Resilience and Survival checks to endure extreme heat or going without water once.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+  </OptionChoices>
+</Species>
