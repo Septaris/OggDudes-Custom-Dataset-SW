@@ -4,9 +4,9 @@
     <Key>ASTRO</Key>
     <Name>Astrogation</Name>
     <Description>[H4]Astrogation (Intellect)[h4]
-There are many billions of stars within the galaxy, all of which are in motion relative to one another. Planets and other smaller masses constantly orbit many of these stars. There are also huge numbers of nebulae and other astronomical anomalies. Traveling between the worlds of the galaxy requires a rudimentary knowledge of the galaxy's organization and composition. It also requires a navicomputer that is well-informed as to the current time and the relative motion of all of these objects. The Astrogation skill represents a character's ability to use his knowledge of the galaxy to most effectively program the hyperspace coordinates for any jump.
+There are many billions of stars within the galaxy, all of which are in motion relative to one another. Planets and other smaller masses constantly orbit many of these stars. There are also huge numbers of nebulae and other astronomical anomalies. Traveling between the worlds of the galaxy requires a rudimentary knowledge of the galaxy's organization and composition. It also requires a navicomputer that is well-informed as to the current time and the relative motion of all of these objects. The Astrogation skill represents a character's ability to use his knowledge of the galaxy to most effectively program the hyperspace coordinates for any jump. It can also represent knowledge of stellar locations, astronomy, and how the galaxy formed.
 &lt;ul&gt;
-&lt;li&gt;Any time that a character wishes to program a navicomputer for a hyperspace jump, he must first use Astrogation to program the navicomputer.
+&lt;li&gt;Programming a navicomputer for a hyperspace jump requires a successful Astrogation check.
 &lt;li&gt;Astrogation governs a character's basic knowledge of galactic geography. It may be checked any time a character wonders what other systems are nearby.
 &lt;li&gt;In the event characters arrive in an unknown system, they may use a navicomputer and their Astrogation skill to identify their location.
 &lt;li&gt;Astrogation also covers familiarity with the galaxy's hyperspace routes and the types of craft and commerce most common along those routes.
@@ -46,7 +46,7 @@ The difficulty of an Athletics check is set by the severity of the task and the 
 
 [P][TR] results on successful checks should allow the character to perform the check with truly impressive results—instead of heaving a boulder aside, he can hurl it bodily into the air, and instead of grabbing onto the edge of a hovering platform, the character could use his momentum to flip atop it, landing on his feet.
 
-[P]As Athletics is usually used to perform physical actions, [TH] and [DE] results should most often result in physical penalties. Small amounts of [TH] may cause the character to suffer strain, while larger amounts of [TH] may cause the character to fall prone, or even suffer a wound from sprains and bruises. [TH] could even inflict a Critical Injury, chosen by the GM to be thematic or rolled randomly. </Description>
+[P]As Athletics is usually used to perform physical actions, [TH] and [DE] results should most often result in physical penalties. Small amounts of [TH] may cause the character to suffer strain, while larger amounts of [TH] may cause the character to fall prone, or even suffer a wound from sprains and bruises. [DE] could even inflict a Critical Injury, chosen by the GM to be thematic or rolled randomly. </Description>
     <Sources>
       <Source Page="105">Edge of the Empire Core Rulebook</Source>
       <Source Page="117">Age of Rebellion Core Rulebook</Source>
@@ -80,10 +80,10 @@ During some physical confrontations, a character seeks to incapacitate his foe w
     <Key>CHARM</Key>
     <Name>Charm</Name>
     <Description>[H4]Charm (Presence)[h4]
-For a character with a kind smile and a silver tongue, it may be possible to travel the galaxy depending upon the kindness of others. An individual with this knack is capable of giving just the right compliment to his target—often by deciphering the subject's social and cultural background. Note that the use of the Charm skill requires the acting character to maintain a degree of sincerity in his statements. A character who is flagrantly flattering with no basis in reality may be better suited to using the Deception skill. See [B]Social Skill Interactions[b] on page 113 for for more information. Politicians. salesmen, and con artists are all renowned for their Charm.
+For a character with a kind smile and a silver tongue, it may be possible to travel the galaxy depending upon the kindness of others. An individual with this knack is capable of giving just the right compliment to his target—often by deciphering the subject's social and cultural background. Note that the use of the Charm skill requires the acting character to maintain a degree of sincerity in his statements. A character who is flagrantly flattering with no basis in reality may be better suited to using the Deception skill. See [B]Social Skill Interactions[b] on page 113 for more information. Politicians, salesmen, and con artists are all renowned for their Charm.
 &lt;ul&gt;
 &lt;li&gt;Persuading an individual to make a special exception to his usual practices through flattery, flirting, and grace typically relies upon Charm.
-&lt;li&gt;Appeals to a targets better nature—even if it does not exist—generally require a character to use Charm. These sorts of requests may often require the target to go out of his way to aid the characters, without any hope of remuneration.
+&lt;li&gt;Appeals to a target's better nature—even if it does not exist—generally require a character to use Charm. These sorts of requests may often require the target to go out of his way to aid the characters, without any hope of remuneration.
 &lt;li&gt;Seduction attempts for most species typically rely upon Charm, but for situations where the interest is entirely feigned it is often more appropriate to use Deception.
 &lt;/ul&gt;
 Charm is often an opposed check, using the subject's Presence and Cool, except in situations where the PC is trying to Charm large groups, in which case it's often a set difficulty. Of course, situational modifiers may also apply based upon the character's style of dress, species, and other characteristics. For instances in which the desired outcome is directly opposed to the target's interests, an additional Difficulty die may be added.
@@ -122,7 +122,7 @@ Coercion is an opposed check, resisted by the subject's Willpower and Discipline
 
 [P]By spending [AD][AD], the character may affect unexpected subjects beyond the original target. These may be bystanders or others not directly involved in the scene, but who may be cowed by the character as a result of witnessing the Coercion attempt. With [TR], the character may completely break the subject's willpower. The target's allegiance shifts to that of a subjugated ally of the acting character rather than an opponent. The newfound follower may be exploited to gain additional information, assets, or even a spy within the ranks of a former foe. However, if the betrayal is discovered, this forced loyalty may not be permanent.
 
-[P]Intimidation and strong-arm tactics are only as successful as the strength and thought behind the attempt. The GM may spend and to undermine the outcome of a characters Coercion attempt. Extra [TH] may be spent by the GM to represent a building resentment to the Coercing character. Regardless of the success or failure of the Coercion attempt, the subject may grow to despise the character as a result of being strong-armed. [DE], on the other hand, may be spent to represent the character slipping up and revealing something about his goals and motivations to the target. For instance, a character attempting to coerce a target to give up security codes for a Hutt shipping lane may let slip information concerning the cargo he is attempting to smuggle through Hutt space.</Description>
+[P]Intimidation and strong-arm tactics are only as successful as the strength and thought behind the attempt. The GM may spend [TH] and [DE] to undermine the outcome of a character's Coercion attempt. Extra [TH] may be spent by the GM to represent a building resentment to the Coercing character. Regardless of the success or failure of the Coercion attempt, the subject may grow to despise the character as a result of being strong-armed. [DE], on the other hand, may be spent to represent the character slipping up and revealing something about his goals and motivations to the target. For instance, a character attempting to coerce a target to give up security codes for a Hutt shipping lane may let slip information concerning the cargo he is attempting to smuggle through Hutt space.</Description>
     <Sources>
       <Source Page="106">Edge of the Empire Core Rulebook</Source>
       <Source Page="118">Age of Rebellion Core Rulebook</Source>
@@ -182,7 +182,7 @@ There is rarely an extra [SU] on a Cool check, as it is generally used to oppose
 
 [P]A character who generates a [TR] result during a Cool check has not only stood unflinching as chaos erupts around him, but has actually come away better for it. For each [TR] result on a Cool check, the character may recover 3 strain.
 
-[P]Sometimes a situation is so frantic that it can overwhelm even the most steadfast of souls. The GM may spend [TH] generated as a result of a Cool check to cause the character to miss a vital detail or event. For instance, if a character generates a [TH] during a duel, he may be so focused on his target that he fails to notice the target's ally on the sidelines pulling a weapon of his own. If the situation goes badly enough, the character may lose all sense of where he is and what he is doing, effectively succumbing to minor shell-shock. The GM may spend any [DE] generated on a Cool check to Stun the character for one round as he is overwhelmed by the chaos around him. </Description>
+[P]Sometimes a situation is so frantic that it can overwhelm even the most steadfast of souls. The GM may spend [TH] generated as a result of a Cool check to cause the character to miss a vital detail or event. For instance, if a character generates a [TH] during a duel, he may be so focused on his target that he fails to notice the target's ally on the sidelines pulling a weapon of his own. If the situation goes badly enough, the character may lose all sense of where he is and what he is doing, effectively succumbing to minor shell-shock. The GM may spend any [DE] generated on a Cool check to stagger the character for one round as he is overwhelmed by the chaos around him.</Description>
     <Sources>
       <Source Page="108">Edge of the Empire Core Rulebook</Source>
       <Source Page="120">Age of Rebellion Core Rulebook</Source>
@@ -248,7 +248,7 @@ The difficulty of a Core Worlds check is generally proportionate to the rarity o
     <Name>Cybernetics</Name>
     <Description>[H4]Cybernetics (Intellect)[h4]
 At the GM's and players' discretion, Cybernetics can be presented as a custom skill rather than as a specific use of Mechanics and Medicine. The introduction of this skill is optional.
-[P]If introduced, Cybernetics is used for building, modifying, and installing cybernetic enhancements and replacements (see page 85 of the [B]Special Modifications[b] Technician Source Book), as well as other checks at the GM's discretion. Talents that apply to Mechanics or Medicine checks might apply to Cybernetics checks at the GM's discretion. The Cyber Tech should recieve Cybernetics as an additional bonus career skill.</Description>
+[P]If introduced, Cybernetics is used for building, modifying, and installing cybernetic enhancements and replacements, as well as other checks at the GM's discretion. For the published Mechanics and Medicine rules for crafting and installation, see [B]Special Modifications[b], page 85. Talents that apply to Mechanics or Medicine checks might apply to Cybernetics checks at the GM's discretion. The Cyber Tech should receive Cybernetics as an additional bonus career skill.</Description>
     <Source>User Data</Source>
     <Custom>AddedItem</Custom>
     <CharKey>INT</CharKey>
@@ -292,11 +292,12 @@ There are boundless horrors present across the span of the galaxy. Some—like t
 [P]Discipline plays a key role in the development of Force abilities. See [B]Chapter VIII: The Force[b] for the full explanation.
 &lt;ul&gt;
 &lt;li&gt;If a character is pinned down by heavy fire, he may need to pass a Discipline check in order to act normally.
+&lt;li&gt;Using the Force to affect another character may also require a successful Discipline check, such as when hurling an object at them or influencing their thoughts.
 &lt;li&gt;When confronted by a creature with inherently horrifying aspects, a character's ability to engage the foe rather than flee before its might is governed by the Discipline skill.
 &lt;li&gt;Sometimes, a business contact might offer a character a deal that seems far too good to be true. The ability to resist such temptations is based upon Discipline.
 &lt;li&gt;Mentally sorting truth from fiction and determining when someone is lying (and not letting oneself be swayed by those lies), is often a function of Discipline.
 &lt;/ul&gt;
-Discipline is often used to oppose another's actions—where there is no roll—so it may not always be possible to generate an extra [SU]. In situations where an extra [SU] can be earned, one may be spent to downgrade [CH] to a [DI] on the characters next action.
+Discipline is often used to oppose another's actions—where there is no roll—so it may not always be possible to generate an extra [SU]. In situations where an extra [SU] can be earned, one may be spent to downgrade [CH] to a [DI] on the character's next action.
 
 [P][AD] from a Discipline check may be spent to give the character an additional insight into the situation at hand. He might notice a particular vulnerability on a seemingly indomitable foe or an unusual pattern to the suppressing fire that gives the character a moment to leap from cover. Often, the sight of an ally looking danger in the eyes and refusing to blink is all it takes to bolster one's resolve. [TR] generated during a Discipline check may be spent to add [BO] to any Discipline checks made by the character's allies during the following round.
 
@@ -361,7 +362,7 @@ Gunnery check difficulties are determined by the distance to the target or relat
     <Key>LEAD</Key>
     <Name>Leadership</Name>
     <Description>[H4]Leadership (Presence)[h4]
-Even the greatest of heroes may sometimes need the assistance of others to complete their goals. Certainly the most foul of villains consistently use legions of flunkies to assist them in their criminal rampages. The ability to lead such companions and devotees can play a crucial part in the success or failure of any endeavor. While some may follow out of fear or the promise of tremendous riches, ultimately most individuals choose to work with a person in whom they have faith and trust. The Leadership skill represents a characters ability to instill that belief in the people with whom he chooses to interact. Politicians, military officers, and crime bosses all determine their degree of success based upon their abilities to lead others.
+Even the greatest of heroes may sometimes need the assistance of others to complete their goals. Certainly the most foul of villains consistently use legions of flunkies to assist them in their criminal rampages. The ability to lead such companions and devotees can play a crucial part in the success or failure of any endeavor. While some may follow out of fear or the promise of tremendous riches, ultimately most individuals choose to work with a person in whom they have faith and trust. The Leadership skill represents a character's ability to instill that belief in the people with whom he chooses to interact. Politicians, military officers, and crime bosses all determine their degree of success based upon their abilities to lead others.
 
 [P]Leadership is a combination of being able to make smart decisions, being firm and decisive when doing so, and instilling a sense of loyalty and respect in one's subordinates. See [B]Social Skill Interactions[b] on page 113 for more information.
 &lt;ul&gt;
@@ -397,6 +398,7 @@ Parts of the galaxy have been inhabited for more than a million years. During th
 &lt;ul&gt;
 &lt;li&gt;Any time a character needs to decipher an ancient piece of writing or identify its context, this requires a Lore check.
 &lt;li&gt;A character's knowledge of the legends associated with the exploits of an ancient hero is represented by the Lore skill.
+&lt;li&gt;A character makes a Lore check when learning about ancient Jedi traditions or trying to master a Force technique.
 &lt;/ul&gt;
 A Lore check's difficulty is assigned by the obscurity of the information. Well known legends may not even require a check, but the tales of a race that died out millennia ago may be nearly forgotten.</Description>
     <Sources>
@@ -418,7 +420,7 @@ hilt. However, when activated, the hilt projects a humming "blade" of intense en
 [P]Although the Lightsaber skill is linked to the Brawn characteristic, many characters may have access to talents that can link the skill to a different characteristic instead, representing unique forms and fighting styles. The Lightsaber skill governs melee attacks made with
 lightsabers as well as with derivative weapons such as light whips, guard shotos, and training sabers.
 
-[P]The Lightsaber skill is most often used to make combat checks while using these weapons, though there may be other uses for this skill, at the GM's discretion. The difficulty of Lightsaber combat checks is Average ([DI][DI]), the difficulty of all melee attacks. If the opponent is incapable of resisting, the check might be easier, at the GM's discretion. The difficulty may be modified by maneuvers the character makes and specific combat situational modifiers, as described in [B]Chapter VI : Conflict and Combat[b].
+[P]The Lightsaber skill is most often used to make combat checks while using these weapons, though there may be other uses for this skill, at the GM's discretion. The difficulty of Lightsaber combat checks is Average ([DI][DI]), the difficulty of all melee attacks. If the opponent is incapable of resisting, the check might be easier, at the GM's discretion. The difficulty may be modified by maneuvers the character makes and specific combat situational modifiers, as described in [B]Chapter VI: Conflict and Combat[b].
 
 [P][I]* Indicates that talents may change the base characteristic.[i]</Description>
     <Source Page="130">Force and Destiny Core Rulebook</Source>
@@ -466,7 +468,14 @@ Through the course of their travels, characters are certain to suffer injuries. 
 &lt;li&gt;Many planets harbor unique infectious diseases as well as parasites. A well-traveled medical technician may become familiar with both the symptoms and treatments for many such planetary syndromes.
 &lt;li&gt;More serious treatments—including surgeries, cybernetic augmentations, and psychotherapy—are governed by Medicine, but generally require additional pharmaceuticals and medical instruments.
 &lt;/ul&gt;
-The difficulty of the check is based on the target's current state of health. See [B]Table 3-2: Medical Check Difficulty[b]. On a successful check, the target recovers a number of wounds equal to the number of successes generated by the Medicine roll, and an amount of strain equal to the number of advantages generated. Note that a character may attempt only one Medicine check per week when helping a character to recover from critical wounds. Note also that droids may not benefit from Medicine, but they may substitute the Mechanics skill for these same healing checks. Characters attempting to treat their own injuries increase the difficulty of the Medicine check by [DI][DI].
+The difficulty of a Medicine check depends on the target's current wounds or the Critical Injury being treated.
+&lt;ul&gt;
+&lt;li&gt;Half the wound threshold or fewer wounds: [B]Easy ([DI])[b].
+&lt;li&gt;More than half the wound threshold, up to and including the threshold: [B]Average ([DI][DI])[b].
+&lt;li&gt;More wounds than the wound threshold: [B]Hard ([DI][DI][DI])[b].
+&lt;li&gt;Treating a Critical Injury: use the injury's severity rating.
+&lt;/ul&gt;
+On a successful check, the target recovers a number of wounds equal to the number of successes generated by the Medicine roll, and an amount of strain equal to the number of advantages generated. Note that a character may attempt only one Medicine check per week when helping a character to recover from Critical Injuries. Note also that droids may not benefit from Medicine, but they may substitute the Mechanics skill for these same healing checks. Characters attempting to treat their own injuries increase the difficulty of the Medicine check by [DI][DI].
 
 [P]Each [SU] on a Medicine check normally heals a single wound, up to the maximum number of wounds the target is currently suffering. Beyond that, additional [SU] have no mechanical effect but may represent particularly competent medical aid.
 
@@ -556,7 +565,7 @@ The difficulty for an Outer Rim check is based upon the obscurity of the world a
     <Key>PERC</Key>
     <Name>Perception</Name>
     <Description>[H4]Perception (Cunning)[h4]
-Characters must often maintain a careful awareness of their environment. Subtle cues can hint at imminent danger or unexpected advantage. The Perception skill represents the character's constant, passive state of awareness. This is how a character notices concealed or subtle cues when he is not actively seeking them out. The skill is critical for anyone who faces dangers on a regular basis—whether they are in the wilds of a frontier world or among the urban jungle of a sprawling city.
+Characters must often maintain a careful awareness of their environment. Subtle cues can hint at imminent danger or unexpected advantage. Perception is used to actively examine your surroundings for subtle or concealed clues. The skill is critical for anyone who faces dangers on a regular basis—whether they are in the wilds of a frontier world or among the urban jungle of a sprawling city.
 
 [P]Note that Perception encompasses all of a character's natural senses. Humans without cybernetic augmentation are limited to five. However, many alien races have additional means to perceive their surroundings.
 &lt;ul&gt;
@@ -593,13 +602,13 @@ When characters travel across the surface of one of the galaxy's numerous worlds
 &lt;li&gt;Any time two characters are involved in a race upon a world's surface, the results are determined by an opposed check using Piloting (Planetary).
 &lt;li&gt;If a character is either chasing another or being chased, losing the follower or maintaining the tail is done through an opposed Piloting (Planetary) check.
 &lt;/ul&gt;
-The difficulty of a Piloting (Planetary) check may be determined based upon the difficulty of any particular maneuver, the prevailing weather conditions, and any features or failures on the vehicle involved.
+The difficulty of a Piloting (Planetary) check may be determined based upon the difficulty of any particular maneuver, the prevailing weather conditions, the vehicle's size and speed, and any features or failures on the vehicle involved.
 
 [P]Extra [SU] on a Piloting (Planetary) check allow the acting character to gain insights into the situation. Alternatively, he might deduce a way that his vehicle could be modified so that it could be more effective in the future.
 
 [P][AD] generated during a Piloting (Planetary) check may be spent to reveal a vulnerability in an opponent's piloting style or vehicle, giving the character a benefit in later rounds of combat. [TR] on a Piloting (Planetary) check may be used to let the character take an additional maneuver action while continuing to pilot a vehicle.
 
-[P]A GM may spend [TH][TH] during a Piloting (Planetary) check to give opponents [BO] on checks against the character and his vehicle to represent a momentary malfunction in one of the vehicle's systems. [TR] may be spent to deal actual damage to the vehicle, as the character strains systems throughout the vehicle during his check.</Description>
+[P]A GM may spend [TH][TH] during a Piloting (Planetary) check to give opponents [BO] on checks against the character and his vehicle to represent a momentary malfunction in one of the vehicle's systems. [DE] may be spent to deal actual damage to the vehicle, as the character strains systems throughout the vehicle during his check.</Description>
     <Sources>
       <Source Page="115">Edge of the Empire Core Rulebook</Source>
       <Source Page="126">Age of Rebellion Core Rulebook</Source>
@@ -619,7 +628,7 @@ Those who travel between worlds find their ability to pilot a starship paramount
 &lt;ul&gt;
 &lt;li&gt;Whenever two or more spaceships race, a competitive Piloting (Space) check determines the results.
 &lt;li&gt;Chases, whether they are through asteroid belts, within a crowded battlefield, or skirting the edge of a gravimetric instability, are resolved with an opposed Piloting (Space) check.
-&lt;li&gt;During a space conflict, pilots may often jockey for position to determine which shields face the enemy and which weapons may be brought to bear. When opponents attempt to negate these efforts, the winner is identified through an opposed Piloting (Space) check.
+&lt;li&gt;During a space conflict, pilots may often jockey for position to determine which shields face the enemy and which weapons may be brought to bear. If opponents contest the positioning and the ships are too large, slow, or cumbersome to benefit from the relevant vehicle maneuvers or actions, an opposed Piloting (Space) check can determine the winner.
 &lt;/ul&gt;
 The difficulty of a Piloting (Space) check may be determined based upon the difficulty of any particular maneuver, any unusual navigational hazards, and any features or failures on the spacecraft involved.
 
@@ -751,7 +760,7 @@ Often, a character may have business to conduct that is best completed with a ce
 &lt;/ul&gt;
 The difficulty of a Stealth check often depends on the abilities of those the character is attempting to avoid. Members of species that are more dependent upon smell, hearing, or other senses may be most susceptible to Stealth under different weather conditions or distracted by events that seem trivial to a species focused on visual cues.
 
-[P]Stealth checks are typically opposed by Perception, based upon whether the opponent is passively or actively searching for the hidden character.
+[P]When an opponent actively searches for a hidden character, use the opponent's Perception to oppose Stealth. Otherwise, use their Vigilance.
 
 [P]Extra [SU] on a Stealth check may be used to aid any allied characters that are infiltrating at the same time. Effectively, the successful character points out a factor that might otherwise have caused the ally to fail.
 
@@ -852,14 +861,15 @@ In uncertain times, individuals who are constantly prepared to face a variety of
 &lt;ul&gt;
 &lt;li&gt;In combat situations, outside of those times when a character has patiently prepared to begin the engagement, Vigilance is used to calculate Initiative.
 &lt;li&gt;Vigilance represents how fastidious a character is about preparing for unexpected crises. Any time there is a question regarding whether a small piece of gear might be available, a Vigilance check can be made to confirm its presence.
+&lt;li&gt;The GM may call for a Vigilance check when a character might notice a small but important detail without actively looking for it.
 &lt;/ul&gt;
 The difficulty for a Vigilance check is typically modified by the likelihood of the incident that occurs. A character might be prepared for an ambush when traveling a darkened alley, but is unlikely to expect a groundquake in the middle of the night. A poor result on such a check might leave the character momentarily unable to act as he mentally attempts to decipher the current situation.
 
 [P]When calculating Initiative, all [SU] are generally used as part of the calculation. In other situations where this check is critical, extra [SU] may indicate that the character was particularly well-prepared for this sort of conflict. Some important supply might be readily accessible.
 
-[P]Characters may spend [AD] on a Vigilance check to notice an environmental factor that could play a key part in the relevant scene. This might be excellent cover, a convenient escape route, or something that could be used to distract a foe. [TR] may be spent to allow the character to take an extra maneuver during the first round of a combat, as his keen awareness alerts him to a situation before it even arises. See page 200 for more information, and remember characters can only take a maximum of two maneuvers in their turn.
+[P]Characters may spend [AD] on a Vigilance check to notice an environmental factor that could play a key part in the relevant scene. This might be excellent cover, a convenient escape route, or something that could be used to distract a foe. [TR] may be spent to let the character take an extra maneuver at the beginning of the first round of combat. The usual limit of two maneuvers per turn applies.
 
-[P]The GM may spend [TH] generated during a Vigilance check to cause the character to miss a key piece of information about the situation or the environment, blinding him to a possible advantage. The GM may spend [DE] to make the character unable to perform more than a single maneuver during the first round of combat.</Description>
+[P]The GM may spend [TH] generated during a Vigilance check to cause the character to miss a key piece of information about the situation or the environment, blinding him to a possible advantage. The GM may spend [DE] to make the character lose their free maneuver on their first turn.</Description>
     <Sources>
       <Source Page="119">Edge of the Empire Core Rulebook</Source>
       <Source Page="130">Age of Rebellion Core Rulebook</Source>
@@ -875,7 +885,7 @@ The difficulty for a Vigilance check is typically modified by the likelihood of 
     <Description>[H4]Warfare (Intellect)[h4]
 The Star Wars galaxy has been shaped for millennia by warfare. From the ancient conflicts that established the Galactic Republic to the Clone Wars mere decades ago, warfare has played a large part in the history and lives of beings throughout the galaxy. Now, as the Rebel Alliance engages in its desperate struggle against the Galactic Empire, characters with knowledge on the workings of war are more important than ever before.
 
-[P]This skill covers a characters knowledge of conflict, both on the ground and in space. Many things factor into this, from training and insight on the strategies and tactics of modern warfare, to an awareness of the personnel and technology of the factions involved in the conflict, to knowledge gained from studying the other great wars throughout galactic history. Having a broad awareness of the workings and history of conflict allows a character to not only to survive, but to thrive in the Rebel Alliance.
+[P]This skill covers a character's knowledge of conflict, both on the ground and in space. Many things factor into this, from training and insight on the strategies and tactics of modern warfare, to an awareness of the personnel and technology of the factions involved in the conflict, to knowledge gained from studying the other great wars throughout galactic history. Having a broad awareness of the workings and history of conflict allows a character to not only to survive, but to thrive in the Rebel Alliance.
 &lt;ul&gt;
 &lt;li&gt;A character's knowledge of the strategies and tactics of warfare both on the ground and in space is represented by the Warfare skill.
 &lt;li&gt;Any time a character wants to remember details about a significant event, organization, or individual who played a role in a galactic struggle, he should make a Warfare check.
