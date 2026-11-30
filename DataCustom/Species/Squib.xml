@@ -41,7 +41,6 @@ Squibs are a sentient species from Skor II known for collecting, trading, and ha
       <Key>NEG</Key>
       <RankStart>1</RankStart>
       <RankAdd>0</RankAdd>
-      <RankLimit>0</RankLimit>
       <isCareer>false</isCareer>
     </SkillModifier>
   </SkillModifiers>
@@ -63,7 +62,6 @@ career.</Description>
               <Key>MECH</Key>
               <RankStart>0</RankStart>
               <RankAdd>0</RankAdd>
-              <RankLimit>0</RankLimit>
               <isCareer>true</isCareer>
             </SkillModifier>
           </SkillModifiers>

@@ -16,9 +16,10 @@ It is said that Corellians have rocket fuel for blood, and there is no doubt tha
 
 [P][B]Homeworld:[b] One of the founding planets of the Galactic Republic, Corellia is among the foremost worlds in the galaxy. The nearest planet to the star CoreII, Corellia is a temperate world of varied landscapes. Though much of the planet's surface remains pristine and rural, Corellia is dotted with sprawling cities—its capital, Coronet City, is one of the most lively, sophisticated metropolises in the galaxy. Massive shipyards and smelteries orbit the world, producing some of the fastest starships on the market.
 
-[P][B]Language:[b] Though a distinct Corellian language exists, Corellians most commonly speak Basic. Olys Corellisi or "Old Corellian" is rarely spoken and is virtually a dead language. Olys Corellisi is occasionally used by smugglers and other Corellians on the fringes of society as a simple code to keep their communications secret from prying ears.</Description>
+[P][B]Language:[b] Though a distinct Corellian language exists, Corellians most commonly speak Basic. Olys Corellisi or "Old Corellian" is rarely spoken and is virtually a dead language. Olys Corellisi is occasionally used by smugglers and other Corellians on the fringes of society as a simple code to keep their communications secret from prying ears.
+[P][B]Special Abilities:[b] Choose one free rank in Piloting (Planetary) or Piloting (Space). A Corellian Human may train both Piloting skills up to rank 3 during character creation.</Description>
   <Source Page="93">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -32,6 +33,16 @@ It is said that Corellians have rocket fuel for blood, and there is no doubt tha
     <StrainThreshold>10</StrainThreshold>
     <Experience>110</Experience>
   </StartingAttrs>
+  <SkillModifiers>
+    <SkillModifier>
+      <Key>PILOTPL</Key>
+      <RankLimit>3</RankLimit>
+    </SkillModifier>
+    <SkillModifier>
+      <Key>PILOTSP</Key>
+      <RankLimit>3</RankLimit>
+    </SkillModifier>
+  </SkillModifiers>
   <OptionChoices>
     <OptionChoice>
       <Key>HUMANCORCH1</Key>
@@ -46,7 +57,6 @@ It is said that Corellians have rocket fuel for blood, and there is no doubt tha
             <SkillModifier>
               <Key>PILOTPL</Key>
               <RankStart>1</RankStart>
-              <RankLimit>2</RankLimit>
             </SkillModifier>
           </SkillModifiers>
         </Option>
@@ -58,7 +68,6 @@ It is said that Corellians have rocket fuel for blood, and there is no doubt tha
             <SkillModifier>
               <Key>PILOTSP</Key>
               <RankStart>1</RankStart>
-              <RankLimit>2</RankLimit>
             </SkillModifier>
           </SkillModifiers>
         </Option>
