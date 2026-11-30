@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Species>
   <Key>JAWA</Key>
-  <Name>Jawa</Name>
+  <Name>Jawa (Unofficial)</Name>
   <Description>[H4]Jawa[h4]
 
 Jawas are short rodent-like natives of Tatooine. They are passionate scavengers, seeking out technology for sale or trade in the deep deserts in their huge sandcrawler transports. They have a reputation for swindling, as they have a penchant for selling old equipment such as outdated faulty droids to moisture farmers. However, they are extremely passive beings, and hardly put up any resistance to colonists of their planet unlike the other natives the Sand people, instead seeing foreigners as an excellent business opportunity.
@@ -22,7 +22,7 @@ Jawas are short rodent-like natives of Tatooine. They are passionate scavengers,
 
 [P]Jawas cannot pronounce Basic language or many other extended languages due to several vocal limitations of the species. They can, however, learn to understand most existing languages.</Description>
   <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Species>
+  <Key>JAWAOFFICIAL</Key>
+  <Name>Jawa</Name>
+  <Description>[H4]Jawa[h4]
+Jawas are small, robed bipeds native to Tatooine, recognizable by their glowing yellow eyes. Many of the planet's settlers look down on Jawa scavengers and still rely on them for affordable technology. A Jawa searching for useful salvage may have a different idea of what is available to take than a moisture farmer does.
+[P][B]Clan Life:[b] A typical clan of fifty to several hundred Jawas lives aboard a sandcrawler, an enormous tracked vehicle left over from earlier mining operations. Everyone contributes by scavenging, repairing, or selling finds. Jawas pick up all sorts of shiny or electronic objects, but each clan tends to specialize in refurbishing a particular type of machinery, such as droids, weapons, vehicles, or moisture vaporators. Onboard smelters turn scrap into metal for sale or for repairs to the crawler itself.
+[P][B]Trade:[b] Sandcrawlers follow seasonal routes through the desert. Jawas sell to moisture farmers, town dwellers, and other clans. A passing sandcrawler will usually stop to show what it has for sale. Jawa repairs have a reputation for wearing out quickly, so traders are often eager to close a deal and move on.
+[P][B]Life Outside the Clans:[b] Jawas who cannot contribute to their clan can end up exiled. Some find work with junk dealers or in pawnshops. Others survive by scavenging or stealing in Tatooine's settlements. A few make their way offworld.</Description>
+  <Source Page="92">Allies and Adversaries</Source>
+  <Custom>AddedItem</Custom>
+  <StartingChars>
+    <Brawn>1</Brawn>
+    <Agility>2</Agility>
+    <Intellect>2</Intellect>
+    <Cunning>3</Cunning>
+    <Willpower>2</Willpower>
+    <Presence>1</Presence>
+  </StartingChars>
+  <StartingAttrs>
+    <WoundThreshold>8</WoundThreshold>
+    <StrainThreshold>8</StrainThreshold>
+    <Experience>120</Experience>
+  </StartingAttrs>
+  <OptionChoices>
+    <OptionChoice>
+      <Key>JAWAOFFICIALSKILLS</Key>
+      <Name>Skills</Name>
+      <Options>
+        <Option>
+          <Key>JAWAOFFICIALSKILLNEG</Key>
+          <Name>One Rank in Negotiation</Name>
+          <Description>Start with one rank in Negotiation.</Description>
+          <SkillModifiers>
+            <SkillModifier>
+              <Key>NEG</Key>
+              <RankStart>1</RankStart>
+              <RankLimit>2</RankLimit>
+            </SkillModifier>
+          </SkillModifiers>
+        </Option>
+        <Option>
+          <Key>JAWAOFFICIALSKILLSKUL</Key>
+          <Name>One Rank in Skulduggery</Name>
+          <Description>Start with one rank in Skulduggery.</Description>
+          <SkillModifiers>
+            <SkillModifier>
+              <Key>SKUL</Key>
+              <RankStart>1</RankStart>
+              <RankLimit>2</RankLimit>
+            </SkillModifier>
+          </SkillModifiers>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>JAWAOFFICIALCH1</Key>
+      <Name>Size</Name>
+      <Options>
+        <Option>
+          <Key>JAWAOFFICIALCH1OP1</Key>
+          <Name>Reduced Silhouette</Name>
+          <Description>Jawas have a silhouette of 0.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>JAWAOFFICIALCH2</Key>
+      <Name>Negotiation</Name>
+      <Options>
+        <Option>
+          <Key>JAWAOFFICIALCH2OP1</Key>
+          <Name>Clever Negotiators</Name>
+          <Description>When making a Negotiation check, a Jawa may use Cunning in place of Presence.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+  </OptionChoices>
+</Species>
