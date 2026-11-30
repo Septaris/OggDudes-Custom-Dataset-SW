@@ -22,7 +22,7 @@ Although it is a Core World, Skako remained disconnected from the Republic for m
 [P][B]Life in the Alliance:[b] The Skakoans have suffered greatly at the hands of the Empire. Once the Confederacy of Independent Systems fell, the Republic quickly turned toward sanctioning Skako. When the Republic became the Empire, the Skakoans found themselves shunned as enemies of the Emperor. Most are content, or at least willing, to remain on their planet with the Empire watching from the skies above.
 [P]The ones who have joined the Rebel Alliance know that hiding from the galaxy won't save them or their homeworld. Still, living among low-pressure oxygen breathers is isolating, and the heavy pressure suits increase their distance from their peers. These difficulties serve to heighten Rebel Skakoans' militancy. They are willing to sacrifice breath, touch, and their xenophobia to work with outsiders, and every moment the Empire remains standing is a moment away from home.</Description>
   <Source Page="21">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -56,7 +56,7 @@ Although it is a Core World, Skako remained disconnected from the Republic for m
         <Option>
           <Key>SKAKOANOC1OP1</Key>
           <Name>Methane Breather</Name>
-          <Description>Skakoans start the game with a Skakoan Pressure Suit.</Description>
+          <Description>Skakoans require methane to live. They start with a Skakoan Pressure Suit whose respirator provides an indefinite supply of methane and maintains their native atmospheric pressure.</Description>
         </Option>
       </Options>
     </OptionChoice>

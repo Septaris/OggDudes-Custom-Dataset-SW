@@ -13,8 +13,8 @@
 [P][B]Homeworld:[b] The ancestors of  modern Quermians were named for Quermia, the world on which the Arkanians settled them. After the ancient Arkanians moved on, the Quermians developed their own society, centered on a largely peacful communal lifestyle and the contemplation of philosophy. The long peace of Quermian society can at least partially be attrubuted to the ease with which the species is able to communicate and share its feelings and concerns.
 [P]Of course, Quermia's history is not entirely peaceful, although strife usually has come from outside influence, rather than internal struggles. During the Clone Wars, Quermia was isolated from the Republic in Seperatist space, and it suffered heavily under an extensive blockade. With the fall of the Seperatist cause, the blockade was lifted, but Imperial rule is not usually considered a substantial improvement among the generally peaceful Quermians. Given the Empire's propaganda campaign agains the Jedi and its purges of Force users, some Quermians even fear that their frequently misunderstood talents might lead the Empire to take drastic measures against them.
 [P][B]Language:[b] The Quermian language, which goes by the same name as the speies, is known mostly for its melodious sound. However, it is also a language with a great deal of specialized vocabularly, developed over the species' long history of philosophical introspection. Although most Quermians also speak fluent Basic, they take great pride in their own language, enjoying it for its sound as well as for the ease with which it can express complex abstract concepts.</Description>
-  <Source Page="98">Savage Spirits</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="21">Savage Spirits</Source>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>
@@ -46,6 +46,17 @@
           <Key>QUERMOC1OP1</Key>
           <Name>Additional Limbs</Name>
           <Description>Quermians have four arms and gain an additional free maneuver per turn.  They still may not perform more than two maneuvers per turn, however.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>QUERMOC2</Key>
+      <Name>Body Language</Name>
+      <Options>
+        <Option>
+          <Key>QUERMOC2OP1</Key>
+          <Name>Kinesic Intuition</Name>
+          <Description>Quermians can convey basic ideas to one another through subtle body language. The GM may add [BO] to a check a Quermian makes to discern the intent of a living being they can clearly see.</Description>
         </Option>
       </Options>
     </OptionChoice>

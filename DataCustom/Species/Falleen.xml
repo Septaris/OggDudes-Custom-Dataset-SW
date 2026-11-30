@@ -27,7 +27,7 @@ Beneath the glamorous reptilian features and serene facade of the mysterious Fal
 
 [P]However, the use of skin coloration and pheromones to replace the absent modulation makes it impossible for non-Falleen, even droid translators, to master the language. The fact that only Falleen can fully grasp the intricacies of their language serves to reinforce the elitist stance that Falleen stand above all other species.</Description>
   <Source Page="18">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>
@@ -60,9 +60,7 @@ Beneath the glamorous reptilian features and serene facade of the mysterious Fal
         <Option>
           <Key>FALLEENOC1OP1</Key>
           <Name>Beguiling Pheromones</Name>
-          <Description>Once per check as an incidental, may suffer 2 strain to upgrade ability of Charm, Deception,
-          or Negotiation check against living, sentient being within short range.  No effect if wearing breath mask
-          or having no respiratory system.</Description>
+          <Description>Once per check as an incidental, a Falleen may suffer 2 strain to upgrade the ability of a Charm, Deception, or Negotiation check once against a living, sentient target within short range. This has no effect on a target wearing a breath mask or lacking a respiratory system.</Description>
         </Option>
       </Options>
     </OptionChoice>

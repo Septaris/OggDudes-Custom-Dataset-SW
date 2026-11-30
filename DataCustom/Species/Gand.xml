@@ -22,7 +22,7 @@ Gands are a mysterious insectoid species whose "findsmen" treat tracking quarry 
     <Source Page="47">Edge of the Empire Core Rulebook</Source>
     <Source Page="18">Endless Vigil</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -51,7 +51,7 @@ Gands are a mysterious insectoid species whose "findsmen" treat tracking quarry 
         <Option>
           <Key>GANDABLUNG</Key>
           <Name>Has Lungs</Name>
-          <Description>Requires ammonia respirator</Description>
+          <Description>Gands with lungs breathe an ammonia mixture and start with an ammonia respirator. They treat oxygen as a dangerous atmosphere with rating 8 and gain 10 starting XP.</Description>
           <StartingAttributes>
             <Experience>10</Experience>
           </StartingAttributes>
@@ -59,7 +59,7 @@ Gands are a mysterious insectoid species whose "findsmen" treat tracking quarry 
         <Option>
           <Key>GANDABNOLUNG</Key>
           <Name>Lungless</Name>
-          <Description>Immune to suffocation</Description>
+          <Description>Lungless Gands do not breathe and are immune to suffocation. They can still suffer wounds from exposure to vacuum.</Description>
         </Option>
       </Options>
     </OptionChoice>

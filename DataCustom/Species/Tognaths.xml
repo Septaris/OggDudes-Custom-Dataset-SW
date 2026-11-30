@@ -71,5 +71,14 @@ Hailing from the planet Yar Togna, the mysterious Tognaths are tall, quiet human
         </Option>
       </Options>
     </OptionChoice>
+      <Key>TOGNATHSCH4</Key>
+      <Name>Cybernetics</Name>
+      <Options>
+        <Option>
+          <Name>Starting Implants</Name>
+          <Description>The implants and specialized lenses that grant the starting ranks in Coordination and Perception together count as one implant against the Tognath cybernetics limit.</Description>
+        </Option>
+      </Options>
+    </OptionChoice>
   </OptionChoices>
 </Species>
