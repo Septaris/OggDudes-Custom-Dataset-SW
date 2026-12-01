@@ -7,7 +7,7 @@
 
 This power reflects a Force user's capacity to manipulate the living energy in things around him. It is the individual's choice, however, whether to use this gift to help others flourish, binding their injuries and making them whole, or to steal their vital essence, ripping the life from them to watch as they wither and die.</Description>
   <Source Page="292">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Index>0</Index>
@@ -72,7 +72,7 @@ This power reflects a Force user's capacity to manipulate the living energy in t
           <Down>true</Down>
         </Direction>
         <Direction>
-          <Left>true</Left>
+          <Left>false</Left>
           <Right>false</Right>
           <Up>true</Up>
           <Down>true</Down>

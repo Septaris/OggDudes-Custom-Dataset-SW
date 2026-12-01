@@ -11,7 +11,7 @@ Of course, once a foe is in the Force user's grip, it can be extremely tempting 
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Source Page="44">Rise of the Separatists</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Index>0</Index>
@@ -197,7 +197,7 @@ Of course, once a foe is in the Force user's grip, it can be extremely tempting 
       <Costs>
         <Cost>10</Cost>
         <Cost>25</Cost>
-        <Cost>20</Cost>
+        <Cost>15</Cost>
         <Cost>0</Cost>
       </Costs>
     </AbilityRow>

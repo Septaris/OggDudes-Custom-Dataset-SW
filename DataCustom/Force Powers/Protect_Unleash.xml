@@ -8,7 +8,7 @@
 Force users can harness the innate abilities of the Force to protect themselves and others from harm. However, that same power can be turned to terrible ends when the user infuses himself with the dark side. Dark siders can shoot lightning from their fingertips
 or envelop their targets in withering, murderous cold.</Description>
   <Source Page="300">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Index>0</Index>
@@ -175,7 +175,7 @@ or envelop their targets in withering, murderous cold.</Description>
         <Direction>
           <Left>true</Left>
           <Right>false</Right>
-          <Up>true</Up>
+          <Up>false</Up>
           <Down>false</Down>
         </Direction>
         <Direction>
