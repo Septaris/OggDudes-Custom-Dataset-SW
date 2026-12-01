@@ -2,10 +2,14 @@
 <ForcePower>
   <Key>JERINF</Key>
   <Name>Jerserra's Influence</Name>
-  <Description>[H4]Force Power: Jerserre's Influence[h4]
+  <Description>[H4]Force Power: Jerserra's Influence[h4]
 Jerserra combined her Inquisitor's strict training with her guidance from her shard of the Nardithi Cluster and found a way to project fear onto her foes. Other Force users, through encountering Jerserra and her power, can learn to do the same.
-[P]The user may spend [FP] to target one character within short range. That character must immediately make an [B]Average ([DI][DI]) fear check as an out of turn incidental. The user may not activate this multiple times.
-</Description>
+[P]The user may spend [FP] to target one character within short range. That character must immediately make an [B]Average ([DI][DI]) fear check[b] as an out-of-turn incidental. The user may not activate this multiple times.
+[P][B]Adventure unlocks for the GM[b]. Row 1 is the basic power. Count columns from left to right.
+[P]Encountering Jerserra in Episode I unlocks the basic power and R2C1.
+[P]Securing the shard at the end of Episode I unlocks R2C2 and R3C3.
+[P]The first shard vision in Episode II unlocks R3C1–C2, R3C4, and R4C1–C2.
+[P]The first vision on Dathomir in Episode III unlocks R4C3–C4 and both Mastery upgrades.</Description>
   <Source Page="13">Ghosts of Dathomir</Source>
   <Custom>AddedItem</Custom>
   <AbilityRows>
