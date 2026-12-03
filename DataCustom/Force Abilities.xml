@@ -1424,7 +1424,7 @@
   <ForceAbility>
     <Key>PROTUNLCONTROL2</Key>
     <Name>Control: All Attacks/Ensnare</Name>
-    <Description>[B]Protect[b]. Spend [FP] to make the barrier apply against all types of attacks.
+    <Description>[B]Protect[b]. Spend [FP] to let Protect reduce damage from any attack type for this use.
 [P][B]Unleash[b]. Spend [FP] to give the attack Ensnare 2.
 [P]You can activate the applicable effect only once per use of the power.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
@@ -1444,7 +1444,7 @@
   <ForceAbility>
     <Key>PROTUNLDURATION</Key>
     <Name>Duration</Name>
-    <Description>[B]Protect[b]. If you used no [DA] to generate [FP], Protect reduces damage from every energy attack that hits the protected target before the start of your next turn. If you also spent [FP] to activate All Attacks for this use, the barrier covers hits from every attack type during that same window.
+    <Description>[B]Protect[b]. If you used no [DA] to generate [FP], Protect can reduce damage from every energy hit on each protected target before the start of your next turn. Activating All Attacks extends this to all attack types.
 [P][B]Unleash[b]. Spend [FP] to give the attack Burn 2. You can activate this effect only once per use of the power.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
@@ -1453,7 +1453,7 @@
   <ForceAbility>
     <Key>PROTUNLMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>[B]Protect[b]. Spend [FP] to protect one additional target in range per Magnitude upgrade. The basic power still reduces damage from only one hit across all affected targets.
+    <Description>[B]Protect[b]. Spend [FP] to protect one additional target in range per Magnitude upgrade. The basic power still reduces damage from only one hit across all affected targets unless Duration applies.
 [P][B]Unleash[b]. Spend [FP] to hit one additional target per Magnitude upgrade. Each additional target must be engaged with the initial target and takes the same damage as the initial hit. Each target can be hit only once.
 [P]You may repeat either upgrade to affect the same number of additional targets each time.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
