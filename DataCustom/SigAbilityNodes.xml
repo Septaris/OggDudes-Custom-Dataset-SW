@@ -1130,7 +1130,7 @@ part in one.</Description>
   <SigAbilityNode>
     <Key>THISONEISMINEBASE</Key>
     <Name>This One is Mine Base Ability</Name>
-    <Description>Once per game session, when piloting a starship or vehicle, the character may spend 2 Destiny Points to challenge another starship or vehicle in the battle with equal silhouette. For 2 rounds, the two ships are locked in a duel. For the duration of the duel, the two dueling ships can only make attacks targeting each other, and no other starships or characters can target the dueling ships with attacks.</Description>
+    <Description>Once per game session, when piloting a starship or vehicle, the character may spend 2 Destiny Points to challenge another starship or vehicle in the battle with equal silhouette. For 2 rounds, the two ships are locked in a duel. For the duration of the duel, the two dueling ships can only make attacks targeting each other, and no other starships or characters can target the dueling ships with attacks.[P][B]Beast Rider.[b] Riding beasts can take the place of starships or vehicles for this ability.</Description>
     <Source Page="36">Stay on Target</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1761,7 +1761,7 @@ The difficulty of this combat check is increased by 1 for each successful combat
   <SigAbilityNode>
     <Key>UNMATCHEDSURVBASE</Key>
     <Name>Unmatched Survivability Base Ability</Name>
-    <Description>Once per game session, when piloting a starship or vehicle with a silhouette of 3 or less that is crippled (has hull trauma in excess of its hull trauma threshold), the character may spend 2 Destiny Points as an incidental. The starship or vehicle operates as if it is not crippled for the next 3 rounds, acting as if its hull trauma is equal to its hull trauma threshold.</Description>
+    <Description>Once per game session, when piloting a starship or vehicle with a silhouette of 3 or less that is crippled (has hull trauma in excess of its hull trauma threshold), the character may spend 2 Destiny Points as an incidental. The starship or vehicle operates as if it is not crippled for the next 3 rounds, acting as if its hull trauma is equal to its hull trauma threshold.[P][B]Beast Rider.[b] You can use this ability on a riding beast. Use wounds and wound threshold in place of hull trauma and hull trauma threshold, and Critical Injuries in place of Critical Hits.</Description>
     <Source Page="37">Stay on Target</Source>
     <Sources />
     <Custom>DescOnly</Custom>
