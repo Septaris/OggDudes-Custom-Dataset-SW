@@ -226,7 +226,7 @@
   <SigAbilityNode>
     <Key>COUNTERESPREDUCESETBACK</Key>
     <Name>Reduce Setback</Name>
-    <Description>The skill check the character makes as part of using Counterespionage can be made using Negotiation instead of Knowledge (Warfare).</Description>
+    <Description>When making the check to activate Counterespionage, remove [SE] per Reduce Setback upgrade.</Description>
     <Source Page="34">Cyphers and Masks</Source>
     <Custom>DescOnly</Custom>
     <SigAbility>Counterespionage</SigAbility>
@@ -242,7 +242,7 @@
   <SigAbilityNode>
     <Key>COUNTERESPSKILL2</Key>
     <Name>Change Skill (Negotiation)</Name>
-    <Description>Remove [SE] from the character’s skill check as part of using Counterespionage.</Description>
+    <Description>You may use Negotiation instead of Knowledge (Warfare) on the check to activate Counterespionage.</Description>
     <Source Page="34">Cyphers and Masks</Source>
     <Custom>DescOnly</Custom>
     <SigAbility>Counterespionage</SigAbility>
