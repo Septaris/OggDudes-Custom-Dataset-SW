@@ -12,7 +12,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL1</Key>
     <Name>Control: Survival</Name>
-    <Description>Combine Alter with an [B]Average ([DI][DI]) Survival check[b]. If you succeed and spend [FP], you locate food, water, or other critical supplies within extreme range. The GM may determine that no such supplies are available. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP] and succeed on an [B]Average ([DI][DI]) Survival check[b] to locate food, water, or other critical supplies within extreme range. The GM may determine that no such supplies are available. You can activate this upgrade only once per use of the power.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -231,8 +231,8 @@
   <ForceAbility>
     <Key>CONJUREBASIC</Key>
     <Name>Conjure Basic Power</Name>
-    <Description>As an action, make a Conjure power check. Spend [FP] to create a facsimile of a Brawl or Melee weapon within short range by default. It uses the chosen skill and has damage +3, Critical 3, engaged attack range, and Cortosis. At the GM's discretion, you can instead conjure a simple tool or other low-tech item with encumbrance 1 or less.
-[P]The item dissipates at the end of your next turn or if it moves beyond the power's range. You can activate the basic effect only once per check.</Description>
+    <Description>As an action, make a Conjure power check. Spend [FP] to create a facsimile of a Brawl or Melee weapon. By default, it appears within short range of you. It functions normally. It uses the chosen skill and has damage +3, Critical 3, engaged attack range, and Cortosis. At the GM's discretion, you can instead conjure a simple tool or other low-tech item with encumbrance 1 or less.
+[P]The item dissipates at the end of your next turn. If it moves beyond the power's range from you, it dissipates immediately. You can activate the basic effect only once per check.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -294,7 +294,7 @@
   <ForceAbility>
     <Key>CONJUREDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating Conjure, commit [FO] to sustain one facsimile per Duration upgrade. A facsimile lasts while the die remains committed and the facsimile stays within range. The default sustaining range is short, which Range upgrades can extend. The facsimile ceases to exist if it leaves that range.</Description>
+    <Description>After successfully activating Conjure, commit [FO] to sustain one facsimile per Duration upgrade. A sustained facsimile lasts while the die remains committed and it stays within range of you. The default sustaining range is short, which Range upgrades can extend. The facsimile ceases to exist if it leaves that range.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -1200,7 +1200,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL5</Key>
     <Name>Control: Inflict Strain</Name>
-    <Description>When making a combat check against a droid, ship, vehicle, or other mechanical construct within engaged range, you may add a Manipulate power check. Spend [FP] to inflict 1 additional strain or system strain on the target per point spent.</Description>
+    <Description>When making a combat check against a droid, ship, vehicle, or other mechanical construct within engaged range, you may add a Manipulate power check to the combat roll. During that check, spend [FP] to inflict 1 additional strain or system strain on the target per point spent.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1320,8 +1320,8 @@
   <ForceAbility>
     <Key>MOVEBASIC</Key>
     <Name>Move Basic Power</Name>
-    <Description>Normally as an action, make a Move power check. Spend [FP] to move one silhouette 0 object. By default, it must start within short range and can be moved to a location within short range. Range upgrades can extend your maximum range. You can activate this basic effect only once per check. Basic movement is slow and deliberate. Use the relevant Control upgrades to deal damage or handle an object precisely.
-[P]In narrative play, you can suspend an object briefly without making another check. For more than several minutes, the GM may require another check or impose strain. During an encounter, Move normally holds an object for one round. The GM may require you to commit [FO] to hold it longer and may also charge strain equal to the object's silhouette each round for a large object, such as silhouette 2 or higher.</Description>
+    <Description>Normally as an action, make a Move power check. Spend [FP] to move one silhouette 0 object up to your maximum range. By default, the object must start within short range and your maximum range is short. Range upgrades can extend your maximum range. You can activate this basic effect only once per check. Basic movement is slow and deliberate. Use the relevant Control upgrades to deal damage or handle an object precisely.
+[P]Move has no fixed duration. In narrative play, you can suspend an object briefly without making another check. For more than several minutes, the GM may require another check or impose strain. During an encounter, Move normally holds an object for one round. The GM may require you to commit [FO] to hold it longer and may also charge strain equal to the object's silhouette each round for a large object, such as silhouette 2 or higher.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1463,7 +1463,7 @@
   <ForceAbility>
     <Key>PROTUNLMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>[B]Protect[b]. A light-side Force user may spend [FP][FP] to reflect attacks that Protect reduces to 0 damage before soak. Each reflected attack hits its source for the incoming damage before Protect's reduction.
+    <Description>[B]Protect[b]. A light-side Force user may spend [FP][FP] to reflect every attack that Protect would reduce to 0 damage before soak. Each reflected attack hits its source for the incoming damage before Protect's reduction.
 [P][B]Unleash[b]. A dark-side Force user may spend [FP] to reduce the attack's Critical rating to 1.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
@@ -1491,7 +1491,7 @@
     <Key>SEEKBASICPOWER</Key>
     <Name>Seek Basic Power</Name>
     <Description>As an action, make a Seek power check. Spend [FP][FP] to learn the general location or direction of a person or object you know about, regardless of distance. You can activate this location effect only once per check.
-[P]To see through sensory tricks, combine Seek with an [B]Average ([DI][DI]) Vigilance check[b]. If you succeed and spend [FP], you see through tricks such as cloaking fields, holograms, Force illusions, and physical disguises at the GM's discretion. Against an illusion created by another Force user, make an [B]opposed Vigilance vs. Discipline check[b] instead. This effect does not reveal spoken or written lies.</Description>
+[P]To see through sensory tricks, combine Seek with an [B]Average ([DI][DI]) Vigilance check[b]. If you succeed and spend [FP], you see through all sensory misdirections confronting you, such as cloaking fields, holograms, Force illusions, and physical disguises at the GM's discretion. Against an illusion created by another Force user, make an [B]opposed Vigilance vs. Discipline check[b] instead. This effect does not reveal spoken or written lies.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
