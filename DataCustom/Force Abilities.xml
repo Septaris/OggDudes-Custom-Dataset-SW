@@ -1320,7 +1320,7 @@
   <ForceAbility>
     <Key>MOVEBASIC</Key>
     <Name>Move Basic Power</Name>
-    <Description>Normally as an action, make a Move power check. Spend [FP] to move one silhouette 0 object up to your maximum range. By default, the object must start within short range and your maximum range is short. Range upgrades can extend your maximum range. You can activate this basic effect only once per check. Basic movement is slow and deliberate. Use the relevant Control upgrades to deal damage or handle an object precisely.
+    <Description>Normally as an action, make a Move power check. Spend [FP] to move one silhouette 0 object. Both its starting position and destination must be within your maximum range. Your maximum range is short unless you activate Range. You can activate this basic effect only once per check. Basic movement is slow and deliberate. Use the relevant Control upgrades to deal damage or handle an object precisely.
 [P]Move has no fixed duration. In narrative play, you can suspend an object briefly without making another check. For more than several minutes, the GM may require another check or impose strain. During an encounter, Move normally holds an object for one round. The GM may require you to commit [FO] to hold it longer and may also charge strain equal to the object's silhouette each round for a large object, such as silhouette 2 or higher.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
@@ -1381,7 +1381,7 @@
   <ForceAbility>
     <Key>MOVERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the maximum range at which you can move objects by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time. You still need enough [FP] to activate Move's basic effect.</Description>
+    <Description>Spend [FP] to extend Move's maximum range by one range band per Range upgrade. The increase applies to both the object's starting position and destination. You may repeat this effect. Pay for basic Move separately.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
