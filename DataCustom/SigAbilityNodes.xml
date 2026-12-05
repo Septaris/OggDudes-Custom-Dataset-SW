@@ -546,8 +546,8 @@
     <Name>Additional Skills</Name>
     <Description>When making the Insightful Revelation action, the character may replace Knowledge (Education) with any other Knowledge skill.</Description>
     <Source Page="36">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
-    <SigAbility>Insightful Revelations</SigAbility>
+    <Custom>CustomItem</Custom>
+    <SigAbility>Insightful Revelation</SigAbility>
     <DieModifiers />
   </SigAbilityNode>
   <SigAbilityNode>
@@ -959,8 +959,8 @@
     <Key>ROUSORBASIC</Key>
     <Name>Rousing Oratory Base Ability</Name>
     <Description>Once per game session, the character may perform a Rousing Oratory action and spend 2 Destiny Points to make a [B]Hard ([DI][DI][DI]) Leadership check[b]. On a success, the character inspires a group to take action in a military situation about which members were previously hesitant. This could include stirring the hearts of a beleaguered army, spurring an oppressed populace to take up arms against their oppressors, or uniting fractious groups against a common enemy. Rousing Oratory can influence only those who can see or hear the character using it. The exact nature of what the character is trying to accomplish, as well as the end results, must be approved by the GM.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -973,8 +973,8 @@ and Cool checks that
 other friendly characters
 and NPCs make until the
 end of the encounter.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -983,8 +983,8 @@ end of the encounter.</Description>
     <Description>May make a Discipline check
 instead of a Leadership check
 to activate Rousing Oratory.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -993,8 +993,8 @@ to activate Rousing Oratory.</Description>
     <Description>May make a Cool check instead
 of a Leadership check
 to activate Rousing Oratory.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -1002,8 +1002,8 @@ to activate Rousing Oratory.</Description>
     <Name>Destiny</Name>
     <Description>Rousing Oratory costs 1
 Destiny Point instead of 2.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -1014,8 +1014,8 @@ NPCs targeted by Rousing
 Oratory recover a number
 of strain equal to the character’s
 ranks in Leadership.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -1025,8 +1025,8 @@ ranks in Leadership.</Description>
 skill check to activate
 Rousing Oratory to [B]Average
 ([DI][DI])[b].</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -1034,16 +1034,16 @@ Rousing Oratory to [B]Average
     <Name>Reduce Setback</Name>
     <Description>Remove [SE] from skill check to
 activate Rousing Oratory.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>ROUSORTURNINGPOINT</Key>
     <Name>Turning Point</Name>
     <Description>During a mass combat, the character may perform the Rousing Oratory action to immediately create a turning point (see page 75). The player and the GM should work together to determine the exact nature of the turning point, based on the circumstances of the mass combat. Alternatively, if the PCs are already taking part in an ongoing turning point, after triggering Rousing Oratory, add additional [AD] to all skill checks that friendly characters and NPCs make until the end of the turning point.</Description>
-    <Source Page="38">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="39">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Rousing Oratory</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -1232,64 +1232,64 @@ activate Rousing Oratory.</Description>
     <Key>UNMATCHAUTHBASIC</Key>
     <Name>Unmatched Authority Base Ability</Name>
     <Description>Once per game session, as an action during an encounter in structured time, the character may spend 2 Destiny Points to gain the following ability: As an out of turn incidental, the character may suffer 2 strain to downgrade the difficulty of an ally’s skill check once. The character must be able to communicate with the ally targeted by this ability. This ability is active for the remainder of the current round and two additional rounds. Unmatched Authority may be used to modify a single check multiple times. In such cases, the strain cost must be paid each time.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="40-41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHDESTINY</Key>
     <Name>Destiny</Name>
     <Description>Unmatched Authority costs 1 Destiny Point instead of 2.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHDURATION</Key>
     <Name>Duration</Name>
     <Description>Unmatched Authority lasts for 1 additional round per Duration upgrade.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHENDURANCE</Key>
     <Name>Endurance</Name>
     <Description>Reduce the strain cost to modify an ally's skill check with Unmatched Authority by 1 (to a minimum of 1).</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHFIRMRESOLVE</Key>
     <Name>Firm Resolve</Name>
     <Description>While Unmatched Authority is active, increase the character’s strain threshold by +2 per Firm Resolve upgrade. (Note that if the character’s strain exceeds his strain threshold when Unmatched Authority ends, and his strain threshold resets to normal, he is incapacitated, as described on page 230 of the AGE OF REBELLION Core Rulebook.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHINCREASEEFFECT</Key>
     <Name>Increase Effect: Remove Setback</Name>
     <Description>When spending strain to modify an ally's skill check with Unmatched Authority, the character may remove [SE] from the check instead of downgrading the difficulty.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHINCREASEEFFECT2</Key>
     <Name>Increase Effect: Reduce Difficulty</Name>
     <Description>When spending strain to modify an ally's skill check with Unmatched Authority, the character may reduce the difficulty of the check instead of downgrading it.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
     <Key>UNMATCHAUTHMASSCOMBAT</Key>
     <Name>Mass Combat</Name>
     <Description>The character can spend strain to modify Mass Combat  checks with Unmatched Authority as though it was an ally's skill check.</Description>
-    <Source Page="40">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="41">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <SigAbility>Unmatched Authority</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
