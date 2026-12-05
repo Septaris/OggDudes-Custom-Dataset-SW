@@ -4,14 +4,14 @@
   <Name>Unmatched Courage</Name>
   <Description>Once per game session as an out-of-turn incidental, you may spend 2 Destiny Points to ignore the effects of all Critical Injuries for two rounds. You still suffer and retain those injuries. Their effects resume immediately when the ability ends, normally at the end of the second round.</Description>
   <Source Page="39">Forged in Battle</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
         <Key>UNMATCHEDCOURAGEBASIC</Key>
-        <Key>SUDDISCBASIC</Key>
-        <Key>SUDDISCBASIC</Key>
-        <Key>SUDDISCBASIC</Key>
+        <Key>UNMATCHEDCOURAGEBASIC</Key>
+        <Key>UNMATCHEDCOURAGEBASIC</Key>
+        <Key>UNMATCHEDCOURAGEBASIC</Key>
       </Abilities>
       <Directions>
         <Direction>
@@ -30,32 +30,8 @@
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>

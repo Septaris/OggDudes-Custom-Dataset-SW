@@ -4,14 +4,14 @@
   <Name>Much to Learn</Name>
   <Description>In an era when the Jedi are all but extinct, passing on the scattered remnants of their teachings has become a vital task. At the same time, those who teach must also expect to be on the front lines against the forces that would snuff out the light of the Jedi forever. Some of these dedicated individuals see the chance to turn this struggle into a classroom. They adopt charges and apprentices, then carry on instruction even as both master and student continue the fight for survival. For such characters, every conflict is a lesson waiting to be taught.</Description>
   <Source Page="34">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
         <Key>MUCHTOLEARNBASIC</Key>
-        <Key>MUCHTOLEARNCHANGESKILL2</Key>
-        <Key>MUCHTOLEARNCHANGESKILL2</Key>
-        <Key>MUCHTOLEARNCHANGESKILL2</Key>
+        <Key>MUCHTOLEARNBASIC</Key>
+        <Key>MUCHTOLEARNBASIC</Key>
+        <Key>MUCHTOLEARNBASIC</Key>
       </Abilities>
       <Directions>
         <Direction />
@@ -28,32 +28,8 @@
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>

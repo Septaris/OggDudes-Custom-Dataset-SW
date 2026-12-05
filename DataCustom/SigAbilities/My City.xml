@@ -4,7 +4,7 @@
   <Name>My City</Name>
   <Description>Once per game session in a chosen urban setting, you may spend 2 Destiny Points and make a [B]Hard ([DI][DI][DI]) Knowledge check[b] using Core Worlds or Outer Rim according to the location. On success, for the rest of the session you may suffer 2 strain to learn or recall the location of anyone, any group, or any establishment in that city and relevant details such as reputation, Imperial or Rebel ties, or criminal activity.</Description>
   <Source Page="34">Endless Vigil</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
@@ -28,32 +28,8 @@
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>

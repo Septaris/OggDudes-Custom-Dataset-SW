@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <SigAbility>
   <Key>UNMATCHEDNEGOTIATIONS</Key>
-  <Name>Unmatched Negotiations</Name>
+  <Name>Unmatched Negotiation</Name>
   <Description>The best negotiators do not just see any conflict as a potential negotiated settlement waiting to be resolved; they also have the foresight to anticipate any potential pitfalls, mistakes, or points of contention before the negotiations even begin. When they sit down at the bargaining table, these negotiators ensure that whether the negotiations succeed or fail, everyone involved (especially the negotiator!) avoids any unintended slights, insults, or unfortunate verbal mistakes.</Description>
   <Source Page="35">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
         <Key>UNMATCHEDNEGOTIATIONBASIC</Key>
-        <Key>UNMATCHEDNEGOTIATIONADDTRIUMPH</Key>
-        <Key>UNMATCHEDNEGOTIATIONADDTRIUMPH</Key>
-        <Key>UNMATCHEDNEGOTIATIONADDTRIUMPH</Key>
+        <Key>UNMATCHEDNEGOTIATIONBASIC</Key>
+        <Key>UNMATCHEDNEGOTIATIONBASIC</Key>
+        <Key>UNMATCHEDNEGOTIATIONBASIC</Key>
       </Abilities>
       <Directions>
         <Direction>
@@ -28,32 +28,8 @@
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>

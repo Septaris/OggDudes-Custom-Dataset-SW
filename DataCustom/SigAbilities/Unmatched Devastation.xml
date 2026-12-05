@@ -6,14 +6,14 @@
 [P]
 The difficulty of this combat check is increased by 1 for each successful combat check the character has performed this turn. This combat check must be made using a non-starship/vehicle weapon that the character has not already used this turn.</Description>
   <Source Page="41">No Disintegrations</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
         <Key>UNMATCHEDDEVASTATIONBASIC</Key>
-        <Key>UNMATCHEDDEVASTATIONDRAWANDFIRE</Key>
-        <Key>UNMATCHEDDEVASTATIONDRAWANDFIRE</Key>
-        <Key>UNMATCHEDDEVASTATIONDRAWANDFIRE</Key>
+        <Key>UNMATCHEDDEVASTATIONBASIC</Key>
+        <Key>UNMATCHEDDEVASTATIONBASIC</Key>
+        <Key>UNMATCHEDDEVASTATIONBASIC</Key>
       </Abilities>
       <Directions>
         <Direction>
@@ -32,32 +32,8 @@ The difficulty of this combat check is increased by 1 for each successful combat
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>

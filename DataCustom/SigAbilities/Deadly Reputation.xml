@@ -6,7 +6,7 @@
 [P]Some Warriors, however, learn to use their reputation as another weapon in their arsenal. With a subtle implication, a threatening gesture, or even the simple revelation of their identity, the Warrior can unnerve their opposition, hindering any efforts against them.
 [P]Invoking a deadly reputation can provide a boon to the Warrior in any number of circumstances. During important negotiations, it might unbalance the opposition, causing them to fumble words, forget important points, or even concede the argument lest they draw the Warrior's wrath. The right reputation can be equally potent in battle, for even hardened fighters might hesitate or make a fatal mistake in their apprehension of the notorious Warrior.</Description>
   <Source Page="34">Knights of Fate</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <AbilityRows>
     <AbilityRow>
       <Abilities>
@@ -30,32 +30,8 @@
         <Span>0</Span>
         <Span>0</Span>
         <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>4</Span>
-        <Span>0</Span>
-        <Span>0</Span>
-        <Span>0</Span>
       </AbilitySpan>
       <Costs>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>30</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
-        <Cost>0</Cost>
         <Cost>30</Cost>
         <Cost>0</Cost>
         <Cost>0</Cost>
