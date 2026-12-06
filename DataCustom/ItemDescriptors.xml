@@ -5,11 +5,11 @@
     <Name>Accurate Quality</Name>
     <Description>Accurate weapons are easier to aim or wield, whether through design or technology. For each level of this trait, the attacker adds [BO] to his attack dice pools while using this weapon.</Description>
     <Sources>
-      <Source>Edge of the Empire Core Rulebook</Source>
-      <Source>Age of Rebellion Core Rulebook</Source>
-      <Source>Force and Destiny Core Rulebook</Source>
+      <Source Page="154">Edge of the Empire Core Rulebook</Source>
+      <Source Page="168">Age of Rebellion Core Rulebook</Source>
+      <Source Page="161">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Accurate {0}</ModDesc>
     <QualDesc>Accurate {0}</QualDesc>
@@ -109,17 +109,22 @@
     <Name>Auto-Fire Quality</Name>
     <Description>A weapon with Auto-fire can be set to shoot in rapid succession and potentially spray an area with bolts, flechettes, slugs, or other types of projectiles. The advantage in using Auto-fire is that it has the chance to hit multiple targets or hit a single target multiple times.
 
-[P]Attacking with a weapon on Auto-fire is generally less accurate and the attacker must increase the difficulty of the attack check by [DI]. The user may choose to not use the Auto-fire quality on a weapon; in this case, he cannot trigger the quality but also does not suffer the aforementioned penalty.
+[P]Attacking with a weapon on Auto-fire is generally less accurate and the attacker must increase the difficulty of the attack check by one [DI]. The user may choose to not use the Auto-fire quality on a weapon; in this case, he cannot trigger the quality but also does not suffer the aforementioned penalty.
 
-[P]If the attack hits, the attacker can trigger Auto-fire by spending [AD][AD]. Auto-fire can be triggered multiple times. Each time the attacker triggers auto-fire, it deals an additional hit to the target. Each of these counts as an additional hit from that weapon, and each hit deals base damage plus the number of uncancelled [SU] on the check.
+[P]If the attack hits, the attacker can trigger Auto-fire by spending [AD][AD]. Auto-fire can be triggered multiple times. Each time the attacker triggers Auto-fire, it deals an additional hit to the target. Each of these counts as an additional hit from that weapon, and each hit deals base damage plus the number of uncancelled [SU] on the check.
 
 [P]These additional hits can be allocated to the target, or to other targets within range of the weapon. If the attacker wishes to hit multiple targets, he must decide to do so before making the check. Furthermore, if he wishes to hit multiple targets, his initial target must always be the target with the highest difficulty and highest defense (if this is two separate targets, the GM chooses which target is his initial target). The initial hit must always be against the initial target, subsequent hits generated can be allocated to any of the other designated targets.
 
-[P]Auto-fire weapons can also activate one Critical Injury for each hit generated on the attack per the normal cost; the Critical must target the target of the specific hit.</Description>
-    <Custom>DescOnly</Custom>
+[P]Auto-fire weapons can also activate one Critical Injury for each hit generated on the attack per the normal cost; the Critical must target the target of the specific hit.
+[P]Any reduction from Jury Rigged to the Auto-fire activation cost applies to each activation on the check.</Description>
+    <Sources>
+      <Source Page="161">Force and Destiny Core Rulebook</Source>
+      <Source Page="162">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
-    <ModDesc>Auto Fire</ModDesc>
-    <QualDesc>Auto Fire</QualDesc>
+    <ModDesc>Auto-fire</ModDesc>
+    <QualDesc>Auto-fire</QualDesc>
     <IsBoolean>true</IsBoolean>
     <IsQuality>true</IsQuality>
     <IsActiveQuality>true</IsActiveQuality>
@@ -135,12 +140,12 @@
   <ItemDescriptor>
     <Key>BLAST</Key>
     <Name>Blast Quality</Name>
-    <Description>The weapon has a large spread, an explosive blast, or similar area of effect, like the detonation of a grenade or a warhead fired from a missile launcher. If the attack is successful and Blast activates, each character (friend or foe) Engaged with the original target suffers wounds equal to the weapon’s Blast rating (plus an additional wound per Success as usual).
-
-[P]In a relatively small and enclosed area, the Game Master might decide that everyone in the room suffers damage.
-
-[P]If the Blast quality doesn’t activate, the ordnance still detonates, but bad luck or poor aim on the part of the firer (or quick reactions on the part of the victims) means the explosion may not catch anyone else in its radius. However, the user may also trigger Blast if the attack misses, by spending [AD][AD][AD]. In this case, the original target and every target engaged with the original target suffers damage equal to the Blast rating of the weapon.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>The weapon has a large spread or an explosive area of effect, such as a grenade or missile warhead.
+[P]On a successful attack, spend [AD][AD] to deal damage to each character engaged with the initial target, including allies. Each of those characters takes the weapon’s Blast rating plus one damage per uncancelled [SU]. In a cramped or enclosed space the GM may have the blast affect everyone in the area.
+[P]The ordnance still detonates if Blast is inactive. Poor aim, bad luck, or quick reactions can leave other targets unharmed.
+[P]On a miss, spend [AD][AD][AD] to deal damage equal to the Blast rating to the initial target and everyone engaged with them. In either case, apply soak or armor to each target separately and apply the weapon’s Pierce or Breach where relevant.</Description>
+    <Source Page="162">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Blast {0}</ModDesc>
     <QualDesc>Blast {0}</QualDesc>
@@ -181,8 +186,10 @@
     <Type>Weapon</Type>
     <Description>Weapons with Breach burn through the toughest armor, and are often heavy weapons or starship weapons.
 
-[P]Breach weapons ignore one point of Armor for every rating of Breach (meaning they also ignore 10 points of soak for every rating of Breach).</Description>
-    <Custom>DescOnly</Custom>
+[P]Breach weapons ignore one point of Armor for every rating of Breach (meaning they also ignore 10 points of soak for every rating of Breach).
+[P]The ignored armor or soak only affects damage reduction. Resolve the weapon’s damage normally.</Description>
+    <Source Page="162">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <ModDesc>Breach {0}</ModDesc>
     <QualDesc>Breach {0}</QualDesc>
     <IsQuality>true</IsQuality>
@@ -191,10 +198,10 @@
     <Key>BURN</Key>
     <Name>Burn Quality</Name>
     <Type>Weapon</Type>
-    <Description>Weapons with Burn inflict damage over time. If the attack is successful, the target continues to suffer the weapon’s base damage for a number of rounds equal to the weapon’s Burn rating. Damage is applied at the start of each of the target’s actions.
-
-[P]A victim might be able to stop the damage by rolling around on the ground and making an Agility check as an Coordination check action. This is an [B]Average ([DI][DI]) Coordination check[b] on hard surfaces such as the hall of a spaceship, or an [B]Easy ([DI]) Coordination check[b] on grass or soft ground. Jumping into a body of water stops the damage immediately. Both situations assume the flame is from actual combustion rather than a chemical reaction. With the latter, there is usually little the victim can do.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Weapons with Burn inflict damage over time. On a successful attack, spend [AD][AD] to make the target take the weapon’s base damage at the start of each of their turns for a number of rounds equal to the Burn rating. Apply soak to that damage.
+[P]A target on fire can use an action to roll on the ground and make an [B]Average ([DI][DI]) Coordination check[b] on a hard surface such as a ship’s deck, or an [B]Easy ([DI]) Coordination check[b] on grass or other soft ground. Jumping into water immediately extinguishes ordinary flames. These methods work against ordinary combustion. If a chemical reaction is causing the burn, the victim usually has few ways to stop it.</Description>
+    <Source Page="162">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <ModDesc>Burn {0}</ModDesc>
     <QualDesc>Burn {0}</QualDesc>
     <IsQuality>true</IsQuality>
@@ -235,8 +242,12 @@
   <ItemDescriptor>
     <Key>CONCUSSIVE</Key>
     <Name>Concussive Quality</Name>
-    <Description>The weapon’s attack can leave the target shell­-shocked from mighty blows or punishing shockwaves, unable to perform any but the most basic actions. The target is staggered (see page 218) for a number of rounds equal to the weapon’s Concussive rating. A staggered target cannot perform actions.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>The weapon can leave the target reeling from a powerful blow or shockwave. On a successful attack, spend [AD][AD] to stagger the target for rounds equal to the Concussive rating. A staggered target cannot perform actions, including trading an action for a maneuver. If the target is staggered again, add the new effect’s duration to the current duration, up to the end of the encounter.</Description>
+    <Sources>
+      <Source Page="162">Force and Destiny Core Rulebook</Source>
+      <Source Page="223">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Concussive {0}</ModDesc>
     <QualDesc>Concussive {0}</QualDesc>
@@ -256,8 +267,13 @@
     <Name>Cortosis Quality</Name>
     <Description>Cortosis is an ore found primarily in the Outer Rim. It is extremely rare and valuable, and was used primarily during the Clone Wars against the Jedi knights. There are two varieties of Cortosis ore. The rarest versions can actually short out a lightsaber’s blade, causing it to fail temporarily. The far more common Cortosis ore is still a miraculous substance, because when molded into armor, it forms an interlocking molecular bond that is extremely resistant to energy weapons.
 
-[P]Weapons with the Cortosis quality are immune to the Sunder quality. Armor with the Cortosis quality makes the wearer’s soak immune to the Pierce and Breach qualities.</Description>
-    <Custom>DescOnly</Custom>
+[P]Weapons with the Cortosis quality are immune to the Sunder quality. Armor with the Cortosis quality makes the wearer’s soak immune to the Pierce and Breach qualities.
+[P]Armor with Cortosis can still be damaged by Sunder. An effect that bypasses soak by some means other than Pierce or Breach can still do so against Cortosis armor.</Description>
+    <Sources>
+      <Source Page="162">Force and Destiny Core Rulebook</Source>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ModDesc>Cortosis</ModDesc>
     <QualDesc>Cortosis</QualDesc>
     <IsBoolean>true</IsBoolean>
@@ -403,8 +419,13 @@
   <ItemDescriptor>
     <Key>DEFENSIVE</Key>
     <Name>Defensive Quality</Name>
-    <Description>Defensive weapons are particularly good at fending off incoming melee attacks. A character wielding a weapon with the Defensive quality increases his melee defense by the weapon’s Defensive rating.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Defensive weapons are particularly good at fending off incoming melee attacks. A character wielding a weapon with the Defensive quality increases his melee defense by the weapon’s Defensive rating.
+[P]This increase stacks with other defense increases and the applicable base defense. The final melee defense remains capped at 4.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="213">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Defensive {0}</ModDesc>
     <QualDesc>Defensive {0}</QualDesc>
@@ -413,8 +434,13 @@
   <ItemDescriptor>
     <Key>DEFLECTION</Key>
     <Name>Deflection Quality</Name>
-    <Description>An item with the Deflection quality increases the wearer’s ranged defense equal to its Deflection rating.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>An item with the Deflection quality increases the wearer’s ranged defense by an amount equal to its Deflection rating.
+[P]This increase stacks with other defense increases and the applicable base defense. The final ranged defense remains capped at 4.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="213">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ModDesc>Deflection {0}</ModDesc>
     <QualDesc>Deflection {0}</QualDesc>
     <IsQuality>true</IsQuality>
@@ -479,8 +505,12 @@
   <ItemDescriptor>
     <Key>DISORIENT</Key>
     <Name>Disorient Quality</Name>
-    <Description>A weapon with Disorient can daze an opponent. When Disorient is triggered, the target is disoriented (see page 218) for a number of rounds equal to the weapon’s Disorient rating. A disoriented target adds [SE] to all skill checks he performs.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>A weapon with Disorient can daze an opponent. On a successful attack, spend [AD][AD] to disorient the target for a number of rounds equal to the Disorient rating. A disoriented target adds [SE] to all skill checks. If the target is disoriented again, add the new effect’s duration to the current duration, up to the end of the encounter.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="224">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Disorient {0}</ModDesc>
     <QualDesc>Disorient {0}</QualDesc>
@@ -595,8 +625,12 @@
   <ItemDescriptor>
     <Key>ENSNARE</Key>
     <Name>Ensnare Quality</Name>
-    <Description>A weapon with Ensnare binds a foe and restricts his movements. When Ensnare is triggered, the target is immobilized (see page 218) for a number of rounds equal to the weapon’s Ensnare rating. An Ensnared target may attempt a [B]Hard ([DI][DI][DI]) Athletics check[b] as his action on his turn to break free from the effect. An immobilized target cannot perform maneuvers.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>A weapon with Ensnare binds a target and restricts their movement. On a successful attack, spend [AD][AD] to immobilize the target for a number of rounds equal to the Ensnare rating. An immobilized character cannot perform maneuvers, including maneuvers gained by suffering strain or spending [AD]. The target can try to break free by making a [B]Hard ([DI][DI][DI]) Athletics check[b] as their action on their turn. If the target is immobilized again, add the new effect’s duration to the current duration, up to the end of the encounter.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="223">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Ensnare {0}</ModDesc>
     <QualDesc>Ensnare {0}</QualDesc>
@@ -635,12 +669,14 @@
   <ItemDescriptor>
     <Key>GUIDED</Key>
     <Name>Guided Quality</Name>
-    <Description>Certain types of projectiles may benefit from course alterations after being fired—such as guided missiles. If a character misses while firing a Guided weapon and if Guided activates, he may make an attack check at the end of the round. The difficulty of the check is calculated by comparing the weapon’s silhouette of 0 to the silhouette of the target (see page 235), and the check’s Ability dice equal the weapon’s Guided rating. If the test is successful, the weapon strikes the target and damage is dealt normally.
-
-[P]Guided requires [AD][AD][AD] to activate, unless otherwise specified in the weapon’s description. Remember, the Guided effect can activate on its subsequent attacks, representing the projectile continuing to track the target.
-
-[P]“Spoofing” is a countermeasure designed to work against the particular projectile—such as flares designed to draw off an infrared missile. Spoofing directly increases the defense of the target against attacks with the Guided quality.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Guided projectiles, such as guided missiles, can adjust course after firing. If the attack misses, spend [AD][AD][AD] to make an additional attack check at the end of the round, unless the weapon lists a different activation cost. Use [AB] equal to its Guided rating and determine the difficulty by comparing the projectile’s silhouette of 0 with the target’s silhouette. A successful check hits and deals damage normally. On another miss, Guided can be activated again so the projectile keeps tracking the target.
+[P]Spoofing uses countermeasures such as flares to draw guided projectiles off course. The Spoof Missiles action can upgrade the difficulty of attacks using Guided weapons.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="241">Force and Destiny Core Rulebook</Source>
+      <Source Page="242">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Guided {0}</ModDesc>
     <QualDesc>Guided {0}</QualDesc>
@@ -907,10 +943,9 @@
   <ItemDescriptor>
     <Key>KNOCKDOWN</Key>
     <Name>Knockdown Quality</Name>
-    <Description>When knockdown triggers, the target is knocked prone.
-
-[P]Unless specified otherwise, Knockdown requires [AD][AD] to trigger, plus one additional [AD] per silhouette beyond one.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>On a successful attack, spend [AD][AD] to knock the target prone unless the weapon or ability lists a different cost. The cost increases by [AD] for each point of the target’s silhouette above 1.</Description>
+    <Source Page="163">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Knockdown</ModDesc>
     <QualDesc>Knockdown</QualDesc>
@@ -936,8 +971,13 @@
   <ItemDescriptor>
     <Key>LIMITEDAMMO</Key>
     <Name>Limited Ammo Quality</Name>
-    <Description>Some weapons fire particularly large or complex projectiles that cost significant amounts of credits, or are themselves a complete weapon that once launched is expended. A weapon with the Limited Ammo quality may be used to make a number of attacks equal to its Limited Ammo rating before it must be reloaded with a maneuver. In addition, each shot expends one of a limited number of rounds of ammo, which must be purchased or otherwise obtained before the weapon can be used. This also applies to grenades and other “one use” weapons which have the Limited Ammo 1 quality (here, the user is not “reloading” the grenade, but drawing another to use—but mechanically they are equivalent).</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Some weapons fire particularly large or complex projectiles that cost significant amounts of credits, or are themselves a complete weapon that once launched is expended. A weapon with the Limited Ammo quality may be used to make a number of attacks equal to its Limited Ammo rating before it must be reloaded with a maneuver. In addition, each shot expends one of a limited number of rounds of ammo, which must be purchased or otherwise obtained before the weapon can be used. This also applies to grenades and other “one use” weapons which have the Limited Ammo 1 quality (here, the user is not “reloading” the grenade, but drawing another to use—but mechanically they are equivalent).
+[P]Count each projectile fired from linked launchers separately. The GM can allow the attacker to fire just one projectile without attempting to trigger Linked.</Description>
+    <Sources>
+      <Source Page="163">Force and Destiny Core Rulebook</Source>
+      <Source Page="164">Force and Destiny Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Limited Ammo {0}</ModDesc>
     <QualDesc>Limited Ammo {0}</QualDesc>
@@ -948,8 +988,10 @@
     <Name>Linked Quality</Name>
     <Description>Some weapons, like the laser cannons fitted to the Z-95 Headhunter, are designed to fire together at the same target. This increases the possibility of a hit as well as the damage dealt. When firing a linked weapon, on a successful attack, the weapon deals one hit.
 
-[P]The wielder may spend [AD][AD] to gain an additional hit, and may do so a number of times equal to the weapon’s linked rating. Additional hits from linked weapons may only be applied against the original target. Each hit deals the weapon’s base damage plus total [SU] scored on the check.</Description>
-    <Custom>DescOnly</Custom>
+[P]The wielder may spend [AD][AD] to gain an additional hit, and may do so a number of times equal to the weapon’s linked rating. Additional hits from linked weapons may only be applied against the original target. Each hit deals the weapon’s base damage plus total uncancelled [SU] scored on the check.
+[P]Where the linked weapon uses Limited Ammo, count ammunition for each projectile fired.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Linked {0}</ModDesc>
     <QualDesc>Linked {0}</QualDesc>
@@ -1405,8 +1447,9 @@
   <ItemDescriptor>
     <Key>SLOWFIRING</Key>
     <Name>Slow-Firing Quality</Name>
-    <Description>Slow-Firing weapons tend to be large, heavy, emplacement-mounted weapons like the turbolasers found on capital ships, or planetary defense ion cannons. While they deal incredible damage, they need time to recharge or cool down between shots. A weapon’s Slow-Firing rating dictates how quickly the weapon can be fired after an attack. For example, a heavy turbolaser with Slow-Firing 2 must wait two Rounds after being fired before it can be fired again.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Slow-Firing weapons tend to be large, heavy, emplacement-mounted weapons like the turbolasers found on capital ships, or planetary defense ion cannons. While they deal incredible damage, they need time to recharge or cool down between shots. A weapon’s Slow-Firing rating dictates how quickly the weapon can be fired after an attack. For example, a heavy turbolaser with Slow-Firing 2 must wait two rounds after being fired before it can be fired again.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Slow-Firing {0}</ModDesc>
     <QualDesc>Slow-Firing {0}</QualDesc>
@@ -1531,7 +1574,9 @@
   <ItemDescriptor>
     <Key>STAGGER</Key>
     <Name>Stagger Quality</Name>
-    <Description />
+    <Description>A staggered character cannot take actions, including exchanging an action for a maneuver. Use the duration given by the source of the effect, or until the end of the character’s next turn if it gives no duration. Repeated applications add their durations together, up to the end of the encounter.</Description>
+    <Source Page="223">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stagger {0}</ModDesc>
     <QualDesc>Stagger {0}</QualDesc>
@@ -1548,8 +1593,9 @@
   <ItemDescriptor>
     <Key>STUN</Key>
     <Name>Stun Quality</Name>
-    <Description>A weapon with Stun causes strain to the target. When the Stun quality is activated, it inflicts strain equal to the weapon’s Stun rating.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>On a successful attack, spend [AD][AD] to inflict strain equal to the Stun rating. This is strain suffered directly, in addition to the hit’s normal effects.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stun {0}</ModDesc>
     <QualDesc>Stun {0}</QualDesc>
@@ -1567,10 +1613,9 @@
   <ItemDescriptor>
     <Key>STUNDAMAGE</Key>
     <Name>Stun Damage Quality</Name>
-    <Description>Some weapons deal Stun damage instead of regular damage. In this case, the weapon deals damage as strain instead of wounds. This damage is still reduced by a target’s soak.
-
-[P]A variant of this is a Stun setting. As a free action, the wielder can choose to switch the setting of his weapon to “Stun.” In this case, it does stun damage as described above. When weapons with a stun setting are used to deal stun damage, their range changes to short and cannot be increased.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>This weapon deals damage as strain instead of wounds. Apply the target’s soak before applying that damage to its strain threshold. For a switchable stun mode, see [B]Stun Setting[b].</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stun Damage</ModDesc>
     <QualDesc>Stun Damage</QualDesc>
@@ -1580,10 +1625,9 @@
   <ItemDescriptor>
     <Key>STUNDAMAGEDROID</Key>
     <Name>Stun Damage (Droid Only) Quality</Name>
-    <Description>Some weapons deal Stun damage instead of regular damage. In this case, the weapon deals damage as strain instead of wounds. This damage is still reduced by a target’s soak.
-
-[P]A variant of this is a Stun setting. As a free action, the wielder can choose to switch the setting of his weapon to “Stun.” In this case, it does stun damage as described above. When weapons with a stun setting are used to deal stun damage, their range changes to short and cannot be increased.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>Against a droid, the weapon deals damage as strain instead of wounds. Apply the droid’s soak first. Refer to the weapon’s own rules for effects on other targets.</Description>
+    <Source Page="46">Dangerous Covenants</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stun Damage (Droid Only)</ModDesc>
     <QualDesc>Stun Damage (Droid Only)</QualDesc>
@@ -1593,8 +1637,9 @@
   <ItemDescriptor>
     <Key>STUNDROID</Key>
     <Name>Stun (Droid Only) Quality</Name>
-    <Description>A weapon with Stun causes strain to the target. When the Stun quality is activated, it inflicts strain equal to the weapon’s Stun rating.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>On a successful attack against a droid, spend [AD][AD] to inflict strain equal to the Stun rating in addition to the hit’s normal effects. This quality applies to droids.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stun {0} (Droid Only)</ModDesc>
     <QualDesc>Stun {0} (Droid Only)</QualDesc>
@@ -1604,10 +1649,9 @@
   <ItemDescriptor>
     <Key>STUNSETTING</Key>
     <Name>Stun Setting Quality</Name>
-    <Description>Some weapons deal Stun damage instead of regular damage. In this case, the weapon deals damage as strain instead of wounds. This damage is still reduced by a target’s soak.
-
-[P]A variant of this is a Stun setting. As a free action, the wielder can choose to switch the setting of his weapon to “Stun.” In this case, it does stun damage as described above. When weapons with a stun setting are used to deal stun damage, their range changes to short and cannot be increased.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>The wielder may switch the weapon to its stun setting as an incidental. While in that mode, the weapon deals damage as strain instead of wounds, after applying the target’s soak. Its range changes to short and cannot be increased in stun mode.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Stun Setting</ModDesc>
     <QualDesc>Stun Setting</QualDesc>
@@ -1625,10 +1669,11 @@
   <ItemDescriptor>
     <Key>SUNDER</Key>
     <Name>Sunder Quality</Name>
-    <Description>When activated, the attacker chooses one item openly wielded by the target (such as a weapon, shield, or item on a belt). That item is damaged one step: to Minor if undamaged, from Minor to Moderate, or from Moderate to Major. If a weapon already suffering Major damage is the target of a successful Sunder, it is destroyed.
+    <Description>On a successful attack, when activated, the attacker chooses one item openly wielded by the target (such as a weapon, shield, or item on a belt). That item is damaged one step: to Minor if undamaged, from Minor to Moderate, or from Moderate to Major. If a weapon already suffering Major damage is the target of a successful Sunder, it is destroyed.
 
 [P]Sunder requires [AD] to activate. If activated multiple times in the same attack, each can be applied against the same weapon, potentially taking a weapon from undamaged to destroyed in a single attack.</Description>
-    <Custom>DescOnly</Custom>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Sunder</ModDesc>
     <QualDesc>Sunder</QualDesc>
@@ -1647,8 +1692,10 @@
   <ItemDescriptor>
     <Key>SUPERIOR</Key>
     <Name>Superior Quality</Name>
-    <Description>A Superior item is a sterling example of its kind, representing masterful craftsmanship. A Superior weapon generates automatic [AD] on all checks related to its use, and has its base damage increased by one. Superior armor has its encumbrance reduced by one and its soak value increased by one.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>A Superior item is a sterling example of its kind, representing masterful craftsmanship. A Superior weapon generates automatic [AD] on all checks related to its use, and has its base damage increased by one. Superior armor has its encumbrance reduced by one and its soak value increased by one.
+[P]An item can have both Superior and Inferior. Apply both effects even if they cancel each other out.</Description>
+    <Source Page="164">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <ModDesc>Superior</ModDesc>
     <QualDesc>Superior</QualDesc>
     <IsBoolean>true</IsBoolean>
@@ -1673,8 +1720,12 @@
   <ItemDescriptor>
     <Key>TRACTOR</Key>
     <Name>Tractor Quality</Name>
-    <Description>Instead of firing searing beams of laser fire or crackling ion discharges, this weapon fires relatively harmless electromagnetic beams that ensnare ships and hold them fast in space. Tractor beams, like all weapons, are fired at their target using a the appropriate skill check (generally Gunnery) with all suitable modifiers. Once the weapon hits its target, the target may not move unless its pilot makes a successful Piloting check with a difficulty based on the tractor beam’s rating. The tractor beam’s rating is always noted in parentheses in the weapon’s stats next to the quality.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>A tractor beam fires a relatively harmless electromagnetic beam that ensnares ships and holds them in place. Make the attack with the appropriate skill, usually Gunnery, and apply all applicable modifiers. On a hit, the target cannot move until its pilot succeeds on a Piloting check with difficulty equal to the beam’s Tractor rating. The rating appears next to the quality in the weapon’s profile.</Description>
+    <Sources>
+      <Source Page="164">Force and Destiny Core Rulebook</Source>
+      <Source Page="171">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Tractor {0}</ModDesc>
     <QualDesc>Tractor {0}</QualDesc>
@@ -1763,8 +1814,9 @@
   <ItemDescriptor>
     <Key>VICIOUSDROID</Key>
     <Name>Vicious (Droid Only) Quality</Name>
-    <Description>When this weapon scores a critical injury or hit, the character adds ten times the Vicious rating to the critical roll. With Vicious 3, for example, the victim adds +30 to his critical hit result.</Description>
-    <Custom>DescOnly</Custom>
+    <Description>When the weapon inflicts a Critical Injury or a Critical Hit on a droid, add ten times this quality’s rating to the critical roll. For example, Vicious 3 adds +30 against a droid.</Description>
+    <Source Page="105">Strongholds of Resistance</Source>
+    <Custom>CustomItem</Custom>
     <Type>Weapon</Type>
     <ModDesc>Vicious (Droid Only) {0}</ModDesc>
     <QualDesc>Vicious (Droid Only) {0}</QualDesc>
