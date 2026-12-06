@@ -61,37 +61,18 @@
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Harm (Force Power)</Name>
-    <Description>
-      As an action, the Inquisitor may make a Force power check against one engaged target.  He may spend [FP] to inflict wounds equal to Intellect, ignoring soak.
-      The Inquisitor may spend [FP] to heal an equal number of wounds on himself or an engaged ally,
-      may spend [FP] to increase the range by one range band, and
-      may spend [FP] to increase the number of affected targets by one (all upgrades may be activated multiple times).
-    </Description>
+    <Description>As an action, make a Force power check against one engaged target. Spend [FP] to inflict wounds equal to the Inquisitor’s Intellect, ignoring soak. Spend [FP] to heal an equal number of wounds on the Inquisitor or one engaged ally. Spend [FP] to extend the range by one band or [FP] to affect one additional enemy. The range and additional-enemy upgrades can each be activated multiple times.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Unleash (Force Power)</Name>
-    <Description>
-      As an action, the Inquisitor may make a Force power check against one enemy at short range, making an [B]Average ([DI][DI]) Discipline check[b] as part of the dice pool.
-      If successful, he may spend [FP][FP] to deal damage equal to Willpower with a critical rating of 4, dealing one additional damage per [SU].
-      The Inquisitor may spend [FP] to increase the range by one range band,
-      may spend [FP] to increase the number of affected targets by one, and
-      may spend [FP] to deal 3 additional damage (all upgrades may be activated multiple times).
-    </Description>
+    <Description>Make a Force power check targeting one enemy at short range, combining it with a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] in place of its usual difficulty. On a successful check, spend [FP][FP] to deal damage equal to the Inquisitor’s Willpower plus one per [SU]. The attack has a critical rating of 4. Spend [FP] to extend range by one band, [FP] to hit one additional target within range, or [FP] to add 3 damage. These three upgrades can each be activated multiple times.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Move (Force Power)</Name>
-    <Description>
-      As an action, the Inquisitor may spend [FP] to move one silhouette 0 object within short range to another location within short range.
-      If successful, he may spend [FP][FP] to deal damage equal to Willpower with a critical rating of 4, dealing one additional damage per [SU].
-      The Inquisitor may spend [FP] to increase the range by one range band,
-      may spend [FP] to increase the silhouette of the object by 1, and
-      may spend [FP] to increase the number of objects he may move at one time by two (all upgrades may be activated multiple times).
-      Additionally, he may hurl an object at opponents making a [B]Discipline check[b] with a difficulty equal to the silhouette of the object.
-      If successful, the attack deals damage equal to the silhouette times 10 (silhouette 0 objects deal 5 damage), plus one for each [SU].
-      To hurl multiple objects, the Inquisitor must generate enough [FP] to move each object, and use Auto-Fire rules.
-    </Description>
+    <Description>Make a Force power check. Spend [FP] to move one silhouette 0 object from within short range to another location within short range. Spend [FP] to increase range by one band, [FP] to increase the maximum silhouette by one, or [FP] to move two additional objects. These upgrades can each be activated multiple times.
+[P]To hurl one or more objects at opponents, combine the Force power check with a ranged attack. Its difficulty is equal to the silhouette of the object being hurled. The attack must succeed and the Inquisitor must spend enough [FP] to move the object. Each hit deals 10 damage per point of the object’s silhouette, or 5 base damage for silhouette 0, plus one per [SU]. To hurl multiple objects, spend enough [FP] to move them all and use the Auto-fire rules for difficulty and targeting.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>
