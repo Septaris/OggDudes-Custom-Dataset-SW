@@ -3,8 +3,9 @@
   <ForceAbility>
     <Key>ALTERBASIC</Key>
     <Name>Alter Basic Power</Name>
-    <Description>As an action, make an Alter power check while touching the ground. The basic power affects easily shaped natural terrain such as dirt, sand, mud, or thick vegetation.
-[P]Spend [FP] to make all eligible terrain within short range difficult terrain or to make it normal terrain until the end of your next turn. You can activate the chosen effect only once per check.</Description>
+    <Description>The basic power for Alter allows the user to tap into the Living Force of their surroundings, manipulating the nearby environs. The basic power has two uses, both of which can only be used in natural terrain that can change form easily, such as dirt, sand, mud, and thick vegetation.
+[P]The Force user may spend [FP] to make all terrain currently within short range difficult terrain until the end of their next turn. The Force user must be touching the ground to manifest this power. The user may not activate this multiple times.
+[P]The Force user may spend [FP] to make all terrain currently within short range normal terrain until the end of their next turn. The Force user must be touching the ground to manifest this power. The user may not activate this multiple times.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -12,7 +13,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL1</Key>
     <Name>Control: Survival</Name>
-    <Description>Spend [FP] and succeed on an [B]Average ([DI][DI]) Survival check[b] to locate food, water, or other critical supplies within extreme range. The GM may determine that no such supplies are available. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] and make an [B]Average ([DI][DI]) Survival check[b]. Success allows the Force user to locate food, water, and other critical supplies within extreme range. In some cases, the GM may determine that there are no such supplies available (for example, if the Force user is on the surface of an airless moon). The user may not activate this multiple times.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -20,7 +21,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL2</Key>
     <Name>Control: Concealment</Name>
-    <Description>Spend [FP] to give all characters within short range concealment for the duration of the power. Add [BO] or [SE] to checks as appropriate under the concealment rules. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] to give all characters within short range of the Force user concealment, adding [SE] or [BO] to appropriate checks (see page 219 of the FORCE AND DESTINY Core Rulebook). This lasts for the duration of the power. The user may not activate this multiple times.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -28,7 +29,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL3</Key>
     <Name>Control: Animal Senses</Name>
-    <Description>Spend [FP] to share the senses of non-sentient animals and similar creatures within the power's range. Add [BO] to your Perception and Vigilance checks, and at the GM's discretion you may notice things you could not otherwise perceive. This lasts for the duration of the power. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] to share the senses of non-sentient animals and similar creatures within range of their power. The Force user adds [BO] to Perception and Vigilance checks, and at the GM’s discretion, may be able to learn or notice things they could not normally perceive. This lasts for the duration of the power. The user may not activate this multiple times.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -36,7 +37,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL4</Key>
     <Name>Control: Firm Terrain</Name>
-    <Description>Alter can also affect firm natural terrain, such as packed earth, stone, or ice.</Description>
+    <Description>This power can affect firm natural terrain, such as packed earth, stone, or ice.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -44,7 +45,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL5</Key>
     <Name>Control: Impassible Terrain</Name>
-    <Description>Spend [FP][FP] to make a patch of terrain at most 3 meters across impassable within the affected area for the duration of the power. You may repeat this upgrade for a different patch each time.</Description>
+    <Description>The Force user may spend [FP][FP] to make a small patch of terrain within the power’s area of effect impassable terrain. This patch is no more than 3 meters across. The nature of the impassible terrain is up to the Force user; it could be a mass of solid rock, an impenetrable morass of twisting underbrush, or a bubbling pit of steam and superheated water. This lasts for the duration of the power. The user may activate this multiple times, choosing a new patch of terrain to affect each time.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -52,7 +53,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL6</Key>
     <Name>Control: Corrosive Atmosphere</Name>
-    <Description>Spend [FP][FP] to create a corrosive atmosphere in a patch at most 3 meters across within the affected area. Its corrosion rating equals your current Force Rating and it lasts for the duration of the power. You may repeat this upgrade for a different patch each time.</Description>
+    <Description>The Force user may spend [FP][FP] to create a corrosive atmosphere in a small area within the power’s area of effect. This area is no more than 3 meters across. The rating of the corrosive atmosphere is equal to the Force user’s current Force rating. This lasts for the duration of the power. The user may activate this multiple times, choosing a new patch of terrain to affect each time.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -60,7 +61,7 @@
   <ForceAbility>
     <Key>ALTERCONTROL7</Key>
     <Name>Control: Upgrade Difficulty</Name>
-    <Description>Spend [FP][FP] to upgrade the difficulty of all checks made by opponents in the affected area once. This lasts for the duration of the power.</Description>
+    <Description>The Force user may spend [FP][FP] to upgrade the difficulty of all checks made by opponents while in the power’s area of effect once. This lasts for the duration of the power.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -68,7 +69,7 @@
   <ForceAbility>
     <Key>ALTERDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating basic Alter, commit [FO] to sustain its effects while you remain inside the affected area.</Description>
+    <Description>This power gains the ongoing effect: Commit [FO] after successfully activating the basic power to sustain its effects as long as the user remains in the area affected.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -76,7 +77,8 @@
   <ForceAbility>
     <Key>ALTERMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>If you activate Alter without spending [FP] generated from [DA], add [LI] to all other Force power checks made in the affected area. If you activate Alter without spending [FP] generated from [LI], add [DA] instead. The modifier lasts for the duration of the power.</Description>
+    <Description>When the user activates this power without spending [FP] generated from [DA] results, add [LI] to all other Force power checks made within this power’s area of effect for the duration of the power.
+[P]When the user activates this power without spending [FP] generated from [LI] results, add [DA] to all other Force power checks made within this power’s area of effect for the duration fo the power.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -84,7 +86,7 @@
   <ForceAbility>
     <Key>ALTERRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP][FP] to extend Alter's affected area by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The Force user may spend [FP][FP] to increase the range of the affected area by a number of range bands equal to the Range upgrades purchased. The Force user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -92,7 +94,7 @@
   <ForceAbility>
     <Key>ALTERSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to choose one target per Strength upgrade who ignores Alter's effects. You can repeat this upgrade to exempt the same number of additional targets each time.</Description>
+    <Description>Spend [FP] to select a number of targets equal to the number of Strength upgrades purchased: these targets ignore this power’s effects. The Force user may activate this multiple times, increasing the number of targets that can ignore this power’s effects by this number each time.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -100,7 +102,8 @@
   <ForceAbility>
     <Key>BATMEDBASIC</Key>
     <Name>Battle Meditation Basic Power</Name>
-    <Description>As an action, make a Battle Meditation power check. Spend [FP] to add one automatic [SU] to every check made before the end of your next turn by up to your Presence in engaged friendly targets. If you used any [DA] to generate [FP], each target's Willpower is also reduced by 1, to a minimum of 1, until the end of the encounter. You can activate the basic effect only once per check.</Description>
+    <Description>Battle Meditation’s basic power allows the Force user to influence and coordinate large groups of allies, guiding their actions to help them work as a unified whole. The basic power has one way of spending Force points:
+[P]The user may spend [FP] to add one automatic [SU] to all checks made by a number of engaged friendly targets up to his Presence before the end of his next turn. If the user uses any [DA] to generate [FP] on this check, reduce each target’s Willpower by 1 (to a minimum of 1) until the end of the encounter. The user may not activate this multiple times.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>CustomItem</Custom>
     <Power>Battle Meditation</Power>
@@ -108,7 +111,7 @@
   <ForceAbility>
     <Key>BATMEDCONTROL1</Key>
     <Name>Control: Orders</Name>
-    <Description>When making a [B]Battle Meditation power check[b], you may add an [B]Easy ([DI]) Leadership check[b]. If you succeed and activate the power, you can telepathically send a simple order to each affected character. They understand it regardless of language and can choose whether to follow it.</Description>
+    <Description>When making a Battle Meditation power check, the user may make an [B]Easy ([DI]) Leadership check[b] as part of the pool. If he generates enough Force points to activate the power and succeeds on the check, he can telepathically transmit a simple order to each character he affects with this power. This order is not mandatory, but the recipient comprehends it even if he does not understand the user’s language.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -116,7 +119,7 @@
   <ForceAbility>
     <Key>BATMEDCONTROL2</Key>
     <Name>Control: Planetary Scale</Name>
-    <Description>Before attempting to activate Battle Meditation, you may suffer 4 strain to change its base range to planetary close and apply its Range upgrades on the planetary scale for that use.</Description>
+    <Description>Before attempting to activate this power, the user may suffer 4 strain to change the range of the Battle Meditation basic power to close on the planetary scale rather than engaged on the personal scale, for this use of the power only. If he does so, activating the range upgrades increases the range of the power by planetary scale range bands.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -124,7 +127,7 @@
   <ForceAbility>
     <Key>BATMEDDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating Battle Meditation, commit [FO][FO][FO] to sustain its ongoing effects on the affected characters. The effect ends individually for any character who leaves range. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO][FO][FO] after successfully activating the basic power. This power remains in effect on each affected target as long as the target stays within range of the power. If a target moves beyond the range of the power, the effects end for him, but not for any other targets of the power. The user may not activate this multiple times.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -132,7 +135,7 @@
   <ForceAbility>
     <Key>BATMEDMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect a number of additional targets equal to your Presence times your Magnitude upgrades. You can repeat this upgrade to add the same number of targets each time.</Description>
+    <Description>Spend [FP] to increase the number of targets affected by an amount equal to the user’s Presence multiplied by the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -140,7 +143,7 @@
   <ForceAbility>
     <Key>BATMEDMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>If you used no [DA] to generate [FP], you may choose one skill. If you do, while Battle Meditation lasts, each affected character uses the number of ranks held by the affected character with the most ranks in that skill. If you used any [DA] to generate [FP], each affected character must succeed at an [B]Easy ([DI]) Discipline check[b] to resist obeying your orders.</Description>
+    <Description>If no [DA] were used to generate [FP] the user may choose one skill; while under the effects of the power, each affected character counts as having the same number of ranks in the chosen skill as the affected character with the most ranks in that skill. If any [DA] were used to generate [FP] on this check, each target affected must make an [B]Easy ([DI]) Discipline check[b] if he wishes to resist obeying any orders given by the user as part of this power.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -148,7 +151,7 @@
   <ForceAbility>
     <Key>BATMEDRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the maximum range at which you can affect targets by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time. Use planetary range bands if you activated the Planetary Scale Control.</Description>
+    <Description>Spend [FP] to increase the maximum range at which the Force user can affect targets through this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -156,7 +159,7 @@
   <ForceAbility>
     <Key>BATMEDSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP][FP] to add one more automatic [SU] to every affected character's checks while the power is active. Each additional activation adds one more [SU] to those checks.</Description>
+    <Description>Spend [FP][FP] to add one additional [SU] to all affected characters’ checks. The user may activate this multiple times, adding one additional [SU] to all checks each time.</Description>
     <Source Page="284">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Battle Meditation</Power>
@@ -164,7 +167,8 @@
   <ForceAbility>
     <Key>BINDBASIC</Key>
     <Name>Bind Basic Power</Name>
-    <Description>Normally as an action, make a Bind power check. Spend [FP] to immobilize a target within short range until the end of your next turn. If you used any [DA] to generate [FP], the target also suffers 1 wound per [FP] spent on the check, ignoring soak. You can activate the basic effect only once per check.</Description>
+    <Description>Bind’s basic power allows the Force user to restrain those nearby, preventing them from harming others and themselves. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to immobilize a target within short range until the end of the user’s next turn. If the user used any [DA] to generate [FP] on this check, the target also suffers 1 wound (ignoring soak) per [FP] spent on the check. The user may not activate this multiple times.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>CustomItem</Custom>
     <Power>Bind</Power>
@@ -172,7 +176,7 @@
   <ForceAbility>
     <Key>BINDCONTROL1</Key>
     <Name>Control: Strain</Name>
-    <Description>Spend [FP]. Whenever a target affected by Bind takes an action, that target suffers strain equal to your Willpower. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP], whenever a target affected by Bind takes an action, he suffers strain equal to the user’s Willpower. The user may not activate this multiple times.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -180,7 +184,7 @@
   <ForceAbility>
     <Key>BINDCONTROL2</Key>
     <Name>Control: Move</Name>
-    <Description>Spend [FP] to immediately move the target one range band closer to or farther from you. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP] to immediately move the target one range band toward or away from the user. The user may not activate this multiple times.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -188,7 +192,7 @@
   <ForceAbility>
     <Key>BINDDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating basic Bind, commit [FO][FO][FO]. Each target this use immobilized or staggered remains so while the dice stay committed and that target remains in range. If a target leaves range, the effect ends for that target individually. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO][FO][FO] after successfully activating the basic power. If a target was immobilized or staggered by this power, he remains immobilized or staggered as long as [FO][FO][FO] remain committed and the target stays within range. If a target moves beyond the range of the power, the effects end for him, but not for any other targets of the power. The user may not activate this multiple times.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -196,7 +200,7 @@
   <ForceAbility>
     <Key>BINDMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP][FP] to affect one additional target in range per Magnitude upgrade. You can repeat this upgrade to add the same number of targets each time.</Description>
+    <Description>Spend [FP][FP] to increase the number of targets affected by an amount equal to the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -204,7 +208,7 @@
   <ForceAbility>
     <Key>BINDMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>When making a [B]Bind power check[b], add an [B]opposed Discipline vs. Discipline check[b] against a target if the check is not already opposed. You must succeed and generate enough [FP] to activate Bind. If you used no [DA] to generate [FP], the target is staggered until the end of your next turn. Otherwise, it immediately suffers a Critical Injury with +10 to the roll per [FP] spent on the check.</Description>
+    <Description>When the user is making a Bind power check, if the check was not already opposed, the user may roll an opposed Discipline versus Discipline check as part of the pool. To activate this upgrade, he must generate enough [FP] to activate the power and he must succeed at the opposed check. If no [DA] were used to generate [FP] he also staggers the target until the end of the user’s next turn. If the user succeeds and used any [DA] to generate [FP] on this check, the target immediately suffers a Critical Injury with a +10 to the roll per [FP] spent on the check.</Description>
     <Sources>
       <Source Page="286">Force and Destiny Core Rulebook</Source>
       <Source Page="45">Rise of the Separatists</Source>
@@ -215,7 +219,7 @@
   <ForceAbility>
     <Key>BINDRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the maximum range of Bind by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>Spend [FP] to increase the maximum range at which the Force user can affect targets with this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -223,7 +227,7 @@
   <ForceAbility>
     <Key>BINDSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to disorient the target for one round per Strength upgrade. You can repeat this upgrade to extend the disorientation by that many rounds each time.</Description>
+    <Description>Spend [FP] to disorient the target for a number of rounds equal to the number of Strength upgrades purchased. The user may activate this multiple times, increasing the number of rounds by this number each time.</Description>
     <Source Page="286">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Bind</Power>
@@ -231,8 +235,8 @@
   <ForceAbility>
     <Key>CONJUREBASIC</Key>
     <Name>Conjure Basic Power</Name>
-    <Description>As an action, make a Conjure power check. Spend [FP] to create a facsimile of a Brawl or Melee weapon. By default, it appears within short range of you. It functions normally. It uses the chosen skill and has damage +3, Critical 3, engaged attack range, and Cortosis. At the GM's discretion, you can instead conjure a simple tool or other low-tech item with encumbrance 1 or less.
-[P]The item dissipates at the end of your next turn. If it moves beyond the power's range from you, it dissipates immediately. You can activate the basic effect only once per check.</Description>
+    <Description>The basic power for Conjure allows the user to create an approximation of a close-combat weapon or other small object using the Force, which lasts for a short time before ceasing to exist. The power has one basic effect.
+[P]The Force user may spend [FP] to create a facsimile of a Brawl or Melee weapon with the following profile: (Brawl or Melee; Damage +3; Critical 3; Range [Engaged]; Cortosis). This item appears anywhere within short range of the user. The item functions as normal, but at the end of the user’s next turn, the item dissipates. If the item is moved beyond short range from the Force user, it also immediately dissipates. At the GM’s discretion, the user can also conjure a simple tool or other useful low-tech item that has an encumbrance of no greater than one this way. The user may not activate this multiple times.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -278,7 +282,7 @@
   <ForceAbility>
     <Key>CONJURECONTROL1</Key>
     <Name>Control: Defense Qualities</Name>
-    <Description>Spend [FP] to give one conjured weapon Defensive 1, Deflection 1, or Stun 4. You may repeat this upgrade to add a different quality each time.</Description>
+    <Description>The Force user gains the ability to imbue a created weapon with certain defensive qualities, which might manifest around the item as a blurred protective aura, a form that twists and shifts to protect the wielder, or a halo of crackling energy. Spend [FP] to grant one conjured weapon one of the following qualities: Defensive 1, Deflection 1, or Stun 4. The user can activate this multiple times, granting the weapon an additional quality each time (but may not grant the same quality more than once).</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -286,7 +290,7 @@
   <ForceAbility>
     <Key>CONJURECONTROL2</Key>
     <Name>Control: Offense Qualities</Name>
-    <Description>Spend [FP] to give one conjured weapon Burn 3, Pierce 3, or Vicious 3. You may repeat this upgrade to add a different quality each time.</Description>
+    <Description>The Force user gains the ability to imbue a created weapon with certain offensive qualities that might manifest as a palpable darkness around the item, a keening wail whenever the weapon is swung, or ethereal green flames. Spend [FP] to grant one conjured weapon one of the following qualities: Burn 3, Pierce 3, or Vicious 3. The user can activate this multiple times, granting the weapon an additional quality each time (but may not grant the same quality more than once).</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -294,7 +298,7 @@
   <ForceAbility>
     <Key>CONJUREDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating Conjure, commit [FO] to sustain one facsimile per Duration upgrade. A sustained facsimile lasts while the die remains committed and it stays within range of you. The default sustaining range is short, which Range upgrades can extend. The facsimile ceases to exist if it leaves that range.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO] after successfully activating this power. One conjured facsimile per Duration upgrade purchased remains in existence as long as it stays within short range of the user. If the facsimile moves beyond short range of the user, it ceases to exist.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -302,7 +306,7 @@
   <ForceAbility>
     <Key>CONJUREMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to raise the maximum encumbrance of the conjured item by 2 per Magnitude upgrade. If you use Mastery, instead increase the summoned creature's maximum silhouette by 1 per Magnitude upgrade. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP] to increase the maximum encumbrance of the facsimile by an amount equal to twice the number of Magnitude upgrades purchased. (If using the Mastery upgrade, this upgrade increases the Silhouette of the summoned creature by an amount equal to the number of Magnitude upgrades purchased, instead.) This may not be activated multiple times.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -310,8 +314,9 @@
   <ForceAbility>
     <Key>CONJUREMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>Spend [FP][FP][FP] to conjure a facsimile of a living creature of silhouette 1 or smaller instead of an object. It uses the profile of a living minion of your choice and obeys you. Alternatively, if you have a corpse of silhouette 1 or smaller, you can animate it using its original profile and gain 7 Conflict.
-[P]The creature disappears or the corpse stops moving at the end of your next turn. You may spend a maneuver to direct either one, allowing it to perform an action and a maneuver.</Description>
+    <Description>Conjuring items is a strange use of the Force known only to a few, such as the Nightsisters of Dathomir, and for good reason: knowledge of such conjuration can lead to far darker paths than mere duplication of physical things. Masters of the ability can give false life to entire living beings or, far more horrifying, raise corpses to fight like abominable puppets on foul strings. Only the greatest of the Nightsisters have ever been known to master such an ability to this extent.
+[P]The Force user may spend [FP][FP][FP] to create a facsimile of a living creature of silhouette 1 or smaller instead of an object. This creature uses the profile of a living minion NPC of the Force user’s choice, obeys the will of the Force user, and ceases to exist at the end of the Force user’s next turn. The Force user may spend a maneuver to direct their facsimile, allowing it to perform an action and a maneuver.
+[P]If, however, the user has a corpse of silhouette 1 or smaller available, they can instead animate it, bringing it to false life and gaining 7 Conflict in the process. This abomination uses the profile of the deceased being, obeys the will of the Force user, and ceases to be animated at the end of the Force user’s next turn. The Force user may spend a maneuver to direct the corpse, allowing it to spend an action and a maneuver.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -319,7 +324,8 @@
   <ForceAbility>
     <Key>CONJURENUMBER</Key>
     <Name>Number</Name>
-    <Description>Spend [FP][FP] to create one additional facsimile of the same type as the first per Number upgrade. You can repeat this upgrade to add the same number of facsimiles each time.</Description>
+    <Description>Spend [FP][FP] to conjure one additional facsimile of the same type as the first per Magnitude upgrade purchased. The user may activate this multiple times, increasing the number of facsimiles conjured by this number each time.
+[P][B]Tree correction adopted for this dataset[b] Use the number of Number upgrades purchased, as shown on the printed tree.</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -327,7 +333,7 @@
   <ForceAbility>
     <Key>CONJURERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to increase the range at which you can conjure and sustain the facsimile by one range band. You may repeat this upgrade, up to extreme range.</Description>
+    <Description>Spend [FP] to increase the range at which the facsimile can be conjured and sustained by one. This can be activated multiple times, increasing the range by one each time (to a maximum of extreme range).</Description>
     <Source Page="40">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Conjure</Power>
@@ -335,10 +341,9 @@
   <ForceAbility>
     <Key>EBBFLOWBASIC</Key>
     <Name>Ebb/Flow Basic Power</Name>
-    <Description>When making a skill check, you may combine it with an Ebb or Flow power check.
-[P][B]Ebb[b]. Spend [FP] to suffer 1 strain, then inflict 1 strain on all other engaged characters.
-[P][B]Flow[b]. Spend [FP] to recover 1 strain.
-[P]You can activate the chosen basic effect only once per combined check.</Description>
+    <Description>The basic power can be used either to empower the user or to sap strength from the user’s foes. The basic power has two ways to spend Force Points.
+[P][B]Ebb:[b] When the Force user makes a skill check, he may roll an [B]Ebb power check[b] as part of the roll. The user may spend [FP] to suffer 1 strain, then inflict 1 strain on all other engaged characters. The Force user may not activate this multiple times.
+[P][B]Flow:[b] When the Force user makes a skill check, he may roll a [B]Flow power check[b] as part of the roll. The user may spend [FP] to heal 1 strain. The Force user may not activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -346,7 +351,7 @@
   <ForceAbility>
     <Key>EBBFLOWCONTROL1</Key>
     <Name>Control: Question</Name>
-    <Description>Once per encounter, spend [FP][FP][FP] to ask the GM one yes-or-no question about current events in the game. The GM answers truthfully, although the wording of the question can affect how much the answer reveals.</Description>
+    <Description>The Force power gains the following effect: Once per encounter, spend [FP][FP][FP] to ask a single “yes-or-no” question pertaining to the current events of the game. The GM must answer truthfully (although depending on how the question is phrased, the answer still may be misleading!)</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -354,9 +359,9 @@
   <ForceAbility>
     <Key>EBBFLOWCONTROL2</Key>
     <Name>Control: Threat/Advantage</Name>
-    <Description>[B]Ebb[b]. When making a combined Ebb check, spend [FP] to add [TH] to checks made by engaged opponents until the end of your next turn.
-[P][B]Flow[b]. When making a combined Flow check, spend [FP] to add [AD] to your own checks with the same skill until the end of your next turn.
-[P]You can activate the applicable effect only once per combined check.</Description>
+    <Description>This Control upgrade has different effects for Ebb and Flow.
+[P][B]Ebb:[b] When making a combined Ebb power check, the Force user may spend [FP] to add [TH] to all checks made by engaged opponents until the end of the Force user’s next turn. The Force user may not activate this multiple times.
+[P][B]Flow:[b] When making a combined Flow power check, the Force user may spend [FP] to add [AD] to any checks the Force user makes that use the same skill before the end of his next turn. The Force user may not activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -364,9 +369,9 @@
   <ForceAbility>
     <Key>EBBFLOWCONTROL3</Key>
     <Name>Control: Failure/Success</Name>
-    <Description>[B]Ebb[b]. When making a combined Ebb check, spend [FP] to add [FA] to checks made by engaged opponents until the end of your next turn.
-[P][B]Flow[b]. When making a combined Flow check, spend [FP] to add [SU] to your own checks with the same skill until the end of your next turn.
-[P]You can activate the applicable effect only once per combined check.</Description>
+    <Description>This Control upgrade has different effects for Ebb and Flow.
+[P][B]Ebb:[b] When making a combined Ebb power check, the Force user may spend [FP] to add [FA] to all checks made by engaged opponents until the end of the Force user’s next turn. The Force user may not activate this multiple times.
+[P][B]Flow:[b] When making a combined Flow power check, the Force user may spend [FP] to add [SU] to any checks the Force user makes that use the same skill before the end of the user’s next turn. The Force user may not activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -374,7 +379,7 @@
   <ForceAbility>
     <Key>EBBFLOWCONTROL4</Key>
     <Name>Control: Skill Checks</Name>
-    <Description>Commit [FO] until the end of the current encounter. Add [FO] to all of your skill checks for the rest of the encounter. Each [LI] or [DA] adds [SU] or [AD] to the check, your choice for each result. Each [DA] also costs you 1 strain and 1 Conflict.</Description>
+    <Description>The Force power gains the ongoing effect: Commit [FO] until the end of the current encounter. For the remainder of the current encounter, the Force user must add [FO] to all skill checks he makes. Each [LI] and [DA] result rolled adds either [SU] or [AD] to the check (the user’s choice). However, for each [DA] result rolled, the user suffers 1 strain and gains 1 Conflict.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -382,8 +387,9 @@
   <ForceAbility>
     <Key>EBBFLOWCONTROL5</Key>
     <Name>Mastery</Name>
-    <Description>[B]Ebb[b]. Once per session, if a character suffered at least 5 strain from a single use of Ebb, you may add one automatic [DE] to that character's next skill check.
-[P][B]Flow[b]. Once per session, if you recovered at least 5 strain from a single use of Flow, you may add one automatic [TR] to your next skill check.</Description>
+    <Description>The Mastery upgrade has different effects for Ebb and Flow.
+[P][B]Ebb:[b] Once per session, if a character suffered at least 5 strain from a single use of this power, the Force user may choose to add automatic [DE] to that character’s next skill check.
+[P][B]Flow:[b] Once per session, if the Force user healed at least 5 strain from a use of this power, the Force user may choose to add automatic [TR] to his next skill check.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -391,7 +397,7 @@
   <ForceAbility>
     <Key>EBBFLOWMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to exclude one engaged character per Magnitude upgrade from the power's effects. You can repeat this upgrade to exclude the same number of additional characters each time.</Description>
+    <Description>The Force user may spend [FP] to exclude a number of engaged characters equal to the number of Magnitude upgrades purchased from being affected by this power. The Force user may activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -399,7 +405,7 @@
   <ForceAbility>
     <Key>EBBFLOWRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP][FP] to affect all other characters within short range with this power instead of just other engaged characters.</Description>
+    <Description>The Force user may spend [FP][FP] to affect all other characters at short range with this power, instead of affecting all other engaged characters.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -407,7 +413,7 @@
   <ForceAbility>
     <Key>EBBFLOWSTRENGTH</Key>
     <Name>Strength: Strain</Name>
-    <Description>Spend [FP] to increase the strain healed by Flow or inflicted by Ebb by 1. You can repeat this upgrade to increase it by 1 each time.</Description>
+    <Description>The Force user may spend [FP] to increase the strain healed or inflicted by this power by 1. The Force user may activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -415,7 +421,7 @@
   <ForceAbility>
     <Key>EBBFLOWSTRENGTH2</Key>
     <Name>Strength: Threat/Advantage</Name>
-    <Description>Spend [FP] to add 1 more [TH] to the checks affected by Ebb's Threat Control, or 1 more [AD] to your checks affected by Flow's Advantage Control. The extra results apply through the same duration as the Control. You can repeat this upgrade to add another result each time.</Description>
+    <Description>The Force user may spend [FP] to increase the [AD] added to his checks before the end of his next turn by 1, or increase the [TH] added to engaged characters before the end of his next turn by 1. The Force user may activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -423,7 +429,7 @@
   <ForceAbility>
     <Key>EBBFLOWSTRENGTH3</Key>
     <Name>Strength: Failure/Success</Name>
-    <Description>Spend [FP] to add 1 more [FA] to the checks affected by Ebb's Failure Control, or 1 more [SU] to your checks affected by Flow's Success Control. The extra results apply through the same duration as the Control. You can repeat this upgrade to add another result each time.</Description>
+    <Description>The Force user may spend [FP] to increase the [SU] added to his checks before the end of his next turn by 1, or increase the [FA] added to engaged characters before the end of his next turn by 1. The Force user may activate this multiple times.</Description>
     <Source Page="39">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Ebb/Flow</Power>
@@ -431,7 +437,8 @@
   <ForceAbility>
     <Key>ENDUREBASIC</Key>
     <Name>Endure Basic Power</Name>
-    <Description>When you suffer a Critical Injury with severity [B]Easy ([DI])[b] or lower, you may activate Endure as an out-of-turn incidental and commit [FO]. Ignore the injury's effects and its +10 modifier to later Critical Injury rolls while the die is committed. You can still have the injury treated. When the effect ends, apply the injury's effects if it has not been treated.</Description>
+    <Description>The basic power of Endure allows a Force user to temporarily ignore the effects of injury. The basic power has one way to commit Force dice:
+[P]When the character suffers a Critical Injury with a severity no greater than [B]Easy ([DI])[b], the character may activate Endure as an out-of-turn incidental, committing [FO]. While [FO] remains committed, the character ignores the effects of that Critical Injury. This means they do not apply any results from the Critical Injury or add +10 to further rolls on the Critical Injury Result table while [FO] remains committed. (The injury can still be healed.) When this ongoing effect ends, the character suffers all effects of the Critical Injury (unless it has been treated).</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -439,8 +446,7 @@
   <ForceAbility>
     <Key>ENDURECONTROL</Key>
     <Name>Control - Additional Injuries</Name>
-    <Description>The character can commit one additional [FO] to temporarily ignore one additional Critical Injury per Control upgrade purchased.
-</Description>
+    <Description>The character can commit additional [FO] to temporarily ignore one additional Critical Injury per Control upgrade purchased.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -448,7 +454,7 @@
   <ForceAbility>
     <Key>ENDUREDURATION</Key>
     <Name>Duration</Name>
-    <Description>As an incidental, commit [FO] to use Endure on an existing Critical Injury of a severity Endure can affect. While the die remains committed, ignore the effects of that injury just as if you had activated Endure when first injured.</Description>
+    <Description>As an incidental, the character can activate Endure to affect a Critical Injury the character is already suffering. The character commits [FO] and ignores all effects of the Critical Injury while [FO] remains committed, just as if the power were activated upon first receiving the injury. The Critical Injury must be of a severity that Endure could affect normally.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -456,7 +462,7 @@
   <ForceAbility>
     <Key>ENDUREMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>You may use Endure on an ally within short range. Commit [FO] as normal and apply Endure's usual Critical Injury severity limit. The effect ends if you uncommit the die or the distance between you and the ally exceeds the power's range, which is short by default.</Description>
+    <Description>The character can use Endure to affect allies at short range. The character must commit [FO] as normal, and the Critical Injury must be of a severity that Endure could affect normally. The ongoing effect ends if the character stops committing [FO] or if the distance between the character and the ally increases beyond short for any reason.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -464,7 +470,7 @@
   <ForceAbility>
     <Key>ENDUREMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>When activating Endure, you may make a combined [B]Discipline and Endure power check[b] instead of committing a Force die. Set the difficulty equal to the Critical Injury's severity and add up to your Force Rating in [FO]. If you succeed and generate as many [FP] as there are difficulty dice in the injury's severity, the Critical Injury is not suffered. This upgrade cannot prevent the Dead result.</Description>
+    <Description>When the character activates Endure, they may make an Endure power check instead of committing [FO] as normal. An Endure power check is a Discipline check with a difficulty equal to the severity of the Critical Injury, to which the character may add [FO] up to their Force rating. If the character succeeds on the check and generates [FP] equal to the number of [DI] in the severity of the Critical Injury, the Critical Injury is not suffered. An Endure power check cannot prevent a Critical Injury result of Dead.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -472,7 +478,7 @@
   <ForceAbility>
     <Key>ENDURERANGE</Key>
     <Name>Range</Name>
-    <Description>If you use Endure on an ally through Magnitude, you can now affect them at up to medium range. The ongoing effect ends if the distance between you and the ally exceeds medium range for any reason.</Description>
+    <Description>The range at which the character can use Endure to affect allies increases to medium. The ongoing effect ends if the distance between the characters increases beyond medium for any reason.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -480,8 +486,7 @@
   <ForceAbility>
     <Key>ENDURESTRENGTH1</Key>
     <Name>Strength - Increase Severity</Name>
-    <Description>Increase the severity of Critical Injury that can be affected by one per Strength upgrade purchased.
-</Description>
+    <Description>The character increases the severity of Critical Injuries they can affect using Endure by one per Strength upgrade purchased.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -489,7 +494,7 @@
   <ForceAbility>
     <Key>ENDURESTRENGTH2</Key>
     <Name>Strength - Ignore Death</Name>
-    <Description>You can use Endure to ignore a Dead result until the end of the current encounter or until you uncommit the Force die, whichever comes first. A Dead result cannot be treated or healed.</Description>
+    <Description>The character can use Endure to affect a Critical Injury result of Dead until the end of the current encounter (or until they stop committing [FO]). A Critical Injury of Dead cannot be treated or healed.</Description>
     <Source Page="36">Knights of Fate</Source>
     <Custom>DescOnly</Custom>
     <Power>Endure</Power>
@@ -497,7 +502,8 @@
   <ForceAbility>
     <Key>ENHANCEBASIC</Key>
     <Name>Enhance Basic Power</Name>
-    <Description>When making an Athletics check, you may add an [B]Enhance power check[b]. Spend [FP] one or more times to add [SU] or [AD] to the check for each point spent, choosing each time.</Description>
+    <Description>Enhance allows Force users to perform athletic feats beyond the original scope of their natural abilities. The basic power has one way of spending Force points:
+[P]When making an Athletics check, the user may roll an [B]Enhance power check[b] as part of the pool. The user may spend [FP] to gain [SU] or [AD] (his choice) on the check. (Remember, this counts as a normal Force power check in every way—it is simply combined with the overall skill check.)</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -514,7 +520,7 @@
   <ForceAbility>
     <Key>ENHANCECONT0</Key>
     <Name>Control: Force Leap (Maneuver)</Name>
-    <Description>The user can perform Force Leap as a maneuver instead of an action.</Description>
+    <Description>The user only needs to use a maneuver to perform a Force Leap, instead of an action.</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -525,7 +531,7 @@
   <ForceAbility>
     <Key>ENHANCECONT1</Key>
     <Name>Control: Coordination</Name>
-    <Description>Enhance can be used with the Coordination skill.</Description>
+    <Description>The user gains the ability to use Enhance with the Coordination skill.</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -559,7 +565,7 @@
   <ForceAbility>
     <Key>ENHANCECONT3</Key>
     <Name>Control: Force Leap (Horizontal)</Name>
-    <Description>As a Force Leap action, make an [B]Enhance power check[b] and spend [FP] to jump horizontally to a location within short range, including across intervening gaps or obstacles. You can activate this effect only once per check.</Description>
+    <Description>The user can take a Force Leap action to make an Enhance power check. He may spend [FP] to jump horizontally to any location within short range. He can use this to leap over obstacles or impassable terrain but cannot leap directly vertically. The user may not activate this multiple times.</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -604,7 +610,7 @@
   <ForceAbility>
     <Key>ENHANCECONT6</Key>
     <Name>Control: Force Leap (Vertical)</Name>
-    <Description>When performing a Force Leap, the user can jump vertically in addition to jumping horizontally.</Description>
+    <Description>When taking a Force Leap action, the user can leap to any location in range vertically as well as horizontally.</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -632,7 +638,7 @@
   <ForceAbility>
     <Key>ENHANCECONT8</Key>
     <Name>Control: Brawn</Name>
-    <Description>Ongoing Effect: Commit [FO]. The user increases his Brawn characteristic by 1 (to maximum of 6).</Description>
+    <Description>This power gains the ongoing effect: Commit [FO]. The Force user increases his Brawn characteristic by 1 (to a maximum of 6).</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -643,7 +649,7 @@
   <ForceAbility>
     <Key>ENHANCECONT9</Key>
     <Name>Control: Agility</Name>
-    <Description>Ongoing Effect: Commit [FO]. The user increases his Agility characteristic by 1 (to a maximum of 6).</Description>
+    <Description>This power gains the ongoing effect: Commit [FO]. The Force user increases his Agility characteristic by 1 (to a maximum of 6).</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -654,7 +660,7 @@
   <ForceAbility>
     <Key>ENHANCERANGE</Key>
     <Name>Range</Name>
-    <Description>When activating Force Leap, spend an additional [FP] to extend the leap by a number of range bands equal to your Range upgrades. You can use this upgrade only once per leap.</Description>
+    <Description>Spend [FP] to increase the maximum range the user can jump by the number of Range upgrades purchased. The user may not activate this multiple times. Remember that the user must still spend Force points to activate the power’s actual effects.</Description>
     <Sources>
       <Source Page="298">Age of Rebellion Core Rulebook</Source>
       <Source Page="288">Force and Destiny Core Rulebook</Source>
@@ -665,7 +671,8 @@
   <ForceAbility>
     <Key>FARSIGHTBASIC</Key>
     <Name>Farsight Basic Power</Name>
-    <Description>As an action, make a Farsight power check. Spend [FP] to see normally out to medium range for the rest of the round, or for one minute in narrative play. You can see as clearly as on a well-lit day even through darkness, obscuring smoke, or blindness.</Description>
+    <Description>In its most basic form, Farsight allows the Force user to see in situations in which normal visual detection would be impossible, such as in total darkness or heavily obscuring smoke. Using Farsight, it is even possible for those without eyes or have lost their sight to see with perfect vision.
+[P]The user may spend [FP] to see out to medium range for the remainder of the round (or one minute in narrative time), and can see everything most sentients can see on a well-lit day. This functions even if the user normally can’t see due to darkness or blindness.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -673,7 +680,7 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL1</Key>
     <Name>Control: Microscopic Details</Name>
-    <Description>Spend [FP] to see microscopic details of one object within engaged range. You may repeat this upgrade to examine an additional object for each point spent.</Description>
+    <Description>Spend [FP] to see microscopic details of one object within engaged range. The user may activate this multiple times, increasing the number of objects by one each time.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -681,7 +688,7 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL2</Key>
     <Name>Control: Transparent</Name>
-    <Description>Spend [FP] to see through one object within medium range as though it were transparent. You may repeat this upgrade to see through an additional object for each point spent.</Description>
+    <Description>The user may spend [FP] to see through one object at medium range as though it were transparent. The user may activate this multiple times, increasing the number of objects by one each time.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -689,7 +696,7 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL3</Key>
     <Name>Control: Vigilance</Name>
-    <Description>When making a Vigilance or Perception check, you may add a [B]Farsight power check[b]. Spend [FP] to add [SU] or [AD] to the check, your choice.</Description>
+    <Description>When making a Vigilance or Perception check, the user may roll a Farsight power check as part of the pool. The user may spend [FP] to gain [SU] or [AD] (character’s choice) on the check.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -707,7 +714,8 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL4</Key>
     <Name>Control: Perception</Name>
-    <Description>After successfully activating Farsight, commit [FO] to increase your Perception by one rank while it remains committed. You can commit additional dice for one rank each, to a maximum of five ranks.</Description>
+    <Description>This power gains the ongoing effect: Commit [FO]. The Force user’s rank in the Perception skill by 1 (to a maximum of 5) each time this is performed.
+[P][B]Printed tree[b] This power gains the ongoing effect: Commit [FO] after successfully activating the Farsight power to increase ranks in Perception by 1.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -715,7 +723,7 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL5</Key>
     <Name>Control: Panoramic Vision</Name>
-    <Description>Spend [FP][FP] to see in all directions at once, observing a full 360-degree arc. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The user may spend [FP][FP] to see in every direction simultaneously, noticing and observing things in a full 360 degree arc. The user may not activate this multiple times.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -723,7 +731,7 @@
   <ForceAbility>
     <Key>FARSIGHTCONTROL6</Key>
     <Name>Control: Fine Details</Name>
-    <Description>Spend [FP] to see fine details of one object within medium range. You may repeat this upgrade to examine an additional object for each point spent.</Description>
+    <Description>Spend [FP] to make out fine details on one object within medium range. The user may activate this multiple times, increasing the number of objects by one each time.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -731,7 +739,7 @@
   <ForceAbility>
     <Key>FARSIGHTDURATION</Key>
     <Name>Duration</Name>
-    <Description>Spend [FP] to extend Farsight by one round, or one minute in narrative play, per Duration upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the duration by a number of rounds (or minutes in narrative time) equal to Duration upgrades purchased.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -739,7 +747,7 @@
   <ForceAbility>
     <Key>FARSIGHTMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>Spend [FP][FP] to see from a point within planetary-scale close range of your body. From a planet's surface, the viewpoint can be along the surface or at altitude. In space it can be in any direction.</Description>
+    <Description>The user may spend [FP][FP]. The user now can see as though from a spot within close range (planetary scale) of the user’s body. If the user is on the surface of a world, this distance can be a vertical altitude in the air as well as along the surface; if in space, this can be in any direction. This effectively moves the character’s personal point of view far away from the location of the user’s body, allowing a viewpoint as if controlling a remote viewing mechanism.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -747,7 +755,7 @@
   <ForceAbility>
     <Key>FARSIGHTRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend Farsight's range by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the power’s range by one range band equal to Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="36">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <Power>Farsight</Power>
@@ -755,7 +763,8 @@
   <ForceAbility>
     <Key>FORSEEBASIC</Key>
     <Name>Foresee Basic Power</Name>
-    <Description>As an action, make a Foresee power check. Spend [FP] for vague hints about events in the next day of your own future. The hints may be images, sounds, or impressions. The basic power by itself can see no farther than one day.</Description>
+    <Description>The most basic form of Foresee allows the character to look into the Force to see vague hints of his near future. These hints may be blurry visual images, brief samples of sound, or simple emotions. The basic power has one way of spending Force points:
+[P]The user may spend [FP] to gain vague hints of events to come in the next day of his own, personal future. The basic power cannot see further than one day.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -766,7 +775,7 @@
   <ForceAbility>
     <Key>FORSEECONTROL1</Key>
     <Name>Control: Initiative (Success)</Name>
-    <Description>When making an Initiative check, you may add a [B]Foresee power check[b]. Spend [FP] one or more times to add one [SU] to the check per point spent.</Description>
+    <Description>When making a skill check to determine Initiative, the user may roll a Foresee power check as part of the pool. He may spend [FP] to gain [SU] on his check, and may activate this multiple times.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -777,7 +786,7 @@
   <ForceAbility>
     <Key>FORSEECONTROL2</Key>
     <Name>Control: Defense</Name>
-    <Description>When you use Foresee as part of an Initiative check, all affected characters gain +2 ranged and melee defense for the first round of combat.</Description>
+    <Description>When performing a Foresee power check as part of an Initiative check, all targets affected by the power increase their ranged and melee defense by 2 for the first round of combat.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -788,7 +797,7 @@
   <ForceAbility>
     <Key>FORSEECONTROL3</Key>
     <Name>Control: Initiative (Maneuver)</Name>
-    <Description>When using Foresee as part of an Initiative check, spend [FP] to let each affected character take one free maneuver before the first round of combat. You can activate this upgrade only once per use of the power.</Description>
+    <Description>When performing a Foresee power check as part of an Initiative check, the user may spend [FP] to allow all affected targets to take one free maneuver before the first round of combat begins. The user may not activate this multiple times.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -799,7 +808,7 @@
   <ForceAbility>
     <Key>FORSEEDURATION</Key>
     <Name>Duration</Name>
-    <Description>Spend [FP] to see one extra day into the future per Duration upgrade. You can repeat this upgrade to add the same number of days each time.</Description>
+    <Description>The user may spend [FP] to see a number of extra days into the future equal to the number of Duration upgrades purchased. The user may activate this multiple times, increasing the number of days by this number each time.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -810,7 +819,7 @@
   <ForceAbility>
     <Key>FORSEEMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to extend Foresee to a number of engaged allies equal to your Magnitude upgrades, in addition to yourself. You may repeat this upgrade to affect the same number of additional allies each time.</Description>
+    <Description>The user may spend [FP] to affect engaged allies with the power as well as himself. This increases the number of people affected by the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -821,7 +830,7 @@
   <ForceAbility>
     <Key>FORSEERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the range at which Foresee can affect allies by a number of range bands equal to your Range upgrades. You may repeat this upgrade to extend the range by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the range at which he can affect his allies with this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -832,7 +841,7 @@
   <ForceAbility>
     <Key>FORSEESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to pick out one specific detail from your vision per Strength upgrade. You can repeat this upgrade to learn the same number of additional details each time.</Description>
+    <Description>The Force user can spend [FP] to pick out a number of specific details from his vision equal to the number of Strength upgrades purchased. The user may activate this multiple times, recalling more details each time.</Description>
     <Sources>
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
@@ -843,9 +852,13 @@
   <ForceAbility>
     <Key>HEALHARMBASIC</Key>
     <Name>Heal/Harm Basic Power</Name>
-    <Description>As an action, choose Heal or Harm and make the corresponding power check. You can activate the chosen basic effect only once per check.
-[P][B]Heal (light-side Force users only)[b]. Spend [FP] to heal wounds equal to your Intellect in an engaged living creature, including yourself. This counts as a stimpack use on the target. A target can benefit from up to five uses of Heal and stimpacks combined in a 24-hour period.
-[P][B]Harm[b]. Spend [FP] to inflict wounds equal to your Intellect on an engaged living target, ignoring soak. You gain 1 Conflict.</Description>
+    <Description>Unlike many other Force powers, Heal/Harm has a basic power that can be used in two distinct ways (to heal or to harm). Heal allows the Force user to treat his comrades’ injuries, while Harm lets him drain the life from his foes. When a character purchases the basic power Heal/Harm, he gains access to both Heal and Harm. Each time a character uses the basic power, he must choose whether he is using Heal or Harm, and he receives only the effects associated with his choice. Each upgrade a character purchases improves both Heal and Harm, but some improve each power in a different way.
+[P][B]Heal (light side Force user only)[b]
+[P]The basic power for Heal lets a character mend wounds with a simple touch. Heal can only be used by light side Force-sensitive characters. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to heal a number of wounds equal to his Intellect on one engaged living creature (including himself). This counts as a use of a stimpack on the affected target (see page 227). This means a single target may only benefit from five uses of Heal over a twenty-four-hour period, and his uses of Heal also count against the limit on uses of stimpacks (and vice versa). The user may not activate this multiple times.
+[P][B]Harm[b]
+[P]The basic power for Harm lets a character drain the very life from a target with a touch. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to inflict a number of wounds (ignoring soak) equal to the Force user’s Intellect on one engaged living creature. The user gains 1 Conflict. The user may not activate this multiple times.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -853,7 +866,9 @@
   <ForceAbility>
     <Key>HEALHARMCONTROL1</Key>
     <Name>Control: Medicine</Name>
-    <Description>When using Heal, increase the wounds healed by your ranks in Medicine. When using Harm, increase the wounds inflicted by your ranks in Medicine.</Description>
+    <Description>This Control upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] The user increases the number of wounds healed by this power by his ranks in Medicine.
+[P][B]Harm:[b] The user increases the number of wounds inflicted by this power by his ranks in Medicine.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -861,8 +876,9 @@
   <ForceAbility>
     <Key>HEALHARMCONTROL2</Key>
     <Name>Control: Strain</Name>
-    <Description>[B]Heal[b]. If you used no [DA] to generate [FP], the target also recovers strain equal to the wounds healed.
-[P][B]Harm[b]. If you used any [DA] to generate [FP], you recover strain equal to the wounds Harm dealt to one target.</Description>
+    <Description>This Control upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] If the user used no [DA] to generate [FP] on the check, the target of Heal also heals an amount of strain equal to the wounds he recovered.
+[P][B]Harm:[b] If the user used any [DA] to generate [FP] the check, the user heals of an amount of strain equal to the wounds he inflicted on one target.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -870,8 +886,9 @@
   <ForceAbility>
     <Key>HEALHARMCONTROL3</Key>
     <Name>Control: Status</Name>
-    <Description>[B]Heal[b]. Spend [FP] to immediately remove one staggered, immobilized, or disoriented condition from an affected target. You may activate this upgrade multiple times.
-[P][B]Harm[b]. Spend [FP] to heal an engaged living creature, including yourself, for wounds equal to those Harm dealt to one target. The healing counts as a stimpack, and the recipient gains 1 Conflict. You may repeat this upgrade for different recipients.</Description>
+    <Description>This Control upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] The user may spend [FP] to immediately remove the staggered, immobilized, or disoriented condition from one target of the power. The user may activate this upgrade multiple times.
+[P][B]Harm:[b] The user may spend [FP] to heal a number of wounds on an engaged living creature (including himself) equal to the damage he inflicted on one target. This counts as a use of a stimpack on the target of the healing (see page 227). The character healed this way gains 1 Conflict. The user may activate this upgrade multiple times, but must select a different target to be healed each time.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -879,8 +896,9 @@
   <ForceAbility>
     <Key>HEALHARMCONTROL4</Key>
     <Name>Control: Critical</Name>
-    <Description>[B]Heal[b]. You may combine a [B]Heal power check[b] with a [B]Hard ([DI][DI][DI]) Medicine check[b]. If the combined check succeeds and heals at least one wound on a target, you may also heal one of that target's Critical Injuries.
-[P][B]Harm[b]. If the check is not already opposed, you may combine a [B]Harm power check[b] with an [B]opposed Medicine vs. Resilience check[b]. If the combined check succeeds and inflicts at least one wound on a target, you may also inflict one Critical Injury on that target. You may spend [AD][AD] to add +10 to the roll, repeating this expenditure for an additional +10 each time.</Description>
+    <Description>This Control upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] When the user is making a Heal power check, he may also roll a [B]Hard ([DI][DI][DI]) Medicine check[b] as part of the pool. If he heals one or more wounds on a target and succeeds on the Medicine check, he may also heal one Critical Injury that target is suffering.
+[P][B]Harm:[b] When the Force user is making a Harm power check, he may also roll an [B]opposed Medicine versus Resilience check[b] (if the check was not already opposed) as part of the pool. If he inflicts one or more wounds on a target and succeeds on the Medicine check, he may also inflict one Critical Injury on the target and may spend [AD][AD] to add +10 to the roll (he may spend [AD][AD] to increase the roll multiple times).</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -888,7 +906,7 @@
   <ForceAbility>
     <Key>HEALHARMMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP][FP] to affect one additional target within range per Magnitude upgrade. This works with either Heal or Harm. You can repeat this upgrade to add the same number of targets each time.</Description>
+    <Description>The Magnitude upgrade improves both Heal and Harm in the same way. Spend [FP][FP] to increase the number of targets affected by an amount equal to the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -896,8 +914,9 @@
   <ForceAbility>
     <Key>HEALHARMMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>[B]Heal[b]. Once per session, spend [FP][FP][FP][FP] to resuscitate one target of this use of Heal who died since the end of your last turn. Remove the Critical Injury or other effect that caused the death.
-[P][B]Harm[b]. Once per session, when Harm kills a living sentient target, you may revive one engaged character who died during that encounter. Remove the Critical Injury or other effect that caused their death. You and the revived character each gain 7 Conflict, in addition to any Conflict earned for other acts.</Description>
+    <Description>The Mastery upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] The user may spend [FP][FP][FP][FP] to resuscitate one target of the power who died since the end of the Force user’s last turn. Immediately remove the Critical Injury or other effect that killed the target. The Force user can only activate this once per session. Note that in this case, the user is pulling the target back from the brink of death, not actually bringing him back to life.
+[P][B]Harm:[b] When this power kills a sentient living target, the user may restore to life an engaged character who died this encounter. Immediately remove the Critical Injury or other effect that killed the target. The user and the character revived this way each gain 7 Conflict. Note that this Conflict gain is only for the perversion of nature that is returning a soul to its body after its time has come, and not for any associated acts of evil, such as killing an innocent to do it, which may generate additional Conflict (see page 324). The user may only activate this once per session.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -905,7 +924,7 @@
   <ForceAbility>
     <Key>HEALHARMRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the maximum range of Heal or Harm by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The Range upgrade improves both Heal and Harm in the same way. Spend [FP] to increase the maximum range at which the Force user can affect targets with this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -913,9 +932,9 @@
   <ForceAbility>
     <Key>HEALHARMSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>[B]Heal[b]. Spend [FP] to heal one additional wound on the target per Strength upgrade.
-[P][B]Harm[b]. Spend [FP] to inflict one additional wound on the target per Strength upgrade.
-[P]You can repeat the chosen upgrade to add the same number of wounds healed or inflicted each time.</Description>
+    <Description>The Strength upgrade has different effects for Heal and for Harm.
+[P][B]Heal:[b] The user may spend [FP] to heal 1 additional wound on the target per rank of Strength purchased. The user may activate this multiple times, increasing the number of wounds healed by this number each time.
+[P][B]Harm:[b] The user may spend [FP] to inflict 1 additional wound per rank of Strength purchased. The user may activate this multiple times, increasing the number of wounds inflicted by this number each time.</Description>
     <Source Page="292">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Heal/Harm</Power>
@@ -923,8 +942,8 @@
   <ForceAbility>
     <Key>IMBUEBASIC</Key>
     <Name>Imbue Basic Power</Name>
-    <Description>As an action, make an Imbue power check. Spend [FP][FP] to increase one characteristic of another engaged character by 1, to a maximum of 6, until the end of your next turn. You can use this only once per target per encounter.
-[P]If you used any [DA] to generate [FP], a second characteristic increases by 1, also to a maximum of 6 and until the end of your next turn. You and the target each suffer 3 strain.</Description>
+    <Description>The basic power of Imbue can be used in one way: to boost the characteristics of one nearby ally. The basic power has one way to spend Force points:
+[P]The user may spend [FP][FP] to increase one of another engaged character’s characteristics by 1 (to a maximum of 6) until the end of the Force user’s next turn. This can only be used once per target per encounter. If the user used [DA] to generate [FP], the target increases a second characteristic by 1 (to a maximum of 6) until the end of the user’s next turn, but both the Force user and the target suffer 3 strain.</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -932,7 +951,7 @@
   <ForceAbility>
     <Key>IMBUECONTROL1</Key>
     <Name>Control: Skill Ranks</Name>
-    <Description>Spend [FP] to let the target count as having your ranks in one skill for as long as Imbue affects them. That skill must be linked to a characteristic improved by this use of Imbue.</Description>
+    <Description>The Force user may spend [FP] to allow the target to count as having ranks in a single skill equal to the ranks the Force user has in that skill while the target is affected by this power. The skill must be linked to the characteristic improved by this power.</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -940,7 +959,7 @@
   <ForceAbility>
     <Key>IMBUEDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating Imbue, commit [FO][FO] to sustain its effects while the target remains in range.</Description>
+    <Description>After using this power, the Force user may commit [FO][FO] to sustain the effects of this power as long as the target remains in range.</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -948,7 +967,7 @@
   <ForceAbility>
     <Key>IMBUEDURATION2</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating Imbue, you can sustain its effects while the target remains in range by committing [FO] instead of [FO][FO].</Description>
+    <Description>After using this power, the Force user may commit [FO] to sustain the effects of this power as long as the target remains in range (instead of [FO][FO]).</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -956,7 +975,7 @@
   <ForceAbility>
     <Key>IMBUEMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>Increase characteristics boosted by this power by 2 (to a maximum of 7) instead of 1 (to a maximum of 6).</Description>
+    <Description>The Force user increases characteristics boosted by this power by 2 (to a maximum of 7) instead of 1 (to a maximum of 6).</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -964,7 +983,7 @@
   <ForceAbility>
     <Key>IMBUERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP][FP] to extend Imbue's maximum range by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The Force user may spend [FP][FP] to increase the range of this power by a number of range bands equal to the number of Range upgrades purchased. The Force user may activate this multiple times.</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -972,7 +991,7 @@
   <ForceAbility>
     <Key>IMBUESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>While the target is affected by Imbue, modify Critical Injury rolls for injuries the target suffers or inflicts. If you used no [DA] to generate [FP], subtract 10 per Strength upgrade from these rolls. If you used no [LI] to generate [FP], add 10 per Strength upgrade instead.</Description>
+    <Description>If no [DA] were used to generate [FP], the Force user decreases all Critical Injuries that the target suffers and the target inflicts by 10 per Strength upgrade purchased. If no [LI] were used to generate [FP], the Force user increases all Critical Injuries that the target suffers and the target inflicts by 10 per Strength upgrade purchased.</Description>
     <Source Page="37">Disciples of Harmony</Source>
     <Custom>DescOnly</Custom>
     <Power>Imbue</Power>
@@ -980,8 +999,10 @@
   <ForceAbility>
     <Key>INFLUENCEBASIC</Key>
     <Name>Influence Basic Power</Name>
-    <Description>Normally as an action, make an Influence power check. Spend [FP] to inflict 1 strain on one engaged living target. You may repeat this effect on the same target or on different engaged living targets.
-[P]When using the mind-alteration Control upgrade, use [FP] generated from [DA] for negative emotions such as fear or anger and [FP] generated from [LI] for positive emotions such as peace or friendliness. Either result may cause emotions such as confusion.</Description>
+    <Description>The most basic form of Influence does not allow the Force user to guide or shape the thoughts of others. He can merely strain their mind, inflicting stress and exhaustion. The basic power has one effect that can be triggered multiple times on the same or different targets:
+[P]The user spends [FP] to stress the mind of one living target he is engaged with, inflicting 1 strain. The user may activate this multiple times, increasing the strain inflicted by one each time.
+[P][B]Influence Special Rule[b]
+[P]When Influence is used to guide and shape thoughts and emotions, checks using [DA] to generate [FP] may be used to create negative emotions such as rage, fear, and hatred, but may not be used to evoke positive emotions. Checks using [LI] to generate [FP] may create positive emotions such as peace, tranquility, and friendliness, but may not be used to generate negative emotions. More neutral emotions such as confusion can be elicited regardless of whether the check used [LI] or [DA] to generate [FP]. This rule applies in addition to the rule about using [LI] or [DA] results to generate [FP]. This means that to generate negative emotions, the average player aligned with the light side must first roll [DA], then flip a Destiny Point and suffer strain to use it to generate at least one [FP] to spend.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -992,7 +1013,7 @@
   <ForceAbility>
     <Key>INFLUENCECONTROL1</Key>
     <Name>Control: Emotion/Belief</Name>
-    <Description>Combine an [B]Influence power check[b] with an [B]opposed Discipline vs. Discipline check[b] against an engaged living target. If you succeed and spend [FP], you can make the target adopt an emotional state or believe something untrue for one round in combat or about five minutes in narrative play. With multiple targets, use the highest Discipline ranks among them or a difficulty the GM sets based on the number of minds affected.</Description>
+    <Description>To gain the ability to alter the thoughts and emotions of a living target with whom he is engaged, the user makes an opposed Discipline check against the target as part of the pool to activate the power. The user must spend [FP] and he must succeed on the check to force the target to adopt an emotional state such as fear, friendliness, or hatred, or to believe something untrue (“these are not the droids you are looking for”). The effect lasts for roughly five minutes, or one round in combat. If the Force user has the ability to affect multiple minds with this power (such as with the Magnitude upgrade), the Discipline check either must be opposed by the mind with the highest ranks in Discipline, or its difficulty must be set statically based on the number of minds (at the GM’s discretion).</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1003,7 +1024,8 @@
   <ForceAbility>
     <Key>INFLUENCECONTROL2</Key>
     <Name>Control: Skills</Name>
-    <Description>When making a Coercion, Charm, Deception, Leadership, or Negotiation check, you may add an [B]Influence power check[b]. Spend [FP] to add [SU] or [AD] for each point spent, choosing each time. This upgrade and Overwhelm Emotions cannot be used on the same check.</Description>
+    <Description>The user gains the ability to enhance his arguments and charisma via the Force. When making a Coercion, Charm, Deception, Leadership, or Negotiation check, the user may roll an Influence power check as part of the pool. He may spend [FP] to gain [SU] or [AD] (his choice) per point on the check.
+[P][B]Official FAQ[b] This upgrade and Overwhelm Emotions cannot be used on the same check.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1036,7 +1058,7 @@
   <ForceAbility>
     <Key>INFLUENCEDURATION</Key>
     <Name>Duration</Name>
-    <Description>Spend [FP] to extend the effect that changes a target's emotions or beliefs by one round in combat or one minute in narrative play per Duration upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the time this effect lasts by a number of minutes or rounds in combat equal to the number of Duration upgrades purchased. The user may activate this multiple times, increasing the duration multiple times.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1047,7 +1069,7 @@
   <ForceAbility>
     <Key>INFLUENCEMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect one additional mind per Magnitude upgrade. You can repeat this upgrade to add the same number of minds each time.</Description>
+    <Description>The user may spend [FP] to increase the number of minds being affected equal to the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets multiple times.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1058,7 +1080,7 @@
   <ForceAbility>
     <Key>INFLUENCERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the range at which you can affect a mind by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the range at which the character can touch minds by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1069,7 +1091,7 @@
   <ForceAbility>
     <Key>INFLUENCESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Each activation of basic Influence's strain effect inflicts 2 strain instead of 1.</Description>
+    <Description>When stressing the mind of a target, the Force user inflicts 2 strain instead of 1.</Description>
     <Sources>
       <Source Page="282">Edge of the Empire Core Rulebook</Source>
       <Source Page="294">Force and Destiny Core Rulebook</Source>
@@ -1080,7 +1102,8 @@
   <ForceAbility>
     <Key>JERINFBASIC</Key>
     <Name>Jerserra's Influence Basic Power</Name>
-    <Description>As an action, make a Jerserra's Influence power check. Spend [FP] to target one character within short range. They must immediately make an [B]Average ([DI][DI]) fear check[b] as an out-of-turn incidental. You can activate the basic effect only once per check.</Description>
+    <Description>Jerserra combined her Inquisitor’s strict training with her guidance from her shard of the Nardithi Cluster and found a way to project fear onto her foes. Other Force users, through encountering Jerserra and her power, can learn to do the same.
+[P]The user may spend [FP] to target one character within short range. That character must immediately make an [B]Average ([DI][DI]) fear check[b] as an out of turn incidental. The user may not activate this multiple times.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1088,8 +1111,7 @@
   <ForceAbility>
     <Key>JERINFCONTROL1</Key>
     <Name>Control: Strain</Name>
-    <Description>If target suffers strain as a result of Jerserra's Influence, the Force user recovers an equal amount of strain.
-</Description>
+    <Description>If the target suffers strain as a result of Jerserra’s Influence, the Force user recovers an equal amount of strain.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1097,7 +1119,7 @@
   <ForceAbility>
     <Key>JERINFCONTROL2</Key>
     <Name>Control: Fear</Name>
-    <Description>When making a fear check, you may add a [B]Jerserra's Influence power check[b]. Spend [FP] to add [SU] or [AD] to the check for each point spent, choosing each time.</Description>
+    <Description>When making a fear check, the Force user can roll a [B]Jerserra’s Influence power check[b] as part of the dice pool. The user may spend [FP] to gain [SU] or [AD] (user’s choice) on the check.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1105,7 +1127,7 @@
   <ForceAbility>
     <Key>JERINFCONTROL3</Key>
     <Name>Control: Willpower</Name>
-    <Description>Commit [FO]. While committed, increase your Willpower by 1, to a maximum of 6.</Description>
+    <Description>Ongoing effect: Commit [FO]. The Force user increases his Willpower characteristic by 1 (to a maximum of 6).</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1113,7 +1135,7 @@
   <ForceAbility>
     <Key>JERINFMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect one additional target per Magnitude upgrade. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] to increase the number of targets affected by a number equal to Magnitude upgrades purchased. This cannot be activated multiple times.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1121,8 +1143,7 @@
   <ForceAbility>
     <Key>JERINFMASTERY1</Key>
     <Name>Mastery</Name>
-    <Description>The Force user may target one character within short range and make an [B]opposed Discipline vs. Discipline check[b] combined with a [B]Jerserra's Influence power check[b]. If the user spends [FP] and succeeds on the check, he may commit [FO] and force the target to also commit [FO]. Both dice remain committed until the Force user uncommits that [FO] or the encounter ends.
-</Description>
+    <Description>The Force user may target one character within short range and make an [B]opposed Discipline vs. Discipline check[b] combined with a [B]Jerserra’s Influence power check[b]. If the user spends [FP] and succeeds on the check, he may commit [FO] and force the target to also commit [FO]. Both dice remain committed until the Force user uncommits that [FO] or the encounter ends.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1130,7 +1151,7 @@
   <ForceAbility>
     <Key>JERINFMASTERY2</Key>
     <Name>Mastery</Name>
-    <Description>Once per session, after a target fails a fear check caused by this power, you may make them perform one action of your choice as an out-of-turn incidental. You gain 3 Conflict.</Description>
+    <Description>Once per session, after a target fails a fear check caused by this power, the Force user may have the target perform one action of the Force user’s choice as an out of turn incidental. The Force user gains 3 Conflict.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1138,7 +1159,7 @@
   <ForceAbility>
     <Key>JERINFRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the range of the power by one range band per Range upgrade. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] to increase the power’s range by a number of range bands equal to Range upgrades purchased. This cannot be activated multiple times.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1146,7 +1167,7 @@
   <ForceAbility>
     <Key>JERINFSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to increase the difficulty of the fear check once per Strength upgrade. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The Force user may spend [FP] to increase the difficulty of the fear check by a number of levels equal to Strength upgrades purchased. This cannot be activated multiple times.</Description>
     <Source Page="13">Ghosts of Dathomir</Source>
     <Custom>AddedItem</Custom>
     <Power>Jerserra's Influence</Power>
@@ -1154,7 +1175,8 @@
   <ForceAbility>
     <Key>MANIPULATEBASIC</Key>
     <Name>Manipulate Basic Power</Name>
-    <Description>As an action, make a Manipulate power check. Spend [FP] to have a vehicle or starship you are engaged with recover 1 system strain. You can repeat this effect to recover 1 more system strain each time.</Description>
+    <Description>The Force user shapes machine components on a molecular level, allowing better crafting and repairing of items.
+[P]The Force user may spend [FP] to cause one vehicle or starship he is engaged with to recover one system strain. The user may activate this multiple times, increasing the system strain recovered by one each time.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1162,7 +1184,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL1</Key>
     <Name>Control: Item Damage</Name>
-    <Description>Commit one or more [FO]. For each die committed, one damaged weapon or item counts as undamaged while the die remains committed.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO]. One damaged weapon or item counts as being undamaged. This can be activated multiple times.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1170,7 +1192,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL2</Key>
     <Name>Control: Increase System Strain</Name>
-    <Description>Commit one or more [FO] to increase the system strain threshold of one vehicle or starship within engaged range by 3 per die committed.</Description>
+    <Description>The power gains the ongoing effect: Commit one or more [FO]. Increase the system strain threshold of one vehicle or starship at engaged range by 3 per [FO] committed.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1178,7 +1200,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL3</Key>
     <Name>Control: Mechanics</Name>
-    <Description>When making a Mechanics check, you may add a [B]Manipulate power check[b]. Spend [FP] to add [SU] or [AD] to the check for each point spent, choosing each time.</Description>
+    <Description>When making a Mechanics skill check, the user may roll a Manipulate power check as part of the pool. The user may spend [FP] to gain [SU] or [AD] (user’s choice) on the check. The user may activate this multiple times, adding additional [SU] or [AD] to the check each time.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1192,7 +1214,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL4</Key>
     <Name>Control: Heal Droid</Name>
-    <Description>Spend [FP] to heal wounds equal to your Intellect in an engaged droid. This counts as using an Emergency Repair Patch on that droid. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The user may spend [FP] to heal a number of wounds equal to his Intellect in an engaged droid. This counts as the use of an Emergency Repair Patch (see page 50). The user may not activate this multiple times.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1200,7 +1222,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL5</Key>
     <Name>Control: Inflict Strain</Name>
-    <Description>When making a combat check against a droid, ship, vehicle, or other mechanical construct within engaged range, you may add a Manipulate power check to the combat roll. During that check, spend [FP] to inflict 1 additional strain or system strain on the target per point spent.</Description>
+    <Description>When performing a combat check against a droid, ship, vehicle, or other mechanical construct within engaged range, the user may spend [FP] to inflict 1 additional strain or system strain on the target. The user may activate this multiple times, increasing the strain or system strain inflicted by one each time.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1208,7 +1230,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL6</Key>
     <Name>Control: Increase Hull Trauma</Name>
-    <Description>Commit one or more [FO] to increase the hull trauma threshold of one vehicle or starship within engaged range by 3 per die committed.</Description>
+    <Description>The power gains the ongoing effect: Commit one or more [FO]. Increase the hull trauma threshold of one vehicle or starship at engaged range by 3 per [FO] committed.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1216,7 +1238,7 @@
   <ForceAbility>
     <Key>MANIPULATECONTROL7</Key>
     <Name>Control: Upgrade Computers and Mechanics</Name>
-    <Description>Commit [FO] to upgrade the ability of your Computers and Mechanics checks once while the die remains committed. You can activate this ongoing effect only once at a time.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO]. Upgrade the ability of Computers and Mechanics checks once. This cannot be activated multiple times.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1224,7 +1246,7 @@
   <ForceAbility>
     <Key>MANIPULATEMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>When you combine Manipulate with a Mechanics check, spend [FP][FP] to add [TR] to the check. You can activate this upgrade only once per check.</Description>
+    <Description>When performing a Manipulate power check as part of a Mechanics skill check, the user may spend [FP][FP] when using the power to gain [TR] on the check. The user may not activate this multiple times.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1232,7 +1254,7 @@
   <ForceAbility>
     <Key>MANIPULATERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to increase the power's range by one personal-scale range band per Range upgrade you own. You may repeat this upgrade to extend the range by that amount each time.</Description>
+    <Description>The user may spend [FP] to increase the power’s range by a number of personal range bands equal to Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1240,7 +1262,7 @@
   <ForceAbility>
     <Key>MANIPULATESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>When Manipulate causes a target to recover strain, system strain, or wounds, spend [FP] to restore one additional point of that same type per Strength upgrade. You can repeat this upgrade to restore the same amount each time.</Description>
+    <Description>When using this power to cause a target to recover strain or system strain or heal wounds, the user may spend [FP] to cause the target to recover one additional strain, system strain, or heal one additional wound per Strength upgrade. This may be activated multiple times.</Description>
     <Source Page="37">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
     <Power>Manipulate</Power>
@@ -1248,7 +1270,8 @@
   <ForceAbility>
     <Key>MISDIRBASIC</Key>
     <Name>Misdirect Basic Power</Name>
-    <Description>As an action, make a Misdirect power check. Spend [FP] to prevent a living target within short range from perceiving one being or object of silhouette 1 or smaller within its line of sight. The effect lasts until the start of your next turn. You can activate this effect only once per check.</Description>
+    <Description>The Misdirect power allows the user to manipulate the senses of others, beguiling his targets so that he can hide people and objects in plain sight or impose sensory illusions on those targets. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to deceive the senses of a living target at short range or closer. The target does not perceive one object or being of silhouette 1 or lower that is within his line of sight until the beginning of the Force user’s next turn. The user may not activate this multiple times.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1256,7 +1279,7 @@
   <ForceAbility>
     <Key>MISDIRCONTROL1</Key>
     <Name>Control: Appearance</Name>
-    <Description>When using basic Misdirect, you can make the selected being or object appear to the target as someone or something else instead of hiding it.</Description>
+    <Description>Instead of merely hiding an object or person from the target with this power, the user may alter the appearance of that object or person, making it appear to be something or someone else to the target.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1264,7 +1287,7 @@
   <ForceAbility>
     <Key>MISDIRCONTROL2</Key>
     <Name>Control: Illusion</Name>
-    <Description>Instead of hiding a being or object, make the target perceive an illusory being or object of silhouette 1 or smaller where none exists. If the check is not already opposed, combine it with an [B]opposed Deception vs. Vigilance check[b]. You must succeed and spend enough [FP] to create the illusion. If you used any [DA] to generate [FP], each target subjected to the illusion suffers 1 strain per [FP] spent on the check.</Description>
+    <Description>Instead of hiding an object or person from the target with this power, the user may cause the target to see a vision of an illusory object, person, or creature where none exists. This phantasm can be silhouette 1 or smaller. To accomplish this, the Force user may also roll an [B]opposed Deception versus Vigilance check[b] (if the check was not already opposed) as part of the pool. To make the target experience the illusion, the user must generate enough [FP] to create the illusion and must succeed at the opposed check. If the user spent any [DA] to generate [FP] on this check, each target subjected to the unsettling illusion suffers 1 strain per [FP] spent on the check.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1272,7 +1295,7 @@
   <ForceAbility>
     <Key>MISDIRCONTROL3</Key>
     <Name>Control: Combat</Name>
-    <Description>Commit one or more [FO]. While committed, add one automatic [TH] per die committed to every combat check targeting you.</Description>
+    <Description>The Force user gains the ability to blur his own form in the eyes of others, causing their attacks to miss vital spots and creating excellent opportunities for his own counterblows. The power gains the ongoing effect: Commit one or more [FO]: Add an automatic [TH] per [FO] committed to all combat checks made against the Force user.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1280,7 +1303,7 @@
   <ForceAbility>
     <Key>MISDIRDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating basic Misdirect, commit [FO][FO] to sustain it. The effect ends individually for any affected target who leaves range.</Description>
+    <Description>Force users skilled in fooling the senses of others can extend the effects of the ability, shrouding themselves or creating phantasms that last as long as they need such diversions. The power gains the ongoing effect: Commit [FO][FO] after successfully activating the basic power. This power remains in effect on each affected target as long as the target stays within range of the power. If a target moves beyond the range of the power, the effects end for him but not for any other targets of the power.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1288,7 +1311,7 @@
   <ForceAbility>
     <Key>MISDIRMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect up to your Presence in additional targets per Magnitude upgrade you own. You may repeat this upgrade to affect more targets.</Description>
+    <Description>Spend [FP] to increase the number of targets affected by a number up to the user’s Presence multiplied by the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1296,7 +1319,7 @@
   <ForceAbility>
     <Key>MISDIRMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>Spend [FP][FP] to increase the number of beings or objects you can hide or alter, or the number of illusions you can create, by up to your Cunning plus ranks in Deception. You can repeat this upgrade to increase the number by the same amount each time.</Description>
+    <Description>Some Force users possess the ability to project not just a single vision upon those around them, but to create incredibly complex illusionary realms or vast swarms of howling terrors to intimidate their enemies. Though few Force users ever achieve such heights of power over the senses of others, those who do may spend [FP][FP] to increase the number of objects obscured or illusions created by an amount up to the user’s Cunning plus his ranks in Deception. The user may activate this multiple times, increasing the number of objects hidden or altered or illusions created by this number each time.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1304,7 +1327,7 @@
   <ForceAbility>
     <Key>MISDIRRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the maximum range at which you can affect targets by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>Spend [FP] to increase the maximum range at which the Force user can affect targets with this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1312,7 +1335,7 @@
   <ForceAbility>
     <Key>MISDIRSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP][FP] to increase the maximum silhouette of the subject you can hide or the illusion you can create by 1 per Strength upgrade. You can repeat this upgrade to increase the maximum by that amount each time.</Description>
+    <Description>Spend [FP][FP] to increase the silhouette of the object able to be obscured or the illusion created by 1 per rank of Strength purchased. The user may activate this multiple times, increasing the silhouette he can affect by this number each time.</Description>
     <Source Page="296">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Misdirect</Power>
@@ -1320,8 +1343,13 @@
   <ForceAbility>
     <Key>MOVEBASIC</Key>
     <Name>Move Basic Power</Name>
-    <Description>Normally as an action, make a Move power check. Spend [FP] to move one silhouette 0 object. Both its starting position and destination must be within your maximum range. Your maximum range is short unless you activate Range. You can activate this basic effect only once per check. Basic movement is slow and deliberate. Use the relevant Control upgrades to deal damage or handle an object precisely.
-[P]Move has no fixed duration. In narrative play, you can suspend an object briefly without making another check. For more than several minutes, the GM may require another check or impose strain. During an encounter, Move normally holds an object for one round. The GM may require you to commit [FO] to hold it longer and may also charge strain equal to the object's silhouette each round for a large object, such as silhouette 2 or higher.</Description>
+    <Description>At its most basic, Move allows the Force user to move small objects that are near him. It has one basic effect:
+[P]The user may spend [FP] to move one object of silhouette 0 that is within short range up to his maximum range. The default maximum range is short range. The user may not activate this multiple times.
+[P]When moving items, the default speed is slow and deliberate, not fast enough to inflict injury or accurate enough to allow for fine manipulation.
+[P][B]Moving and Duration[b]
+[P]As written, the Move power does not have a set duration. This is intentional. During narrative gameplay, the duration can be as long as it needs to be; in general, users will be moving items from one point to another. If they do need to keep an item suspended for a short period of time, that’s perfectly acceptable and does not require a second check. Of course, if they do need to keep an item suspended for a long period of time (more than several minutes), the GM can decide to require a second check, or start inflicting strain as the Force user attempts to maintain the power.
+[P]The same holds true for durations during encounters. Generally, Force users suspend items for a single round when they use the Move power. If they wish to lift an item for multiple rounds, the GM could treat that as an ongoing effect, requiring the Force user to commit [FO] to maintain the power. For particularly large items (silhouette 2 or larger, for example), the GM can also inflict strain equal to the silhouette each round the Force user maintains the power. However, this is up to the GM, based on the circumstances of the encounter.
+[P][B]Developer clarification[b] Activating Range extends the maximum range for both the object’s starting position and its destination.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1333,7 +1361,7 @@
   <ForceAbility>
     <Key>MOVECONTROL1</Key>
     <Name>Control: Hurl</Name>
-    <Description>To hurl an object, make a ranged attack using a combined [B]Discipline and Move power check[b]. The object's silhouette sets the difficulty, and ordinary ranged attack modifiers apply. The check must succeed and you must spend enough [FP] to move the object. Base damage is 5 for silhouette 0 or 10 times the object's silhouette for larger objects. The target and the thrown object both take damage. The GM decides how many targets a single object can hit. Normally it hits only one target unless it is particularly large. Use the Auto-fire procedure when hurling multiple objects at multiple targets.</Description>
+    <Description>The Force user gains the ability to move objects fast enough so as to be difficult to dodge and capable of inflicting damage. Resulting impacts deal damage to both the target and the object being moved. The Force user makes a [B]Discipline check[b] with a difficulty equal to the silhouette of the object being thrown, and makes a Move power check as part of the pool. To successfully hit the target, he must gain enough Force points to move the object from its starting location to the target, then he must succeed on the check. The damage is resolved following all the rules for ranged attacks. Silhouette 0 objects deal 5 damage while other objects deal damage equal to 10 times their silhouette. The number of targets affected by a single object is up to the GM, but in general a single object should only affect a single target, unless the object is particularly large. If the player wants to use multiple objects to hit multiple targets, he may do so by using the rules for hitting multiple targets with the Auto-fire quality. This attack follows all the rules for ranged attacks, including ranged defense and aiming.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1345,7 +1373,7 @@
   <ForceAbility>
     <Key>MOVECONTROL2</Key>
     <Name>Control: Pull</Name>
-    <Description>The Force user can pull objects out of secure mountings or out of an opponent's grasp.</Description>
+    <Description>The user gains the ability to pull objects off secure mountings or from an opponent’s grasp.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1357,7 +1385,7 @@
   <ForceAbility>
     <Key>MOVECONTROL3</Key>
     <Name>Control: Manipulate</Name>
-    <Description>Within the power's range, you can manipulate objects with the same precision as with your hands. Treat the controls on a panel as a silhouette 0 object when operating them with Move.</Description>
+    <Description>The user gains the ability to perform fine manipulation of items, allowing him to do whatever he could normally do with his hands to a held item. If this power is used to manipulate something such as a control board, the controls count as an object of silhouette 0.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1369,7 +1397,7 @@
   <ForceAbility>
     <Key>MOVEMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect one additional object per Magnitude upgrade. You can repeat this upgrade to add the same number of objects each time. You still need enough [FP] to activate Move's basic effect.</Description>
+    <Description>Spend [FP] to increase the number of targets affected by an amount equal to the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time. However, remember that the user must still spend Force points to activate the power’s actual effects.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1381,7 +1409,8 @@
   <ForceAbility>
     <Key>MOVERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend Move's maximum range by one range band per Range upgrade. The increase applies to both the object's starting position and destination. You may repeat this effect. Pay for basic Move separately.</Description>
+    <Description>Spend [FP] to increase the maximum range at which the user can move objects by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time. However, remember the user must still spend Force points to activate the power’s actual effects.
+[P][B]Developer clarification[b] Activating Range extends the maximum range for both the object’s starting position and its destination.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1393,7 +1422,7 @@
   <ForceAbility>
     <Key>MOVESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to increase the maximum silhouette of objects you can move by 1 per Strength upgrade. You can repeat this upgrade to raise the maximum by that amount each time.</Description>
+    <Description>Spend [FP] to increase the maximum size of objects a character can move by a number equal to the number of Strength upgrades purchased.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1405,9 +1434,13 @@
   <ForceAbility>
     <Key>PROTUNLBASICPOWER</Key>
     <Name>Protect/Unleash Basic Power</Name>
-    <Description>Normally as an action, choose Protect or Unleash and make the corresponding power check.
-[P][B]Protect[b]. Choose yourself or one engaged ally. Combine Protect with an [B]Average ([DI][DI]) Discipline check[b]. If you succeed and spend [FP][FP], you may reduce damage from one energy-based hit on that target before the start of your next turn by your Willpower plus 1 per [SU]. A dark-side Force user can use Protect only on themselves. You can activate basic Protect only once per check.
-[P][B]Unleash[b]. Make a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] combined with an Unleash power check. Use this fixed difficulty in place of normal ranged difficulty. If you succeed and spend [FP][FP], the attack hits at up to short range, with base damage equal to your Willpower and a Critical rating of 4. You gain 1 Conflict. You can activate the basic attack only once per check.</Description>
+    <Description>Unlike many other Force powers, Protect/Unleash has a basic power that can be used in two very different ways. A character who purchases the basic power Protect/Unleash gains access to both Protect and Unleash. Each time a character uses the basic power, he must choose whether to use Protect or Unleash and receives only the effects associated with that choice. Each upgrade a character purchases improves both Protect and Unleash, but some improve each power in a different way.
+[P][B]Protect[b]
+[P]The basic power for Protect lets a Force user shield himself or an ally against oncoming energy attacks. A dark side Force user cannot use Protect to defend allies (he can only use it to protect himself). The basic power has one way to spend Force points:
+[P]The user chooses himself or one ally he is currently engaged with and makes a [B]Protect power check[b], and rolls an [B]Average ([DI][DI]) Discipline check[b] as part of the pool. To raise this Force barrier, he must spend [FP][FP] to activate the power and he must succeed on the Discipline check. Once the power is activated, if the target of the power suffers a hit from a blaster shot, Force power, lightsaber, or other energy attack before the beginning of the user’s next turn, the character may reduce damage by an amount equal to his Willpower characteristic plus the number of [SU] scored on the Discipline check. The power may only reduce damage from one hit during its duration. Dark side Force users may only protect themselves with Protect. The user may not activate this multiple times.
+[P][B]Unleash[b]
+[P]The basic power for Unleash lets a character blast an enemy with a surge of manifest emotion. The basic power has one way to spend Force points:
+[P]The Force user makes a [B]Unleash power check[b] and rolls a ranged attack as part of the pool. The attack uses an [B]Average ([DI][DI]) Discipline check[b] instead of the normal difficulty for ranged attacks, and only succeeds if the user also spends [FP][FP]. The attack has a range of short, a base damage equal to the user’s Willpower, and a critical rating of 4. The user gains 1 Conflict. The user may not activate this multiple times.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1415,8 +1448,9 @@
   <ForceAbility>
     <Key>PROTUNLCONTROL1</Key>
     <Name>Control: Defense/Strain</Name>
-    <Description>[B]Protect[b]. Spend [AD] to gain ranged and melee defense equal to the [AD] spent, until the start of your next turn.
-[P][B]Unleash[b]. Spend [AD] from the Discipline check to inflict 1 strain on the target, ignoring soak.</Description>
+    <Description>This Control upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] The user may spend [AD] to gain ranged and melee defense equal to the [AD] spent until the beginning of his next turn.
+[P][B]Unleash:[b] The user may spend [AD] on his Discipline check to inflict 1 strain on the target (ignoring soak).</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1424,9 +1458,9 @@
   <ForceAbility>
     <Key>PROTUNLCONTROL2</Key>
     <Name>Control: All Attacks/Ensnare</Name>
-    <Description>[B]Protect[b]. Spend [FP] to let Protect reduce damage from any attack type for this use.
-[P][B]Unleash[b]. Spend [FP] to give the attack Ensnare 2.
-[P]You can activate the applicable effect only once per use of the power.</Description>
+    <Description>This Control upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] The user may spend [FP] to have the barrier protect against all types of attacks instead of only projecting against energy attacks. The user may not activate this multiple times.
+[P][B]Unleash:[b] The user may spend [FP] to have the attack gain the Ensnare 2 quality. The user may not activate this multiple times.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1434,9 +1468,9 @@
   <ForceAbility>
     <Key>PROTUNLCONTROL3</Key>
     <Name>Control: Incidental/Maneuver</Name>
-    <Description>[B]Protect[b]: Light side Force users may spend 1 Destiny Point to use Protect as an out-of-turn incidental once per session.
-
-[P][B]Unleash[b]: Dark side Force users may spend 1 Destiny Point to use Unleash as a maneuver once per session.</Description>
+    <Description>This Control upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] If he is a light side Force user, then once per game session, the user may spend a Destiny Point to use Protect as an out-of-turn incidental.
+[P][B]Unleash:[b] If he is a dark side Force user, then once per game session, the Force user may spend a Destiny Point to use Unleash as a maneuver.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1444,8 +1478,10 @@
   <ForceAbility>
     <Key>PROTUNLDURATION</Key>
     <Name>Duration</Name>
-    <Description>[B]Protect[b]. If you used no [DA] to generate [FP], Protect can reduce damage from every energy hit on each protected target before the start of your next turn. Activating All Attacks extends this to all attack types.
-[P][B]Unleash[b]. Spend [FP] to give the attack Burn 2. You can activate this effect only once per use of the power.</Description>
+    <Description>The Duration upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] If no [DA] were used to generate [FP], the Force barrier protecting the user’s target shields against all energy attacks the target would otherwise suffer before the beginning of the user’s next turn (instead of just the next energy attack).
+[P][B]Unleash:[b] The user may spend [FP] to give the attack the Burn 2 quality. The user may not activate this multiple times.
+[P][B]Upgrade interaction adopted for this dataset[b] Duration covers every qualifying hit on each protected target. Activating All Attacks extends coverage to all attack types.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1453,9 +1489,10 @@
   <ForceAbility>
     <Key>PROTUNLMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>[B]Protect[b]. Spend [FP] to protect one additional target in range per Magnitude upgrade. The basic power still reduces damage from only one hit across all affected targets unless Duration applies.
-[P][B]Unleash[b]. Spend [FP] to hit one additional target per Magnitude upgrade. Each additional target must be engaged with the initial target and takes the same damage as the initial hit. Each target can be hit only once.
-[P]You may repeat either upgrade to affect the same number of additional targets each time.</Description>
+    <Description>The Magnitude upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] The user may spend [FP] to increase the number of targets affected by the power by an amount equal to the number of Magnitude upgrades purchased. The Force user may still only reduce damage from one hit among all affected targets. The user may activate this multiple times, increasing the number of targets by this number each time.
+[P][B]Unleash:[b] The user may spend [FP] to inflict one additional hit on a number of targets engaged with the original target equal to the number of Magnitude upgrades purchased. These hits deal the same damage as the initial hit. The user may activate this multiple times, increasing the number of additional hits by this number each time. Each target may only be hit once.
+[P][B]Upgrade interaction adopted for this dataset[b] The basic power still reduces damage from only one hit across all affected targets unless Duration applies.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1463,8 +1500,9 @@
   <ForceAbility>
     <Key>PROTUNLMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>[B]Protect[b]. A light-side Force user may spend [FP][FP] to reflect every attack that Protect would reduce to 0 damage before soak. Each reflected attack hits its source for the incoming damage before Protect's reduction.
-[P][B]Unleash[b]. A dark-side Force user may spend [FP] to reduce the attack's Critical rating to 1.</Description>
+    <Description>The Mastery upgrade has different effects for Protect and for Unleash.
+[P][B]Protect:[b] This upgrade represents gaining the clarity of mind required to let energy and aggression flow harmlessly through the Force user and back to his attackers. A light side Force user may spend [FP][FP] to reflect all attacks that would be reduced to 0 damage (before soak) by this power back upon their sources. Each attack reflected this way hits the attacker for the amount of damage it would have dealt to the user (before the reduction for Protect).
+[P][B]Unleash:[b] This upgrade represents mastering the ultimate dark side technique, the dreaded Force lightning. If the user is a dark side Force user, he may spend [FP] to reduce the attack’s critical rating to 1.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1472,7 +1510,7 @@
   <ForceAbility>
     <Key>PROTUNLRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP][FP] to extend the maximum range of Protect or Unleash by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>The Range upgrade improves both Protect and Unleash in the same way. Spend [FP][FP] to increase the maximum range at which the Force user can affect targets with this power by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1480,9 +1518,7 @@
   <ForceAbility>
     <Key>PROTUNLSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>[B]Protect[b]. Spend [FP] to increase the damage Protect reduces by 1 per Strength upgrade for this use.
-[P][B]Unleash[b]. Spend [FP] to add 1 base damage per Strength upgrade to this attack.
-[P]You can repeat the chosen upgrade to increase the reduction or base damage by the same amount each time.</Description>
+    <Description>The Strength upgrade improves both Protect and Unleash. Spend [FP] to increase the damage reduced by Protect by 1 per Strength upgrade for this use, or spend [FP] to add 1 damage per Strength upgrade to the base damage of Unleash for this attack. The user may activate this multiple times.</Description>
     <Source Page="300">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Protect/Unleash</Power>
@@ -1490,8 +1526,9 @@
   <ForceAbility>
     <Key>SEEKBASICPOWER</Key>
     <Name>Seek Basic Power</Name>
-    <Description>As an action, make a Seek power check. Spend [FP][FP] to learn the general location or direction of a person or object you know about, regardless of distance. You can activate this location effect only once per check.
-[P]To see through sensory tricks, combine Seek with an [B]Average ([DI][DI]) Vigilance check[b]. If you succeed and spend [FP], you see through all sensory misdirections confronting you, such as cloaking fields, holograms, Force illusions, and physical disguises at the GM's discretion. Against an illusion created by another Force user, make an [B]opposed Vigilance vs. Discipline check[b] instead. This effect does not reveal spoken or written lies.</Description>
+    <Description>Seek’s basic power allows Force users to find faraway things and to shatter sensory tricks that might hide their quarry. The basic power has two ways to spend Force points:
+[P]The user may spend [FP][FP] to gain insight into the general location or direction of a person or object that he knows about, regardless of its current distance from him. The user may not activate this multiple times.
+[P]The user may make an [B]Average ([DI][DI]) Vigilance check[b] with the power check to see through all sensory misdirections confronting him, whether these come from technology or more esoteric sources. This power works against tricks such as cloaking fields, holograms, Force illusions, and even physical disguises, at the GM’s discretion, but has no direct effect on spoken or written lies. To successfully see past the deception, the character must spend [FP] to activate the power and must succeed on the [B]Average ([DI][DI]) Vigilance check[b] (or [B]opposed Vigilance versus Discipline check[b] if illusions are being created by another Force user). If the user succeeds, his supernatural senses pierce the falsehoods, letting him perceive the truth they conceal.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1499,7 +1536,7 @@
   <ForceAbility>
     <Key>SEEKCONTROL1</Key>
     <Name>Control: Skills</Name>
-    <Description>Commit [FO]. While committed, upgrade the ability of all your Perception and Vigilance checks once. You can maintain this effect only once at a time.</Description>
+    <Description>The Force user becomes increasingly attuned to the subtle cues in the world around him and is capable of sharpening his mind-senses to cut through all distractions that might conceal important details. The power gains the ongoing effect: Commit [FO]. Upgrade the ability of all Perception and Vigilance checks the user makes once. The user may not activate this multiple times.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1507,7 +1544,7 @@
   <ForceAbility>
     <Key>SEEKCONTROL2</Key>
     <Name>Control: Target</Name>
-    <Description>Spend [FP] to track up to one more target with that use of Seek. You can repeat this upgrade to track more targets.</Description>
+    <Description>Spend [FP] to track up to one additional target when using this power. The user can activate this multiple times.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1515,7 +1552,7 @@
   <ForceAbility>
     <Key>SEEKCONTROL3</Key>
     <Name>Control: Pierce</Name>
-    <Description>Commit [FO][FO][FO]. While committed, your attacks gain Pierce equal to your Cunning plus ranks in Perception. Add that amount to any Pierce the attack already has.</Description>
+    <Description>As it encompasses the lives of all things, so too does the Force contain the secrets of all ends. From time to time, a particularly perceptive Force user can spot these fault lines in the universe and, in doing so, uncover a unique opportunity or even an opponent’s fatal flaw. To a Force user who has honed such an ability, all vulnerabilities and cracks in even the thickest armor are laid bare. The power gains the ongoing effect: Commit [FO][FO][FO]. The user’s attacks gain Pierce with a rating equal to the user’s Cunning plus ranks in Perception (or increases existing Pierce rating by the same amount).</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1523,7 +1560,7 @@
   <ForceAbility>
     <Key>SEEKDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully using basic Seek to locate a person or object, commit [FO]. While it remains committed, whenever the target moves, you learn that it moved and its new general location or direction.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO] after successfully activating the basic power to find the direction of a person or object. Whenever the person or object moves, the Force user becomes aware of this movement and of the person or object’s new general location or the direction he must follow to reach it.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1531,7 +1568,7 @@
   <ForceAbility>
     <Key>SEEKMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>When using basic Seek to locate a target, spend [FP] to learn one extra detail per Magnitude upgrade about its location, direction, or path. The GM chooses what you perceive, such as a landmark, a sound, a smell, or a brief vision. You can repeat this upgrade for more details.</Description>
+    <Description>Spend [FP] to gain one additional helpful detail per rank of Magnitude about the location, direction, or path of the target when using the basic power to search for it. These details can include short flashes of phenomena including sights, sounds, smells, landmarks, or even brief visions, as determined by the GM. For instance, if the basic power reveals that the user’s quarry was headed in the direction of the Yavin system, the GM might have this upgrade provide the user with an image of light falling through the leaves of large trees—giving the user an important hint as to which planet (or moon) in that system the target has chosen as a hiding place. The user can activate this multiple times.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1539,7 +1576,7 @@
   <ForceAbility>
     <Key>SEEKMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>As an action, choose one enemy you can perceive, make a [B]Seek power check[b], and spend [FP][FP][FP]. Add one automatic [TR] to each combat check you make against that enemy for the rest of the encounter. You can activate this upgrade only once per check.</Description>
+    <Description>The Force user scans the target with his mind, following the flow of energy to the flaw that will be the enemy’s undoing. The Force user makes a Force check as an action and chooses an enemy he can perceive. If he spends at least [FP][FP][FP], the user adds one automatic [TR] to each combat check he makes against the target until the end of the encounter. The user may not activate this multiple times.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1547,7 +1584,7 @@
   <ForceAbility>
     <Key>SEEKSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>When using basic Seek to see through illusions, spend [FP] to dispel one Force-based illusion per Strength upgrade. Each illusion ends for everyone it affects. You may repeat this upgrade to dispel more illusions.</Description>
+    <Description>Spend [FP] to completely eliminate one Force-based illusion per rank of Strength purchased instead of merely seeing through it when using the basic power. Force illusions banished this way stop working against all targets they previously affected and vanish like mist in the sun. The user can activate this multiple times.</Description>
     <Source Page="302">Force and Destiny Core Rulebook</Source>
     <Custom>DescOnly</Custom>
     <Power>Seek</Power>
@@ -1555,9 +1592,9 @@
   <ForceAbility>
     <Key>SENSEBASIC</Key>
     <Name>Sense Basic Power</Name>
-    <Description>As an action, make a Sense power check. Spend [FP] to sense all living things within short range, including sentient and non-sentient beings.
-[P]Spend [FP] to sense the current emotional state of one engaged living target.
-[P]You can activate each basic effect only once per check.</Description>
+    <Description>Sense’s basic power allows the Force user to sense the living Force interacting with the world around him. This allows him to perceive life and read emotions. The basic power has two ways to spend Force points:
+[P]The user may spend [FP] to sense all living things within short range of himself (including animals and sentient beings). The user may not activate this multiple times.
+[P]The user may spend [FP] to sense the current emotional state of one living target with whom he is engaged. The user may not activate this multiple times.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1568,7 +1605,7 @@
   <ForceAbility>
     <Key>SENSECONTROL1</Key>
     <Name>Control: Upgrade Difficulty</Name>
-    <Description>As an action, commit [FO]. Once per round when an attack targets you, upgrade its difficulty once. You can maintain this effect only once at a time. The offensive Control takes a separate action and a separate die.</Description>
+    <Description>The user gains the ability to sense danger the moment before it strikes, allowing him to anticipate attacks and avoid incoming blows. This power gains the ongoing effect: Commit [FO]. Once per round, when an attack targets the Force user, he upgrades the difficulty of the pool once. The user may not activate this multiple times.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1579,7 +1616,7 @@
   <ForceAbility>
     <Key>SENSECONTROL2</Key>
     <Name>Control: Sense Thoughts</Name>
-    <Description>Spend [FP] to sense the current surface thoughts of one engaged living target. You may activate this effect multiple times.</Description>
+    <Description>The user gains the ability to detect the surface thoughts of the target. This power gains the effect: Spend [FP]. The user senses the current thoughts of one living target with whom he is engaged. The user may activate this multiple times.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1590,7 +1627,7 @@
   <ForceAbility>
     <Key>SENSECONTROL3</Key>
     <Name>Control: Upgrade Ability</Name>
-    <Description>As an action, commit [FO]. Once per round when you make a combat check, upgrade its ability once. You can maintain this effect only once at a time. The defensive Control takes a separate action and a separate die.</Description>
+    <Description>The Force user’s ability to anticipate danger allows him to anticipate the actions of his opponents while he takes the offensive, making his own blows harder to avoid. This power gains the ongoing effect: Commit [FO]. Once per round, when the Force user makes a combat check, he upgrades the ability of the pool once. The user may not activate this multiple times.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1601,7 +1638,7 @@
   <ForceAbility>
     <Key>SENSEDURATION</Key>
     <Name>Duration</Name>
-    <Description>Each of Sense's ongoing effects can trigger one additional time per round.</Description>
+    <Description>Sense’s ongoing effects may be triggered one additional time per round.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1612,7 +1649,7 @@
   <ForceAbility>
     <Key>SENSEMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>Spend [FP] to affect one additional target per Magnitude upgrade. You can repeat this upgrade to add the same number of targets each time.</Description>
+    <Description>Spend [FP] to increase the number of targets affected by the number of Magnitude upgrades purchased. The user may activate this multiple times, increasing the number of targets by this number each time.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1623,7 +1660,7 @@
   <ForceAbility>
     <Key>SENSERANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the range at which the basic power detects living things by one range band per Range upgrade. You may repeat this upgrade to extend that range again.</Description>
+    <Description>Spend [FP] to increase the range at which the character senses living things by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1634,7 +1671,7 @@
   <ForceAbility>
     <Key>SENSESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Each time you trigger either of Sense's ongoing effects, you may upgrade one additional die in that pool.</Description>
+    <Description>When using Sense’s ongoing effects, the user may upgrade one additional die.</Description>
     <Sources>
       <Source Page="280">Edge of the Empire Core Rulebook</Source>
       <Source Page="304">Force and Destiny Core Rulebook</Source>
@@ -1645,7 +1682,8 @@
   <ForceAbility>
     <Key>SUPPRESSBASIC</Key>
     <Name>Suppress Basic Power</Name>
-    <Description>Normally as an action, make a Suppress power check. Spend [FP] to protect yourself and all allies within short range. Until the end of your next turn, add one automatic [FA] to any skill check a hostile Force user makes as part of a Force power check against you or an affected ally. You can activate the basic effect only once per check.</Description>
+    <Description>The basic power of Suppress can be used in one way: to create a protective bubble around the Force user that dampens the effects of other Force powers meant to harm the user and nearby allies. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to extend a dampening field around himself that shields him and all allies in short range. Until the end of the user’s next turn, any hostile Force user who makes a skill check as part of a Force power check against the user or any affected ally adds automatic [FA] to the results. The user may not activate this multiple times.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1653,7 +1691,7 @@
   <ForceAbility>
     <Key>SUPPRESSCONTROL1</Key>
     <Name>Control: Commit</Name>
-    <Description>Commit one or more [FO]. While committed, when an opponent targets you with a Force power, reduce the [FP] they generate by 1 per die committed, to a minimum of 0.</Description>
+    <Description>The power gains the ongoing effect: Commit one or more [FO]. When an opponent targets the user with a Force power, after the opponent generates [FP], reduce the total [FP] generated by 1 per [FO] committed, to a minimum of 0.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1661,7 +1699,7 @@
   <ForceAbility>
     <Key>SUPPRESSCONTROL2</Key>
     <Name>Control: Destiny</Name>
-    <Description>[P]Spend 1 Destiny Point to use Suppress as an out of turn incidental once per session.</Description>
+    <Description>Once per game session, the Force user may spend a Destiny Point to use Suppress as an out of turn incidental.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1669,7 +1707,7 @@
   <ForceAbility>
     <Key>SUPPRESSCONTROL3</Key>
     <Name>Control: Strain</Name>
-    <Description>[P]Whenever a Force user targets a character affected by Suppress with a hostile Force power, if that opponent used [DA] to generate [FP] on the check, he suffers strain equal to the user's ranks in Discipline.</Description>
+    <Description>Whenever an enemy targets a character affected by Suppress with a hostile Force power, if that enemy used any [DA] to generate [FP] on the check, the enemy suffers strain equal to the user’s ranks of Discipline.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1677,7 +1715,7 @@
   <ForceAbility>
     <Key>SUPPRESSDURATION</Key>
     <Name>Duration</Name>
-    <Description>After successfully activating basic Suppress, commit [FO] to sustain its ongoing effects on the affected characters. The effect ends individually for any character who leaves range. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The power gains the ongoing effect: Commit [FO] after successfully activating the basic power. This power remains in effect on each affected target as long as the target stays within range of the power. If the target moves beyond the range of the power, the effects end for him but not for any other targets affected by the power. The user may not activate this multiple times.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1685,7 +1723,7 @@
   <ForceAbility>
     <Key>SUPPRESSMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>Combine a Suppress power check with an [B]opposed Discipline vs. Discipline check[b] against an enemy Force user within short range. If you succeed and spend [FP][FP], the target immediately uncommits all [FO], ending every effect that required it to commit those dice. You can activate this upgrade only once per use of the power.</Description>
+    <Description>The user may choose an enemy within short range and attempt to disrupt that foe’s use of the Force. The user makes an a [B]Suppress power check[b] and rolls an [B]opposed Discipline vs. Discipline check[b] as part of the pool. If the user spends [FP][FP] and succeeds on the opposed Discipline check, the user causes the target Force user to immediately uncommit all committed [FO] and immediately end all ongoing effects of Force powers, Force talents, and any other effects that required committed [FO]. The user may not activate this multiple times.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1693,7 +1731,7 @@
   <ForceAbility>
     <Key>SUPPRESSRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend the range at which Suppress can affect allies by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>Spend [FP] to increase the maximum range at which the Force user can affect targets with this power by a number of range bands equal to Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1701,7 +1739,7 @@
   <ForceAbility>
     <Key>SUPPRESSSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to add one additional [FA] per Strength upgrade to hostile Force power checks targeting a character affected by Suppress. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP] to add additional automatic [FA] equal to the number of Strength upgrades purchased to hostile Force power checks targeting characters affected by Suppress. The user may not activate this multiple times.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>
@@ -1709,7 +1747,8 @@
   <ForceAbility>
     <Key>WARFORBASIC</Key>
     <Name>Warde's Foresight Basic Power</Name>
-    <Description>Normally as an action, make a Warde's Foresight power check. Spend [FP] to gain hints about what a specific person within short range is likely to do in the near future. In structured play, the hints generally cover the rest of the current encounter.</Description>
+    <Description>Warde’s Foresight differs from many other prophetic abilities in that it focuses very narrowly on a specific person. At the most basic level, it observes not the future of the cosmos but the fate of a particular individual. However, even these hints that Warde’s power of prophecy grants are only likelihoods. The future is volatile, shifting with the choices of individuals. Even the decision whether or not to act on these visions of possible futures can alter results they foreshadowed. The basic power has one way to spend Force points:
+[P]The user may spend [FP] to gain hints about what an individual within short range is likely to do in the near future. In structured gameplay, this knowledge does not typically extend beyond the end of the current encounter.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Custom>DescOnly</Custom>
     <Power>Warde's Foresight</Power>
@@ -1717,7 +1756,7 @@
   <ForceAbility>
     <Key>WARFORCONTROL1</Key>
     <Name>Control: Successes</Name>
-    <Description>When making an Initiative check, you may add a [B]Warde's Foresight power check[b]. Spend [FP] to add one automatic [SU] to your first check after Initiative in this encounter. You may repeat this upgrade to add one more [SU] per point spent.</Description>
+    <Description>When making a skill check to determine Initiative, the Force user may roll a Warde’s Foresight power check as part of the pool. He may spend [FP] to add automatic [SU] to the first check he makes this encounter (after the Initiative check). The user may activate this multiple times, adding additional automatic [SU] to the check each time.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1726,7 +1765,7 @@
   <ForceAbility>
     <Key>WARFORCONTROL2</Key>
     <Name>Control: Maneuver</Name>
-    <Description>[P]Once per encounter, use the basic power as a maneuver.</Description>
+    <Description>Once per encounter, the user may use the basic power as a maneuver.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1735,7 +1774,7 @@
   <ForceAbility>
     <Key>WARFORCONTROL3</Key>
     <Name>Control:  Initiative</Name>
-    <Description>When using Warde's Foresight as part of an Initiative check, spend [FP] to add one automatic [AD] to your first check after Initiative in this encounter. You may repeat this upgrade to add one more [AD] per point spent.</Description>
+    <Description>When performing a Warde’s Foresight power check as part of an Initiative check, the user may spend [FP] to add automatic [AD] to the first check he makes this encounter (after the Initiative check). The user may activate this multiple times, adding additional automatic [AD] to the check each time.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1744,7 +1783,7 @@
   <ForceAbility>
     <Key>WARFORCONTROL4</Key>
     <Name>Control: Ally Initiative</Name>
-    <Description>When you combine Warde's Foresight with your Initiative check and use no [DA] to generate [FP], each ally adds one automatic [SU] to their Initiative check. If you use any [DA] to generate [FP], you may instead take an action before the encounter begins, and each enemy adds one automatic [SU] to their Initiative check.</Description>
+    <Description>When performing a Warde’s Foresight power check as part of an Initiative check, if the user did not use [DA] to generate [FP], each ally adds automatic [SU] to the results of his Initiative check. If the user used [DA] to generate [FP], the user may immediately perform an action before the encounter begins, but each enemy in the encounter adds automatic [SU] to the results of his Initiative check.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1753,7 +1792,7 @@
   <ForceAbility>
     <Key>WARFORDURATION</Key>
     <Name>Duration</Name>
-    <Description>Spend [FP][FP] to apply the bonuses from this power to all relevant checks for a number of rounds equal to your Duration upgrades. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP][FP] to have the bonuses granted by this power apply to all relevant checks for a number of rounds equal to the number of Duration upgrades purchased. The user may not activate this multiple times.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1762,7 +1801,7 @@
   <ForceAbility>
     <Key>WARFORMAGNITUDE</Key>
     <Name>Magnitude</Name>
-    <Description>When using Warde's Foresight as part of an Initiative check, spend [FP] to add one automatic [SU] or [AD] to the first check after Initiative made by one ally within short range. You may repeat this upgrade to add another result for that ally or a different ally.</Description>
+    <Description>When performing a Warde’s Foresight power check as part of an Initiative check, the user may spend [FP] to add automatic [SU] or [AD] to the first check one ally within short range makes this encounter (after the Initiative check). The user may activate this multiple times, adding additional automatic [SU] or [AD] to that ally or another ally’s check each time.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1771,7 +1810,7 @@
   <ForceAbility>
     <Key>WARFORRANGE</Key>
     <Name>Range</Name>
-    <Description>Spend [FP] to extend Warde's Foresight by one range band per Range upgrade. You can repeat this upgrade to extend it by that amount each time.</Description>
+    <Description>Spend [FP] to increase the power’s range by a number of range bands equal to the number of Range upgrades purchased. The user may activate this multiple times, increasing the range by this number each time.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
@@ -1780,7 +1819,7 @@
   <ForceAbility>
     <Key>WARFORSTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP][FP] to add one [BO] per Strength upgrade to your next check against the target, or to your next noncombat check directly involving the target. You can activate this upgrade only once per use of the power.</Description>
+    <Description>Spend [FP][FP] to gain [BO] equal to Strength upgrades purchased on the user’s next check against the target (or directly involving the target, in the case of a noncombat check). The user may not activate this multiple times.</Description>
     <Source Page="10">Chronicles of the Gatekeeper</Source>
     <Sources />
     <Custom>DescOnly</Custom>
