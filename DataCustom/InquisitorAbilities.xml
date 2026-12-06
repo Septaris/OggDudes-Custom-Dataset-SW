@@ -66,13 +66,13 @@
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Unleash (Force Power)</Name>
-    <Description>Make a Force power check targeting one enemy at short range, combining it with a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] in place of its usual difficulty. On a successful check, spend [FP][FP] to deal damage equal to the Inquisitor’s Willpower plus one per [SU]. The attack has a critical rating of 4. Spend [FP] to extend range by one band, [FP] to hit one additional target within range, or [FP] to add 3 damage. These three upgrades can each be activated multiple times.</Description>
+    <Description>As an action, make a Force power check targeting one enemy at short range, combining it with a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] in place of its usual difficulty. On a successful check, spend [FP][FP] to deal damage equal to the Inquisitor’s Willpower plus one per [SU]. The attack has a critical rating of 4. Spend [FP] to extend range by one band, [FP] to hit one additional target within range, or [FP] to add 3 damage. These three upgrades can each be activated multiple times.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Move (Force Power)</Name>
-    <Description>Make a Force power check. Spend [FP] to move one silhouette 0 object from within short range to another location within short range. Spend [FP] to increase range by one band, [FP] to increase the maximum silhouette by one, or [FP] to move two additional objects. These upgrades can each be activated multiple times.
-[P]To hurl one or more objects at opponents, combine the Force power check with a ranged attack. Its difficulty is equal to the silhouette of the object being hurled. The attack must succeed and the Inquisitor must spend enough [FP] to move the object. Each hit deals 10 damage per point of the object’s silhouette, or 5 base damage for silhouette 0, plus one per [SU]. To hurl multiple objects, spend enough [FP] to move them all and use the Auto-fire rules for difficulty and targeting.</Description>
+    <Description>As an action, make a Force power check. Spend [FP] to move one silhouette 0 object from within short range to another location within short range. Spend [FP] to increase range by one band, [FP] to increase the maximum silhouette by one, or [FP] to move two additional objects. These upgrades can each be activated multiple times.
+[P]To hurl one or more objects at opponents, combine the Force power check with a ranged attack using [B]Discipline[b]. Use the silhouette of the object being hurled in place of the usual ranged attack difficulty. The attack must succeed and the Inquisitor must spend enough [FP] to move the object. Each hit deals 10 damage per point of the object’s silhouette, or 5 base damage for silhouette 0, plus one per [SU]. To hurl multiple objects, spend enough [FP] to move them all and use the Auto-fire rules for difficulty and targeting.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>

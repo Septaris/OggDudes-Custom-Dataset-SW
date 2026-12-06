@@ -179,6 +179,7 @@ A training camp prepares units in essential tactics. Some trainees might have al
     <Name>Computer Shop</Name>
     <Description>
       [H4]Computer Shop[h4]
+The shop handles computer repairs and services.
 [P][B]Workshop focus.[b] Computers. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
     <Custom>CustomItem</Custom>
@@ -189,6 +190,7 @@ A training camp prepares units in essential tactics. Some trainees might have al
     <Name>Repair Shop</Name>
     <Description>
       [H4]Repair Shop[h4]
+The workshop handles all kinds of repairs.
 [P][B]Workshop focus.[b] Mechanics. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
     <Custom>CustomItem</Custom>
@@ -199,6 +201,7 @@ A training camp prepares units in essential tactics. Some trainees might have al
     <Name>Cybernetics Shop</Name>
     <Description>
       [H4]Cybernetics Shop[h4]
+The shop builds and maintains cybernetic limbs.
 [P][B]Workshop focus.[b] Medicine. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
     <Custom>CustomItem</Custom>
