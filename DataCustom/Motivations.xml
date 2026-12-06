@@ -5,7 +5,7 @@
     <Name>Ambition</Name>
     <Description>
       [H4]Ambition[h4]
-A character with this Motivation is driven by a specific goal. This Motivation is internal and often abstract, and possibly selfish in nature. A character with the Ambition Motivation wants to better himself in some way—gaining love, status, power, or spiritual knowledge, for example. The player should determine the character's ultimate goal and why he does things the way that he does to get there.</Description>
+A character with this Motivation is driven by a specific goal. This Motivation is internal and often abstract, and possibly selfish in nature. A character with the Ambition Motivation wants to better himself in some way—gaining love, status, power, or spiritual knowledge, for example. The player should determine the character's ultimate goal and why he does things the way he does to get there.</Description>
     <Sources>
       <Source Page="95">Edge of the Empire Core Rulebook</Source>
       <Source Page="105">Force and Destiny Core Rulebook</Source>
@@ -62,7 +62,8 @@ A Player Character with a Motivation from this type is driven by a set of belief
     <Name>Cause</Name>
     <Description>
       [H4]Cause[h4]
-Where the Ambition Motivation deals with an internal drive, the Cause Motivation is typically an external group or concept on which the character focuses. The Motivation is something so important that the character is willing to take risks or operate outside his comfort zone. Although this Motivation focuses on the needs of others, belief in a cause need not be altruistic by nature or for the common good—the cause could support some tenets that are dangerous or harmful to others, in fact.</Description>
+Where the Ambition Motivation deals with an internal drive, the Cause Motivation is typically an external group or concept on which the character focuses. The Motivation is something so important that the character is willing to take risks or operate outside his comfort zone. Although this Motivation focuses on the needs of others, belief in a cause need not be altruistic by nature or for the common good—the cause could support some tenets that are dangerous or harmful to others, in fact.
+[P][B]Force and Destiny.[b] A cause can offer a goal the character can work toward in attainable steps. It can remain a lifelong commitment. If they achieve the original goal, they may then work to expand or sustain what they accomplished.</Description>
     <Sources>
       <Source Page="96">Edge of the Empire Core Rulebook</Source>
       <Source Page="105">Force and Destiny Core Rulebook</Source>
@@ -137,7 +138,8 @@ The Motivations presented in the [B]Edge of the Empire[b] Core Rulebook necessar
     <Name>Conflict</Name>
     <Description>
       [H4]Conflict[h4]
-There are quite a few options for different Motivations found in the Core Rulebook. However, since these Motivations have to serve a wide variety of characters, they are broad by necessity. [B]Dangerous Covenants[b] includes a number of Motivations tailored specifically for the Hired Gun career and its specializations. These new Motivations are grouped into the category of Conflicts.</Description>
+There are quite a few options for different Motivations found in the Core Rulebook. However, since these Motivations have to serve a wide variety of characters, they are broad by necessity. [B]Dangerous Covenants[b] includes a number of Motivations tailored specifically for the Hired Gun career and its specializations. These new Motivations are grouped into the category of Conflicts.
+[P][B]Stay on Target.[b] A conflict can help explain why an Ace serves the Rebellion and what keeps them risking their life. This book also offers conflicts shaped by military service, competition within or between squadrons, and life after enlistment.</Description>
     <Sources>
       <Source Page="34">Dangerous Covenants</Source>
       <Source Page="34">Stay on Target</Source>
@@ -166,8 +168,11 @@ There are quite a few options for different Motivations found in the Core Rulebo
     <Description>
       [H4]Connections[h4]
 The Player Character has some kind of connection or relationship to the Alliance that draws him to its cause. He might not have had any desire to fight in the Rebellion otherwise, joining only because the Connection he is tied to is a part of it or because serving the Alliance somehow enhances the Connection. Over time, his commitment to the Rebellion could become more personally ingrained, but it all begins with the desires or influences of another.</Description>
-    <Source Page="106">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="106">Age of Rebellion Core Rulebook</Source>
+      <Source Page="105">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>CONPOLITICAL</Key>
       <Key>CONFAMILY</Key>
@@ -213,8 +218,11 @@ Survival is always the first thing on every Colonist's mind—self-preservation,
 Diplomats play many roles in the Rebel Alliance, including leaders, motivators, and facilitators. Their words and actions stir comrades to action, guiding them in the right direction. Diplomats articulate the reasons for the Rebellion's existence, and they direct the Rebellion's success. Anyone can make an impassioned speech, but a Diplomat makes speeches that move hearts, minds, servos, and starships.
 [P]A Diplomat's Motivation is the source of the passion and counsel he shares. Where other Player Characters may be driven by vague ideals or desires, a Diplomat sometimes possesses the self-awareness to express his Motivation as a Creed, a singular thought that becomes his goal to enforce or espouse. This concept is entwined with the core of the character, inseparable from his identity. Even though the character may experience conflicting emotions and find predicaments that cause him to question his values, at the end of the day, his Creed is the code he lives by.
 [P]Unlike other types of Motivation, the concrete nature of Creeds and the articulate nature of the Diplomat enable a character to express his Creed directly in words. Players should look for opportunities for their characters to mention their Creeds to others or proclaim their Creeds when the pressure is on. Of course, a character might instead opt to keep his Creed to himself; to some, such matters are very personal.</Description>
-    <Source Page="36">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="36">Desperate Allies</Source>
+      <Source Page="35">Desperate Allies</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>CREEDSM1</Key>
       <Key>CREEDSM2</Key>
@@ -257,8 +265,11 @@ What drives an Explorer? What sends someone from the relative comfort and securi
     <Description>
       [H4]Drive[h4]
 The [B]Age of Rebellion[b] Core Rulebook includes an ample list of Motivations, broken into three distinct types: Beliefs, Connections, and Quests. When a character is created, players either freely choose Motivations for their characters or roll randomly on the Motivation tables to select them. The rules for determining a character’s Motivation can be found starting on page 104 of the [B]Age of Rebellion[b]Core Rulebook.</Description>
-    <Source Page="37">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="37">Lead by Example</Source>
+      <Source Page="36">Lead by Example</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>DRIVEGUILT</Key>
       <Key>DRIVEMISSION</Key>
@@ -322,8 +333,8 @@ Consulars reject complacency, striving to make themselves and their surroundings
       [H4]Improvements[h4]
 For Engineers, there is nothing that cannot be improved with a bit of thought and effort. This conviction reinforces many in striving toward ending the Empire and replacing it with improved governance. The technological impetus carries over into the personal lives of most Engineers as well. Motivations related to these concepts help to determine why Engineers joined the Alliance and how they behave in combat and social challenges.
     </Description>
-    <Source Page="31">Fully Operational</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="32">Fully Operational</Source>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>IMPROVE1</Key>
       <Key>IMPROVE2</Key>
@@ -389,8 +400,11 @@ Aleen is a world of hidden depths. The presence of monumental sculptures on the 
 [P]Their respective atmospheres being deadly to one another, the Aleena and the Kindalo have maintained a rigid separation since the undertaking of a compact between their peoples sometime in the distant past. The Aleena have enshrined this separation in the tenets of their faith, while the more prosaic Kindalo have made it
 one of the few absolute laws in their otherwise anarchic political system.
 [P]Aleen has one major satellite, a rocky yellow moon devoid of any atmosphere, called “Trohlu” by the Aleena (it is unknown whether the Kindalo are even aware of the moon’s existence). The Empire maintains a listening station and observation post on this moon, but it has otherwise taken a surprisingly hands-off approach to the planet.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="52">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCALEENENAM</Key>
       <Key>LOCALEENFOLL</Key>
@@ -405,8 +419,11 @@ Auratera is situated in one of the oldest civilized areas of the galaxy, in the 
 [P]Most of the world’s population had fled Sith invaders and had not returned. The number of inhabitants had plummeted, and those who remained had enough of the Sith. They and the Jedi secretly altered official Republic records and star maps to misclassify the system in astronavigational databases as one rendered uninhabitable during the war. Though the Jedi retained the correct data, the deception has remained in place ever since, passing from Republic to Imperial charts.
 [P]Currently, Auratera has only a few widely scattered isolationist towns and settlements. In hiding themselves from the galaxy, they have cut ties with the few remaining trading partners they had when the last Sith Empire fell. Many
 settlements have reverted to more primitive technology to make themselves self-sufficient. While vehicles are common in the settlements, starships are a rare commodity. Having no central world government, the different communities govern themselves as they like. There is some trade between groups, and each year a ship or two quietly visits nearby systems to purchase supplies, parts, and vehicles, and to check in on galactic events.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="48">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCAURAISO</Key>
       <Key>LOCAURASTUD</Key>
@@ -423,8 +440,11 @@ Bardottan culture is highly religious, centering on a mystic tradition called �
 [P]One of the main reasons to visit Bardotta is its natural beauty; the planet is a soaring landscape of dramatic
 mountain ranges, warm seas, lush forests, and long beaches. It has few hostile native species of animals. The planet’s smaller size and distance from its star give it a mild climate and a slightly lower gravity than that of many other worlds.
 [P]Bardottan traders prefer to do most of their business on-world. Markets are flush with cloth, tapestries, and works of art of every type. Trade is carefully regulated, although a few less-scrupulous merchants do exist.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="44">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCBARDPRES</Key>
       <Key>LOCBARDMEND</Key>
@@ -441,8 +461,11 @@ Devaron’s dense jungles are dominated by monstrously thick vines growing in a 
 [P]Devaronian cities usually feature low structures built on cleared ground or amid some of the less dense vegetation. Most are located in mountainous terrain. They provide the technical and industrial needs of a modern society, but development is strictly controlled by the government and largely restrained to what Devaronian society requires. Devaron is largely a subsistence world, exporting very little,
 and concentrating imports on goods difficult to create or obtain on the planet.
 [P]While Devaronians are no more or less well known than other species for their connection to the Force, Devaron features a significant vergence within the deep jungle. The Jedi Temple of Eedit there was a longstanding place of learning, meditation, and training. Though not large, the temple and vergence provide Force users with opportunities to learn resilience while strengthening or rebuilding spirit. The temple grounds were heavily damaged during the Clone Wars, and the Imperials finished the job by bombing and blasting them to pieces. However, the ruins still stand, mostly forgotten in the jungle. (See page 78 for more on the Jedi Temple of Eedit.)</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="56">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCDEVMAT</Key>
     </SpecificMotivations>
@@ -457,8 +480,11 @@ Iktotch is a rocky moon orbiting the world of Iktotchon, and is one of the galax
 [P]A species with such powerful precognitive abilities is a natural threat to the Empire. The Imperials have blockaded the world and have severely limited Iktotchi travel, though those who wish to do so are relatively few in number. In fact, many Iktotchi returned to their homeworld when the Empire was established. Their visions of the future warned them that Imperial worlds weren’t safe for them. Imperial isolation of Iktotch is so extreme that the world doesn’t have an Imperial Governor, and citizens are essentially left to fend for themselves.
 [P]Though formidable, the blockade is not total. Daring pilots run the blockade regularly to smuggle in items restricted by the Empire, as well as more commonly illegal items. Typical visitors require permits to enter the system and additional ones to land on Iktotch. Both are very hard to obtain. Imperials conduct more customs searches on
 ships entering and leaving than they do in most other star systems. Acquiring a permit ahead of time can save some hassle, though it rarely eliminates at least a cursory glance over a vehicle. Ships without permits tend to be boarded, investigated, and impounded for indefinite periods of time.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="58">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCIKTOVIS</Key>
       <Key>LOCIKTOEXILE</Key>
@@ -474,8 +500,11 @@ Lothal is a relatively nondescript, sparsely populated frontier world located in
 [P]Lothal’s plains are dotted with spires of striped, layered rock, which make for a distinctive site rising out of the seas of golden grass. The size of these rocks varies from a few meters to dozens of meters tall. In places, the rock formations cluster together, creating tangled mazes of canyons and ravines between each of the conical spires. Despite local (and now Imperial) efforts, some of these rock formations end up as hideouts for criminals, smugglers, and even Rebel sympathizers.
 [P]Although the planet has been settled for some time, the only major metropolitan center is the literally named Capital City. Most of the population is scattered among a host of farming communities and small towns all across the prairies and savannahs that stretch across the interior of Lothal’s continents.
 [P]For much of its history, Lothal has been an agricultural world, exporting grain-based foodstuffs, nerf-meat, and leather products to its galactic neighbors. However, ever since the Empire has taken control of Lothal, it has begun introducing various heavy industries to the planet. Now Lothal helps produce starships and their components, including TIE fighters to help reinforce the Empire’s war machine.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="38">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCLOTHUPPOV</Key>
       <Key>LOCLOTHREV</Key>
@@ -490,8 +519,11 @@ Lothal is a relatively nondescript, sparsely populated frontier world located in
 Naboo is a wealthy, cultured world located in the Mid Rim Territories. The capital world of the Chommell sector, Naboo was a member of the Galactic Senate for nearly a thousand years, until the Senate was disbanded by Emperor Palpatine. In that time, this civic-minded world turned out a number of well-respected legislators who worked tirelessly to improve the lot not only of their homeworld, but of the galaxy at large.
 [P]The third planet of the Naboo system, Naboo orbits a healthy, main sequence yellow star that is also named Naboo. Three small moons—Ohma-D’un, Rori, and a nameless mass that is little more than an overgrown asteroid—house small colonies as well as a handful of offworld and orbital shipyards and factories. Naboo is a geological oddity, with a planetary makeup that defies scientific classification. On the surface, it seems a commonplace world, if one blessed with an overabundance of natural beauty. Naboo’s geography is a mix of grassy plains, lakes, rivers, and low hills, with some small mountain ranges. Beneath Naboo’s surface, however, the planet is anything but common.
 [P]Naboo’s core is a massive, seething ball of molten matter classified by scientists long ago as plasma. This plasmic core surrounds a small, exceedingly dense solid core composed of common ores. Throughout the countless millennia of the planet’s existence, the volatile plasma has eaten away at the planet’s substance, honeycombing the world with labyrinths of tunnels, vents, and chambers. Over time, these abyssal labyrinths filled with seawater, leading to the formation of vast underground oceans and rivers. As a result, Naboo is essentially hollow, with a thin crust covering a planetwide network of waterways. These waterways were extensively mapped long ago by the aquatic Gungans, who use the tunnels to travel undetected to and from virtually any point on the planet’s surface. It is rumored that insurgent cells operate in the subsurface labyrinths, striking wherever they like and retreating deep underground, where they are safe from Imperial reprisals.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="16">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCNABOOENVOY</Key>
       <Key>LOCNABOOPOET</Key>
@@ -507,8 +539,11 @@ An ancient world that legend suggests is tied to the origins of the Jedi, Ossus 
 [P]The Cron Drift asteroid field is an astronomically new feature to the Auril sector, estimated to have occurred thousands of years ago, and the powerful gravitational fluctuations within it make it nearly impossible to traverse. The danger hasn’t stopped thrill-seekers from trying to find a way through the drift. Thousands of expeditions for Ossus have departed and never returned, presumably suffering some catastrophic hyperspace mishap in the Cron Drift. However, others swear they have reached Ossus, presenting astrogation charts and recovered artifacts as proof, though almost none have stood up to basic academic scrutiny. Nonetheless, scoundrels along the Perlemian Trade Route near the Cron Drift prey on the naive and desperate by selling forged star charts and artifacts.
 [P]The Imperials have no official stance on the veracity of Ossus’s existence, but the Imperial Navy actively restricts traffic to the Cron Drift, and it has hyperspace checkpoints at the best jump points from the Perlemian Trade Route. Less patrolled, however, are the nearby Salin Corridor and Tion Cluster, where an entire cottage industry supporting treasure hunters exists on worlds like Belderone and Foran Tutha.
 [P]Legends tell of Jedi survivors who hid deep within the caves of the Eocho Mountains, and of their Force-sensitive descendants, the Ysanna. According to these accounts, the planet is still recovering, and powerful lightning storms ravage the surface. Force-sensitive shamans among the Ysanna, known as storm shepherds, have learned to predict the lighting storms, allowing their tribes to return to the surface to grow food.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="64">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCOSSUSARCH</Key>
       <Key>LOCOSSUSPLUND</Key>
@@ -523,8 +558,11 @@ Weik is a fierce and untamed wilderness world, located in Wild Space far from es
 [P]Weik is a rough and mountainous world that orbits on the outer edge of its star’s habitable zone. Thus, even the equatorial regions tend to have mild summers and winters ranging from chilly to downright cold. The temperate zones see colder temperatures and bone-chilling winter months with many meters of snow. In addition, towering mountain ranges crisscross Weik’s continents and divide its small, deep seas. They funnel and focus weather patterns into terrifying storms.
 [P]All this helps ensure that the planet’s population remains scattered and disparate, unable to unite behind a single culture. Weik’s population has had thousands of years to scatter across the world, and some of the initial diaspora occurred while the original colonists still had access to some measure of their technology.
 [P]Although Weik’s indigenous population seems large, the planet’s feudal culture tends to mean that population is spread out across large areas, with vast tracts of wilderness separating communities. Travel from one community to the next can take weeks or even months. Whether venturing through narrow mountain passes on slow caravans or braving the turbulent seas on wooden sailing ships, the simple act of traveling from one city-state to another can all-too-easily become a harrowing adventure.</Description>
-    <Source Page="114">Nexus of Power</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="114">Nexus of Power</Source>
+      <Source Page="30">Nexus of Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>LOCWEIKFORREV</Key>
       <Key>LOCWEIKCAST</Key>
@@ -535,9 +573,12 @@ Weik is a fierce and untamed wilderness world, located in Wild Space far from es
     <Key>MYSTERY</Key>
     <Name>Mysteries</Name>
     <Description>[H4]Mysteries[h4]
-Any being can be motivated by their ambition or a cause, but a Mystic tends to be deeply interested in the most fundamental mysteries of their universe. They want to understand their world on a profound, even instinctual level, and often eschew worldly things for such knowledge. Sometimes they seek answers to these mysteries for personal growth and enlightenment. Sometimes they seek them for power. And sometimes, as they seek one, they find the other as well.</Description>
-    <Source Page="34">Unlimited Power</Source>
-    <Custom>DescOnly</Custom>
+Any being can be motivated by their ambition or a cause, but a Mystic tends to be deeply interested in the most fundamental mysteries of their universe. They want to understand their world on a profound, even instinctual level, and often eschew worldly things for such knowledge. Sometimes they seek the answers to these mysteries for personal growth and enlightenment. Sometimes they seek them for power. And sometimes, as they seek one, they find the other as well.</Description>
+    <Sources>
+      <Source Page="34">Unlimited Power</Source>
+      <Source Page="35">Unlimited Power</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>MYSTERY1</Key>
       <Key>MYSTERY2</Key>
@@ -556,11 +597,14 @@ Any being can be motivated by their ambition or a cause, but a Mystic tends to b
     <Name>Oath</Name>
     <Description>
       [H4]Oath[h4]
-[P]Any being can be motivated by a belief or desire, but a Guardian is a special kind of person - one who puts preservation first, and often acts in the interests of others. In this case, sometimes a Guardian's driving force is represented by a promise that the Guardian has made, an oath of allegiance or fealty to a specific person, institution or concept.
+[P]Any being can be motivated by a belief or desire, but a Guardian is a special kind of person - one who puts preservation first, and often acts in the interest of others. In this case, sometimes a Guardian's driving force is represented by a promise that the Guardian has made, an oath of allegiance or fealty to a specific person, institution or concept.
 [P]A Guardian with an Oath always acts with this promise in mind, and defying it or subverting it weighs heavily on the character's mind. In rare cases, a Guardian might even strive to uphold an Oath against the express wishes of the person or organization the pledge represents.
 </Description>
-    <Source Page="32">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="32">Keeping the Peace</Source>
+      <Source Page="33">Keeping the Peace</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>OATHJUSTICE</Key>
       <Key>OATHLEGACY</Key>
@@ -579,8 +623,7 @@ Any being can be motivated by their ambition or a cause, but a Mystic tends to b
     <Name>Pursuit</Name>
     <Description>
       [H4]Pursuit[h4]
-Seekers are often driven individuals and their Motivations might dominate their desires and goals. These goals can be as common as Wealth or Happiness; or more specific such as Vengeance, or ongoing ones such as Exploration. Pursuits can help Seekers to improve themselves as well, becoming better in dealing death or connecting to the Force. Players can use Pursuits to guide and strengthen the narrative gameplay for their Seeker characters.
-[P]During character creation, players can choose the Motivation that fits their character, or they can roll randomly for one. To choose randomly from the expanded list, they first roll on [B]Table 1-2: Random Seeker Motivation[b] instead of using the corresponding [B]Table 2-3: Random Motivation[b] from page 105 of the [B]Force and Destiny[b] Core Rulebook. Players who roll Pursuit then roll again [B]Table 1-3: Specific Pursuits[b] to determine which Pursuit the appropriate table in the [B]Force and Destiny[b] Core Rulebook for the category rolled.</Description>
+Seekers’ pursuits can dominate their desires and goals, from Wealth and Happiness to Vengeance and Exploration. These goals may help a Seeker improve at dealing death or deepen their connection to the Force. Characters of other careers can also choose a Pursuit that suits them.[P]Choose a Pursuit that fits your character, create your own with the GM’s permission, or roll d100 (Savage Spirits, p. 32, Table 1–3).[P]01–10 Justice · 11–20 Wealth · 21–30 Knowledge · 31–40 Deadliness · 41–50 Happiness[BR]51–60 Exploration · 61–70 The Force · 71–80 Self-Reliance · 81–90 Efficiency · 91–100 Vengeance</Description>
     <Source Page="32">Savage Spirits</Source>
     <Custom>DescOnly</Custom>
     <SpecificMotivations>
@@ -601,9 +644,13 @@ Seekers are often driven individuals and their Motivations might dominate their 
     <Name>Quest</Name>
     <Description>
       [H4]Quest[h4]
-A Player Character with this type of Motivation seeks something specific from his participation in the Rebel-lion. He joined as a means to complete his Quest, and he believes that serving the Alliance or defeating the Empire will result in the achievement of his ultimate goal. Some Quests have a specific object or person that is the target, while others are more open-ended and may never be fully complete. The quest might be the primary drive for the PC, yet he could also come to embrace the larger goals of the Rebellion as equally important, or perhaps ascendant over his own needs.</Description>
-    <Source Page="106">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+A Player Character with this type of Motivation seeks something specific from his participation in the Rebellion. He joined as a means to complete his Quest, and he believes that serving the Alliance or defeating the Empire will result in the achievement of his ultimate goal. Some Quests have a specific object or person that is the target, while others are more open-ended and may never be fully complete. The quest might be the primary drive for the PC, yet he could also come to embrace the larger goals of the Rebellion as equally important, or perhaps ascendant over his own needs.</Description>
+    <Sources>
+      <Source Page="106">Age of Rebellion Core Rulebook</Source>
+      <Source Page="105">Age of Rebellion Core Rulebook</Source>
+      <Source Page="107">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>QUEREDEM</Key>
       <Key>QUEGLORY</Key>
@@ -623,9 +670,13 @@ A Player Character with this type of Motivation seeks something specific from hi
     <Key>REL</Key>
     <Name>Relationship</Name>
     <Description>[H4]Relationship[h4]
-This Motivation focuses on a character's relationship with a specific person, creature, or even place. The relationship could be loving, respectful, and nurturing or antagonistic, competitive, or one-sided. The character looks out for the subject's best interests and will set aside his own needs to help when needed. This Motivation could be deeply personal or highly public.</Description>
-    <Source Page="96">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+This Motivation focuses on a character's relationship with a specific person, creature, or even place. The relationship could be loving, respectful, and nurturing or antagonistic, competitive, or one-sided. The character looks out for the subject's best interests and will set aside his own needs to help when needed. This Motivation could be deeply personal or highly public.
+[P][B]Forged in Battle.[b] Soldiers may fight because of a place, a person, a unit, or even a valued piece of technology. A relationship can drive decisions in battle and in social encounters.</Description>
+    <Sources>
+      <Source Page="96">Edge of the Empire Core Rulebook</Source>
+      <Source Page="36">Forged in Battle</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <SpecificMotivations>
       <Key>RELORIGIN</Key>
       <Key>RELPET</Key>
