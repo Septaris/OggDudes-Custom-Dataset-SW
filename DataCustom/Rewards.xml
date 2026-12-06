@@ -6,13 +6,12 @@
     <Description>[H3]Ally[h3]
 Allies are individuals who have benefited from the Warrior's actions. They can come from a variety of backgrounds, and each has a life and job separate from the Warrior. Most allies feel as though they owe the Warrior a favor, and they are willing to help as best they can in times of need. [P]
 Allies can serve as a combined knowledge base for a Warrior. Once per session, the Warrior can ask an ally, either in person or via a comlink or other method of long-distance communication, to make a single Knowledge, Skulduggery, or Streetwise check on the Warrior's behalf. Depending on the ally, the GM may permit any Knowledge skill or restrict the ally to one or more Knowledge skills. The time it takes for the Warrior to receive an answer depends on the method of communication, and generating [TH] on the check can delay the answer.
-
-[P]Please see page 94 of the Knights of Fate Sourcebook for details.
-    </Description>
+[P]Use the dice pool listed for the chosen ally tier. The ally makes the check on the Warrior’s behalf with that pool. Purchase the tiers in order. The GM may also require in-game time, effort, and credits to cultivate the relationship or develop the asset. The listed XP buys the tier; it does not replace those story requirements.
+[P]These rewards are written for Warriors. The GM can make them available to other characters when appropriate.</Description>
     <Sources>
       <Source Page="94">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteName</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -22,7 +21,7 @@ Allies can serve as a combined knowledge base for a Warrior. Once per session, t
           <Option>
             <Key>ALLYAB1OP1</Key>
             <Name>Grateful Ally</Name>
-            <Description>Once per session, ally may make one Knowledge, Skulduggery, or Streetwise check with [AB][AB][AB].</Description>
+            <Description>When you call on a Grateful Ally using this once-per-session reward, the ally makes one permitted Knowledge, Skulduggery, or Streetwise check on your behalf with [AB][AB][AB].</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -30,7 +29,7 @@ Allies can serve as a combined knowledge base for a Warrior. Once per session, t
           <Option>
             <Key>ALLYAB1OP2</Key>
             <Name>Indebted Ally</Name>
-            <Description>Once per session, ally may make one Knowledge, Skulduggery, or Streetwise check with [AB][AB][PR].</Description>
+            <Description>When you call on an Indebted Ally using this once-per-session reward, the ally makes one permitted Knowledge, Skulduggery, or Streetwise check on your behalf with [AB][AB][PR].</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -38,7 +37,7 @@ Allies can serve as a combined knowledge base for a Warrior. Once per session, t
           <Option>
             <Key>ALLYAB1OP3</Key>
             <Name>Loyal Ally</Name>
-            <Description>Once per session, ally may make one Knowledge, Skulduggery, or Streetwise check with [AB][AB][PR][PR].</Description>
+            <Description>When you call on a Loyal Ally using this once-per-session reward, the ally makes one permitted Knowledge, Skulduggery, or Streetwise check on your behalf with [AB][AB][PR][PR].</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -53,13 +52,13 @@ Allies can serve as a combined knowledge base for a Warrior. Once per session, t
     <Name>Apprentice</Name>
     <Description>[H3]Apprentice[h3]
 The Warrior might attract a particularly enthusiastic follower who becomes an apprentice. This NPC hopes to learn the Warrior's martial skills and help others as the Warrior helped them. Taking on an apprentice can provide a Warrior with great roleplaying moments, and the student's character arc might culminate in running a school for other students hoping to learn the Warrior's chosen form of combat. While some Warriors find annoyance with an apprentice's constant admiration and pestering, apprentices are also useful for invoking titles Warriors are too humble to bring up themselves.[P]
-Once per session, for an entire combat encounter. the apprentice can join the Warrior in combat. Rather than having an adversary profile and taking individual turns in combat, the apprentice fights in unison with the Warrior, augmenting the PC's combat checks or aiding the PC's defense. The GM can spend [TH] on any combat check the Warrior makes to have the apprentice incapacitated for the rest of the encounter or otherwise defeated, and the benefits of the apprentice end immediately. A Warrior can benefit from only one apprentice at a time.
-[P]Please see page 94 of the Knights of Fate Sourcebook for details.
-    </Description>
+Once per session, for an entire combat encounter, the apprentice can join the Warrior in combat. Rather than having an adversary profile and taking individual turns in combat, the apprentice fights in unison with the Warrior, augmenting the PC's combat checks or aiding the PC's defense. The GM can spend [DE] from any combat check the Warrior makes to have the apprentice incapacitated for the rest of the encounter or otherwise defeated, and the benefits of the apprentice end immediately. A Warrior can benefit from only one apprentice at a time.
+[P]At the Trained or Experienced tier, choose the combat-check benefit or extra melee defense at the start of each of the Warrior’s turns. That choice lasts until the start of the Warrior’s next turn. Purchase the tiers in order. The GM may also require in-game time, effort, and credits to cultivate the relationship or develop the asset. The listed XP buys the tier; it does not replace those story requirements.
+[P]These rewards are written for Warriors. The GM can make them available to other characters when appropriate.</Description>
     <Sources>
       <Source Page="94">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteName</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -69,7 +68,7 @@ Once per session, for an entire combat encounter. the apprentice can join the Wa
           <Option>
             <Key>APPRAB1OP1</Key>
             <Name>Novice Apprentice</Name>
-            <Description>Add [BO] to all combat checks.</Description>
+            <Description>While the apprentice is aiding you in the encounter, add [BO] to all your combat checks.</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -77,7 +76,7 @@ Once per session, for an entire combat encounter. the apprentice can join the Wa
           <Option>
             <Key>APPRAB1OP2</Key>
             <Name>Trained Apprentice</Name>
-            <Description>Add automatic [AD] to all combat checks, or add +1 melee defense (PC's choice at start of turn).</Description>
+            <Description>At the start of each of your turns, choose either automatic [AD] on all your combat checks or +1 melee defense. Your choice lasts until the start of your next turn while the apprentice remains able to aid you.</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -85,7 +84,7 @@ Once per session, for an entire combat encounter. the apprentice can join the Wa
           <Option>
             <Key>APPRAB1OP3</Key>
             <Name>Experienced Apprentice</Name>
-            <Description>Add automatic [SU][AD] to all combat checks, or add +2 melee defense (PC's choice at start of turn).</Description>
+            <Description>At the start of each of your turns, choose either automatic [SU][AD] on all your combat checks or +2 melee defense. Your choice lasts until the start of your next turn while the apprentice remains able to aid you.</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -98,11 +97,18 @@ Once per session, for an entire combat encounter. the apprentice can join the Wa
     <Key>BS</Key>
     <Name>Battle Scar</Name>
     <Description>[H3]Battle Scar[h3]
-Each battle scar is as unique as the story behind it, and players and GMs should work together to craft the narrative for how a particular injury or scar manifests in the corresponding talent. Still, the majority of battle scars fit into certain categories. Each of the following types of battle scar includes a list of recommended Critical Injury results and talents. After the GM grants a character a battle scar, that PC's player should find the Critical Injury result his character suffered and select one of the corresponding talents, then work with the GM to devise an explanation for the mechanical benefit. These categories and lists are only recommendations, however, and players and GMs might decide that particularly unusual or interesting wounds lend themselves to talents not listed here. [BR][BR] The GM always has the final say on what talents are available for a given battle scar, regardless of the recommendations given below. As a general rule an individual PC should not be able to acquire more than three battle scars-though, at the GM's discretion, a PC might be able to replace an old battle scar with a new one, exchanging one talent for another, more potent selection.[BR][BR]
-[H4]Impressive Scar[h4][B]Suggested Critical Injuries:[b] Discouraging Wound, Fearsome Wound, Crippled, Gruesome Injury.[BR][B]Suggested Talents:[b] Commanding Presence, Confidence, Intimidating, Steely Nerves, Street Smarts.[BR][BR][H4]Head Trauma[h4][B]Suggested Critical Injuries:[b] Stunned, Head Ringer, Slightly Dazed, Scattered Senses, Blinded, Knocked Senseless, Gruesome Injury.[BR][B]Suggested Talents:[b] Grit, Hard Headed, Heightened Awareness, Resolve, Sixth Sense.[H4]What Doesn't Kill Me[h4][B]Suggested Critical Injuries:[b] Agonizing Wound, Hamstrung, Compromised, Horrific Injury, Bleeding Out.[BR][B]Suggested Talents:[b] Blooded, Confidence, Durable, Rapid Recovery, Second Wind, Toughened. [H4]Close Call[h4][B]Suggested Critical Injuries:[b] Bowled Over, Winded, Temporarily Lame, Bleeding Out.[BR][B]Suggested Talents:[b] Defensive Stance, Dodge, Jump Up, Rapid Reaction, Spare Clip, Time to Go.[P]
-Please see pages 95-96 of Forged in Battle for more information on Battle Scars.</Description>
+A serious wound can leave a Soldier with a lasting lesson as well as a scar. With the GM’s permission, a PC who has recovered from an applicable Critical Injury can acquire one appropriate talent. The talent can be outside the character’s trees, come before its normal place in a tree, cost less than it would in the tree, or grant a rank beyond those normally available. A non-ranked talent may advance the character along any of their trees that contain it. The GM may allow subsequent battle scars to grant additional ranks in the same ranked talent.
+[P]Use the severity of the recovered injury to set the XP cost. Easy costs 20 XP, Average 15 XP, Hard 10 XP, and Daunting 5 XP. The GM may adjust that cost to reflect the injury and the suitability of the talent. Work together to explain how the injury led to the benefit. The GM decides which talents qualify. As a general rule a PC can acquire up to three battle scars. The GM may let the PC replace an old scar and its talent with a new one.
+[P][H4]Impressive Scar[h4]
+Visible scars can inspire admiration or fear and give the Soldier confidence. Suggested injuries are Discouraging Wound, Fearsome Wound, Crippled, and Gruesome Injury. Suggested talents are Commanding Presence, Confidence, Intimidating, Steely Nerves, and Street Smarts.
+[P][H4]Head Trauma[h4]
+Lasting injuries to the brain or senses may force a Soldier to adapt. Suggested injuries are Stunned, Head Ringer, Slightly Dazed, Scattered Senses, Blinded, Knocked Senseless, and Gruesome Injury. Suggested talents are Grit, Hard Headed, Heightened Awareness, Resolve, and Sixth Sense.
+[P][H4]What Doesn’t Kill Me[h4]
+Scar tissue, deadened nerves, or the memory of prior survival may help a Soldier fight through pain or fear. Suggested injuries are Agonizing Wound, Hamstrung, Compromised, Horrific Injury, and Bleeding Out. Suggested talents are Blooded, Confidence, Durable, Rapid Recovery, Second Wind, and Toughened.
+[P][H4]Close Call[h4]
+A brush with death can teach a Soldier to stay alert and prepared. Suggested injuries are Bowled Over, Winded, Temporarily Lame, and Bleeding Out. Suggested talents are Defensive Stance, Dodge, Jump Up, Rapid Reaction, Spare Clip, and Time to Go. The suggestions in all four categories are examples. The GM may offer other talents when they fit the story.</Description>
     <Source Page="95">Forged in Battle</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Key>BSAB1</Key>
@@ -111,7 +117,7 @@ Please see pages 95-96 of Forged in Battle for more information on Battle Scars.
           <Option>
             <Key>BSAB1OP1</Key>
             <Name>Easy Severity</Name>
-            <Description>Battle Scar received for an Easy-Severity Critical Injury</Description>
+            <Description>After recovering from an applicable Easy [DI] Critical Injury, you may acquire an appropriate talent for 20 XP with the GM’s permission. The GM can adjust the cost.</Description>
             <StartingAttributes>
               <Experience>20</Experience>
             </StartingAttributes>
@@ -119,7 +125,7 @@ Please see pages 95-96 of Forged in Battle for more information on Battle Scars.
           <Option>
             <Key>BSAB1OP2</Key>
             <Name>Average Severity</Name>
-            <Description>Battle Scar received for an Average-Severity Critical Injury</Description>
+            <Description>After recovering from an applicable Average [DI][DI] Critical Injury, you may acquire an appropriate talent for 15 XP with the GM’s permission. The GM can adjust the cost.</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -127,7 +133,7 @@ Please see pages 95-96 of Forged in Battle for more information on Battle Scars.
           <Option>
             <Key>BSAB1OP3</Key>
             <Name>Hard Severity</Name>
-            <Description>Battle Scar received for a Hard-Severity Critical Injury</Description>
+            <Description>After recovering from an applicable Hard [DI][DI][DI] Critical Injury, you may acquire an appropriate talent for 10 XP with the GM’s permission. The GM can adjust the cost.</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -135,7 +141,7 @@ Please see pages 95-96 of Forged in Battle for more information on Battle Scars.
           <Option>
             <Key>BSAB1OP4</Key>
             <Name>Daunting Severity</Name>
-            <Description>Battle Scar received for a Daunting-Severity Critical Injury</Description>
+            <Description>After recovering from an applicable Daunting [DI][DI][DI][DI] Critical Injury, you may acquire an appropriate talent for 5 XP with the GM’s permission. The GM can adjust the cost.</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -379,16 +385,12 @@ Please see pages 95-96 of Forged in Battle for more information on Battle Scars.
     <Key>DECORATIONS</Key>
     <Name>Military/Civilian Decoration</Name>
     <Description>[H3]Military or Civilian Decoration[h3]
-Every military in the galaxy, from the most backward planetary defense force to the mighty Imperial Navy, has ways of recognizing exceptional performance in its personnel. The following are just a few of the many awards granted by the Alliance Military to its personnel and its civilian allies.
-[H4]OTHER MILITARY AND CIVILIAN DECORATIONS[h4]
-The number of common military and civilian decorations bestowed by the Alliance is truly staggering. While not as prestigious as the Corellian Cross, or even the Star of Alderaan, these decorations nevertheless carry some cachet. Nearly any job done by, or service provided to, Alliance forces carries with it the chance for some exceptional recognition. Below are some of the more ubiquitous decorations found throughout the Alliance.
-
-[P]Please see page 95 of the Lead by Example Sourcebook for details.
-    </Description>
+The Alliance recognizes both military personnel and civilians for service, injury in the line of duty, heroism, and milestones such as qualifying as a pilot or completing a first combat mission. These common decorations carry prestige within the Alliance and can identify the wearer’s experience or specialty.
+[P]The Army’s Distinguished Service Medal is the counterpart to the Distinguished Flying Medal. It recognizes exceptional service in a position of great responsibility, often by civilians who aid the Alliance at personal risk or by military support personnel. It is usually awarded once. The GM and players can also design specialty badges for their campaign. These badges identify a role or qualification and carry no mechanical effect.</Description>
     <Sources>
       <Source Page="95">Lead by Example</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Key>DECAB1</Key>
@@ -397,22 +399,22 @@ The number of common military and civilian decorations bestowed by the Alliance 
           <Option>
             <Key>DECAB1OP1</Key>
             <Name>Redbird Badge</Name>
-            <Description>You have earned the Redbird badge for being wounded in the line of duty.</Description>
+            <Description>Awarded to Alliance military personnel wounded in the line of duty. The starbird hangs from a red ribbon with white edges. A small starbird pin marks each additional award.</Description>
           </Option>
           <Option>
             <Key>DECAB1OP2</Key>
             <Name>Distinguished Flying Medal</Name>
-            <Description>You have earned the Distinguished Flying Medal.</Description>
+            <Description>Awarded to military or civilian pilots and crews for exceptional heroism, gallantry, or flying skill in support of Alliance operations. Combat is not required. Blockade runners and smugglers flying for the Alliance can qualify. The silver ion-turbine medal is normally awarded once.</Description>
           </Option>
           <Option>
             <Key>DECAB1OP3</Key>
             <Name>Aviator's Wings</Name>
-            <Description>You have earned your Aviator's Wings as a pilot with the Alliance.</Description>
+            <Description>Awarded upon completing flight school or otherwise qualifying as an Alliance starfighter or airspeeder pilot. The winged starbird badge is silver below captain and gold at captain or above. Pilots wear it on flight suits and dress uniforms.</Description>
           </Option>
           <Option>
             <Key>DECAB1OP4</Key>
             <Name>Infantryman's Badge</Name>
-            <Description>You have earned the Infantryman's Badge for completing your first combat mission.</Description>
+            <Description>Awarded to Alliance Army soldiers after their first combat mission. A blaster rifle and laurel wreath mark the wearer as a veteran of combat. It is primarily worn by enlisted soldiers and junior officers.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -422,15 +424,14 @@ The number of common military and civilian decorations bestowed by the Alliance 
     <Key>FOLLOWER</Key>
     <Name>Follower</Name>
     <Description>[H3]Follower[h3]
-Followers are inspired by the Warrior's example. and they do their best to aid the PC's efforts. They come from a variety of backgrounds, but many have left their old life behind to follow and help the Warrior. While not all are prepared to engage in combat, many are trying to learn and consider the Warrior their instructor. Followers possess a diverse set of skills from their lives before meeting the Warrior, and they are more than willing to help in any way they can.[P]
+Followers are inspired by the Warrior's example, and they do their best to aid the PC's efforts. They come from a variety of backgrounds, but many have left their old life behind to follow and help the Warrior. While not all are prepared to engage in combat, many are trying to learn and consider the Warrior their instructor. Followers possess a diverse set of skills from their lives before meeting the Warrior, and they are more than willing to help in any way they can.[P]
 Followers often have a degree of technical training from a past career. Once per session, they can make a single Computers, Mechanics, or Medicine check on behalf of the Warrior, at the GM's discretion. These checks generally require the followers to be on-site; the Warrior can't receive aid by comlink as with an ally benefit. Followers must physically follow the Warrior and be present to assist. This can pose some logistical challenges for a party. Followers also take up much of a Warrior's free time, as each hopes to learn how to fight straight from their hero.
-
-[P]Please see page 95 of the Knights of Fate Sourcebook for details.
-    </Description>
+[P]Use the dice pool listed for the chosen follower tier. Purchase the tiers in order. The GM may also require in-game time, effort, and credits to cultivate the relationship or develop the asset. The listed XP buys the tier; it does not replace those story requirements.
+[P]These rewards are written for Warriors. The GM can make them available to other characters when appropriate.</Description>
     <Sources>
       <Source Page="95">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteName</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -440,7 +441,7 @@ Followers often have a degree of technical training from a past career. Once per
           <Option>
             <Key>FOLLAB1OP1</Key>
             <Name>Helpful Follower</Name>
-            <Description>Makes one Computers, Mechanics, or Medicine check with [AB][AB][AB].</Description>
+            <Description>Once per session, a Helpful Follower can make one on-site Computers, Mechanics, or Medicine check for you with [AB][AB][AB], at the GM’s discretion.</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -448,7 +449,7 @@ Followers often have a degree of technical training from a past career. Once per
           <Option>
             <Key>FOLLAB1OP2</Key>
             <Name>Loyal Follower</Name>
-            <Description>Makes one Computers, Mechanics, or Medicine check with [AB][AB][PR].</Description>
+            <Description>Once per session, a Loyal Follower can make one on-site Computers, Mechanics, or Medicine check for you with [AB][AB][PR], at the GM’s discretion.</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -456,7 +457,7 @@ Followers often have a degree of technical training from a past career. Once per
           <Option>
             <Key>FOLLAB1OP3</Key>
             <Name>Trusted Follower</Name>
-            <Description>Makes one Computers, Mechanics, or Medicine check with [AB][AB][PR][PR].</Description>
+            <Description>Once per session, a Trusted Follower can make one on-site Computers, Mechanics, or Medicine check for you with [AB][AB][PR][PR], at the GM’s discretion.</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -469,15 +470,12 @@ Followers often have a degree of technical training from a past career. Once per
     <Key>HONTITLE</Key>
     <Name>Honored Title</Name>
     <Description>[H3]Honored Title[h3]
-There are three basic types of titles, each with different effects. Classroom titles are ranks denoting a level of mastery earned in a martial tradition, and impact Coercion and Negotiation checks. Championship titles represent a victory in a competition and impact Charm and Deception checks. Finally, Legendary titles represent specific acts performed on the battlefield, and impact Coercion and Leadership checks. [P]
-To acquire a title, a character must pay the XP cost indicated. Titles must be acquired in order, from minor, to moderate, to major. Each new rank of the title replaces the one before it. To use a title to benefit a Social skill check, the PC or an ally must invoke it in conversation. Each title can be invoked once per encounter.
-
-[P]Please see page 92 of the Knights of Fate Sourcebook for details.
-    </Description>
+A Warrior can earn a title through study, competition, or deeds in battle. Classroom titles reflect mastery of a martial tradition and apply to Coercion and Negotiation. Championship titles reflect success in competition and apply to Charm and Deception. Legendary titles commemorate acts of courage in battle and apply to Coercion and Leadership. These rewards are written for Warriors. The GM can make them available to other characters when appropriate.
+[P]Purchase minor, moderate, and major titles in that order. Each tier replaces the previous one and costs 5, 10, or 15 XP respectively. Once per encounter per title, the PC or an ally can invoke the title in conversation. Apply its listed benefit to the next eligible social skill check.</Description>
     <Sources>
       <Source Page="92">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Key>CLASSTITLEAB1</Key>
@@ -486,17 +484,17 @@ To acquire a title, a character must pay the XP cost indicated. Titles must be a
           <Option>
             <Key>CLASSTITLEAB1OP1</Key>
             <Name>Classroom Title</Name>
-            <Description>Received for formalized study of a martial art.[BR][B]Applicable Social Skills[b]:Coercion, Negotiation</Description>
+            <Description>Earned through formal study of a martial art. The ranks can mark ongoing study, mastery of a technique or uncommon style, or complete mastery of a style. Invoke it to establish the Warrior’s credibility or fighting prowess on Coercion or Negotiation checks.</Description>
           </Option>
           <Option>
             <Key>CLASSTITLEAB1OP2</Key>
             <Name>Championship Title</Name>
-            <Description>Received for winning a competition.[BR][B]Applicable Social Skills[b]: Charm, Deception</Description>
+            <Description>Earned by winning or placing in a sporting, racing, or fighting competition. A local win can earn a minor title, a regional win a moderate title, and a widely known win a major title. Lower the title one tier if the win was more than a decade ago or the Warrior placed without winning. Invoke it on Charm or Deception checks.</Description>
           </Option>
           <Option>
             <Key>CLASSTITLEAB1OP3</Key>
             <Name>Legendary Title</Name>
-            <Description>Received for combat experience.[BR][B]Applicable Social Skills[b]: Coercion, Leadership</Description>
+            <Description>Earned through courage in combat. A local rescue or clash can become a minor legend, a victory against a larger force a moderate legend, and a feat such as turning a famous battle a major legend. The title is often a nickname and is usually most effective when an ally tells the story. Invoke it on Coercion or Leadership checks.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -507,7 +505,7 @@ To acquire a title, a character must pay the XP cost indicated. Titles must be a
           <Option>
             <Key>CLASSTITLEAB2OP1</Key>
             <Name>Minor Title</Name>
-            <Description>Once per encounter, add [BO][BO] to the next applicable social skill check.</Description>
+            <Description>Once per encounter, when you or an ally invoke the title in conversation, add [BO][BO] to your next applicable social skill check.</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -515,7 +513,7 @@ To acquire a title, a character must pay the XP cost indicated. Titles must be a
           <Option>
             <Key>CLASSTITLEAB2OP2</Key>
             <Name>Moderate Title</Name>
-            <Description>Once per encounter, upgrade ability of the next applicable social skill check.</Description>
+            <Description>Once per encounter, when you or an ally invoke the title in conversation, upgrade the ability of your next applicable social skill check.</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -523,7 +521,7 @@ To acquire a title, a character must pay the XP cost indicated. Titles must be a
           <Option>
             <Key>CLASSTITLEAB2OP3</Key>
             <Name>Major Title</Name>
-            <Description>Once per encounter, add [SU][SU] to the next applicable social skill check.</Description>
+            <Description>Once per encounter, when you or an ally invoke the title in conversation, add [SU][SU] to your next applicable social skill check.</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -540,11 +538,13 @@ The greatest of crafters and artisans are known the galaxy over, and their work 
 
 In [B]Age of Rebellion[b], a maker's mark represents an Engineer character's unique approach to crafting a particular variety of item. Any Engineer character may develop a maker's mark, with the GM's permission. Once a character has reached an appropriate point in the game's narrative, based on the character's experience with and success as a crafter, the player and GM can work together to decide the form that Engineer's mark takes in game, as well as the mechanical benefits. [P]
 
-See Pages 95-96 of Fully Operational for additional information on Maker's Mark. </Description>
+See Pages 95-96 of Fully Operational for additional information on Maker's Mark.
+[P]A mark can be an engraving, a recurring design feature, or even a personality quirk shared by the crafter’s droids. Other engineers and experts can recognize the work. At the GM’s discretion, recognition can add one or more [BO] to social skill checks with technicians or experts who know the Engineer’s reputation. Jealous colleagues can impose [SE] or attempt sabotage. Recognition can also expose the Engineer’s involvement to enemies.
+[P]Choose the relevant crafting template or item type and an improvement from its Step 3 results table that represents the mark. On future checks to craft that type of item, reduce the [AD] cost of that improvement by one, to a minimum of one [AD]. The GM may extend the mark to related item types with similar or otherwise corresponding benefits as the Engineer demonstrates additional skill and dedication during the campaign.</Description>
     <Sources>
       <Source Page="95">Fully Operational</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteMakersMark</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -554,7 +554,7 @@ See Pages 95-96 of Fully Operational for additional information on Maker's Mark.
           <Option>
             <Key>MMAB1OP1</Key>
             <Name>Reduced Cost of Crafting Improvement</Name>
-            <Description>May reduce cost of selected crafting improvement by [AD] for all future crafting checks.</Description>
+            <Description>For future checks using the selected crafting template, reduce the selected Step 3 improvement’s [AD] cost by one, to a minimum of one [AD].</Description>
             <SelectCraftImprovement>true</SelectCraftImprovement>
           </Option>
         </Options>
@@ -565,16 +565,12 @@ See Pages 95-96 of Fully Operational for additional information on Maker's Mark.
     <Key>MEDALS</Key>
     <Name>Medal of Honor</Name>
     <Description>[H3]Medal of Honor[h3]
-Every military in the galaxy, from the most backward planetary defense force to the mighty Imperial Navy, has ways of recognizing exceptional performance in its personnel. The following are just a few of the many awards granted by the Alliance Military to its personnel and its civilian allies.
-[H4]DISTINGUISHED SERVICE AND GALLANTRY[h4]
-Awards granted by Alliance High Command for distinguished service or conspicuous gallantry are the most prestigious decorations Alliance personnel can wear. They show that the recipient is an exceptional soldier, pilot, or crewperson, or has performed some spectacular act of bravery or self-sacrifice that requires special recognition. While these medals provide no mechanical benefits, Game Masters may, at their discretion, grant a player who has earned one of these vaunted awards some small bonus to social interaction skills when dealing with other military personnel.
-
-[P]Please see page 92 of the Lead by Example Sourcebook for details.
-    </Description>
+Alliance High Command recognizes exceptional service, conspicuous gallantry, and acts of self-sacrifice with its most prestigious military decorations. Soldiers, pilots, and crew can receive these honors. The GM may grant a small bonus to social interaction checks with other military personnel at their discretion. The medals have no fixed mechanical bonus.
+[P]The Medal of Alderaan is a separate, exceptional award outside the ordinary hierarchy. Commissioned by the Alliance Chief of State and made by Alderaanian survivors, it recognizes specific heroes of the Rebellion and carries prestige comparable to the Kalidor Crescent. It is a heavy gold medallion showing a sun and a flaming heart, worn on a broad black ribbon.</Description>
     <Sources>
       <Source Page="92">Lead by Example</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Key>MEDALAB1</Key>
@@ -583,27 +579,27 @@ Awards granted by Alliance High Command for distinguished service or conspicuous
           <Option>
             <Key>MEDALAB1OP1</Key>
             <Name>Corellian Cross</Name>
-            <Description>You are the recipient of the Corellian Cross for gallantry in the field.</Description>
+            <Description>The Alliance’s second-highest honor, commemorating Corellia’s contribution to the Rebellion. Personnel from any branch may receive it for extraordinary heroism at risk of life in Alliance or allied operations. The silver cross bears a brass banshee bird and hangs from a gold ribbon edged with red and blue.</Description>
           </Option>
           <Option>
             <Key>MEDALAB1OP2</Key>
             <Name>Illudium Star</Name>
-            <Description>You are the recipient of the Illudium Star for actions above and beyond the call of duty.</Description>
+            <Description>The Alliance’s third-highest honor, awarded across branches for exceptional action beyond the call of duty in combat against an enemy of the Alliance. Pilots qualify for consideration after five confirmed enemy kills, and eligible crews may qualify with their pilot. The five-pointed illudium star bears a red Alliance starbird. Repeat awards add starbird pins.</Description>
           </Option>
           <Option>
             <Key>MEDALAB1OP3</Key>
             <Name>Kalidor Crescent</Name>
-            <Description>You are the recipient of the Kalidor Crescent for conspicuous and intrepid gallantry at the risk of life above and beyond the call of duty.</Description>
+            <Description>The Alliance’s highest honor originated as an award for starfighter and gunboat pilots and now recognizes extreme gallantry at risk of life across the services. A superior officer or civilian government representative nominates the recipient. The Chief of State or Supreme Commander presents it, often posthumously. Its gold crescent has a green gem for naval forces or blue for ground forces. Active recipients can earn repeat distinctions in order: Bronze Cluster, Silver Talons, Silver Scimitar, Golden Wings, and Diamond Eyes.</Description>
           </Option>
           <Option>
             <Key>MEDALAB1OP4</Key>
             <Name>Mantooine Medallion</Name>
-            <Description>You are the recipient of the Mantooine Medallion for exhibiting exceptional bravery in the face of an enemy force.</Description>
+            <Description>The fourth-highest Alliance decoration was first awarded to survivors of the Mantooine resistance. It recognizes exceptional bravery or meritorious contributions to military readiness, including service by noncombatants and during peacetime. Its copper-colored double diamond bears a flaming torch. Each repeat award adds a red starbird pin to the blue ribbon.</Description>
           </Option>
           <Option>
             <Key>MEDALAB1OP5</Key>
             <Name>Star of Alderaan</Name>
-            <Description>You are the recipient of the Star of Alderaan for acts of conspicuous bravery during combat operations.</Description>
+            <Description>The fifth and most frequently awarded of the Alliance’s major decorations honors conspicuous bravery in combat. It commemorates Alderaan’s role in founding the Alliance. The gold star sits over a blue disc and hangs from a blue ribbon with an Alderaan pin. Repeat awards add enameled starbirds.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -613,17 +609,11 @@ Awards granted by Alliance High Command for distinguished service or conspicuous
     <Key>MEDALSCAMP</Key>
     <Name>Campaign Medal/Ribbon</Name>
     <Description>[H3]Campaign Medal or Ribbon[h3]
-Every military in the galaxy, from the most backward planetary defense force to the mighty Imperial Navy, has ways of recognizing exceptional performance in its personnel. The following are just a few of the many awards granted by the Alliance Military to its personnel and its civilian allies.[P]
-[H4]CAMPAIGN MEDALS AND RIBBONS[h4]
-Campaign medals and ribbons are issued to personnel who are or have served in specific theaters of operation or have taken part in specific Alliance Military campaigns.
-
-
-[P]Please see page 95 of the Lead by Example Sourcebook for details.
-    </Description>
+The Alliance issues medals and ribbons for service in specific campaigns or theaters of operation. The options below are published examples. The GM can create other awards for campaigns the characters actually served in. A shared ribbon can build camaraderie or give a veteran NPC a reason to ask the characters for help.</Description>
     <Sources>
       <Source Page="95">Lead by Example</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Key>MEDALCAB1</Key>
@@ -632,27 +622,27 @@ Campaign medals and ribbons are issued to personnel who are or have served in sp
           <Option>
             <Key>MEDALCAB1OP1</Key>
             <Name>Battle of Endor</Name>
-            <Description>You have earned the Battle of Endor campaign ribbon for participating in the Battle of Endor.</Description>
+            <Description>Issued to Alliance Army and Navy personnel who served at the Battle of Endor. It is a bronze disc depicting Endor on a dark green ribbon with gold edges, also issued as a ribbon bar.</Description>
           </Option>
           <Option>
             <Key>MEDALCAB1OP2</Key>
             <Name>Death Star</Name>
-            <Description>You have earned the Death Star campaign medal for flying against the Death Star in the Battle of Yavin.</Description>
+            <Description>Issued to Red and Gold Squadron pilots who flew against the first Death Star at Yavin. The silver pin depicts the station with an Aurebesh one and is worn below the ribbon rack or on a flight-suit collar. Many awards were posthumous.</Description>
           </Option>
           <Option>
             <Key>MEDALCAB1OP3</Key>
             <Name>Death Star II</Name>
-            <Description>You have earned the Death Star II campaign medal flying against Imperial Forces in the Battle of Endor.</Description>
+            <Description>Issued to every pilot who flew against the Imperial Navy at the Battle of Endor. The pin depicts the completed second Death Star with an Aurebesh two. It is worn like the first Death Star medal. Wedge Antilles is the only Alliance pilot the book identifies as permitted to wear both.</Description>
           </Option>
           <Option>
             <Key>MEDALCAB1OP4</Key>
             <Name>Defense of Hoth</Name>
-            <Description>You have earned the Defense of Hoth campaign medal by being assigned to Echo Base during the evacuation of Hoth.</Description>
+            <Description>Issued to personnel assigned to Echo Base who took part in the battle to evacuate it. The round Hoth medallion hangs on a white ribbon with blue and silver edges. A black starbird on the ribbon bar commemorates the loss of the base and those killed in its defense.</Description>
           </Option>
           <Option>
             <Key>MEDALCAB1OP5</Key>
             <Name>Defense of Yavin</Name>
-            <Description>You have earned the Defense of Yavin campaign medal for being present at the Battle of Yavin.</Description>
+            <Description>The Alliance’s first major campaign medal was issued to all Army and Navy personnel present at the Battle of Yavin. The bronze-colored disc shows the gas giant in copper and gold bands. Its gold ribbon has red and brown edges.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -662,15 +652,14 @@ Campaign medals and ribbons are issued to personnel who are or have served in sp
     <Key>PROVENEXP</Key>
     <Name>Proven Expertise</Name>
     <Description>[H3]Proven Expertise[h3]
-Even within a given specialization, an Engineer might demonstrate truly remarkable proficiency in a narrower field. Whether a Mechanic whose modified blasters are the envy of fighters the galaxy over or a Droid Specialist whose astromechs are known for unerring accuracy, an Engineer with proven expertise is a truly exceptional craftsman in a narrow area of specialty. This stellar proficiency In turn brings rewards. [P]
+Even within a given specialization, an Engineer might demonstrate truly remarkable proficiency in a narrower field. Whether a Mechanic whose modified blasters are the envy of fighters the galaxy over or a Droid Specialist whose astromechs are known for unerring accuracy, an Engineer with proven expertise is a truly exceptional craftsman in a narrow area of specialty. This stellar proficiency in turn brings rewards. [P]
 Proven expertise is available to Engineer PCs at the GM's discretion. In order to qualify, the character must demonstrate in-game exceptional ability in designing or constructing a specific type of equipment or in carrying out a particular task. The GM and player should work together to define this area of expertise and sum it up as briefly as possible. For instance, a character might have proven expertise in blasters, starfighters, weapon attachments, or battlefield repairs.
-[P]
-See page 95 of the Fully Operational Sourcebook for more details.
-    </Description>
+[P]On a check relevant to the specialty, the character may spend [AD][AD] as [SU], with the GM deciding whether the expertise applies. This includes crafting, repairs, and attachment installation, and can also apply to other skills, such as negotiating for parts or identifying a device. The GM can consider the character’s exceptional proficiency when deciding whether to call for a check at all.
+[P]There is no fixed checklist for earning this distinction. The player can pursue it deliberately, or the GM can recognize a pattern that emerges during play. A character should usually have one narrow specialty. The player and GM can adjust or slightly broaden it as the character develops.</Description>
     <Sources>
       <Source Page="95">Fully Operational</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteProvenExpertise</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -680,7 +669,7 @@ See page 95 of the Fully Operational Sourcebook for more details.
           <Option>
             <Key>PEAB1OP1</Key>
             <Name>Expertise in a Field</Name>
-            <Description>May spend [AD][AD] as [SU] on skill checks relevant to the area of expertise.</Description>
+            <Description>With the GM’s approval, spend [AD][AD] as [SU] on a check where your proven specialty applies. The skill used can vary with the task.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -690,26 +679,15 @@ See page 95 of the Fully Operational Sourcebook for more details.
     <Key>REP</Key>
     <Name>Reputation</Name>
     <Description>[H3]Reputation[h3]
-Reputation is not a universal resource PCs simply accumulate. Rather, it rises and falls within different spheres in which the PCs operate based on the choices that they make. Renown and notoriety both have benefits and drawbacks, and the GM can use the tools here to help show the lasting impacts of the PCs’ actions.[P]
-If GM wants to use reputations, he should begin by identifying a handful of spheres important to his campaign. These can be institutional, cultural, or geographic, based on the scope of the campaign. Spheres of influence can be as broad or narrow as the campaign demands. Some possible examples include:[BR]
-• Mos Eisley[BR]
-• The Hutt Kajidics[BR]
-• The Hydian Way[BR]
-• Corellia[BR]
-• Core Worlds High Society[BR]
-• Soldiers of the Empire and Rebel Alliance[BR]
-• Pirates in Hutt Space[BR]
-• Promise Colony[BR]
-• The Corporate Sector[P]
-At the end of a plot arc or adventure, if the PCs were publicly associated with a major positive event (setting a new record for a smuggling route, saving a town from pirates, slaying a dangerous beast), the GM can increase the level of their Reputation by 1 in the relevant spheres. On the other hand, if the PCs were publicly associated with a major negative event (betraying and killing a Hutt crime lord, performing a destructive heist, causing massive collateral damage), the GM could decrease the level of their Reputation by 1 in the affected spheres.
-[P]
-Please see page 92 of the Keeping the Peace Sourcebook, or page 95 of the Fly Casual Sourcebook, for details.
-    </Description>
+The GM may track Reputation separately in each sphere of influence, such as a planet, a profession, a military organization, or a criminal network. Choose spheres that matter to the campaign and record a level from −3 to +3 for each. The same deed can improve standing with one group and damage it with another.
+[P]After an adventure or story arc, the GM may raise or lower the level by one in affected spheres if the character or group was publicly associated with a major deed. Acts that inspire hope or admiration can build renown, while acts that primarily inspire fear can build notoriety. Apply the level only where the relevant reputation reaches. Keep other modifiers for personal relationships and circumstances. The GM can waive reputation effects for an NPC who knows the character personally. Reputation effects do not apply while acting anonymously, and unobserved deeds do not change the level.
+[P][B]Guardian.[b] Reputation normally applies to the PC who earned it and can extend to close associates at the GM’s discretion. Fame can bring requests for help and unwanted Imperial attention. See Keeping the Peace, pp. 92–93.
+[P][B]Smuggler.[b] Reputation normally applies to the PCs as a group. The GM can apply it individually when appropriate. Renown can bring jobs or leads, while notoriety can make others overlook wrongdoing out of fear. See Fly Casual, pp. 95–96.</Description>
     <Sources>
       <Source Page="92">Keeping the Peace</Source>
       <Source Page="95">Fly Casual</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteSphereOfInfluence</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -719,37 +697,45 @@ Please see page 92 of the Keeping the Peace Sourcebook, or page 95 of the Fly Ca
           <Option>
             <Key>REPAB1OP1</Key>
             <Name>Level 3: Beloved</Name>
-            <Description>Add [BO][BO][BO] to Charm and Negotiation checks.  Add [SE][SE][SE] to Coercion checks. May spend Destiny Point to find a person or place in need of defense.</Description>
+            <Description>Add [BO][BO][BO] to Charm and Negotiation checks and [SE][SE][SE] to Coercion checks.
+[P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to follow the will of the Force to someone or somewhere in need of defense. Unfamiliar NPCs frequently seek your help, usually with matters tied to your specialization or best-known abilities. You occasionally discover people who use the Force in secret, and they may be unaware of your own abilities. If you display Force powers in public, the Imperial Security Bureau (ISB) or other Force-user groups investigate immediately. Imperial Inquisitors may hear of your prowess and virtue and try to find and defeat you.
+[P][B]Smuggler (Fly Casual, p. 96).[b] Spend a Destiny Point to find a lead on a smuggling job, another opportunity, or a specific person you want to find. Unfamiliar NPCs frequently approach you or your group unsolicited with jobs and requests, some of which pay well.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP2</Key>
             <Name>Level 2: Renowned</Name>
-            <Description>Add [BO][BO] to Charm and Negotiation checks.  Add [SE][SE] to Coercion checks. May spend Destiny Point to find where PC is most needed.</Description>
+            <Description>Add [BO][BO] to Charm and Negotiation checks and [SE][SE] to Coercion checks.
+[P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to follow the will of the Force to wherever you are most needed. Unfamiliar NPCs occasionally ask you for help. The ISB or other Force-user groups occasionally investigate stories about you. If you display Force powers in public, ISB agents may try to capture you based on reports of your abilities.
+[P][B]Smuggler (Fly Casual, p. 96).[b] Spend a Destiny Point to find a lead on a smuggling job or another opportunity suited to your skills. Unfamiliar NPCs occasionally approach you or your group unsolicited with jobs and requests, some of which pay well.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP3</Key>
             <Name>Level 1: Respected</Name>
-            <Description>Add [BO] to Charm and Negotiation checks.  Add [SE] to Coercion checks.</Description>
+            <Description>Add [BO] to Charm and Negotiation checks and [SE] to Coercion checks.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP4</Key>
             <Name>Level 0: Neutral</Name>
-            <Description>Add [BO] or [SE] based upon individual interactions.</Description>
+            <Description>Anonymity or a mixed past gives others little reason to fear or trust you on the strength of your reputation. Apply Boost and Setback dice as usual based on individual interactions and shared history.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP5</Key>
             <Name>Level -1: Feared</Name>
-            <Description>Add [BO] to Coercion checks.  Add [SE] to Charm and Negotiation checks.</Description>
+            <Description>Add [BO] to Coercion checks and [SE] to Charm and Negotiation checks.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP6</Key>
             <Name>Level -2: Notorious</Name>
-            <Description>Add [BO][BO] to Coercion checks.  Add [SE][SE] to Charm and Negotiation checks. May spend Destiny Point to have individual overlook one of PC's misdeeds.</Description>
+            <Description>Add [BO][BO] to Coercion checks and [SE][SE] to Charm and Negotiation checks.
+[P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to have an uninvolved person overlook one of your misdeeds out of fear of your reputation. The ISB or other Force-user groups occasionally investigate stories about you. If you display Force powers in public, ISB agents may try to capture you based on reports of your abilities.
+[P][B]Smuggler (Fly Casual, p. 96).[b] Spend a Destiny Point to have an uninvolved person overlook one of your minor misdeeds out of fear of your reputation.</Description>
           </Option>
           <Option>
             <Key>REPAB1OP7</Key>
             <Name>Level -3: Dreaded</Name>
-            <Description>Add [BO][BO][BO] to Coercion checks.  Add [SE][SE][SE] to Charm and Negotiation checks. May spend Destiny Point to have individual overlook one of PC's misdeeds, or have minion group flee in terror.</Description>
+            <Description>Add [BO][BO][BO] to Coercion checks and [SE][SE][SE] to Charm and Negotiation checks.
+[P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to have an uninvolved person overlook one of your misdeeds or make one minion NPC flee an encounter with you in terror of the deeds attributed to you. If you display Force powers in public, the ISB or other Force-user groups investigate immediately. Imperial Inquisitors may hear of your power and try to find and defeat or recruit you.
+[P][B]Smuggler (Fly Casual, p. 96).[b] Spend a Destiny Point to have an uninvolved person overlook one of your minor misdeeds or make one minion NPC flee an encounter with you in terror of your reputation.</Description>
           </Option>
         </Options>
       </OptionChoice>
@@ -762,12 +748,12 @@ Please see page 92 of the Keeping the Peace Sourcebook, or page 95 of the Fly Ca
 Many Warriors place a premium on passing on their skills. Training an apprentice can happen in the field, but training an entire student body requires a facility and a faculty. Warriors who establish a formal training facility provide their followers, allies, and apprentice a safe place in which to shut out distractions and focus on training. [P]
 Schools can grow over time. They might start out as a small local gym where students can exercise, spar, and work with training droids or in simulators. They can evolve into more respected institutions with better facilities and a reputation in the galaxy. Eventually, they might even turn into massive training compounds or a network of smaller gyms. GMs should work with players when they establish a school to discuss their goals for it. [P]
 Mechanically, schools improve all checks made by allies, apprentices, and followers. This bonus improves every check they make that is related to the benefits they provide the Warrior. Schools are often run by a Warrior's first apprentice, after the apprentice reaches the Experienced Apprentice tier.
-[P]Please see page 95 of the Knights of Fate Sourcebook for details.
-    </Description>
+[P]Use the selected facility’s benefit for the checks covered by the School reward. A school upgrades or adds dice to ally and follower checks as specified, and can also improve the Warrior’s combat checks made with an apprentice’s aid. Purchase the tiers in order. The GM may also require in-game time, effort, and credits to cultivate the relationship or develop the asset. The listed XP buys the tier; it does not replace those story requirements.
+[P]These rewards are written for Warriors. The GM can make them available to other characters when appropriate.</Description>
     <Sources>
       <Source Page="95">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <RewardTitle>rteName</RewardTitle>
     <OptionChoices>
       <OptionChoice>
@@ -777,7 +763,7 @@ Mechanically, schools improve all checks made by allies, apprentices, and follow
           <Option>
             <Key>SCHOAB1OP1</Key>
             <Name>Local Gym</Name>
-            <Description>Add [BO] to follower and ally checks, and to checks aided by an apprentice.</Description>
+            <Description>Add [BO] to the applicable ally and follower checks and to checks made with your apprentice’s aid.</Description>
             <StartingAttributes>
               <Experience>5</Experience>
             </StartingAttributes>
@@ -785,7 +771,7 @@ Mechanically, schools improve all checks made by allies, apprentices, and follow
           <Option>
             <Key>SCHOAB1OP2</Key>
             <Name>Respected Dojo</Name>
-            <Description>Add [BO][BO] to follower and ally checks, and [AD] to checks aided by an apprentice.</Description>
+            <Description>Add [BO][BO] to the applicable ally and follower checks. Add [AD] to checks made with your apprentice’s aid.</Description>
             <StartingAttributes>
               <Experience>10</Experience>
             </StartingAttributes>
@@ -793,7 +779,7 @@ Mechanically, schools improve all checks made by allies, apprentices, and follow
           <Option>
             <Key>SCHOAB1OP3</Key>
             <Name>Training Academy</Name>
-            <Description>Upgrade ability of follower and ally checks, and add [AD][SU] to checks aided by an apprentice.</Description>
+            <Description>Upgrade the ability of the applicable ally and follower checks. Add [AD][SU] to checks made with your apprentice’s aid.</Description>
             <StartingAttributes>
               <Experience>15</Experience>
             </StartingAttributes>
@@ -806,17 +792,17 @@ Mechanically, schools improve all checks made by allies, apprentices, and follow
     <Key>JEDI</Key>
     <Name>Jedi</Name>
     <Description>[H4]Jedi[h4]
-The General and Master specializations continue the Jedi career path that begins with the Padawan and Knight careers included in [B]Rise of the Separatists[b], the [I]Star Wars[i] Roleplaying sourcebook that covers the early days of the Clone Wars. Because of the Force Rating prerequisite for these specializations, it is not normally possible to create a Jedi career character with a starting specialization other than Padawan.
-[P]To create a Jedi character using [B]Collapse of the Republic[b], a player may, with the GM's permission, spend 30 XP of their starting XP to purchase a rank of the Force Rating talent (bringing their Force rating to 2). This might represent a novice Jedi thrust into the role of general thanks to the desperate state of the war, or even a Padawan acting as a commander of the clone troops. The GM can also make this option available to a player who wishes to select Knight as their character's starting specialization, which likewise could represent a Jedi whose training was cut short due to the needs of the war effort.</Description>
+General and Master continue the Jedi career introduced with Padawan and Knight in Rise of the Separatists. Ordinarily a new Jedi starts as a Padawan because the other Jedi specializations require a higher Force rating.
+[P][B]The Short Path to Power.[b] At character creation, with the GM’s permission, a Jedi may spend 30 starting XP to buy one rank of the Force Rating talent, raising the career’s starting Force rating from 1 to 2. This allows General as the starting specialization. The GM may also offer the same route to a player who wants to start as a Knight. A novice promoted during the Clone Wars or a Jedi whose training was cut short are examples from the book.</Description>
     <Source Page="17">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <OptionChoices>
       <OptionChoice>
         <Name>Jedi</Name>
         <Options>
           <Option>
             <Name>Short Path to Power</Name>
-            <Description>May start with a rank in the Force Rating talent. You must already have a Force rating for this to take effect.</Description>
+            <Description>With the GM’s permission at Jedi character creation, spend 30 starting XP for one rank of the Force Rating talent, raising your starting Force rating from 1 to 2 and allowing General or, with the GM’s permission, Knight as your starting specialization.</Description>
             <StartingAttributes>
               <Experience>30</Experience>
             </StartingAttributes>
@@ -831,4 +817,4 @@ The General and Master specializations continue the Jedi career path that begins
       </OptionChoice>
     </OptionChoices>
   </Reward>
-  </Rewards>
+</Rewards>
