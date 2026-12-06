@@ -3,9 +3,68 @@
   <Reputation>
     <Key>GUARDBELOVED</Key>
     <Name>Beloved</Name>
-    <Description>[H4]Beloved[h3]
-    Please see page 92 of the Keeping the Peace source book for details.</Description>
+    <Description>[H4]Beloved[h4]
+    Add [BO][BO][BO] to Charm and Negotiation checks and [SE][SE][SE] to Coercion checks.
+    [P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to follow the will of the Force to someone or somewhere in need of defense. Unfamiliar NPCs frequently seek your help, usually with matters tied to your specialization or best-known abilities. You occasionally discover people who use the Force in secret, and they may be unaware of your own abilities. If you display Force powers in public, the Imperial Security Bureau (ISB) or other Force-user groups investigate immediately. Imperial Inquisitors may hear of your prowess and virtue and try to find and defeat you.
+    [P][B]Smuggler (Fly Casual, p. 95).[b] Spend a Destiny Point to find a lead on a smuggling job, another opportunity, or a specific person you want to find. Unfamiliar NPCs frequently approach you or your group unsolicited with jobs and requests, some of which pay well.</Description>
     <Source Page="92">Keeping the Peace source book</Source>
     <Level>3</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDRENOWNED</Key>
+    <Name>Renowned</Name>
+    <Description>[H4]Renowned[h4]
+    Add [BO][BO] to Charm and Negotiation checks and [SE][SE] to Coercion checks.
+    [P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to follow the will of the Force to wherever you are most needed. Unfamiliar NPCs occasionally ask you for help. The ISB or other Force-user groups occasionally investigate stories about you. If you display Force powers in public, ISB agents may try to capture you based on reports of your abilities.
+    [P][B]Smuggler (Fly Casual, p. 95).[b] Spend a Destiny Point to find a lead on a smuggling job or another opportunity suited to your skills. Unfamiliar NPCs occasionally approach you or your group unsolicited with jobs and requests, some of which pay well.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>2</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDRESPECTED</Key>
+    <Name>Respected</Name>
+    <Description>[H4]Respected[h4]
+    Add [BO] to Charm and Negotiation checks and [SE] to Coercion checks.
+    [P]See also Fly Casual, p. 95.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>1</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDNEUTRAL</Key>
+    <Name>Neutral</Name>
+    <Description>[H4]Neutral[h4]
+    Anonymity or a mixed past gives others little reason to fear or trust you on the strength of your reputation. Apply Boost and Setback dice as usual based on individual interactions and shared history.
+    [P]See also Fly Casual, p. 95.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>0</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDFEARED</Key>
+    <Name>Feared</Name>
+    <Description>[H4]Feared[h4]
+    Add [BO] to Coercion checks and [SE] to Charm and Negotiation checks.
+    [P]See also Fly Casual, p. 95.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>-1</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDNOTORIOUS</Key>
+    <Name>Notorious</Name>
+    <Description>[H4]Notorious[h4]
+    Add [BO][BO] to Coercion checks and [SE][SE] to Charm and Negotiation checks.
+    [P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to have an uninvolved person overlook one of your misdeeds out of fear of your reputation. The ISB or other Force-user groups occasionally investigate stories about you. If you display Force powers in public, ISB agents may try to capture you based on reports of your abilities.
+    [P][B]Smuggler (Fly Casual, p. 95).[b] Spend a Destiny Point to have an uninvolved person overlook one of your minor misdeeds out of fear of your reputation.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>-2</Level>
+  </Reputation>
+  <Reputation>
+    <Key>GUARDDREADED</Key>
+    <Name>Dreaded</Name>
+    <Description>[H4]Dreaded[h4]
+    Add [BO][BO][BO] to Coercion checks and [SE][SE][SE] to Charm and Negotiation checks.
+    [P][B]Guardian (Keeping the Peace, p. 92).[b] Spend a Destiny Point to have an uninvolved person overlook one of your misdeeds or make one minion NPC flee an encounter with you in terror of the deeds attributed to you. If you display Force powers in public, the ISB or other Force-user groups investigate immediately. Imperial Inquisitors may hear of your power and try to find and defeat or recruit you.
+    [P][B]Smuggler (Fly Casual, p. 95).[b] Spend a Destiny Point to have an uninvolved person overlook one of your minor misdeeds or make one minion NPC flee an encounter with you in terror of your reputation.</Description>
+    <Source Page="92">Keeping the Peace source book</Source>
+    <Level>-3</Level>
   </Reputation>
 </Reputations>
