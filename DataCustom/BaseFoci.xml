@@ -6,7 +6,7 @@
     <Description>
       [H4]Entertainment[h4]
 
-[B]Party Career Skill:[b] Negotiation
+[B]Party Career Skill:[b] Charm
 
 [P]Entertainment venues include cantinas, nightclubs, casinos, and restaurants.</Description>
     <Source Page="84">Far Horizons</Source>
@@ -36,7 +36,7 @@
     <Description>
       [H4]Meeting Center[h4]
 
-At times, emissaries require a clandestine location where they can meet discreetly with representatives of groups that oppose the Empire. Bases that serve as private, secure meeting centers must have Improved Security. Additionally, they might benefit from a Landing Bay or an Armory.</Description>
+At times, emissaries require a clandestine location where they can meet discreetly with representatives of groups that oppose the Empire. Bases that serve as private, secure meeting centers must have Enhanced Security. Additionally, they might benefit from a Hangar and Repair Bay or an Armory.</Description>
     <Source Page="88">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <CareerSkillKeys>
@@ -77,7 +77,8 @@ At times, emissaries require a clandestine location where they can meet discreet
     <Key>BASERESEARCH</Key>
     <Name>Research Facility</Name>
     <Description>
-      [H4]Research Facility[h4]</Description>
+      [H4]Research Facility[h4]
+[P]A base dedicated to research can expand its work by bringing in more personnel and equipment through Increased Core Focus. A Laboratory provides a workspace for experiments, and a Research Library supplies reference materials.</Description>
     <Source Page="88">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <CareerSkillKeys>
@@ -105,7 +106,7 @@ At times, emissaries require a clandestine location where they can meet discreet
     <Description>
       [H4]Safe House[h4]
 
-Some bases are designed to accommodate a small number of people deep within enemy territory providing them with a place for private communications as well as a facility to store contraband. A safe house would benefit from Improved Security and, in some instances, a Medical Facility.</Description>
+Some bases are designed to accommodate a small number of people deep within enemy territory providing them with a place for private communications as well as a facility to store contraband. A safe house would benefit from Enhanced Security and, in some instances, a Medical Facility.</Description>
     <Source Page="88">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <CareerSkillKeys>
@@ -121,11 +122,10 @@ Some bases are designed to accommodate a small number of people deep within enem
 
 [P]Service businesses might include a repair shop, medical clinic, gym, adventure travel firm, consulting firm, a taxi stand, or countless others. </Description>
     <Source Page="84">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <CareerSkillKeys>
       <Key>MECH</Key>
       <Key>COMP</Key>
-      <Key>MECH</Key>
       <Key>CORE</Key>
       <Key>EDU</Key>
       <Key>LORE</Key>
@@ -167,7 +167,7 @@ A training camp prepares units in essential tactics. Some trainees might have al
     <Name>Weapon Depot</Name>
     <Description>
       [H4]Weapon Depot[h4]
-</Description>
+[P]A depot stores or maintains weapons and other equipment. Increased Core Focus can expand its capacity, while an Armory provides weapons, armor, military equipment, and tools for repairs.</Description>
     <Source Page="88">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <CareerSkillKeys>
@@ -179,41 +179,29 @@ A training camp prepares units in essential tactics. Some trainees might have al
     <Name>Computer Shop</Name>
     <Description>
       [H4]Computer Shop[h4]
-[B]Party Career Skill:[b] Computers
-[P]Shop dealing with computer repairs and services.</Description>
+[P][B]Workshop focus.[b] Computers. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
-    <CareerSkillKeys>
-      <Key>COMP</Key>
-    </CareerSkillKeys>
+    <Custom>CustomItem</Custom>
+    <CareerSkillKeys />
   </BaseFocus>
   <BaseFocus>
     <Key>WORKMECH</Key>
     <Name>Repair Shop</Name>
     <Description>
       [H4]Repair Shop[h4]
-[B]Party Career Skill:[b] Mechanics
-[P]Workshop dealing in all kinds of repairs.
-    </Description>
+[P][B]Workshop focus.[b] Mechanics. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
-    <CareerSkillKeys>
-      <Key>MECH</Key>
-    </CareerSkillKeys>
+    <Custom>CustomItem</Custom>
+    <CareerSkillKeys />
   </BaseFocus>
   <BaseFocus>
     <Key>WORKMED</Key>
     <Name>Cybernetics Shop</Name>
     <Description>
       [H4]Cybernetics Shop[h4]
-[B]Party Career Skill:[b] Cybernetics
-[P]Shop dealing in the construction and maintenance of cybernetic limbs.
-    </Description>
+[P][B]Workshop focus.[b] Medicine. On checks with this skill in the workshop, the owner counts as having the right tools for the job. The chosen skill must already be a career skill for the owner.</Description>
     <Source Page="94">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
-    <CareerSkillKeys>
-      <Key>MED</Key>
-    </CareerSkillKeys>
+    <Custom>CustomItem</Custom>
+    <CareerSkillKeys />
   </BaseFocus>
-
 </BaseFoci>
