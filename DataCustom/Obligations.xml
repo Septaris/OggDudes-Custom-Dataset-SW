@@ -5,9 +5,13 @@
     <Name>Addiction</Name>
     <Description>
       [H4]Addiction[h4]
-The character has a strong addiction he must keep feeding. Whether it's a physical addiction to stims, dust, or alcohol, or a mental addiction such as gambling, law-breaking, or priceless antiques, the character devotes a lot of time, energy, and resources to pursuing or obtaining the object of his addiction. Avoiding this Obligation has an almost immediate result - withdrawal. The exact nature depends on the addiction, but the character finds it increasingly difficult to concentrate on even mundane tasks, often reflected in the GM adding anywhere from [SE] to [SE][SE][SE] to skill checks.</Description>
-    <Source Page="39">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+The character has a strong addiction he must keep feeding. Whether it's a physical addiction to stims, dust, or alcohol, or a mental addiction such as gambling, law-breaking, or priceless antiques, the character devotes a lot of time, energy, and resources to pursuing or obtaining the object of his addiction. Avoiding this Obligation has an almost immediate result—withdrawal. The exact nature depends on the addiction, but the character finds it increasingly difficult to concentrate on even mundane tasks, often reflected in the GM adding anywhere from [SE] to [SE][SE][SE] to skill checks.
+[P][B]Explorer.[b] Addiction can also drive an Explorer to chase the next deal, hunt, or speed record. The same pursuit can be modeled as Obsession when an all-consuming goal is the better fit.</Description>
+    <Sources>
+      <Source Page="39">Edge of the Empire Core Rulebook</Source>
+      <Source Page="19">Enter the Unknown</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>ADRENALINE</Key>
@@ -38,11 +42,11 @@ Whether deserved or not, some Smugglers find themselves with a reputation for be
   </Obligation>
   <Obligation>
     <Key>BASE</Key>
-    <Name>Base of Operation</Name>
-    <Description>
-      [H4]Base of Operation[h4]
-  [B]Group Obligation:[b] When the base of operations Obligation triggers, the narrative events should relate to the base of operations. This could be
-as simple as unexpected bills or an afternoon of repairing moisture vaporators on the South Ridge. Alternatively, it could involve a rampaging gundark breaking into the pastureland or a rival mining baron deciding to execute a hostile takeover of the PCs' land. The GM is free to make the narrative effects of the Obligation triggering minimally invasive, if it would distract from an important ongoing plot line, or an unexpected and major issue for the PCs to deal with immediately and personally.</Description>
+    <Name>Base of Operations</Name>
+    <Description>[H4]Base of Operations[h4]
+[B]Group Obligation.[b] Obligation taken for a base belongs to the whole party. Each upgrade paid for with Obligation increases the magnitude of the original group Obligation. When it triggers, every PC suffers the effects of having their own Obligation triggered.
+[P]Tie the event to the base. It could be an unexpected bill, a repair, a loose gundark, or a hostile takeover. The GM can set the scale to suit the session, from a minor interruption to an immediate problem that draws in the party.
+[P]If the base generates profit, the GM may reduce that month’s income when the Obligation triggers, particularly on a roll of doubles. Unexpected costs or a slump in business can explain the reduction.</Description>
     <Source Page="82">Far Horizons</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -51,34 +55,47 @@ as simple as unexpected bills or an afternoon of repairing moisture vaporators o
     <Name>Betrayal</Name>
     <Description>
       [H4]Betrayal[h4]
-This Obligation can work in one of two ways: either the character is the target of a deep and personal betrayal, or the character is the one who betrayed others. Whether it's as simple as a betrayed confidence or broken promise or as serious as treason or mutiny, the betrayal eats away at the character and affects his everyday life. The target of the betrayal may seek answers, compensation, or simply revenge.</Description>
+This Obligation can work in one of two ways: either the character is the target of a deep and personal betrayal, or the character is the one who betrayed others. Whether it's as simple as a betrayed confidence or broken promise or as serious as treason or mutiny, the betrayal eats away at the character and affects his everyday life. The target of the betrayal may seek answers, compensation, or simply revenge.
+[P][B]Smuggler.[b] If you betrayed another criminal, making amends might take anything from an apology to rescuing the person you wronged.
+[P][B]Hired Gun.[b] A culture that sees military service as a noble calling can regard mercenary work as betrayal. Former teachers or comrades may demand that you give it up or try to stop you by force. Clearing the Obligation can be hard when it is your career they oppose.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="17">Dangerous Covenants</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>BLA</Key>
     <Name>Blackmail</Name>
     <Description>
       [H4]Blackmail[h4]
-Someone has discovered one of the PC's dirty secrets and is using that knowledge for some sort of gain. To make matters worse, the blackmailer possesses evidence that could possibly leak out - a holovid, bank records, a weapon used during a crime, and so on. In order to keep the secret safe, the character must do what he is told, although the blackmailer is savvy enough to keep the demand simple enough to maintain the blackmail for as long as possible, generally demanding money or favors.</Description>
-    <Source Page="39">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+Someone has discovered one of the PC's dirty secrets and is using that knowledge for some sort of gain. To make matters worse, the blackmailer possesses evidence that could possibly leak out—a holovid, bank records, a weapon used during a crime, and so on. In order to keep the secret safe, the character must do what he is told, although the blackmailer is savvy enough to keep the demand simple enough to maintain the blackmail for as long as possible, generally demanding money or favors.
+[P][B]Technician.[b] A slicer may have stolen evidence that could hurt your business, family, or organization. Payment or favors can keep the secret safe. You may instead let the evidence come out or confront the source of the threat.
+[P][B]Bounty Hunter.[b] The secret could concern taking another hunter’s bounty or working in the Core Worlds without the required Imperial Peace-Keeping Certificate. The blackmailer may demand services as well as money or favors.</Description>
+    <Sources>
+      <Source Page="39">Edge of the Empire Core Rulebook</Source>
+      <Source Page="18">Special Modifications</Source>
+      <Source Page="19">No Disintegrations</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>BOU</Key>
     <Name>Bounty</Name>
     <Description>
       [H4]Bounty[h4]
-For some reason, the character has a price on his head. This may be in the form of a legal warrant or contract by criminals, collection agencies, or even someone who felt his honor violated in some way. What he did to earn this mark is up to his background, and the severity of his actions can be based on the size of his Obligation.</Description>
+For some reason, the character has a price on his head. This may be in the form of a legal warrant or a contract by criminals, collection agencies, or even someone who felt his honor violated in some way. What he did to earn this mark is up to his background, and the severity of his actions can be based on the size of his Obligation.
+[P][B]Colonist.[b] A local bounty can lack Imperial authority and be illegal. Changing your identity and hiding in a remote colony can buy time. If independent hunters find you, the danger can extend to the entire colony.
+[P][B]Smuggler.[b] The issuer and the Obligation’s magnitude both matter. A reward backed by a Hutt can expose you to more danger than the same amount offered by a remote local authority.
+[P][B]Hired Gun.[b] The Obligation can instead be a bounty you failed to complete. Your target is still at large, and you may need to bring them in or deal with the threat they pose.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Far Horizons</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="17">Dangerous Covenants</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>COLLATERAL</Key>
@@ -94,7 +111,8 @@ In the pursuit of a past contract, the character was careless. He accidentally d
     <Name>Contract</Name>
     <Description>
       [H4]Contract[h4]
-The PC has a pressing contract to fulfill, whether it is legally binding or an informal deal. The contract may be for providing, installing or repairing technical items, or on call services. Fulfilling terms of the contract reduces the character's obligation, while putting them off or incurring expenses for the sake of fulfilling the contract might increase it.</Description>
+The PC has a pressing contract to fulfill, whether it is legally binding or an informal deal. The contract may be for providing, installing, or repairing technical items, or on-call services. Fulfilling the terms reduces the Obligation. Putting the work off or incurring additional expenses to fulfill the contract can increase it.
+[P][B]Bounty Hunter.[b] A strict contract may bind you to a single employer, such as a crime boss, Imperial courtier, or corporate executive. The employer supplies all your bounties and has substantial control over your career. Departing from the terms can incur harsh fines or punishments.</Description>
     <Sources>
       <Source Page="18">Special Modifications</Source>
       <Source Page="19">No Disintegrations</Source>
@@ -106,7 +124,7 @@ The PC has a pressing contract to fulfill, whether it is legally binding or an i
     <Name>Contracted</Name>
     <Description>
       [H4]Contracted[h4]
-The Colonist has entered into a long-term contract with a corporation or government related to his work at a colony. In many cases, these contracts are how colonists pay their passage to the new world - a form of indentured servitude. Colonists might be contracted to provide bookkeeping, labor, or any other number of services. Failure to live up to a contract can result in financial penalties, imprisonment, deportation, or earning a bounty.</Description>
+The Colonist has entered into a long-term contract with a corporation or government related to his work at a colony. In many cases, these contracts are how colonists pay their passage to the new world—a form of indentured servitude. Colonists might be contracted to provide bookkeeping, labor, or any other number of services. Failure to live up to a contract can result in financial penalties, imprisonment, deportation, or earning a bounty.</Description>
     <Source Page="17">Far Horizons</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -115,7 +133,7 @@ The Colonist has entered into a long-term contract with a corporation or governm
     <Name>Crew</Name>
     <Description>
       [H4]Crew[h4]
-The PC has an Obligation to keep a work crew or ship's complement safe, healthy and in work. Whether or not the PC usually travels with the work crew, this character serves as a mediator between the crew and outside individuals. The PC might owe the debt due from a time the crew saved the PC's career or even life through hard work and sacrifice.</Description>
+The PC has an Obligation to keep a work crew or ship's complement safe, healthy, and in work. Whether or not the PC usually travels with the work crew, this character serves as a mediator between the crew and outside individuals. The PC might owe the debt due from a time the crew saved the PC's career or even life through hard work and sacrifice.</Description>
     <Source Page="18">Special Modifications</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -124,25 +142,36 @@ The PC has an Obligation to keep a work crew or ship's complement safe, healthy 
     <Name>Criminal</Name>
     <Description>
       [H4]Criminal[h4]
-The character has a criminal record, or was accused of a crime (perhaps one he didn't even commit), and is somehow embroiled in the legal system. Obligation may be settled by paying ongoing legal costs, making attempts to bury evidence, or efforts to prove his innocence.</Description>
+The character has a criminal record, or was accused of a crime (perhaps one he didn't even commit), and is somehow embroiled in the legal system. Obligation may be settled by paying ongoing legal costs, making attempts to bury evidence, or efforts to prove his innocence.
+[P][B]Smuggler.[b] An existing record may force you to avoid a specific system. If the record is undeserved, exposing the actual perpetrator can help clear it.
+[P][B]Bounty Hunter.[b] A crime committed or alleged during a legal bounty can leave an outstanding warrant. Other bounty hunters may pursue you even while the charge against you remains unproven.
+[P][B]Explorer.[b] Work for an illicit organization can create legal trouble. The same contacts who protect you from prosecution can make it hard to leave.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="19">No Disintegrations</Source>
+      <Source Page="19">Enter the Unknown</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>DEBT</Key>
     <Name>Debt</Name>
     <Description>
       [H4]Debt[h4]
- The character owes someone a great deal, whether that debt consists of money or something else. Perhaps the PC has a huge gambling debt to a Hutt, is indebted to the Czerka Corporation for his starship, owes a wealthy family for patronage, or has some other serious financial obligation. To make matters worse, depending on who owns the debt, even fully paying it off might not get the character completely off the hook - if the character can get that money, he can surely get more.</Description>
+ The character owes someone a great deal, whether that debt consists of money or something else. Perhaps the PC has a huge gambling debt to a Hutt, is indebted to the Czerka Corporation for his starship, owes a wealthy family for patronage, or has some other serious financial obligation. To make matters worse, depending on who owns the debt, even fully paying it off might not get the character completely off the hook—if the character can get that money, he can surely get more.
+[P][B]Colonist.[b] An unforeseen setback on a colony can force you to seek a loan from a local patron to keep your livelihood afloat.
+[P][B]Smuggler.[b] Buying or maintaining a ship can force you to borrow. Ignoring the debt makes it more pressing.
+[P][B]Hired Gun.[b] An underworld lender may demand services when you cannot repay in credits. Doing jobs for the lender can reduce the Obligation. The GM may let you increase it for a few thousand credits per point, at most once per session.
+[P][B]Technician.[b] Interest can make the amount hard to pay off. A personal relationship with the lender can create obligations that continue beyond settling the balance.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Far Horizons</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="17">Dangerous Covenants</Source>
+      <Source Page="18">Special Modifications</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>DISGRACED</Key>
@@ -157,17 +186,21 @@ The Colonist did something shameful, often some social taboo that isn't quite il
     <Key>DUT</Key>
     <Name>Dutybound</Name>
     <Description>
-      [H4]Dutybound:[h4]
-The PC has a deep sense of duty that he feels compelled to fulfill, such as military service, making good on a contract, or following some sort of thieves' code. Unlike the Oath Obligation (see below), a Dutybound character has some legal or ritualistic bind to an organization or cause making it extremely difficult or detrimental if he fails to live up to that commitment.</Description>
-    <Source Page="39">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+      [H4]Dutybound[h4]
+The PC has a deep sense of duty that he feels compelled to fulfill, such as military service, making good on a contract, or following some sort of thieves' code. Unlike the Oath Obligation, a Dutybound character has some legal or ritualistic bind to an organization or cause making it extremely difficult or detrimental if he fails to live up to that commitment.
+[P][B]Hired Gun.[b] Someone you would never have expected to help may have saved your life or rescued a failing contract. You feel bound to return that help when called on, potentially by fighting for them.</Description>
+    <Sources>
+      <Source Page="39">Edge of the Empire Core Rulebook</Source>
+      <Source Page="17">Dangerous Covenants</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>EXILED</Key>
     <Name>Exiled</Name>
     <Description>
       [H4]Exiled[h4]
-Going up against politically connected members of the Galactic Empire is a good way to become exiled from the most civilized of the Core Worlds. The Colonist is not allowed to set foot in the Core, or any Imperial-controlled worlds, but is desperate to remove the stain on his reputation. While possible, the smallest misstep can be disastrous, setting progress back months or even years. There is also the trouble of bureaucracy and last minute deadlines that can draw the character away.</Description>
+Going up against politically connected members of the Galactic Empire is a good way to become exiled from the most civilized of the Core Worlds. The Colonist is not allowed to set foot in the Core, or on any Imperial-controlled worlds, but is desperate to remove the stain on his reputation. While possible, the smallest misstep can be disastrous, setting progress back months or even years. There is also the trouble of bureaucracy and last-minute filing deadlines that can draw the character away.</Description>
     <Source Page="17">Far Horizons</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -176,7 +209,7 @@ Going up against politically connected members of the Galactic Empire is a good 
     <Name>Failed Installation/Repair</Name>
     <Description>
       [H4]Failed Installation/Repair[h4]
-A botched modification, installation, or repair job has publicly damaged the character's reputation and rendered the device, droid or vehicle inoperable. The PC must take action to restore the damaged item, and find a way to socially engineer a return to good standing in the public eye.</Description>
+A botched modification, installation, or repair job has publicly damaged the character's reputation and rendered the device, droid, or vehicle inoperable. The PC must take action to restore the damaged item, and then find a way to socially engineer a return to good standing in the public eye.</Description>
     <Source Page="18">Special Modifications</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -185,13 +218,17 @@ A botched modification, installation, or repair job has publicly damaged the cha
     <Name>Family</Name>
     <Description>
       [H4]Family[h4]
-The character has deep ties with his family that require a great deal of time and attention. This could include providing care for or assistance to siblings or parents, the management of an inheritance, trust, or family business, or simply mediating between squabbling family members.</Description>
+The character has deep ties with his family that require a great deal of time and attention. This could include providing care for or assistance to siblings or parents, the management of an inheritance, trust, or family business, or simply mediating between squabbling family members.
+[P][B]Colonist.[b] The duty can outlast a relative’s death, such as a final promise to keep a ranch running or protect the rest of the family.
+[P][B]Smuggler.[b] Family may depend on you to bring necessities. A crime lord can hold your family to ensure your cooperation, and freeing them can remove that Obligation.
+[P][B]Technician.[b] If your family depends on you to maintain machinery that provides food, water, or air, routine work can keep the Obligation in check. Removing it completely requires a lasting solution that does not need your constant intervention.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Far Horizons</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="18">Special Modifications</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>FAME</Key>
@@ -207,20 +244,25 @@ The character's reputation casts a long shadow. Perhaps the PC took a famous and
     <Name>Favor</Name>
     <Description>
       [H4]Favor[h4]
-The PC owes a big favor. Perhaps officials looked the other way when he smuggled in goods, or a friend got him out of prison. Regardless, the favors are stacking up, and soon he's going to be asked to pay them back or return the favor. This favor may be called in a little at a time, prolonging the Obligation.</Description>
+The PC owes a big favor. Perhaps officials looked the other way when he smuggled in goods, or a friend got him out of prison. Regardless, the favors are stacking up, and soon he's going to be asked to pay them back or return the favor. This favor may be called in a little at a time, prolonging the Obligation.
+[P][B]Smuggler.[b] You can owe favors to several parties, including rivals. The player and GM decide what would satisfy each favor and how urgently it must be paid.
+[P][B]Hired Gun.[b] A mentor or sponsor may call in an old debt of gratitude. A sponsor’s demand can be something you find morally wrong.
+[P][B]Technician.[b] The size of the favor can track the Obligation’s magnitude. A large favor may be worked off through several small services.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Far Horizons</Source>
       <Source Page="17">Fly Casual</Source>
+      <Source Page="17">Dangerous Covenants</Source>
+      <Source Page="18">Special Modifications</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>FERV</Key>
     <Name>Fervor</Name>
     <Description>
       [H4]Fervor[h4]
-The character is possessed of a powerful drive to act based on religious or spiritual beliefs. As an Obligation, Fervor means that he cannot resist acting in accordance with his beliefs and teachings. He may even have those who support him in some way (thus explaining the resources he potentially attains due to the Obligation), further exhorting him to follow "the Way" they all revere. Consider the Archaeologist who seeks temples dedicated to a lost god or the Big-Game Hunter who truly believes that it his divine destiny to eradicate "monsters" throughout the galaxy.</Description>
+The character is possessed of a powerful drive to act based on religious or spiritual beliefs. As an Obligation, Fervor means that he cannot resist acting in accordance with his beliefs and teachings. He may even have those who support him in some way (thus explaining the resources he potentially attains due to the Obligation), further exhorting him to follow "the Way" they all revere. Consider the Archaeologist who seeks temples dedicated to a lost god or the Big-Game Hunter who truly believes that it is his divine destiny to eradicate "monsters" throughout the galaxy.</Description>
     <Source Page="19">Enter the Unknown</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -238,7 +280,7 @@ Life on the frontier is harsh, cruel, and unfair. Bandits and outlaws can get aw
     <Name>High Risk</Name>
     <Description>
       [H4]High Risk[h4]
-The Smuggler just can't help it, he has to take the most dangerous jobs and play for the highest stakes. He is a victim of his own pride, and his ego often lands him in trouble. This Smuggler has something to prove and, when challenged, he cannot help but take the opportunity to display his bravery, even if this puts himself and his party in harm's way.</Description>
+The Smuggler just can't help it. He has to take the most dangerous jobs and play for the highest stakes. He is a victim of his own pride, and his ego often lands him in trouble. This Smuggler has something to prove and, when challenged, he cannot help but take the opportunity to display his bravery, even if this puts himself and his party in harm's way.</Description>
     <Source Page="17">Fly Casual</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -256,7 +298,7 @@ Much to many other freelancers' amusement, this character has sworn to faithfull
     <Name>Notoriety</Name>
     <Description>
       [H4]Notoriety[h4]
-If a Smuggler has Notoriety Obligation, then he will be unable to travel incognito, as his face or name may be recognized. This makes any jobs he takes on harder, if not impossible, to complete. This Obligation is only likely to apply in certain sectors, and the extent of its influence determines the size of the Obligation. The Smuggler's own behavior might have caused this, or another party may have maliciously spread information about him. If the latter, the Obligation could be reduced by tracking down the person responsible and stopping him. Of the former, the Smuggler may have to avoid the affected area long enough that the locals forget him, or he might significantly change his appearance or name to avoid recognition.</Description>
+If a Smuggler has the Notoriety Obligation, then he will be unable to travel incognito, as his face or name may be recognized. This makes any jobs he takes on harder, if not impossible, to complete. This Obligation is only likely to apply in certain sectors, and the extent of its influence determines the size of the Obligation. The Smuggler's own behavior might have caused this, or another party may have maliciously spread information about him. If the latter, the Obligation could be reduced by tracking down the person responsible and stopping him. If the former, the Smuggler may have to avoid the affected area long enough that the locals forget him, or he might significantly change his appearance or name to avoid recognition.</Description>
     <Source Page="17">Fly Casual</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -265,18 +307,26 @@ If a Smuggler has Notoriety Obligation, then he will be unable to travel incogni
     <Name>Oath</Name>
     <Description>
       [H4]Oath[h4]
-The character has sworn some sort of oath that dictates his thoughts and actions, shaping his moral view of the world. This could be an oath to a deity, a way of living (such as the Jedi Code), or a willingness to sacrifice for the betterment of some group or cause. Whatever the case, the Oath should be both serious and make life difficult in some ways for the character. It is a personal and deep undertaking, possibly without a truly obtainable end goal in sight. Characters who do not live up to this oath face an internal and moral struggle.</Description>
-    <Source Page="39">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+The character has sworn some sort of oath that dictates his thoughts and actions, shaping his moral view of the world. This could be an oath to a deity, a way of living (such as the Jedi Code), or a willingness to sacrifice for the betterment of some group or cause. Whatever the case, the Oath should be both serious and make life difficult in some ways for the character. It is a personal and deep undertaking, possibly without a truly obtainable end goal in sight. Characters who do not live up to this oath face an internal and moral struggle.
+[P][B]Hired Gun.[b] The oath could require completing a dangerous mission or following a personal code of wartime conduct, even when doing so makes a job harder.</Description>
+    <Sources>
+      <Source Page="39">Edge of the Empire Core Rulebook</Source>
+      <Source Page="17">Dangerous Covenants</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>OBS</Key>
     <Name>Obsession</Name>
     <Description>
       [H4]Obsession[h4]
-The PC has some unhealthy obsession that tends to interfere in his life, whether with a celebrity, a region, a political movement, a cultural icon, or some other facet of society or life. He must pursue this, possibly to the detriment of his health, finances, or well-being. A character with this Obligation tends to get along well with others that share his interest, but is looked at with pity, amusement, or even a bit of fear from others who don't understand.</Description>
-    <Source Page="39">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+The PC has some unhealthy obsession that tends to interfere in his life, whether with a celebrity, a region, a political movement, a cultural icon, or some other facet of society or life. He must pursue this, possibly to the detriment of his health, finances, or well-being. A character with this Obligation tends to get along well with others that share his interest, but is looked at with pity, amusement, or even a bit of fear from others who don't understand.
+[P][B]Technician.[b] If the fixation is a cherished droid, a design, or a new invention, completing significant tasks that advance the goal can reduce the Obligation.</Description>
+    <Sources>
+      <Source Page="39">Edge of the Empire Core Rulebook</Source>
+      <Source Page="18">Special Modifications</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>PACIFIST</Key>
@@ -310,12 +360,15 @@ The character claimed to be someone else, taking credit for his accomplishments 
     <Name>Responsibility</Name>
     <Description>
       [H4]Responsibility[h4]
-A character with the Responsibility Obligation feels a strong sense of accountability or relationship to a person, place, or thing (a responsibility to kin falls under Family Obligation described above). This could include a strong connection to a mentor, a strong desire to care for orphans in a given location, or taking on the needs of an under-represented minority.</Description>
+A character with the Responsibility Obligation feels a strong sense of accountability or relationship to a person, place, or thing (a responsibility to kin falls under Family Obligation). This could include a strong connection to a mentor, a strong desire to care for orphans in a given location, or taking on the needs of an under-represented minority.
+[P][B]Colonist.[b] An entire settlement can depend on you, for example if you are its only physician or are responsible for keeping vital equipment working.
+[P][B]Technician.[b] Completing major tasks that fulfill the Responsibility can reduce the Obligation.</Description>
     <Sources>
       <Source Page="39">Edge of the Empire Core Rulebook</Source>
       <Source Page="17">Far Horizons</Source>
+      <Source Page="18">Special Modifications</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
   </Obligation>
   <Obligation>
     <Key>RULEBREAKER</Key>
@@ -331,7 +384,7 @@ Either the character very publicly and flagrantly broke one of the rules laid do
     <Name>A Score to Settle</Name>
     <Description>
       [H4]A Score to Settle[h4]
-The character has always been rough-and-tumble, but somewhere along the way someone wronged him, and he never forgets a debt, real or imagined This could be as simple as someone promising him backup who then disappeared or someone bad-mouthing him in front of a prospective client Now, the character is always looking for ways to even the score.</Description>
+The character has always been rough-and-tumble, but somewhere along the way someone wronged him, and he never forgets a debt, real or imagined. This could be as simple as someone promising him backup who then disappeared or someone bad-mouthing him in front of a prospective client. Now, the character is always looking for ways to even the score.</Description>
     <Source Page="17">Dangerous Covenants</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -349,7 +402,7 @@ Although the Smuggler might act like he's his own boss, he is actually the prope
     <Name>Sponsorship</Name>
     <Description>
       [H4]Sponsorship[h4]
-This represents a legitimate faction that has placed a great deal of resources in the hands of a character (or a team) for some established purpose. For many Explorers, it is the common Obligation they will incur. It could be a mercantile consortium that sponsors a Trader in order to open up trade with a new planet or civilization or an Imperial agency sponsoring a Scout to investigate a newly discovered star and its planets. Archaeologists are frequently sponsored by academies or other scholastically minded organizations for their expeditions, and Big-Game Hunters may well be sponsored by a conservation group to thin a particular population of beasts... or sponsored by less savory firms to completely eradicate a particular life-form.</Description>
+This represents a legitimate faction that has placed a great deal of resources in the hands of a character (or a team) for some established purpose. For many Explorers, it is the most common Obligation they will incur. It could be a mercantile consortium that sponsors a Trader in order to open up trade with a new planet or civilization or an Imperial agency sponsoring a Scout to investigate a newly discovered star and its planets. Archaeologists are frequently sponsored by academies or other scholastically minded organizations for their expeditions, and Big-Game Hunters may well be sponsored by a conservation group to thin a particular population of beasts... or sponsored by less savory firms to completely eradicate a particular life-form.</Description>
     <Source Page="19">Enter the Unknown</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -358,7 +411,7 @@ This represents a legitimate faction that has placed a great deal of resources i
     <Name>Thrill Seeker</Name>
     <Description>
       [H4]Thrill Seeker[h4]
-Some people are addicted to alcohol or chems, others to gambling or other seedy vices. This character, however, is a confirmed adrenaline junkie, and chooses bounties not by their challenge or price, but by how exciting or dangerous they are. Avoiding the Obligation—perhaps by being a responsible business operator and considering every job's cost benefit analysis—results in an almost immediate case of excitement withdrawal. when inactive, the character is edgy, moody, easily distracted, and generally unpleasant to be around.</Description>
+Some people are addicted to alcohol or chems, others to gambling or other seedy vices. This character, however, is a confirmed adrenaline junkie, and chooses bounties not by their challenge or price, but by how exciting or dangerous they are. Avoiding the Obligation—perhaps by being a responsible business operator and considering every job's cost benefit analysis—results in an almost immediate case of excitement withdrawal. When inactive, the character is edgy, moody, easily distracted, and generally unpleasant to be around.</Description>
     <Source Page="19">No Disintegrations</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
@@ -376,7 +429,7 @@ The Smuggler is under contract to obtain rare goods, transport volatile cargo, o
     <Name>Unfinished Business</Name>
     <Description>
       [H4]Unfinished Business[h4]
-The PC is working on a long-term project such as a complex computer program or a light freighter refit. It may be personal or commissioned work. While long breaks may be acceptable, the Obligation cannot be totally fulfilled until the unfinished business is complete and it weighs heavily on the PC's mind whenever the character chooses to postpone working on it for any reason.</Description>
+The PC is working on a long-term project such as a complex computer program or a light freighter refit. It may be personal or commissioned work. While long breaks may be acceptable, the Obligation cannot be totally fulfilled until the unfinished business is complete, and it weighs heavily on the PC's mind whenever the character chooses to postpone working on it for any reason.</Description>
     <Source Page="18">Special Modifications</Source>
     <Custom>DescOnly</Custom>
   </Obligation>
