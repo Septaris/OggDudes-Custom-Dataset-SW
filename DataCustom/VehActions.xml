@@ -23,7 +23,7 @@
   <VehAction>
     <Key>ANGLEDEF</Key>
     <Name>Angle Deflector Shields</Name>
-    <Description>Using this maneuver, a crewmember with access to the shield controls can reassign up to one point of Defense from one defense zone to another. For example, a player could shore up a vessel's forward defense zone with a point from its aft defense zone. This maneuver only works if the ship or vehicle had defense that can be reassigned, as with deflector shield.</Description>
+    <Description>A crew member with access to the shield controls can move up to one point of defense from one defense zone to another, such as from the aft zone to the forward zone. This requires reassignable defense, such as deflector shields.</Description>
     <Sources>
       <Source Page="233">Edge of the Empire Core Rulebook</Source>
       <Source Page="246">Age of Rebellion Core Rulebook</Source>
@@ -64,7 +64,7 @@
   <VehAction>
     <Key>BOOSTSHIELD</Key>
     <Name>Boost Shields</Name>
-    <Description>The crewmember re-routes power from other systems to boost the defensive systems a vehicle. This only works if a vehicle already has a defense rating. On a successful check, the vehicle suffers 1 system strain, and increases the defense of one defense zone by one until the beginning of his next turn. Additional [SU] increase the duration by one round per [SU].</Description>
+    <Description>Make a [B]Hard ([DI][DI][DI]) Mechanics check[b] to reroute power from other systems to the shields. The vehicle must already have a defense rating. On success, the vehicle suffers 1 system strain, and one defense zone gains 1 defense until the start of your next turn. Each additional [SU] extends the effect by one round.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -85,9 +85,7 @@
   <VehAction>
     <Key>COMBAT</Key>
     <Name>Combat Check with Weapon</Name>
-    <Description>This is similar to the Perform a Combat Check action on page 204, with some minor differences as to how it is implemented because of the differences between vehicles and individuals. For this reason, the steps to perform a combat check are repeated, with the differences written in each step; instead of the differences being listed without context.
-
-[P]Each weapon on a starship or vehicle may only be fired a maximum of once per round unless a rule specifically allows otherwise.</Description>
+    <Description>Use the standard combat check procedure with the following vehicle rules.[P]Choose an in-range target and use the weapon’s skill, usually Gunnery, although some weapons use Ranged (Heavy). A given vehicle weapon can fire only once per round unless a rule says otherwise.[P]Relative to the target, the acting craft’s check is [B]Easy ([DI])[b] at two or more silhouettes smaller, [B]Average ([DI][DI])[b] at equal silhouette or a difference of one, [B]Hard ([DI][DI][DI])[b] at two larger, [B]Daunting ([DI][DI][DI][DI])[b] at three larger, and [B]Formidable ([DI][DI][DI][DI][DI])[b] at four or more larger. Range determines whether the target is reachable. Compare silhouettes for the base difficulty even when the target is on personal scale. The defender normally chooses the defense zone for a target of silhouette 4 or smaller. For larger targets, relative positioning determines the zone. If the normal choice of zone does not suit the situation, the GM may use an opposed Piloting check to establish relative facing.[P]Add 1 damage per uncancelled [SU] to each target the attack hits. Most vehicle weapons deal planetary-scale damage, where 1 point equals 10 points at personal scale. Subtract the target’s armor before applying hull trauma or system strain as appropriate. A successful attack must deal damage past armor to inflict a Critical Hit. Spend the weapon’s critical rating in [AD], or spend [TR] to trigger a Critical Hit regardless of the weapon’s rating. A critical hit against an individual is a Critical Injury. Spend the required [AD] or a [TR] to activate a weapon quality.</Description>
     <Sources>
       <Source Page="234">Edge of the Empire Core Rulebook</Source>
       <Source Page="249">Age of Rebellion Core Rulebook</Source>
@@ -111,8 +109,11 @@
 [P]When performing the Concentrated Barrage action, the character fires all weapons of a single type (heavy turbolasers, medium ion cannons, etc.) within a single firing arc. This action requires at least two weapons to use, and it cannot be used if there are not two weapons of a single type in the chosen firing arc. Although he is firing multiple weapons, he makes a single combat check, as per the rules for the Performing a Combat Check with Vehicle Weapons action. If the attack succeeds, the character may spend [AD] once to add damage equal to the number of weapons involved in the attack to one hit of the attack.
 
 [P]The Concentrated Barrage action can only be used to target ships with a silhouette 5 or higher.</Description>
-    <Source Page="246">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="246">Age of Rebellion Core Rulebook</Source>
+      <Source Page="247">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActionTypeValue>vaAction</ActionTypeValue>
     <PilotOnly>false</PilotOnly>
     <SilhLow>5</SilhLow>
@@ -127,20 +128,19 @@
   <VehAction>
     <Key>COPILOT</Key>
     <Name>Copilot</Name>
-    <Description>The crewmember serves as the vehicle's copilot, managing systems and auxiliary equipment to allow the pilot to focus on flying or driving. On a successful check, each success downgrades the difficulty of the pilot's next piloting check by 1.</Description>
+    <Description>Manage the vehicle’s systems and auxiliary equipment so the pilot can focus on flying or driving. Make an [B]Average ([DI][DI]) Piloting check[b]. On success, downgrade the difficulty of the pilot’s next Piloting check once per [SU].</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
       <Source Page="241">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActionTypeValue>vaAction</ActionTypeValue>
     <PilotOnly>false</PilotOnly>
     <SilhLow>-1</SilhLow>
     <SilhHigh>-1</SilhHigh>
     <SpeedLow>-1</SpeedLow>
     <SpeedHigh>-1</SpeedHigh>
-    <RequiresSpeed>true</RequiresSpeed>
     <VehicleOnly>true</VehicleOnly>
     <Skills>
       <Key>PILOTPL</Key>
@@ -150,12 +150,7 @@
   <VehAction>
     <Key>DAMCONT</Key>
     <Name>Damage Control</Name>
-    <Description>This action is an attempt to mitigate some of the stress caused to a vehicles systems through combat or accident. In general, PCs can only attempt one Damage Control check to reduce hull trauma (one
-per success) per encounter. The difficulty of the Mechanics check is determined by the strain the ship is currently suffering. Damage Control can be attempted as many times as needed to reduce a ship's system strain to zero (with the caveat that a single character can still only perform one action per turn, of course).
-
-[P]Likewise, a skilled mechanic can even repair some of the damage dealt to a vehicle during an ongoing fight, although this is much trickier. In general, PCs can only attempt one Damage Control check to reduce hull trauma per encounter (there are only so many repairs that can be accomplished without the facilities of a proper shipyard). In addition, the GM is the final arbitrator as to whether a Player Character can attempt repairs of hull trauma at all (a snubfighter pilot could not climb out of his cockpit during a dogfight to patch his wing, nor could a speeder biker re-attach one of his control surfaces while driving through a forest).
-
-[P]Characters can also use this action to repair Critical Hits the ship is suffering from. The difficulty of repairing a Critical Hit is listed on [B]Table 7-9 : Critical Hit Result.[b] Checks to repair Critical Hits can be attempted multiple times, until the Critical Hit is repaired.</Description>
+    <Description>Stabilize systems strained by combat or an accident. Make a Mechanics check to recover 1 system strain per [SU]. You can attempt this as often as needed until system strain reaches zero, within the limit of one action per character per turn.[P]With the GM’s permission, you can make one attempt per encounter to repair hull trauma, removing 1 hull trauma per [SU]. The GM decides whether the crew can reach and repair the damaged part in the current situation. A pilot in a dogfight, for example, cannot climb out to patch a damaged wing.[P]Use the relevant total, system strain or hull trauma, for the difficulty. Below half the relevant threshold is [B]Easy ([DI])[b], from half through the threshold is [B]Average ([DI][DI])[b], and above the threshold is [B]Hard ([DI][DI][DI])[b].[P]You may also try to repair a Critical Hit at the difficulty listed for it in the Critical Hit Result table, retrying until the repair succeeds.</Description>
     <Sources>
       <Source Page="233">Edge of the Empire Core Rulebook</Source>
       <Source Page="247">Age of Rebellion Core Rulebook</Source>
@@ -196,7 +191,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>FIREDISC</Key>
     <Name>Fire Discipline</Name>
-    <Description>The crewmember forgoes fighting to analyze the opponents' tactics and direct his fellows to greater accuracy with their weapons fire. If successful, the next crewmember firing a weapon aboard the ship can add [BO] his check. Each additional [SU][SU] grants this to an additional crewmember. In addition. the crewmember may spend [AD][AD][AD] to allow every hit from shipboard weapons to inflict 1 system strain on their target as well as regular damage until the beginning of his next turn as the carefully timed shots pummel shields and overload systems.</Description>
+    <Description>Study the enemy’s tactics and direct the crew’s shots. Make a [B]Hard ([DI][DI][DI]) Leadership or Discipline check[b]. On success, the next crew member to fire a weapon aboard your ship adds [BO] to their check. Each additional [SU][SU] extends this benefit to one more crew member. You may spend [AD][AD][AD] to coordinate fire in a way that overloads the target’s systems. Until the start of your next turn, each hit from your ship’s weapons deals 1 system strain in addition to its regular damage.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -218,12 +213,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>FLYDRIVE</Key>
     <Name>Fly/Drive</Name>
-    <Description>This starship maneuver reflects the simple act of moving the ship or vehicle closer or further away from something at its current speed. The number of starship maneuvers required for a ship or vehicle to move through a given number of range bands is dependent on its speed. It is important to remember that range is based on the moving ship's perspective, and is not a measure of actual physical distance. Moving between one range band and the next always takes two maneuvers regardless of speed, with the following exceptions detailed below:
-&lt;ul&gt;
-&lt;li&gt;[B]Speed 0:[b] The ship or vehicle is not moving and cannot use this starship maneuver until it accelerates.
-&lt;li&gt;[B]Speed 1:[b] One starship maneuver to move within close range of a target or object, or two starship maneuvers to move from close to short range or from short range to close range.
-&lt;li&gt;[B]Speed 2-4:[b] One starship maneuver to move within close range of a target or object, to move from close to short range, or from short to close range. Two starship maneuvers to move from close to medium, or medium to close range.
-&lt;li&gt;[B]Speed 5-6:[b] One starship maneuver to move within close range of a target or object, to move from close to medium range, or from medium to close range. Two starship maneuvers to move from close to long, or long to close range.</Description>
+    <Description>Move the vehicle closer to or farther from a target or other point of reference at its current speed. Measure range bands from the moving vehicle’s perspective, using relative position instead of fixed physical distances. Moving between adjacent range bands normally takes two maneuvers.[P][B]Speed 0.[b] Accelerate before using this maneuver.[P][B]Speed 1.[b] One maneuver within close range. Two between close and short.[P][B]Speed 2–4.[b] One maneuver within close range or between close and short. Two between close and medium.[P][B]Speed 5–6.[b] One maneuver within close range or between close and medium. Two between close and long.</Description>
     <Sources>
       <Source Page="232">Edge of the Empire Core Rulebook</Source>
       <Source Page="245">Age of Rebellion Core Rulebook</Source>
@@ -243,9 +233,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>GAINADV</Key>
     <Name>Gain the Advantage</Name>
-    <Description>This action reflects the constant, frantic give-and-take of a dogfight between small craft like star-fighters and patrol boats or high-speed vehicles such as airspeeders. It allows a pilot to gain the upper hand on a single opponent so that he positions himself for a better attack during the following round. To execute this starship action, the pilot makes a [B]Piloting check[b], the difficulty of which is determined by the relative speeds of the ships or vehicles involved in the attack. These difficulties are outlined in [B]Table 7-3 : Speed Advantage Difficulty.[b] If the check succeeds, the pilot ignores all penalties imposed by his own and his opponent's use of the Evasive Maneuvers starship maneuver until the end of the following round. In addition, the pilot also chooses which defense zone he hits with his attack. If he fails his check, he fails to gain the advantage from the attempt and still suffers the effects of any Evasive Maneuvers.
-
-[P]Once the advantage has been gained, on the following turn, the opponent may attempt to cancel out the advantage by using Gain the Advantage as well. This works as described earlier, but his check is one step more difficult for each time he or his opponent has successfully Gained the Advantage against the other.</Description>
+    <Description>Maneuver against one opponent to line up a better attack in a dogfight or pursuit. At speed 4 or higher in a vehicle of silhouette 1–4, make a Piloting check against one opponent. The check is [B]Easy ([DI])[b] if faster, [B]Average ([DI][DI])[b] at equal speeds, [B]Hard ([DI][DI][DI])[b] if one point slower, or [B]Daunting ([DI][DI][DI][DI])[b] if at least two points slower.[P]On success, ignore the penalties from your own and the opponent’s Evasive Maneuvers until the end of the following round. You also choose which defense zone your attack hits. On failure, the normal Evasive Maneuvers penalties still apply. On its next turn, the opponent may attempt to cancel the advantage by using this action in return. Increase the difficulty by one step for each time either has successfully used Gain the Advantage against the other.</Description>
     <Sources>
       <Source Page="234">Edge of the Empire Core Rulebook</Source>
       <Source Page="247">Age of Rebellion Core Rulebook</Source>
@@ -268,7 +256,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>JAM</Key>
     <Name>Jamming</Name>
-    <Description>The crewmember uses the vehicle's systems to jam the communications of enemy vehicles. On a successful check, the enemy most make a [B]Average ([DI][DI]) Computers check[b] to use their communication systems. The difficulty increases by one for each additional [SU][SU], and the jamming affects an additional target for each [AD] spent.</Description>
+    <Description>Use your vehicle’s systems to jam an enemy vehicle’s communications with an [B]Average ([DI][DI]) Computers check[b]. On success, the target must pass an [B]Average ([DI][DI]) Computers check[b] to use its communications. Increase that check’s difficulty by one for every additional [SU][SU] on your roll. Each [AD] you spend jams one additional target.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -289,7 +277,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>MANREP</Key>
     <Name>Manual Repairs</Name>
-    <Description>In some cases, repairs can be as simple as a sturdy metal plate welded over a damaged system. If the GM allows and the crewmember has the proper tools for the job, they can attempt to use the Damage Control action with Athletics rather than Mechanics. If successful, they may remove one point of hull trauma from the ship, plus one additional point for each additional [SU][SU]. Remember, this follows the limitations to Damage Control, and thus may only be attempted once per encounter.</Description>
+    <Description>Some damage can be patched in the field, for example by welding a plate over a damaged system. With the GM’s permission and the proper tools, make a [B]Hard ([DI][DI][DI]) Athletics check[b] to use Damage Control for hull trauma in place of Mechanics. On success, remove 1 hull trauma, plus 1 per additional [SU][SU]. This uses the single hull trauma repair attempt allowed by Damage Control per encounter.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -310,11 +298,11 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>MECHINCPOW</Key>
     <Name>Increase Power</Name>
-    <Description>Normally, the engines on a starfighter are optimized for speed and maneuverability. As a maneuver, an astromech can reconfigure this balance for a short period of time, routing additional power to the engines from other systems. This is useful when straight-line speed over maneuverability is needed, especially when trying to escape the Empire's fastest ships, or when the engines have suffered damage and the extra speed is needed simply to keep up. While risky, and hard on the ship, this extra boost of speed can make the difference between life and death. When an astromech performs Increase Power, the ship takes 2 system strain, and increases the ship's top speed by 1 for a number of turns equal the astromech's Intellect. The drawback is that this move reduces the craft's handling by 2, and the astromech may not perform a [B]Boot Shields[b] action in the same turn. Pilots should note that this maneuver can be combined with the Full Throttle talent, allowing an X-wing to briefly match the speed of an A-Wing!
+    <Description>Normally, the engines on a starfighter are optimized for speed and maneuverability. As a maneuver, an astromech can reconfigure this balance for a short period of time, routing additional power to the engines from other systems. This is useful when straight-line speed over maneuverability is needed, especially when trying to escape the Empire's fastest ships, or when the engines have suffered damage and the extra speed is needed simply to keep up. While risky, and hard on the ship, this extra boost of speed can make the difference between life and death. When an astromech performs Increase Power, the ship takes 2 system strain, and increases the ship's top speed by 1 for a number of turns equal to the astromech's Intellect. The drawback is that this move reduces the craft's handling by 2, and the astromech may not perform a [B]Boost Shields[b] action in the same turn. Pilots should note that this maneuver can be combined with the Full Throttle talent, allowing an X-wing to briefly match the speed of an A-Wing!
 
 [P]Multiple uses of Increase Power on the same ship do not stack.</Description>
     <Source Page="72">Stay on Target</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActionTypeValue>vaManeuver</ActionTypeValue>
     <PilotOnly>false</PilotOnly>
     <SilhLow>-1</SilhLow>
@@ -322,7 +310,6 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
     <SpeedLow>-1</SpeedLow>
     <SpeedHigh>-1</SpeedHigh>
     <Active>true</Active>
-    <RequiresSpeed>true</RequiresSpeed>
     <VehicleOnly>true</VehicleOnly>
     <Skills>
     </Skills>
@@ -368,12 +355,15 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>OVERBARR</Key>
     <Name>Overwhelming Barrage</Name>
-    <Description>The gunner disperses the vehicles fire to overwhelm the target with a multitude of shots, hitting it and every adjoining vehicle. This tactic is often used to overwhelm formations of enemy ships and vehicles.
+    <Description>The gunner disperses the vehicle’s fire to overwhelm the target with a multitude of shots, hitting it and every adjoining vehicle. This tactic is often used to overwhelm formations of enemy ships and vehicles.
 [P]When performing the Overwhelming Barrage action, the character fires all weapons of a single type (heavy turbolasers, medium ion cannons, etc.) within a single firing arc. This action requires at least two weapons to use, and cannot be used if there are not two weapons of a single type in the chosen firing arc. Although he is firing multiple weapons, he makes a single combat check, as per the rules for the [B]Performing a Combat Check with Vehicle Weapons action[b]. If the attack succeeds, the character may spend [AD] to deal one additional hit to one vehicle that is at short range from the original target, plus one additional vehicle for every 10 weapons involved in the attack. Vehicles hit in this way must have a silhouette equal to or higher than that of the original target. For example, firing 10 weapons allows the attacker to hit two additional targets with [AD], firing 20 weapons allows him to hit three additional targets, and so on. The extra hit can be triggered multiple times, but cannot target any ships that have already been hit during this action.
 
 [P]These hits deal the weapon's base damage, + 1 damage per [SU] on the check.</Description>
-    <Source Page="248">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="248">Age of Rebellion Core Rulebook</Source>
+      <Source Page="249">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActionTypeValue>vaAction</ActionTypeValue>
     <PilotOnly>false</PilotOnly>
     <SilhLow>5</SilhLow>
@@ -388,7 +378,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>PLOTCOURSE</Key>
     <Name>Plot Course</Name>
-    <Description>The crewmember studies the terrain ahead and plots a course that should take the vehicle safely through it. On a successful check, each success reduces the [SE] suffered for difficult terrain by 1.</Description>
+    <Description>Make an [B]Average ([DI][DI]) Astrogation check[b] or a [B]Hard ([DI][DI][DI]) Perception check[b] to find a route through difficult terrain. On success, remove [SE] caused by the terrain per [SU].</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -434,7 +424,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>SCANENEMY</Key>
     <Name>Scan the Enemy</Name>
-    <Description>The crewmember uses the ship's scanners to study the enemy. If successful, he learns what weapons the ship has, any modifications, and their system strain and hull trauma thresholds. If he spends [AD][AD] he can also learn their current system strain and hull trauma levels.</Description>
+    <Description>Make a [B]Hard ([DI][DI][DI]) Perception check[b] with the ship’s scanners. On success, learn the target’s weapons, modifications, and system strain and hull trauma thresholds. Spend [AD][AD] to learn its current system strain and hull trauma as well.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -455,7 +445,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>SLICE</Key>
     <Name>Slice Enemy's Systems</Name>
-    <Description>The crewmember uses powerful shipboard computers to attempt to disrupt the systems of an enemy vehicle. If successful, he reduces the defense of one zone on the target vehicle for one round per [SU]. A [TR] may be spent to disable a weapon system for one round, and [AD][AD] may be spent to inflict one system strain on the target vehicle.</Description>
+    <Description>Make a [B]Hard ([DI][DI][DI]) Computers check[b] with the ship’s computers. On success, reduce the enemy vehicle’s defense in one zone for one round per [SU]. You can spend [TR] to disable a weapon system for one round and [AD][AD] to inflict 1 system strain.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -476,7 +466,7 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
   <VehAction>
     <Key>SPOOFMISS</Key>
     <Name>Spoof Missiles</Name>
-    <Description>The crewmember tracks incoming attacks and uses vehicle systems to disrupt their tracking systems, or even times incoming missiles and drops flares and chaff at the opportune moment. If successful, any attacks against the crewmember's ship or vehicle using weapons with the Guided quality upgrade their difficulty by one (plus an additional upgrade for every additional [AD][AD]) until the start of the crewmember's next turn.</Description>
+    <Description>Disrupt an incoming projectile’s tracking with vehicle systems, or time the release of flares or chaff. Make an [B]Average ([DI][DI]) Computers check[b] or a [B]Hard ([DI][DI][DI]) Vigilance check[b]. On success, upgrade the difficulty of attacks against your ship or vehicle with Guided weapons once, plus one additional upgrade for every additional [AD][AD], until the start of your next turn.</Description>
     <Sources>
       <Source Page="237">Edge of the Empire Core Rulebook</Source>
       <Source Page="248">Age of Rebellion Core Rulebook</Source>
@@ -515,4 +505,77 @@ per success) per encounter. The difficulty of the Mechanics check is determined 
     <Skills>
     </Skills>
   </VehAction>
-  </VehActions>
+    <VehAction>
+    <Key>MOUNTCLIMB</Key>
+    <Name>Climb or Jump</Name>
+    <Description>Your mount must have Climb and be traveling at speed 2 or higher. Make a [B]Hard ([DI][DI][DI]) Athletics check[b], with situational modifiers set by the GM. On success the mount clears the obstacle or starts a long climb. On failure it does not complete the climb or jump. The GM may spend [DE] to make you fall regardless of success.</Description>
+    <Source Page="82">Stay on Target</Source>
+    <Custom>AddedItem</Custom>
+    <ActionTypeValue>vaAction</ActionTypeValue>
+    <PilotOnly>true</PilotOnly>
+    <SilhLow>-1</SilhLow>
+    <SilhHigh>3</SilhHigh>
+    <SpeedLow>2</SpeedLow>
+    <SpeedHigh>-1</SpeedHigh>
+    <Skills><Key>ATHL</Key></Skills>
+  </VehAction>
+  <VehAction>
+    <Key>MOUNTPUSH</Key>
+    <Name>Push</Name>
+    <Description>Your mount must have the Trample attack and be at speed 0 or 1. Make a [B]Hard ([DI][DI][DI]) Survival check[b] to push an object or vehicle of the mount’s silhouette. Reduce the difficulty by one step for each point of silhouette the target is smaller. A target one silhouette larger requires a [B]Daunting ([DI][DI][DI][DI]) Survival check[b]. The mount cannot push a target more than one silhouette larger than itself. On success, the obstacle is moved out of the way.</Description>
+    <Sources>
+      <Source Page="82">Stay on Target</Source>
+      <Source Page="73">Savage Spirits</Source>
+    </Sources>
+    <Custom>AddedItem</Custom>
+    <ActionTypeValue>vaAction</ActionTypeValue>
+    <PilotOnly>true</PilotOnly>
+    <SilhLow>2</SilhLow>
+    <SilhHigh>-1</SilhHigh>
+    <SpeedLow>0</SpeedLow>
+    <SpeedHigh>1</SpeedHigh>
+    <Skills><Key>SURV</Key></Skills>
+  </VehAction>
+  <VehAction>
+    <Key>MOUNTDAMCONT</Key>
+    <Name>Mounted Damage Control</Name>
+    <Description>Use Medicine or Survival in place of Mechanics for Damage Control, representing the application of stimpacks. The mount keeps its personal-scale wound and strain thresholds. If an effect would inflict system strain, the mount suffers that much strain.</Description>
+    <Source Page="82">Stay on Target</Source>
+    <Custom>AddedItem</Custom>
+    <ActionTypeValue>vaAction</ActionTypeValue>
+    <PilotOnly>true</PilotOnly>
+    <SilhLow>-1</SilhLow>
+    <SilhHigh>-1</SilhHigh>
+    <SpeedLow>-1</SpeedLow>
+    <SpeedHigh>-1</SpeedHigh>
+    <Skills><Key>MED</Key><Key>SURV</Key></Skills>
+  </VehAction>
+  <VehAction>
+    <Key>MOUNTCOMBAT</Key>
+    <Name>Attack with a Mount</Name>
+    <Description>Use Perform a Combat Check with Vehicle Weapons to attack with the mount’s natural weaponry, using Survival for the combat check. Alternatively, make a normal combat check using your own ranged or melee weapon.</Description>
+    <Source Page="82">Stay on Target</Source>
+    <Custom>AddedItem</Custom>
+    <ActionTypeValue>vaAction</ActionTypeValue>
+    <PilotOnly>true</PilotOnly>
+    <SilhLow>-1</SilhLow>
+    <SilhHigh>-1</SilhHigh>
+    <SpeedLow>-1</SpeedLow>
+    <SpeedHigh>-1</SpeedHigh>
+    <Skills><Key>SURV</Key></Skills>
+  </VehAction>
+  <VehAction>
+    <Key>MOUNTGAINADV</Key>
+    <Name>Mounted Gain the Advantage</Name>
+    <Description>At speed 4 or higher on a mount of silhouette 1–4, make a Survival check in place of Piloting. The check is [B]Easy ([DI])[b] if faster, [B]Average ([DI][DI])[b] at equal speeds, [B]Hard ([DI][DI][DI])[b] if one point slower, or [B]Daunting ([DI][DI][DI][DI])[b] if at least two points slower.[P]On success, ignore the penalties from your own and the opponent’s Evasive Maneuvers until the end of the following round. You also choose which defense zone your attack hits. On failure, the normal Evasive Maneuvers penalties still apply. On its next turn, the opponent may attempt to cancel the advantage by using this action in return. Increase the difficulty by one step for each time either has successfully used Gain the Advantage against the other.</Description>
+    <Source Page="82">Stay on Target</Source>
+    <Custom>AddedItem</Custom>
+    <ActionTypeValue>vaAction</ActionTypeValue>
+    <PilotOnly>true</PilotOnly>
+    <SilhLow>1</SilhLow>
+    <SilhHigh>4</SilhHigh>
+    <SpeedLow>4</SpeedLow>
+    <SpeedHigh>-1</SpeedHigh>
+    <Skills><Key>SURV</Key></Skills>
+  </VehAction>
+</VehActions>

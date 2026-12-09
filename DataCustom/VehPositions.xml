@@ -3,20 +3,32 @@
   <VehPosition>
     <Key>ASTRO</Key>
     <Name>Astromech</Name>
-    <Description />
+    <Description>A socketed PC astromech rolls its own initiative. It can take the listed actions, use the personal Assist maneuver, and make Gunnery checks if a weapon is available to it. It can take over piloting maneuvers if the cockpit pilot is occupied or incapacitated, and can take piloting actions if no one else is at the controls or the pilot orders it to.[P]A socketed NPC astromech acts on the pilot’s turn and adds [BO] to one of the pilot’s skill checks each turn through Assist. After rolling, the pilot can spend [AD][AD][AD] or [TR] for one successful astromech maneuver or action. For an action that requires a check, the droid counts as having rolled [SU] and neither [AD] nor [TH].</Description>
+    <Sources>
+      <Source Page="72">Stay on Target</Source>
+      <Source Page="73">Stay on Target</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Actions>
       <Key>ANGLEDEF</Key>
       <Key>MECHINCPOW</Key>
       <Key>PLOTCOURSE</Key>
       <Key>MECHWATCHBACK</Key>
       <Key>MECHTARGETLOCK</Key>
+      <Key>DAMCONT</Key>
+      <Key>COPILOT</Key>
+      <Key>BOOSTSHIELD</Key>
+      <Key>SCANENEMY</Key>
+      <Key>SPOOFMISS</Key>
+      <Key>COMBAT</Key>
     </Actions>
     <ForWeapon>false</ForWeapon>
   </VehPosition>
   <VehPosition>
     <Key>COMM</Key>
     <Name>Communications</Name>
-    <Description />
+    <Description>A crew member with access to the communications, sensors, or computer systems can jam communications, scan an opposing ship, or disrupt enemy systems.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>JAM</Key>
       <Key>SCANENEMY</Key>
@@ -26,7 +38,8 @@
   <VehPosition>
     <Key>COPILOT</Key>
     <Name>Co-Pilot</Name>
-    <Description />
+    <Description>The copilot operates auxiliary controls and manages systems to ease the pilot’s next Piloting check.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>COPILOT</Key>
     </Actions>
@@ -34,7 +47,8 @@
   <VehPosition>
     <Key>ENGINE</Key>
     <Name>Engineer</Name>
-    <Description />
+    <Description>A crew member can adjust or boost shields when their station gives them access to the controls. They can also attempt Damage Control or make Manual Repairs with appropriate tools.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>ANGLEDEF</Key>
       <Key>BOOSTSHIELD</Key>
@@ -45,7 +59,12 @@
   <VehPosition>
     <Key>FIRECTL</Key>
     <Name>Fire Control</Name>
-    <Description />
+    <Description>A gunner operating a ship of silhouette 5 or greater at speed 0–3 can coordinate weapons of one type into a Blanket, Concentrated, or Overwhelming Barrage. Each action has its own rules for valid weapons, arcs, and targets.</Description>
+    <Sources>
+      <Source Page="246">Age of Rebellion Core Rulebook</Source>
+      <Source Page="248">Age of Rebellion Core Rulebook</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Actions>
       <Key>BLANKBARR</Key>
       <Key>CONCBARR</Key>
@@ -55,7 +74,8 @@
   <VehPosition>
     <Key>GUN</Key>
     <Name>Gunner</Name>
-    <Description />
+    <Description>The gunner makes combat checks with a weapon they can operate. Use the skill required by that weapon. Each vehicle weapon can normally be fired once per round.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>COMBAT</Key>
     </Actions>
@@ -64,20 +84,31 @@
   <VehPosition>
     <Key>MOUNT</Key>
     <Name>Mount Rider</Name>
-    <Description />
+    <Description>Use Survival in place of Piloting for riding checks. With insufficient riding tack, the difficulty of checks made while riding upgrades once. Add the mount’s Trained Mount rating in [BO] to Survival checks made for riding actions, in addition to handling modifiers.[P]The mount acts on its rider’s turn. If left riderless during the encounter, it reverts to its normal NPC profile. It uses its personal-scale defenses, soak, wounds, and strain. A mount takes ordinary strain in place of system strain.</Description>
+    <Sources>
+      <Source Page="81">Stay on Target</Source>
+      <Source Page="82">Stay on Target</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Actions>
       <Key>ACCDEC</Key>
       <Key>FLYDRIVE</Key>
       <Key>EVASMAN</Key>
       <Key>STAY</Key>
       <Key>PUNCH</Key>
+      <Key>MOUNTGAINADV</Key>
+      <Key>MOUNTDAMCONT</Key>
+      <Key>MOUNTCOMBAT</Key>
+      <Key>MOUNTCLIMB</Key>
+      <Key>MOUNTPUSH</Key>
     </Actions>
     <ForMount>true</ForMount>
   </VehPosition>
   <VehPosition>
     <Key>NAV</Key>
     <Name>Navigator</Name>
-    <Description />
+    <Description>The navigator uses Astrogation or Perception to plot a route that reduces the effects of difficult terrain.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>PLOTCOURSE</Key>
     </Actions>
@@ -85,7 +116,8 @@
   <VehPosition>
     <Key>ORD</Key>
     <Name>Ordnance</Name>
-    <Description />
+    <Description>A crew member can use sensors or countermeasures to make Guided attacks harder to land.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>SPOOFMISS</Key>
     </Actions>
@@ -93,12 +125,13 @@
   <VehPosition>
     <Key>PILOT</Key>
     <Name>Pilot</Name>
-    <Description />
+    <Description>A ship or vehicle can benefit from only one Pilot Only action in a round. A vehicle of silhouette 1–4 can benefit from a second Pilot Only maneuver in the same round by taking 2 system strain. A lone pilot still has to obtain the extra maneuver normally. If there are two pilots, each can take a Pilot Only maneuver and only the vehicle pays the strain. A vehicle of silhouette 5 or higher can benefit from only one Pilot Only maneuver per round.</Description>
     <Sources>
-      <Source Page="237">Edge of the Empire Core Rulebook</Source>
-      <Source Page="248">Age of Rebellion Core Rulebook</Source>
-      <Source Page="241">Force and Destiny Core Rulebook</Source>
+      <Source Page="232">Edge of the Empire Core Rulebook</Source>
+      <Source Page="245">Age of Rebellion Core Rulebook</Source>
+      <Source Page="238">Force and Destiny Core Rulebook</Source>
     </Sources>
+    <Custom>CustomItem</Custom>
     <Actions>
       <Key>ACCDEC</Key>
       <Key>FLYDRIVE</Key>
@@ -111,7 +144,8 @@
   <VehPosition>
     <Key>TACT</Key>
     <Name>Tactician</Name>
-    <Description />
+    <Description>A crew member can use Leadership or Discipline to direct allied weapons fire even when they are not firing a weapon themselves.</Description>
+    <Custom>DescOnly</Custom>
     <Actions>
       <Key>FIREDISC</Key>
     </Actions>
