@@ -7,7 +7,7 @@
 
 Systems Patrol Craft are defined as capital ships without hyperdrives, measuring between 100 and 250 meters in length and with a crew of between four and twenty: a typical example is the IPV-1 produced by Sienar Fleet Systems. Fast and maneuverable, these ships are designed primarily to catch and overpower fleeing ships—especially smugglers—before they can make the jump to lightspeed, but their impressive sublight speed also enables them to intercept attacking forces as they arrive in the star system they are guarding. In such situations, they are capable of skirmishing with small capital ships up to the size of frigates and corvettes, although they are not agile enough to dogfight with starfighters, or powerful enough to take on cruisers. </Description>
   <Source Page="93">Beyond the Rim</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -60,7 +60,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
           <DefZone />
         </Quality>
       </Qualities>
-      <Key>LASERPTDEF</Key>
+      <Key>IPVTURBOPD</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -84,7 +84,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
           <DefZone />
         </Quality>
       </Qualities>
-      <Key>LASERPTDEF</Key>
+      <Key>IPVTURBOPD</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -108,7 +108,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
           <DefZone />
         </Quality>
       </Qualities>
-      <Key>LASERPTDEF</Key>
+      <Key>IPVTURBOPD</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -132,7 +132,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
           <DefZone />
         </Quality>
       </Qualities>
-      <Key>LASERPTDEF</Key>
+      <Key>IPVTURBOPD</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -148,7 +148,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
       <Location>Forward</Location>
       <Retractable>false</Retractable>
       <Qualities />
-      <Key>CML</Key>
+      <Key>IPVCML</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>

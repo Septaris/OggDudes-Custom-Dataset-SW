@@ -7,7 +7,7 @@ Initially produced during the height of the Clone Wars, the AT-AP self-propelled
 [P]The AT-AP's main gun is a powerful, long-range mass driver mounted in the forward hull. This big cannon throws a solid durasteel penetrator at hypersonic speeds over extreme distances and, with proper targeting data, can hit targets beyond visual range. To keep the mass driver on target, the AT-AP is equipped with a sophisticated targeting and data-relay suite combined with integrated recoil compensation and gyrostabilization systems. The deadly accuracy exhibited by these walkers during the Clone Wars earned the AT-AP the nickname "Sniper Tank." In addition to the mass driver, the AT-AP mounts a heavy laser cannon in an open-topped, dorsal-mounted turret for short-range anti-vehicle work and an underslung heavy repeating blaster to protect itself from enemy troops and droids.
 [P]Production of the AT-AP has continued since the fall of the Republic, and the dangerous little walker was adopted by the Imperial Army to support its new AT-AT and AT-ST walkers. New units are still produced today, primarily in older Kuat Drive Yards facilities in the Outer Rim Territories.</Description>
   <Source Page="55">Knights of Fate</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -72,7 +72,7 @@ Initially produced during the height of the Clone Wars, the AT-AP self-propelled
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
-      <Key>BLASTHVYREP</Key>
+      <Key>VEHBLASTHVYREP</Key>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>

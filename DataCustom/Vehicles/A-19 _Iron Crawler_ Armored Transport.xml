@@ -9,7 +9,7 @@ Following the loss of several mining facilities and digger crawlers in the Outer
 
 [P]A rugged, heavily armed and armored tracked vehicle, the A-19 is powered by a scaled-down version of the nuclear fission reactor found in the digger crawler. Dependable and easily maintained and repaired, the Iron Crawler can operate for extended periods in the harshest climes. Armed with a heavy blaster cannon, auto-blaster, and concussion grenade launcher, the A-19 can deal with virtually any ground-based threat it is likely to encounter on the fringe.</Description>
   <Source Page="106">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Armored Personnel Carrier</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -70,8 +70,21 @@ Following the loss of several mining facilities and digger crawlers in the Outer
       <Turret>false</Turret>
       <Location>Top</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
+        </Quality>
+      </Qualities>
       <Key>CONGRENLAUNCH</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>AUTOBLAST</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>

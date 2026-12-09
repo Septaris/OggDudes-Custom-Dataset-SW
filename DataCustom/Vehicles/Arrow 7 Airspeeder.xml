@@ -7,7 +7,7 @@
 
 The Arrow-7 airspeeder is manufactured and sold by Aratech Repulsor Company. It requires one pilot to operate, and has room for three passengers. The back of the airspeeder contains enough room to mount a rack of blaster rifles.</Description>
   <Source Page="87">Jewel of Yavin</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -55,7 +55,7 @@ The Arrow-7 airspeeder is manufactured and sold by Aratech Repulsor Company. It 
       <Location>Aft</Location>
       <Retractable>false</Retractable>
       <Qualities />
-      <Key>BLASTLTREP</Key>
+      <Key>VEHBLASTLTREPEXT</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>

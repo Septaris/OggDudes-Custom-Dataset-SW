@@ -7,7 +7,7 @@ The I-C4a is a smaller, militarized version of the massive I-C2 Civil-Industrial
 [P]An on-board droid brain programmed for construction and civil engineering controls the fabrication and construction system. In addition, two combat engineers ride along in an open-air cockpit to monitor the power, propulsion, and control systems.
 [P]The Imperial Army owns the majority of I-C4a units, officially classifying them as restricted military-grade materiel. As such, they receive regular memory wipes. Those units that have fallen into civilian or Rebel hands develop fast-talking, obsessive, often distracted personalities and speak in a dense mix of engineering jargon and scientific technobabble.</Description>
   <Source Page="56">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Droid-Operated Vehicle</Type>
   <Categories>
     <Category>Tracked Vehicle</Category>
@@ -45,7 +45,7 @@ The I-C4a is a smaller, militarized version of the massive I-C2 Civil-Industrial
         <Starboard>true</Starboard>
       </FiringArcs>
       <Location>Dorsal</Location>
-      <Key>BLASTHVYREP</Key>
+      <Key>VEHBLASTHVYREP</Key>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Close</SensorRange>

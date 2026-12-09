@@ -10,7 +10,7 @@ A militarized version of Aratech's successful 74-Y speeder bike, the 74-Z is a h
     <Source Page="250">Edge of the Empire Core Rulebook</Source>
     <Source Page="263">Age of Rebellion Core Rulebook</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>25 meters</MaxAltitude>
   <SensorRangeValue>srClose</SensorRangeValue>
   <Crew>One Pilot</Crew>
@@ -36,7 +36,7 @@ A militarized version of Aratech's successful 74-Y speeder bike, the 74-Z is a h
   <SinglePilot>true</SinglePilot>
   <VehicleWeapons>
     <VehicleWeapon>
-      <Key>BLASTLTREP</Key>
+      <Key>VEHBLASTLTREPEXT</Key>
       <Location>Forward</Location>
       <FiringArcs>
         <Fore>true</Fore>

@@ -7,7 +7,7 @@
 
 A product of the same SFS/Cygnus Spaceworks collaboration that produced the T-4a Lambda-class shuttle, the Sentinel-class is the Imperial Navy's primary assault ship and landing craft. Similar to the Lambda-class in form and function, these ships are heavily armored and shielded and mount powerful engines that make the ship surprisingly fast and agile for a vessel of its size and mass. Sentinels can carry up to six squads of stormtroopers, along with all of their equipment, or an equivalent amount of cargo including small vehicles such as speederbikes and even AT-ST walkers.</Description>
   <Source Page="273">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -101,7 +101,7 @@ A product of the same SFS/Cygnus Spaceworks collaboration that produced the T-4a
       <Location>Ventral</Location>
       <Retractable>true</Retractable>
       <Qualities />
-      <Key>BLASTHVYREP</Key>
+      <Key>VEHBLASTHVYREP</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>

@@ -7,7 +7,7 @@ Originally conceived by the legendary Walex Blissex as a Star Destroyer escort i
 [P]
 The 600-meter Star Destroyer packs incredible firepower, and it is equally comfortable performing system patrol, orbital bombardment, anti-ship, and escort missions. Its relatively low price point enables the Empire to send [I]Gladiators [i] throughout the Outer Rim, where they are unlikely to encounter anything more threatening than pirates in converted haulers or salvaged starfighters.</Description>
   <Source Page="78">Friends Like These</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Star Destroyer</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -53,7 +53,7 @@ The 600-meter Star Destroyer packs incredible firepower, and it is equally comfo
         </Quality>
       </Qualities>
       <Key>TURBOLT</Key>
-      <Count>12</Count>
+      <Count>6</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -69,7 +69,7 @@ The 600-meter Star Destroyer packs incredible firepower, and it is equally comfo
         </Quality>
       </Qualities>
       <Key>TURBOLT</Key>
-      <Count>12</Count>
+      <Count>6</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -114,6 +114,12 @@ The 600-meter Star Destroyer packs incredible firepower, and it is equally comfo
         <Port>true</Port>
         <Starboard>true</Starboard>
       </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>10</Count>
     </VehicleWeapon>

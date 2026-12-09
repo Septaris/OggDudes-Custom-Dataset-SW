@@ -52,7 +52,7 @@ control can be transferred to the forward RSO position,
 but this is typically only used to escape in dire
 combat situations.</Description>
   <Source Page="51">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Walker</Category>
@@ -102,8 +102,8 @@ combat situations.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
+      <Turret>true</Turret>
+      <Location>Chin</Location>
       <Retractable>false</Retractable>
       <Qualities />
       <Key>AUTOBLAST</Key>

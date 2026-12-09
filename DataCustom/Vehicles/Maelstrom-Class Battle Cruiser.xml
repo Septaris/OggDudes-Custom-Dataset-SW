@@ -60,7 +60,7 @@ mothballed ships still exist, and at least one of them,
 a scarred old warhorse named Simoom, has found a
 home in the Alliance Navy.</Description>
   <Source Page="57">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Battlecruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -265,7 +265,7 @@ home in the Alliance Navy.</Description>
           <Count>3</Count>
         </Quality>
       </Qualities>
-      <Key>ACML</Key>
+      <Key>MAELSTROMACML</Key>
       <Count>10</Count>
     </VehicleWeapon>
     <VehicleWeapon>

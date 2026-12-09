@@ -7,7 +7,7 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
 [P]Munificent-class frigates are almost entirely automated. They have a nominal crew of around 200, who see to maintenance and daily running of the ship. The rest of the ships’ interior space is given over to machinery, redundant systems, hangar facilities for the four squadrons of vulture droids typically carried, and storage space for thousands of battle droids.
 [P]These ships are more than a match for anything the Republic Navy possesses of similar size and force. Munificents have been at space for decades protecting the Banking Clan’s far-flung assets, and their crews have more experience fighting and surviving in space than most of the Republic Navy and GAR.</Description>
   <Source Page="77">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Starship</Category>
@@ -99,6 +99,7 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
         <Aft>true</Aft>
         <Starboard>true</Starboard>
       </FiringArcs>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Key>TURBOLT</Key>
       <Count>10</Count>
@@ -108,7 +109,7 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
         <Port>true</Port>
       </FiringArcs>
       <Location>Port</Location>
-      <Key>FLAKMED</Key>
+      <Key>FLAKMEDCW</Key>
       <Count>6</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -116,7 +117,7 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
         <Starboard>true</Starboard>
       </FiringArcs>
       <Location>Starboard</Location>
-      <Key>FLAKMED</Key>
+      <Key>FLAKMEDCW</Key>
       <Count>6</Count>
     </VehicleWeapon>
     <VehicleWeapon>

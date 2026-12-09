@@ -5,7 +5,7 @@
   <Description>[H3][I]FireStar II[i]-Class Orbital Defense Station[h3]
 The [I]FireStar II[i]-class battle station was designed to provide concentrated firepower from a smaller, less expensive, and more easily produced station than the original FireStar.</Description>
   <Source Page="89">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Space Station</Type>
   <Categories>
     <Category>Station</Category>
@@ -144,6 +144,13 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
         <Fore>true</Fore>
       </FiringArcs>
       <Location>Forward</Location>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>2</Count>
     </VehicleWeapon>
@@ -152,6 +159,13 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
         <Aft>true</Aft>
       </FiringArcs>
       <Location>Aft</Location>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>2</Count>
     </VehicleWeapon>
@@ -160,6 +174,13 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
         <Port>true</Port>
       </FiringArcs>
       <Location>Port</Location>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>2</Count>
     </VehicleWeapon>
@@ -167,6 +188,14 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
       <FiringArcs>
         <Starboard>true</Starboard>
       </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>2</Count>
     </VehicleWeapon>
@@ -178,6 +207,13 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
         <Starboard>true</Starboard>
       </FiringArcs>
       <Location>UpperRing</Location>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>4</Count>
     </VehicleWeapon>
@@ -189,6 +225,13 @@ The [I]FireStar II[i]-class battle station was designed to provide concentrated 
         <Starboard>true</Starboard>
       </FiringArcs>
       <Location>LowerRing</Location>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>4</Count>
     </VehicleWeapon>

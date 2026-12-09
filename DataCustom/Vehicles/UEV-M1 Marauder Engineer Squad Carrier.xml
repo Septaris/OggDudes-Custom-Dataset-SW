@@ -7,7 +7,7 @@ The Marauder engineer squad carrier by SoroSuub is a medium armored repulsorlift
 [P]Along with transporting combat engineers safely into the field, this durable vehicle can provide anti-personnel and light anti-vehicle support with its built-in weapon systems. Its standard load-out includes a forward-mounted fixed-position auto-blaster, a pintle-mounted heavy repeating blaster forward of the dorsal hatch, and a retractable turret-mounted rapid-fire concussion grenade launcher operated by the co-pilot. In addition, each side of the hull has firing ports from which the embarked personnel can fire their personal weapons in the case of heavy enemy activity.
 [P]Marauders are often outfitted with large, articulated excavator blades like those used on the T2-E and AT-CE, and an optional repulsor trailer can be towed to haul extra tools and engineering equipment.</Description>
   <Source Page="55">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Armored Personnel Carrier</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -43,7 +43,7 @@ The Marauder engineer squad carrier by SoroSuub is a medium armored repulsorlift
         <Starboard>true</Starboard>
       </FiringArcs>
       <Location>Dorsal</Location>
-      <Key>BLASTHVYREP</Key>
+      <Key>VEHBLASTHVYREP</Key>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -54,7 +54,7 @@ The Marauder engineer squad carrier by SoroSuub is a medium armored repulsorlift
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
-      <Key>CONGRENLAUNCH</Key>
+      <Key>UEVCONGRENLAUNCH</Key>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>No Sensors</SensorRange>

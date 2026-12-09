@@ -12,7 +12,7 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
     <Source Page="283">Age of Rebellion Core Rulebook</Source>
     <Source Page="267">Force and Destiny Core Rulebook</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Star Destroyer</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -155,7 +155,12 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
       <Turret>false</Turret>
       <Location>Unspecified</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>0</Count>
+        </Quality>
+      </Qualities>
       <Key>ACML</Key>
       <Count>20</Count>
     </VehicleWeapon>

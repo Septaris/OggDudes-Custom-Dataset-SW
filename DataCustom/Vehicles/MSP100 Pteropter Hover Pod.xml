@@ -7,7 +7,7 @@
 Based off the design originally used by Trandoshans in their hunts on their hunts on their homeworld and surrounding colonies, the Pteropter is perfectly suited for short exploratory expeditions. With open-air cockpits, camouflage pain jobs, and mounted floodlights, the Rebel Alliance has acquired a number of these antiquated models over the years for scouting temperate yet treacherous planets.</Description>
   <Source Page="54">Onslaught at Arda I</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -68,7 +68,7 @@ Based off the design originally used by Trandoshans in their hunts on their hunt
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
-      <Location>Unspecified</Location>
+      <Location>Forward</Location>
       <Retractable>false</Retractable>
       <Qualities>
         <Quality>
