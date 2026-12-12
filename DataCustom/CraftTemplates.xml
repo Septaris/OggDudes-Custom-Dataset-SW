@@ -2,12 +2,18 @@
 <CraftTemplates>
   <CraftTemplate>
     <Key>ALCHPOACID</Key>
+    <Custom>CustomItem</Custom>
     <Name>Acid</Name>
     <Description>
       [H3]Acid[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      This acid affects only living tissue. When exposed, the target makes a [B]Hard ([DI][DI][DI]) Resilience check[b]. On failure, they suffer 2 wounds at the start of each of their next three turns, plus one additional round per [TH].
+      [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="81">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>600</MaterialCost>
     <MaterialRarity>6</MaterialRarity>
@@ -28,19 +34,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>Target must make [B]Hard ([DI][DI][DI]) Resilience check[b]. If failed, takes 2 wound at start of turn for 3 rounds, plus 1 round per [TH] rolled.</MiscDesc>
+          <MiscDesc>
+            This acid affects only living tissue. When exposed, the target makes a [B]Hard ([DI][DI][DI]) Resilience check[b]. On failure, they suffer 2 wounds at the start of each of their next three turns, plus one additional round per [TH].
+            [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOFIRE</Key>
+    <Custom>CustomItem</Custom>
     <Name>Draught of Fire</Name>
     <Description>
       [H3]Draught of Fire[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      When consumed, harmless flames cover the user, who ignores damage from fire and flames. Their unarmed attacks gain Burn 4 or increase existing Burn by 1. This lasts one round, or 30 minutes in narrative time.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="81">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>400</MaterialCost>
     <MaterialRarity>5</MaterialRarity>
@@ -61,19 +76,27 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>For the next round (or 30 minutes), user's unarmed attacks gain Burn 4, or add +1 if Burn is already possessed.</MiscDesc>
+          <MiscDesc>
+            When consumed, harmless flames cover the user, who ignores damage from fire and flames. Their unarmed attacks gain Burn 4 or increase existing Burn by 1. This lasts one round, or 30 minutes in narrative time.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOHEAL</Key>
+    <Custom>CustomItem</Custom>
     <Name>Healing Potion</Name>
     <Description>
       [H3]Healing Potion[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      When consumed, the user immediately heals one Critical Injury of severity [B]Hard ([DI][DI][DI])[b] or lower. It can heal Maimed, but a lost limb does not grow back.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="81">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>1000</MaterialCost>
     <MaterialRarity>5</MaterialRarity>
@@ -94,19 +117,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When consumed, one Critical Injury of severity [B]Hard ([DI][DI][DI])[b] or less is healed.</MiscDesc>
+          <MiscDesc>
+            When consumed, the user immediately heals one Critical Injury of severity [B]Hard ([DI][DI][DI])[b] or lower. It can heal Maimed, but a lost limb does not grow back.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOPOI</Key>
+    <Custom>CustomItem</Custom>
     <Name>Poison</Name>
     <Description>
       [H3]Poison[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      The target immediately makes an [B]Average ([DI][DI]) Resilience check[b]. On failure, they suffer 5 wounds and 1 strain per [TH].
+      [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="81">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>500</MaterialCost>
     <MaterialRarity>4</MaterialRarity>
@@ -127,19 +159,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>Target must immediately make an [B]Average ([DI][DI]) Resilience check[b].  If failed, suffer 5 wounds plus 1 strain per [TH].</MiscDesc>
+          <MiscDesc>
+            The target immediately makes an [B]Average ([DI][DI]) Resilience check[b]. On failure, they suffer 5 wounds and 1 strain per [TH].
+            [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOSTIM</Key>
+    <Custom>CustomItem</Custom>
     <Name>Stimulant</Name>
     <Description>
       [H3]Stimulant[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      When consumed, increase the user's strain threshold by 5 for the rest of the encounter, or one hour in narrative time.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="83">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>400</MaterialCost>
     <MaterialRarity>4</MaterialRarity>
@@ -160,19 +201,27 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When consumed, target increases strain threshold by 5 for remainder of encounter (or one hour).</MiscDesc>
+          <MiscDesc>
+            When consumed, increase the user's strain threshold by 5 for the rest of the encounter, or one hour in narrative time.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOVIGOR</Key>
+    <Custom>CustomItem</Custom>
     <Name>Elixir of Vigor</Name>
     <Description>
       [H3]Elixir of Vigor[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      When consumed, increase the user's Brawn by 1 and reduce their Willpower by 1 until the end of the following round.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="81">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>600</MaterialCost>
     <MaterialRarity>6</MaterialRarity>
@@ -193,19 +242,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When consumed, Brawn is increased by 1 and Willpower is decreased by 1.  This effect lasts until the end of the following round.</MiscDesc>
+          <MiscDesc>
+            When consumed, increase the user's Brawn by 1 and reduce their Willpower by 1 until the end of the following round.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOWAT</Key>
+    <Custom>CustomItem</Custom>
     <Name>Water of Life</Name>
     <Description>
       [H3]Water of Life[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      When consumed, the user heals all wounds and strain. If applied to someone who died during the current encounter, they may immediately attempt a [B]Daunting ([DI][DI][DI][DI]) Discipline or Resilience check[b]. On success, they return to life and heal one Critical Injury of their choice.
+      [P]Alternatively, consume it during a Force power check to suffer 1 Conflict and add [LI][DA] to the result, or [LI][LI][DA][DA] on a Conjure check.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="83">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>1000</MaterialCost>
     <MaterialRarity>10</MaterialRarity>
@@ -226,25 +284,29 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When consumed, target heals all wounds and strain they are currently suffering.</MiscDesc>
-        </Mod>
-        <Mod>
-          <MiscDesc>If target died during the current encounter, target makes a [B]Daunting ([DI][DI][DI][DI]) Discipline[b] or [B]Resilience check[b]. If successful, they come back to life and heal one Critical Injury.</MiscDesc>
-        </Mod>
-        <Mod>
-          <MiscDesc>If consumed while making a Force power check, suffer 1 Conflict and gain [LI][DA].  If making a Conjure check, add [LI][LI][DA][DA] instead.</MiscDesc>
+          <MiscDesc>
+            When consumed, the user heals all wounds and strain. If applied to someone who died during the current encounter, they may immediately attempt a [B]Daunting ([DI][DI][DI][DI]) Discipline or Resilience check[b]. On success, they return to life and heal one Critical Injury of their choice.
+            [P]Alternatively, consume it during a Force power check to suffer 1 Conflict and add [LI][DA] to the result, or [LI][LI][DA][DA] on a Conjure check.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOWEAK</Key>
+    <Custom>CustomItem</Custom>
     <Name>Weakening Potion</Name>
     <Description>
       [H3]Weakening Potion[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      The target immediately makes an [B]Average ([DI][DI]) Resilience check[b]. On failure, halve their normal wound and strain thresholds, rounding up, for the rest of the encounter or one hour in narrative time. Increase the duration by one hour per [TH].
+      [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="83">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>1000</MaterialCost>
     <MaterialRarity>6</MaterialRarity>
@@ -265,19 +327,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>Target must immediately make an [B]Average ([DI][DI]) Resilience check[b].  If failed, wound and strain threshold is reduced by half (rounding up) for remainder of encounter (or one hour), increased once per [TH] rolled.</MiscDesc>
+          <MiscDesc>
+            The target immediately makes an [B]Average ([DI][DI]) Resilience check[b]. On failure, halve their normal wound and strain thresholds, rounding up, for the rest of the encounter or one hour in narrative time. Increase the duration by one hour per [TH].
+            [P]One dose can be mixed into food or drink or applied to a sharp Brawl or Melee weapon that can deliver it into the target's bloodstream. At the GM's discretion, a suitable projectile weapon can also deliver the dose. The first hit that inflicts at least 1 wound delivers the dose, which is then expended.
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHPOWILL</Key>
+    <Custom>CustomItem</Custom>
     <Name>Potion of Wills</Name>
     <Description>
       [H3]Potion of Wills[h3]
-      This is an alchemical potion template.  Please enter the description of the finished potion here.
+      This poison must be ingested and cannot be delivered by a weapon. The target makes an [B]Average ([DI][DI]) Discipline check[b]. On failure, treat their Willpower as 0 for the rest of the encounter or one hour in narrative time. The GM may also have them willingly follow instructions. Increase the duration by one hour per [TH].
+      [P]A dose is expended after one use or application.
     </Description>
-    <Source Page="81">Unlimited Power</Source>
+    <Sources>
+      <Source Page="83">Unlimited Power</Source>
+      <Source Page="82">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyPotion</TempType>
     <MaterialCost>1000</MaterialCost>
     <MaterialRarity>8</MaterialRarity>
@@ -298,22 +369,26 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>Target must make an [B]Average ([DI][DI]) Discipline check[b].  If failed, Willpower is counted as 0 for remainder of encounter or 1 hour, increased once per [TH] rolled.</MiscDesc>
-        </Mod>
-        <Mod>
-          <MiscDesc>Cannot be applied to a weapon.  Potion must be ingested</MiscDesc>
+          <MiscDesc>
+            This poison must be ingested and cannot be delivered by a weapon. The target makes an [B]Average ([DI][DI]) Discipline check[b]. On failure, treat their Willpower as 0 for the rest of the encounter or one hour in narrative time. The GM may also have them willingly follow instructions. Increase the duration by one hour per [TH].
+            [P]A dose is expended after one use or application.
+          </MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALFATE</Key>
+    <Custom>CustomItem</Custom>
     <Name>Talisman of Fate</Name>
     <Description>
       [H3]Talisman of Fate[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      When the GM flips a Destiny Point to upgrade the ability or difficulty of a skill check involving the user, the user may downgrade the difficulty of that check once. The Destiny Point stays flipped. The talisman disintegrates after one use.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>4000</MaterialCost>
     <MaterialRarity>6</MaterialRarity>
@@ -334,7 +409,7 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When the GM flips a Destiny Point to upgrade the ability or difficulty of a skill check involving the user, the user may downgrade the difficulty of the check.</MiscDesc>
+          <MiscDesc>When the GM flips a Destiny Point to upgrade the ability or difficulty of a skill check involving the user, the user may downgrade the difficulty of that check once. The Destiny Point stays flipped. The talisman disintegrates after one use.</MiscDesc>
         </Mod>
       </BaseMods>
       <Mod>
@@ -344,12 +419,16 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALFEAR</Key>
+    <Custom>CustomItem</Custom>
     <Name>Fetish of Fear</Name>
     <Description>
       [H3]Fetish of Fear[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      When an enemy attempts to move into engaged range of the user, the user may require them to make an [B]Average ([DI][DI]) fear check[b] as an out-of-turn incidental. On success, they may move as planned. On failure, they cannot perform that maneuver, but may perform another one.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>300</MaterialCost>
     <MaterialRarity>4</MaterialRarity>
@@ -370,19 +449,23 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>Target an enemy attempting to move within engaged range to make an [B]Average ([DI][DI]) Fear check[b] as an out-of-turn incidental.  If failed, target cannot perform the move maneuver.</MiscDesc>
+          <MiscDesc>When an enemy attempts to move into engaged range of the user, the user may require them to make an [B]Average ([DI][DI]) fear check[b] as an out-of-turn incidental. On success, they may move as planned. On failure, they cannot perform that maneuver, but may perform another one.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALHEAL</Key>
+    <Custom>CustomItem</Custom>
     <Name>Healing Accelerant</Name>
     <Description>
       [H3]Healing Accelerant[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      While the talisman is active, whenever the user recovers wounds or strain, they recover one additional wound or strain of the same kind.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>600</MaterialCost>
     <MaterialRarity>5</MaterialRarity>
@@ -403,19 +486,23 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When recovering strain or wounds, may recover that amount plus 1 instead.</MiscDesc>
+          <MiscDesc>While the talisman is active, whenever the user recovers wounds or strain, they recover one additional wound or strain of the same kind.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALNEURAL</Key>
+    <Custom>CustomItem</Custom>
     <Name>Neural Charm</Name>
     <Description>
       [H3]Neural Charm[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      While wearing the charm, the user may suffer strain up to their Intellect on a Knowledge check and add one [BO] per strain suffered this way.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>1200</MaterialCost>
     <MaterialRarity>7</MaterialRarity>
@@ -436,19 +523,23 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When user makes a Knowledge check, may suffer strain up to Intellect to add that many [BO] to check.</MiscDesc>
+          <MiscDesc>While wearing the charm, the user may suffer strain up to their Intellect on a Knowledge check and add one [BO] per strain suffered this way.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALPOWER</Key>
+    <Custom>CustomItem</Custom>
     <Name>Amulet of Power</Name>
     <Description>
       [H3]Amulet of Power[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      Roll one additional [FO] on a Force power check or on a skill check to which the user is already adding [FO]. The talisman crumbles after one use.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>500</MaterialCost>
     <MaterialRarity>6</MaterialRarity>
@@ -469,19 +560,23 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>User may employ talisman to roll 1 additional [FO] when making a Force power check or a skill check.  The talisman then crumbles to dust.</MiscDesc>
+          <MiscDesc>Roll one additional [FO] on a Force power check or on a skill check to which the user is already adding [FO]. The talisman crumbles after one use.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALPROT</Key>
+    <Custom>CustomItem</Custom>
     <Name>Protective Amulet</Name>
     <Description>
       [H3]Protective Amulet[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      While the amulet is active, the user ignores environmental effects such as fire, acid, and corrosive atmospheres. They act as though in standard gravity and can breathe underwater and in a vacuum. Weapons attacking them lose the benefit of the Burn quality for that attack.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>300</MaterialCost>
     <MaterialRarity>4</MaterialRarity>
@@ -502,19 +597,23 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>User may ignore environmental affects such as fire, acid, and corrosive atmosphere.  They act as if in a standard gravity field, may breathe underwater and in a vacuum, and may ignore the Burn quality when hit by an attack.</MiscDesc>
+          <MiscDesc>While the amulet is active, the user ignores environmental effects such as fire, acid, and corrosive atmospheres. They act as though in standard gravity and can breathe underwater and in a vacuum. Weapons attacking them lose the benefit of the Burn quality for that attack.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALRESIST</Key>
+    <Custom>CustomItem</Custom>
     <Name>Token of Resistance</Name>
     <Description>
       [H3]Token of Resistance[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      When an opposed social skill check targeting the user uses a Force power to perform or augment the check, the user may make the opponent roll one fewer [FO]. If too few dice remain to make the check or activate the power, the check automatically fails.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>1800</MaterialCost>
     <MaterialRarity>9</MaterialRarity>
@@ -535,24 +634,28 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When user is targeted by an opposed social skill check where a Force power is involved, the opposing character rolls one fewer [FO].</MiscDesc>
+          <MiscDesc>When an opposed social skill check targeting the user uses a Force power to perform or augment the check, the user may make the opponent roll one fewer [FO]. If too few dice remain to make the check or activate the power, the check automatically fails.</MiscDesc>
         </Mod>
       </BaseMods>
     </GearProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>ALCHTALSHIELD</Key>
+    <Custom>CustomItem</Custom>
     <Name>Shield Amulet</Name>
     <Description>
       [H3]Shield Amulet[h3]
-      This is an alchemical talisman template.  Please enter the description of the finished talisman here.
+      Once per session, when the user would suffer damage from an attack performed or augmented with a Force power, they may reduce the damage by half, rounding up.
     </Description>
-    <Source Page="84">Unlimited Power</Source>
+    <Sources>
+      <Source Page="84">Unlimited Power</Source>
+      <Source Page="85">Unlimited Power</Source>
+    </Sources>
     <TempType>ctAlchemyTalisman</TempType>
     <MaterialCost>1000</MaterialCost>
     <MaterialRarity>8</MaterialRarity>
     <MaterialRestricted>false</MaterialRestricted>
-    <TimeHours>5</TimeHours>
+    <TimeHours>2</TimeHours>
     <CheckSkills>
       <Key>DISC</Key>
       <Key>LORE</Key>
@@ -568,7 +671,7 @@
       <Rarity>-1</Rarity>
       <BaseMods>
         <Mod>
-          <MiscDesc>When taking damage involving a Force power in some way, may choose to reduce damage taken by half (rounding up).</MiscDesc>
+          <MiscDesc>Once per session, when the user would suffer damage from an attack performed or augmented with a Force power, they may reduce the damage by half, rounding up.</MiscDesc>
         </Mod>
       </BaseMods>
       <Mod>
@@ -578,10 +681,12 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>ARMORAUG</Key>
+    <Custom>CustomItem</Custom>
     <Name>Augmentative Armor</Name>
     <Description>
       [H3]Augmentative Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Heavy armor that provides both soak and substantial defense, with room for attachments.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -593,7 +698,7 @@
       <Difficulty>5</Difficulty>
     </CheckDifficulty>
     <MaterialCost>4500</MaterialCost>
-    <MaterialRarity>6</MaterialRarity>
+    <MaterialRarity>8</MaterialRarity>
     <MaterialRestricted>true</MaterialRestricted>
     <ArmorProfile>
       <Categories>
@@ -617,7 +722,8 @@
     <Name>Combat Armor</Name>
     <Description>
       [H3]Combat Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Armor for direct combat, with room for attachments.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -651,7 +757,8 @@
     <Name>Customizable Armor</Name>
     <Description>
       [H3]Customizable Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Armor with room for several attachments, intended as a base for customization.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -681,7 +788,8 @@
     <Name>Deflective Armor</Name>
     <Description>
       [H3]Deflective Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Armor that provides both soak and defense.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -712,7 +820,8 @@
     <Name>Light Armor</Name>
     <Description>
       [H3]Light Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Light armor built to absorb damage while keeping bulk down.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -746,7 +855,8 @@
     <Name>Reinforced Clothing</Name>
     <Description>
       [H3]Reinforced Clothing[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Clothing reinforced to provide light protection.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -781,7 +891,8 @@
     <Name>Segmented Armor</Name>
     <Description>
       [H3]Segmented Armor[h3]
-      This is an armor template.  Please enter the description of the finished armor here.
+      Segmented armor that combines soak and defense with room for attachments.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="90">Keeping the Peace</Source>
     <TempType>ctArmor</TempType>
@@ -817,7 +928,8 @@
     <Name>Blunt Weapon</Name>
     <Description>
       [H3]Blunt Weapon[h3]
-      This is a brawl weapon template.  Examples include clubs and staves.  Please enter the description of the finished weapon here.
+      A blunt Brawl weapon, such as a club or staff.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -859,7 +971,8 @@
     <Name>Fist Weapon</Name>
     <Description>
       [H3]Fist Weapon[h3]
-      This is a brawl weapon template.  Examples include brass knuckles and punch daggers.  Please enter the description of the finished weapon here.
+      A fist weapon, such as brass knuckles or a punch dagger.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -901,7 +1014,9 @@
     <Name>Cybernetic Appendage (Agility)</Name>
     <Description>
       [H3]Cybernetic Appendage (Agility)[h3]
-      This is a cybernetic template.  Examples include enhanced arms and legs.  Please enter the description of the finished cybernetic here.
+      A cybernetic arm or leg that increases Agility by 1. A character can benefit from this kind of enhancement on one arm and one leg.
+      [P]Benefits apply after installation. A full medical facility can usually install a cybernetic without a check. When a check is required, use basic medical supplies, spend six hours, and make a [B]Hard ([DI][DI][DI]) Medicine check[b]. Increase the difficulty twice if operating on yourself. Success installs the cybernetic. On failure it remains uninstalled and suffers minor damage. The GM can spend [TH] to inflict 3 strain or 1 wound on the patient, or [DE] to inflict a Critical Injury.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Special Modifications</Source>
     <TempType>ctCyber</TempType>
@@ -933,7 +1048,9 @@
     <Name>Cybernetic Appendage (Brawn)</Name>
     <Description>
       [H3]Cybernetic Appendage (Brawn)[h3]
-      This is a cybernetic template.  Examples include enhanced arms and legs.  Please enter the description of the finished cybernetic here.
+      A cybernetic arm or leg that increases Brawn by 1. A character can benefit from this kind of enhancement on one arm and one leg.
+      [P]Benefits apply after installation. A full medical facility can usually install a cybernetic without a check. When a check is required, use basic medical supplies, spend six hours, and make a [B]Hard ([DI][DI][DI]) Medicine check[b]. Increase the difficulty twice if operating on yourself. Success installs the cybernetic. On failure it remains uninstalled and suffers minor damage. The GM can spend [TH] to inflict 3 strain or 1 wound on the patient, or [DE] to inflict a Critical Injury.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Special Modifications</Source>
     <TempType>ctCyber</TempType>
@@ -965,7 +1082,9 @@
     <Name>Cybernetic Implant</Name>
     <Description>
       [H3]Cybernetic Implant[h3]
-      This is a cybernetic template.  Examples include brain implants and enhanced senses.  Please enter the description of the finished cybernetic here.
+      A cybernetic implant, such as a brain implant or sensory enhancement. Choose one General skill. The installed implant provides one rank in that skill.
+      [P]Benefits apply after installation. A full medical facility can usually install a cybernetic without a check. When a check is required, use basic medical supplies, spend six hours, and make a [B]Hard ([DI][DI][DI]) Medicine check[b]. Increase the difficulty twice if operating on yourself. Success installs the cybernetic. On failure it remains uninstalled and suffers minor damage. The GM can spend [TH] to inflict 3 strain or 1 wound on the patient, or [DE] to inflict a Critical Injury.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Special Modifications</Source>
     <TempType>ctCyber</TempType>
@@ -996,7 +1115,9 @@
     <Name>Prosthetic Replacement</Name>
     <Description>
       [H3]Prosthetic Replacement[h3]
-      This is a cybernetic template.  Examples include prosthetic limbs or organs.  Please enter the description of the finished cybernetic here.
+      A prosthetic limb or organ that restores the function of the part it replaces.
+      [P]Benefits apply after installation. A full medical facility can usually install a cybernetic without a check. When a check is required, use basic medical supplies, spend six hours, and make a [B]Hard ([DI][DI][DI]) Medicine check[b]. Increase the difficulty twice if operating on yourself. Success installs the cybernetic. On failure it remains uninstalled and suffers minor damage. The GM can spend [TH] to inflict 3 strain or 1 wound on the patient, or [DE] to inflict a Critical Injury.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Special Modifications</Source>
     <TempType>ctCyber</TempType>
@@ -1019,9 +1140,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>DROIDADVCOM</Key>
+    <Custom>CustomItem</Custom>
     <Name>Advanced Combat Chassis</Name>
     <Description>
-      This is a droid chassis.  Please enter the description of the finished droid here.
+      A nemesis chassis for an advanced combat droid. Program directives after building the chassis to bring the droid online.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Special Modifications</Source>
     <TempType>ctDroid</TempType>
@@ -1036,6 +1159,7 @@
     <MaterialRarity>7</MaterialRarity>
     <MaterialRestricted>true</MaterialRestricted>
     <Droid>
+      <Silhouette>1</Silhouette>
       <Category>Crafted Droid</Category>
       <Type>Nemesis</Type>
       <Characteristics>
@@ -1083,10 +1207,8 @@
         <WoundThreshold>
           <PurchasedRanks>3</PurchasedRanks>
         </WoundThreshold>
-        <StrainThreshold>
-        </StrainThreshold>
-        <DefenseRanged>
-        </DefenseRanged>
+        <StrainThreshold><PurchasedRanks>-1</PurchasedRanks></StrainThreshold>
+        <DefenseRanged><PurchasedRanks>1</PurchasedRanks></DefenseRanged>
         <DefenseMelee>
         </DefenseMelee>
         <ForceRating>
@@ -1098,7 +1220,7 @@
         <AvAbility>
           <Name>Droid</Name>
           <Description>
-            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater.  Immune to poisons and toxins.
+            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater. Immune to poisons and toxins.
           </Description>
         </AvAbility>
       </Abilities>
@@ -1106,9 +1228,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>DROIDCOMBAT</Key>
+    <Custom>CustomItem</Custom>
     <Name>Combat Chassis</Name>
     <Description>
-      This is a droid chassis.  Please enter the description of the finished droid here.
+      A minion chassis for a combat droid. Program directives after building the chassis to bring the droid online.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Special Modifications</Source>
     <TempType>ctDroid</TempType>
@@ -1123,6 +1247,7 @@
     <MaterialRarity>4</MaterialRarity>
     <MaterialRestricted>true</MaterialRestricted>
     <Droid>
+      <Silhouette>1</Silhouette>
       <Category>Crafted Droid</Category>
       <Type>Minion</Type>
       <Characteristics>
@@ -1186,7 +1311,7 @@
         <AvAbility>
           <Name>Droid</Name>
           <Description>
-            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater.  Immune to poisons and toxins.
+            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater. Immune to poisons and toxins.
           </Description>
         </AvAbility>
       </Abilities>
@@ -1197,7 +1322,7 @@
     <Name>Combat Directives</Name>
     <Description>
       [H3]Combat Directives[h3]
-      Droids with these directives are typically used for security purposes.
+      Directives for combat and security work. Choose three different Combat skills. A minion gains these as group skills. Other droids gain one rank in each chosen skill.
     </Description>
     <Source Page="82">Special Modifications</Source>
     <TempType>ctDroidDirect</TempType>
@@ -1230,7 +1355,7 @@
     <Name>Elimination Directives</Name>
     <Description>
       [H3]Elimination Directives[h3]
-      Droids with these directives are typically used for assassination.
+      Directives for an assassination droid. Choose three different Combat skills at rank 4. If the chassis was a minion or rival, it becomes a nemesis with strain threshold equal to its wound threshold.
     </Description>
     <Source Page="82">Special Modifications</Source>
     <TempType>ctDroidDirect</TempType>
@@ -1340,7 +1465,7 @@
     <Name>Labor Directives</Name>
     <Description>
       [H3]Labor Directives[h3]
-      Droids with these directives are typically obsessed with their single area of expertise.
+      Directives for a droid specialized in a single area. Choose one General skill. A minion gains it as a group skill. Other droids gain two ranks in it.
     </Description>
     <Source Page="82">Special Modifications</Source>
     <TempType>ctDroidDirect</TempType>
@@ -1367,7 +1492,7 @@
     <Name>Navigation Directives</Name>
     <Description>
       [H3]Navigation Directives[h3]
-      Droids with these directives are typically used for astronavigation purposes.
+      Directives for astronavigation and piloting.
     </Description>
     <Source Page="82">Special Modifications</Source>
     <TempType>ctDroidDirect</TempType>
@@ -1465,7 +1590,7 @@
     <Name>Translation Directives</Name>
     <Description>
       [H3]Translation Directives[h3]
-      Droids with these directives are typically used for etiquette and protocol.
+      Directives for translation, etiquette, and protocol. Choose three different Knowledge skills. A minion gains these as group skills. Other droids gain one rank in each chosen skill.
     </Description>
     <Source Page="82">Special Modifications</Source>
     <TempType>ctDroidDirect</TempType>
@@ -1499,9 +1624,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>DROIDLABOR</Key>
+    <Custom>CustomItem</Custom>
     <Name>Labor Chassis</Name>
     <Description>
-      This is a droid chassis.  Please enter the description of the finished droid here.
+      A minion chassis for a droid built for physical labor. Program directives after building the chassis to bring the droid online.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Special Modifications</Source>
     <TempType>ctDroid</TempType>
@@ -1516,6 +1643,7 @@
     <MaterialRarity>3</MaterialRarity>
     <MaterialRestricted>false</MaterialRestricted>
     <Droid>
+      <Silhouette>1</Silhouette>
       <Category>Crafted Droid</Category>
       <Type>Minion</Type>
       <Characteristics>
@@ -1579,7 +1707,7 @@
         <AvAbility>
           <Name>Droid</Name>
           <Description>
-            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater.  Immune to poisons and toxins.
+            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater. Immune to poisons and toxins.
           </Description>
         </AvAbility>
       </Abilities>
@@ -1587,9 +1715,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>DROIDMONO</Key>
+    <Custom>CustomItem</Custom>
     <Name>Monotask Chassis</Name>
     <Description>
-      This is a droid chassis.  Please enter the description of the finished droid here.
+      A minion chassis for a droid built around a single task. Program directives after building the chassis to bring the droid online.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Special Modifications</Source>
     <TempType>ctDroid</TempType>
@@ -1604,6 +1734,7 @@
     <MaterialRarity>2</MaterialRarity>
     <MaterialRestricted>false</MaterialRestricted>
     <Droid>
+      <Silhouette>0</Silhouette>
       <Category>Crafted Droid</Category>
       <Type>Minion</Type>
       <Silhouette>0</Silhouette>
@@ -1668,7 +1799,7 @@
         <AvAbility>
           <Name>Droid</Name>
           <Description>
-            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater.  Immune to poisons and toxins.
+            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater. Immune to poisons and toxins.
           </Description>
         </AvAbility>
       </Abilities>
@@ -1676,9 +1807,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>DROIDSPECIAL</Key>
+    <Custom>CustomItem</Custom>
     <Name>Specialist Chassis</Name>
     <Description>
-      This is a droid chassis.  Please enter the description of the finished droid here.
+      A rival chassis for a specialist droid. Program directives after building the chassis to bring the droid online.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Special Modifications</Source>
     <TempType>ctDroid</TempType>
@@ -1693,6 +1826,7 @@
     <MaterialRarity>3</MaterialRarity>
     <MaterialRestricted>false</MaterialRestricted>
     <Droid>
+      <Silhouette>1</Silhouette>
       <Category>Crafted Droid</Category>
       <Type>Rival</Type>
       <Characteristics>
@@ -1755,7 +1889,7 @@
         <AvAbility>
           <Name>Droid</Name>
           <Description>
-            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater.  Immune to poisons and toxins.
+            Does not need to breathe, eat, or drink, and can survive in vacuum or underwater. Immune to poisons and toxins.
           </Description>
         </AvAbility>
       </Abilities>
@@ -1766,9 +1900,12 @@
     <Name>Blind</Name>
     <Description>
       [H3]Blind[h3]
-      This is a blind fortification template.  Please enter the description of the finished fortification here.
+      Use a toolkit or knife to make a camouflage blind for two characters. Occupants have concealment equivalent to dense underbrush ([B]+3[b]). A blind provides no physical protection and can generally be used with another fortification.
     </Description>
-    <Source Page="86">Forged in Battle</Source>
+    <Sources>
+      <Source Page="86">Forged in Battle</Source>
+      <Source Page="84">Forged in Battle</Source>
+    </Sources>
     <TempType>ctFortification</TempType>
     <TimeHours>4</TimeHours>
     <CheckSkills>
@@ -1793,26 +1930,31 @@
       <Type>Blind</Type>
       <BaseMods>
         <Mod>
-          <MiscDesc>Provides concealment equivalent to dense underbrush (Adds [SE][SE][SE] to any Ranged Light, Ranged Heavy, Gunnery, and Perception checks against concealed targets.  Adds [BO][BO][BO] to any Stealth checks made by concealed characters).</MiscDesc>
+          <MiscDesc>Provides concealment equivalent to dense underbrush (Adds [SE][SE][SE] to any Ranged Light, Ranged Heavy, Gunnery, and Perception checks against concealed targets. Adds [BO][BO][BO] to any Stealth checks made by concealed characters).</MiscDesc>
         </Mod>
       </BaseMods>
     </VehicleProfile>
   </CraftTemplate>
   <CraftTemplate>
     <Key>FORTBUNKER</Key>
+    <Custom>CustomItem</Custom>
     <Name>Bunker</Name>
     <Description>
       [H3]Bunker[h3]
-      This is a bunker fortification template.  Please enter the description of the finished fortification here.
+      Use a toolkit and sheet metal to build a shelter for four characters. With the GM's permission, use raw materials instead, potentially increasing build time or reducing protection.
+      [P]Treat it as an immobile silhouette 3 vehicle with armor 2, hull trauma threshold 8, and speed 0 that cannot increase. At the GM's discretion, attacks that would inflict system strain instead inflict hull trauma or have no effect, depending on the source. Occupants can fire personal ranged weapons into its forward arc. At the GM's discretion, called shots using Aim or damage from Blast can strike occupants directly.
     </Description>
-    <Source Page="86">Forged in Battle</Source>
+    <Sources>
+      <Source Page="86">Forged in Battle</Source>
+      <Source Page="84">Forged in Battle</Source>
+    </Sources>
     <TempType>ctFortification</TempType>
     <TimeHours>36</TimeHours>
     <CheckSkills>
       <Key>MECH</Key>
     </CheckSkills>
     <CheckDifficulty>
-      <Difficulty>2</Difficulty>
+      <Difficulty>3</Difficulty>
     </CheckDifficulty>
     <MaterialCost>0</MaterialCost>
     <MaterialRarity>0</MaterialRarity>
@@ -1836,9 +1978,13 @@
     <Name>Trench</Name>
     <Description>
       [H3]Trench[h3]
-      This is a trench fortification template.  Please enter the description of the finished fortification here.
+      An entrenching tool is required. Ground other than soil may require heavier tools, a harder check, or more time at the GM's discretion.
+      [P]A trench holds six characters and provides cover with ranged defense 3. An occupant can stay completely out of sight of characters at medium range or farther, but cannot see those characters while doing so.
     </Description>
-    <Source Page="85">Forged in Battle</Source>
+    <Sources>
+      <Source Page="85">Forged in Battle</Source>
+      <Source Page="84">Forged in Battle</Source>
+    </Sources>
     <TempType>ctFortification</TempType>
     <TimeHours>6</TimeHours>
     <CheckSkills>
@@ -1869,7 +2015,8 @@
     <Name>Precision Instrument</Name>
     <Description>
       [H3]Precision Instrument[h3]
-      This is a gadget template.  Examples include microscopes, thermal cloaks, and scanner goggles.  Please enter the description of the finished gadget here.
+      A precision instrument, such as a microscope, thermal cloak, or scanner goggles. Choose a General skill. When using the tool, remove [SE][SE] from checks with that skill.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="84">Special Modifications</Source>
     <TempType>ctGadget</TempType>
@@ -1905,7 +2052,8 @@
     <Name>Simple Tool</Name>
     <Description>
       [H3]Simple Tool[h3]
-      This is a gadget template.  Examples include climbing gear, datapads, handscanners, medpacks, toolkits, and slicer gear.  Please enter the description of the finished gadget here.
+      A simple tool, such as climbing gear, a datapad, a hand scanner, an emergency medpac, a toolkit, or slicer gear. Choose a General skill. The tool allows checks with that skill and may count as the right tool for the job at the GM's discretion.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="84">Special Modifications</Source>
     <TempType>ctGadget</TempType>
@@ -1941,7 +2089,8 @@
     <Name>Specialist Tool</Name>
     <Description>
       [H3]Specialist Tool[h3]
-      This is a gadget template.  Examples include bacta tanks, scanner dishes, table saws, and welding gear.  Please enter the description of the finished gadget here.
+      A specialist tool, such as a bacta tank, scanner dish, table saw, or welding gear. Choose a General skill. When using the tool, add an automatic [SU] to checks with that skill.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="84">Special Modifications</Source>
     <TempType>ctGadget</TempType>
@@ -1977,7 +2126,8 @@
     <Name>Defensive Lightsaber</Name>
     <Description>
       [H3]Defensive Lightsaber[h3]
-      This is a lightsaber hilt template.  Examples include the guard shoto.  Please enter the description of the finished lightsaber here.
+      A defensive lightsaber, such as a guard shoto. The listed weapon profile assumes an unmodified Ilum crystal. The crafting check produces the hilt. Obtain the crystal separately and use the hilt template if none is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2029,7 +2179,8 @@
     <Name>Defensive Lightsaber Hilt</Name>
     <Description>
       [H3]Defensive Lightsaber Hilt[h3]
-      This is a lightsaber hilt template.  Examples include the guard shoto.  Please enter the description of the finished lightsaber here.
+      A hilt for a defensive lightsaber, such as a guard shoto. This profile is for the hilt before a crystal is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2073,12 +2224,17 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>LTSABERDOUBLE</Key>
+    <Custom>CustomItem</Custom>
     <Name>Double-Bladed Lightsaber</Name>
     <Description>
       [H3]Double-Bladed Lightsaber[h3]
-      This is a lightsaber template.  Examples include the double-bladed lightsaber and Temple Guard lightsaber pike.  Please enter the description of the finished lightsaber here.
+      A double-bladed lightsaber, such as a Temple Guard lightsaber pike. The listed weapon profile assumes an unmodified Ilum crystal. The crafting check produces the hilt. Obtain the crystal separately and use the hilt template if none is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
-    <Source Page="85">Endless Vigil</Source>
+    <Sources>
+      <Source Page="85">Endless Vigil</Source>
+      <Source Page="86">Endless Vigil</Source>
+    </Sources>
     <TempType>ctLightsaber</TempType>
     <TimeHours>12</TimeHours>
     <CheckSkills>
@@ -2091,7 +2247,7 @@
     <MaterialRarity>5</MaterialRarity>
     <WeaponProfile>
       <SkillKey>LTSABER</SkillKey>
-      <Damage>5</Damage>
+      <Damage>6</Damage>
       <Crit>2</Crit>
       <RangeValue>wrEngaged</RangeValue>
       <Encumbrance>2</Encumbrance>
@@ -2127,7 +2283,8 @@
     <Name>Double-Bladed Lightsaber Hilt</Name>
     <Description>
       [H3]Double-Bladed Lightsaber Hilt[h3]
-      This is a lightsaber hilt template.  Examples include the double-bladed lightsaber and Temple Guard lightsaber pike.  Please enter the description of the finished lightsaber here.
+      A hilt for a double-bladed lightsaber, such as a Temple Guard lightsaber pike. This profile is for the hilt before a crystal is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2173,7 +2330,8 @@
     <Name>Pole Lightsaber</Name>
     <Description>
       [H3]Pole Lightsaber[h3]
-      This is a lightsaber template.  Examples include the lightsaber pike and long-handle lightsaber.  Please enter the description of the finished lightsaber here.
+      A pole lightsaber, such as a lightsaber pike or long-handle lightsaber. The listed weapon profile assumes an unmodified Ilum crystal. The crafting check produces the hilt. Obtain the crystal separately and use the hilt template if none is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2223,7 +2381,8 @@
     <Name>Pole Lightsaber Hilt</Name>
     <Description>
       [H3]Pole Lightsaber Hilt[h3]
-      This is a lightsaber template.  Examples include the lightsaber pike and long-handle lightsaber.  Please enter the description of the finished lightsaber here.
+      A hilt for a pole lightsaber, such as a lightsaber pike or long-handle lightsaber. This profile is for the hilt before a crystal is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2268,7 +2427,8 @@
     <Name>Precision Lightsaber</Name>
     <Description>
       [H3]Precision Lightsaber[h3]
-      This is a lightsaber hilt template.  Examples include shoto, dagger lightsaber, and lightfoil.  Please enter the description of the finished lightsaber here.
+      A precision lightsaber, such as a shoto, dagger lightsaber, or lightfoil. The listed weapon profile assumes an unmodified Ilum crystal. The crafting check produces the hilt. Obtain the crystal separately and use the hilt template if none is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2320,7 +2480,8 @@
     <Name>Precision Lightsaber Hilt</Name>
     <Description>
       [H3]Precision Lightsaber Hilt[h3]
-      This is a lightsaber hilt template.  Examples include shoto, dagger lightsaber, and lightfoil.  Please enter the description of the finished lightsaber here.
+      A hilt for a precision lightsaber, such as a shoto, dagger lightsaber, or lightfoil. This profile is for the hilt before a crystal is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2367,7 +2528,8 @@
     <Name>Standard Lightsaber</Name>
     <Description>
       [H3]Standard Lightsaber[h3]
-      This is a lightsaber hilt template.  Please enter the description of the finished lightsaber here.
+      A standard one-handed lightsaber. The listed weapon profile assumes an unmodified Ilum crystal. The crafting check produces the hilt. Obtain the crystal separately and use the hilt template if none is installed.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2409,7 +2571,8 @@
     <Name>Standard Lightsaber Hilt</Name>
     <Description>
       [H3]Standard Lightsaber Hilt[h3]
-      This is a lightsaber hilt template.  Please enter the description of the finished lightsaber here.
+      A standard one-handed lightsaber hilt. This profile is for the hilt before a crystal is installed. Build a training emitter separately with 50 credits of rarity 0 electronic parts and an [B]Average ([DI][DI]) Mechanics check[b].
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="85">Endless Vigil</Source>
     <TempType>ctLightsaber</TempType>
@@ -2444,7 +2607,8 @@
     <Name>Bladed Weapon</Name>
     <Description>
       [H3]Bladed Weapon[h3]
-      This is a melee weapon template.  Examples include axes, knives, and swords.  Please enter the description of the finished weapon here.
+      A bladed melee weapon, such as an axe, knife, or sword.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2482,7 +2646,8 @@
     <Name>Powered Melee Weapon</Name>
     <Description>
       [H3]Powered Melee Weapon[h3]
-      This is a melee weapon template.  Examples include electrostaves and force pikes.  Please enter the description of the finished weapon here.
+      A powered melee weapon, such as an electrostaff or force pike.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2522,7 +2687,8 @@
     <Name>Powered Melee Weapon (Bludgeoning)</Name>
     <Description>
       [H3]Powered Melee Weapon (Bludgeoning)[h3]
-      This is a melee weapon template.  Examples include electrostaves.  Please enter the description of the finished weapon here.
+      A powered melee weapon with a bludgeoning striking surface, such as an electrostaff.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2563,7 +2729,8 @@
     <Name>Powered Melee Weapon (Cutting Edge)</Name>
     <Description>
       [H3]Powered Melee Weapon (Cutting Edge)[h3]
-      This is a melee weapon template.  Examples include force pikes.  Please enter the description of the finished weapon here.
+      A powered melee weapon with a cutting edge or point, such as a force pike.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2604,7 +2771,8 @@
     <Name>Shield</Name>
     <Description>
       [H3]Shield[h3]
-      This is a shield template.  Examples include bucklers and riot shields.  Please enter the description of the finished shield here.
+      A shield, such as a buckler or riot shield.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2647,7 +2815,8 @@
     <Name>Vibro-weapon</Name>
     <Description>
       [H3]Vibro-weapon[h3]
-      This is a melee weapon template.  Examples include vibro-axes, vibroknives, and vibroswords.  Please enter the description of the finished weapon here.
+      A vibro-weapon, such as a vibro-axe, vibroknife, or vibrosword.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="76">Special Modifications</Source>
     <TempType>ctMeleeBrawl</TempType>
@@ -2692,7 +2861,8 @@
     <Name>Energy Pistol</Name>
     <Description>
       [H3]Energy Pistol[h3]
-      This is a ranged weapon template.  Examples include blaster pistols.  Please enter the description of the finished weapon here.
+      An energy pistol, such as a blaster pistol.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2728,7 +2898,8 @@
     <Name>Energy Rifle</Name>
     <Description>
       [H3]Energy Rifle[h3]
-      This is a ranged weapon template.  Examples include blaster rifles.  Please enter the description of the finished weapon here.
+      An energy rifle, such as a blaster rifle.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2764,7 +2935,8 @@
     <Name>Heavy Energy Rifle</Name>
     <Description>
       [H3]Heavy Energy Rifle[h3]
-      This is a ranged weapon template.  Examples include heavy blaster rifles and disruptor rifles.  Please enter the description of the finished weapon here.
+      A heavy energy rifle, such as a heavy blaster rifle or disruptor rifle.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2806,7 +2978,8 @@
     <Name>Grenade</Name>
     <Description>
       [H3]Grenade[h3]
-      This is a ranged weapon template.  Examples include frag grenades and stun grenades.  Please enter the description of the finished weapon here.
+      A grenade, such as a frag or stun grenade. The finished item starts with ammunition equal to its Limited Ammo rating.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2849,7 +3022,8 @@
     <Name>Mine</Name>
     <Description>
       [H3]Mine[h3]
-      This is a weapon template.  Examples include anti-personnel mines and ion mines.  Please enter the description of the finished weapon here.
+      A mine, such as an anti-personnel or ion mine. The finished item starts with ammunition equal to its Limited Ammo rating.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2892,7 +3066,8 @@
     <Name>Missile</Name>
     <Description>
       [H3]Missile[h3]
-      This is a ranged weapon template.  Examples include missiles and micro torpedoes.  Please enter the description of the finished weapon here.
+      A missile or micro-torpedo. When fired from a launcher, use this munition's own weapon profile. The finished item starts with ammunition equal to its Limited Ammo rating.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2951,7 +3126,8 @@
     <Name>Missile Launcher</Name>
     <Description>
       [H3]Missile Launcher[h3]
-      This is a ranged weapon template.  Examples include missile and torpedo launchers.  Please enter the description of the finished weapon here.
+      Fire this missile or torpedo launcher with Gunnery. The loaded missile or torpedo supplies the weapon profile.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -2984,7 +3160,8 @@
     <Name>Simple Projectile Weapon</Name>
     <Description>
       [H3]Simple Projectile Weapon[h3]
-      This is a ranged weapon template.  Examples include bows, slings, and javelins.  Please enter the description of the finished weapon here.
+      A simple projectile weapon, such as a bow, sling, blowgun, or javelin. The finished item starts with ammunition equal to its Limited Ammo rating.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -3025,7 +3202,8 @@
     <Name>Solid Projectile Pistol</Name>
     <Description>
       [H3]Solid Projectile Pistol[h3]
-      This is a ranged weapon template.  Examples include slugthrower pistols and flechette pistols.  Please enter the description of the finished weapon here.
+      A solid projectile pistol, such as a slugthrower or flechette pistol.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -3057,10 +3235,12 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>RANGEDSOLIDRIF</Key>
+    <Custom>CustomItem</Custom>
     <Name>Solid Projectile Rifle</Name>
     <Description>
       [H3]Solid Projectile Rifle[h3]
-      This is a ranged weapon template.  Examples include slugthrower rifles and rail guns.  Please enter the description of the finished weapon here.
+      A solid projectile rifle, such as a slugthrower rifle or rail gun.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Special Modifications</Source>
     <TempType>ctRanged</TempType>
@@ -3100,7 +3280,7 @@
     <Name>Vehicle Assembly - Silh. 0 or 1</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouettes 0 or 1 vehicles.
+      Use this template for the final assembly of vehicles with silhouette 0 or 1. On a failed check, the crafter loses the time spent and may try again.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3122,8 +3302,8 @@
     <Name>Vehicle Assembly - Silh. 2</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouette 2 vehicles.[P]
-      [B]Additional Resources Needed:[b] 1,000 credits for additional supplies
+      Use this template for the final assembly of vehicles with silhouette 2. On a failed check, the crafter loses the time spent and may try again.
+      [P][B]Additional Resources Needed:[b] 1,000 credits for additional supplies.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3145,8 +3325,8 @@
     <Name>Vehicle Assembly - Silh. 3</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouette 3 vehicles.[P]
-      [B]Additional Resources Needed:[b] 10,000 credits for additional supplies
+      Use this template for the final assembly of vehicles with silhouette 3. On a failed check, the crafter loses the time spent and may try again.
+      [P][B]Additional Resources Needed:[b] 10,000 credits for additional supplies.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3168,8 +3348,8 @@
     <Name>Vehicle Assembly - Silh. 4</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouette 4 vehicles.[P]
-      [B]Additional Resources Needed:[b] A team of 5 or more, 25,000 credits for additional supplies
+      Use this template for the final assembly of vehicles with silhouette 4. On a failed check, the crafter loses the time spent and may try again.
+      [P][B]Additional Resources Needed:[b] A team of 5 or more, 25,000 credits for additional supplies.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3192,8 +3372,8 @@
     <Name>Vehicle Assembly - Silh. 5 or 6</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouette 5 or 6 vehicles.[P]
-      [B]Additional Resources Needed:[b] A team of 100 or more, 100,000 credits for additional supplies
+      Use this template for the final assembly of vehicles with silhouette 5 or 6. On a failed check, the crafter loses the time spent and may try again.
+      [P][B]Additional Resources Needed:[b] A team of 100 or more, 100,000 credits for additional supplies.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3216,8 +3396,8 @@
     <Name>Vehicle Assembly - Silh. 7 to 9</Name>
     <Description>
       [H3]Vehicle Assembly[h3]
-      Obtain the results of the final assembly for silhouette 7 to 9 vehicles.[P]
-      [B]Additional Resources Needed:[b] A team of 5,000 or more, 2,000,000 credits for additional supplies
+      Use this template for the final assembly of vehicles with silhouette 7 to 9. On a failed check, the crafter loses the time spent and may try again.
+      [P][B]Additional Resources Needed:[b] A team of 5,000 or more, 2,000,000 credits for additional supplies.
     </Description>
     <Source Page="85">Fully Operational</Source>
     <TempType>ctVehicleAssembly</TempType>
@@ -3240,7 +3420,7 @@
     <Name>Electron Baffled Engine</Name>
     <Description>
       [H3]Electron Baffled Engine[h3]
-      This is an Electron Baffled Engine vehicle engine template.
+      A vectored engine that provides aft defense.
     </Description>
     <Source Page="81">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3261,7 +3441,7 @@
     <Name>Fusial Thrust Engine</Name>
     <Description>
       [H3]Fusial Thrust Engine[h3]
-      This is a Fusial Thrust Engine vehicle engine template.
+      A high-speed engine commonly used in starfighters.
     </Description>
     <Source Page="82">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3282,7 +3462,7 @@
     <Name>Ion Drive Array</Name>
     <Description>
       [H3]Ion Drive Array[h3]
-      This is an Ion Drive Array vehicle engine template.
+      A fast engine with options for modifying speed, system strain threshold, and defense.
     </Description>
     <Source Page="82">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3303,7 +3483,7 @@
     <Name>Ion Turbine Engine</Name>
     <Description>
       [H3]Ion Turbine Engine[h3]
-      This is an Ion Turbine Engine vehicle engine template.
+      A compact engine suited to freighters.
     </Description>
     <Source Page="82">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3324,7 +3504,7 @@
     <Name>High-Performance Repulsor Cluster</Name>
     <Description>
       [H3]High-Performance Repulsor Cluster[h3]
-      This is a High-Performance Repulsor Cluster vehicle engine template.
+      A fast, protected repulsor engine for atmospheric vehicles. It cannot be installed on starships.
     </Description>
     <Source Page="82">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3345,7 +3525,7 @@
     <Name>Single Ion Coil</Name>
     <Description>
       [H3]Single Ion Coil[h3]
-      This is a Single Ion Coil vehicle engine template.
+      A basic, inexpensive sublight engine.
     </Description>
     <Source Page="81">Fully Operational</Source>
     <TempType>ctVehicleEngine</TempType>
@@ -3366,7 +3546,8 @@
     <Name>Airspeeder</Name>
     <Description>
       [H3]Airspeeder[h3]
-      This is a Airspeeder vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for an atmospheric airspeeder.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3406,7 +3587,8 @@
     <Name>Corvette</Name>
     <Description>
       [H3]Corvette[h3]
-      This is a Corvette vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a small capital ship, suitable for escort or fleet duties.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3447,7 +3629,8 @@
     <Name>Custom Vehicle</Name>
     <Description>
       [H3]Custom Vehicle[h3]
-      This is a custom vehicle template.  This will create a vehicle from the frame of an existing vehicle.  Please enter the description of the finished vehicle here.
+      Use an existing vehicle as the frame for a refit. At the GM's discretion, replace the engine, hull, or both, then make the assembly check for the vehicle's silhouette.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3467,7 +3650,8 @@
     <Name>Destroyer</Name>
     <Description>
       [H3]Destroyer[h3]
-      This is a Destroyer vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a large warship built for fleet combat.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3508,7 +3692,8 @@
     <Name>Freighter</Name>
     <Description>
       [H3]Freighter[h3]
-      This is a Freighter vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a cargo-carrying starship.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3548,7 +3733,8 @@
     <Name>Frigate</Name>
     <Description>
       [H3]Frigate[h3]
-      This is a Frigate vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a capital ship used to support a fleet.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3589,7 +3775,8 @@
     <Name>Heavy Cruiser</Name>
     <Description>
       [H3]Heavy Cruiser[h3]
-      This is a Heavy Cruiser vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a large capital ship with a substantial crew.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="80">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3630,7 +3817,8 @@
     <Name>Landspeeder</Name>
     <Description>
       [H3]Landspeeder[h3]
-      This is a Landspeeder vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a surface vehicle that travels just above the ground.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3670,7 +3858,8 @@
     <Name>Shuttle</Name>
     <Description>
       [H3]Shuttle[h3]
-      This is a Shuttle vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a small passenger transport.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3710,7 +3899,8 @@
     <Name>Speeder Bike</Name>
     <Description>
       [H3]Speeder Bike[h3]
-      This is a speeder bike vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a fast, single-rider speeder bike.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="78">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3750,7 +3940,8 @@
     <Name>Starfighter</Name>
     <Description>
       [H3]Starfighter[h3]
-      This is a Starfighter vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a small combat starship.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3790,7 +3981,8 @@
     <Name>Space Station</Name>
     <Description>
       [H3]Space Station[h3]
-      This is a Space Station vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for an orbital station. Installing an engine still leaves speed at 0. Its other attributes apply as usual.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="81">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3836,7 +4028,8 @@
     <Name>Walker</Name>
     <Description>
       [H3]Walker[h3]
-      This is a Walker vehicle template.  Please enter the description of the finished vehicle here.
+      A frame for a ground vehicle that moves on legs.
+      [P][I]Replace the generic description with your own, keeping any rules that apply.[i]
     </Description>
     <Source Page="79">Fully Operational</Source>
     <TempType>ctVehicleFrame</TempType>
@@ -3872,10 +4065,11 @@
   </CraftTemplate>
   <CraftTemplate>
     <Key>VEHHULLEXPCAP</Key>
+    <Custom>CustomItem</Custom>
     <Name>Expanded-Capacity Holds</Name>
     <Description>
       [H3]Expanded-Capacity Holds[h3]
-      This is an Expanded-Capacity Holds vehicle hull template.
+      A hull fitted to carry additional cargo and passengers.
     </Description>
     <Source Page="83">Fully Operational</Source>
     <TempType>ctVehicleHull</TempType>
@@ -3888,7 +4082,7 @@
       <Difficulty>2</Difficulty>
     </CheckDifficulty>
     <MaterialCost>500</MaterialCost>
-    <MaterialRarity>3</MaterialRarity>
+    <MaterialRarity>2</MaterialRarity>
     <MaterialRestricted>false</MaterialRestricted>
     <AttachmentKey>CRAFTHULLEXPCAP</AttachmentKey>
   </CraftTemplate>
@@ -3897,7 +4091,7 @@
     <Name>Combat Plating</Name>
     <Description>
       [H3]Combat Plating[h3]
-      This is a Combat Plating Hull vehicle hull template.
+      A heavily armored hull that trades handling for protection.
     </Description>
     <Source Page="83">Fully Operational</Source>
     <TempType>ctVehicleHull</TempType>
@@ -3919,7 +4113,7 @@
     <Name>Deflective Plating</Name>
     <Description>
       [H3]Deflective Plating[h3]
-      This is a Deflective Plating Hull vehicle hull template.
+      A plated hull that improves protection at the cost of handling.
     </Description>
     <Source Page="83">Fully Operational</Source>
     <TempType>ctVehicleHull</TempType>
@@ -3941,7 +4135,7 @@
     <Name>Lightly Armored Hull</Name>
     <Description>
       [H3]Lightly Armored Hull[h3]
-      This is a Lightly Armored Hull vehicle hull template.
+      A lightly armored hull with room for further modifications.
     </Description>
     <Source Page="83">Fully Operational</Source>
     <TempType>ctVehicleHull</TempType>
@@ -3963,7 +4157,7 @@
     <Name>Sleek Carapace</Name>
     <Description>
       [H3]Sleek Carapace[h3]
-      This is a Sleek Carapace vehicle hull template.
+      A lightly built hull that favors maneuverability.
     </Description>
     <Source Page="82">Fully Operational</Source>
     <TempType>ctVehicleHull</TempType>
