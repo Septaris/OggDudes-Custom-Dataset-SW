@@ -1822,4 +1822,13 @@
     <QualDesc>Vicious (Droid Only) {0}</QualDesc>
     <IsQuality>true</IsQuality>
   </ItemDescriptor>
+  <ItemDescriptor>
+    <Key>NUPODFITTED</Key>
+    <Name>Nu-class Modular Cargo Pod Fitted</Name>
+    <Description />
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <ModDesc>Nu-class modular cargo pod fitted</ModDesc>
+    <IsBoolean>true</IsBoolean>
+  </ItemDescriptor>
 </ItemDescriptors>
