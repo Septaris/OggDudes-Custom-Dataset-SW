@@ -1,5 +1,7 @@
 Dataset for OggDude's character generator 2.3.5.0.
 
+Important Note: In the books, Talents, Force Power upgrades, and Signature Ability upgrades in their trees often omit crucial information for the sake of brevity, so they fit in their boxes, and there's no place in OggDude's to show the full text of the talents. As a result, the choice was made to give the talents the text from their full book entries in this dataset. The result can be incredibly unwieldy/unsightly, but it's the best option we have to enable consistent and clear gameplay.
+
 ## Installation
 
 Create a folder where you will put both the Character Generator and the dataset. Create two subfolders, one called `character_generator` and the other called `custom_dataset`.
