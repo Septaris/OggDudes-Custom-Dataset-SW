@@ -4599,6 +4599,14 @@
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
+    <Key>INQPARRYIMP</Key>
+    <Name>Parry (Improved, Inquisitor)</Name>
+    <Description>When a Brawl, Melee, or Lightsaber attack hits the Inquisitor and generates [DE] or [TH][TH][TH], the Inquisitor may spend those results after the attack resolves if they reduced the damage from that hit with Parry. They hit the attacker once with a wielded Brawl, Melee, or Lightsaber weapon, dealing its base damage. The Inquisitor must also select Parry.</Description>
+    <Source Page="420">Force and Destiny Core Rulebook</Source>
+    <Custom>AddedItem</Custom>
+    <ActivationValue>taIncidentalOOT</ActivationValue>
+  </Talent>
+  <Talent>
     <Key>PARRYSUP</Key>
     <Name>Parry (Supreme)</Name>
     <Description>Force talent. If the user did not make a combat check during his previous turn, he suffers 1 strain when taking the Parry incidental, instead of 3.</Description>
@@ -5446,6 +5454,14 @@
     </Sources>
     <Custom>DescOnly</Custom>
     <ActivationValue>taPassive</ActivationValue>
+  </Talent>
+  <Talent>
+    <Key>INQSCATHIMP</Key>
+    <Name>Scathing Tirade (Improved, Inquisitor)</Name>
+    <Description>The Inquisitor may take the Scathing Tirade action and make an [B]Average ([DI][DI]) Coercion check[b]. For each [SU], one enemy within short range suffers 1 strain and adds [SE] to all skill checks for a number of rounds equal to the Inquisitor's ranks in Coercion. For each [AD] spent, one already affected enemy suffers 1 additional strain.</Description>
+    <Source Page="420">Force and Destiny Core Rulebook</Source>
+    <Custom>AddedItem</Custom>
+    <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
     <Key>SCATHSUP</Key>
