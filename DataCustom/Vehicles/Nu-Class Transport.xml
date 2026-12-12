@@ -8,7 +8,7 @@ At the beginning of the Clone Wars, the Republic Navy found itself wanting when 
 [P]Roughly the size of its LAAT-series competitors, the Nu-class has a triangular hull flanked by two long, folding wings. Its narrow, blunt-nosed, forward-mounted flight deck holds both crew members in tandem. The co-pilot sits in the lower, forward-most seat, while the pilot sits behind and above. Access to the ship and the flight deck is through a forward fold-down ramp beneath the flight deck. The ship can carry thirty fully equipped troops in relative comfort and safety.
 [P]The Nu-class has been a remarkable success since its purchase by the Republic Navy. Its range, respectable laser armament, and heavy armor give it plenty of flexibility and allow it to fulfill both its transport and light attack roles with ease. Along with many fleets, the Nu-class has found a following among GAR special forces units and Jedi, who appreciate the sturdy little vessel’s utility and versatility.</Description>
   <Source Page="73">Rise of the Separatists</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
     <Category>Starship</Category>
@@ -22,6 +22,8 @@ At the beginning of the Clone Wars, the Republic Navy found itself wanting when 
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srShort</SensorRangeValue>
   <Crew>One pilot, one co-pilot/gunner</Crew>
+  <EncumbranceCapacity>250</EncumbranceCapacity>
+  <Passengers>30</Passengers>
   <Consumables>One month</Consumables>
   <Silhouette>4</Silhouette>
   <Speed>3</Speed>
