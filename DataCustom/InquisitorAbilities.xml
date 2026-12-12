@@ -56,7 +56,7 @@
   <InquisitorAbility>
     <Name>Terrifying</Name>
     <Description>
-      At the beginning of an encounter, each of the Inquisitor's enemies must make a [B]Hard ([DI][DI][DI]) Fear check[b].
+      At the beginning of an encounter, each of the Inquisitor's enemies must make a [B]Hard ([DI][DI][DI]) fear check[b].
     </Description>
   </InquisitorAbility>
   <InquisitorAbility>
@@ -66,7 +66,7 @@
   </InquisitorAbility>
   <InquisitorAbility>
     <Name>Unleash (Force Power)</Name>
-    <Description>As an action, make a Force power check targeting one enemy at short range, combining it with a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] in place of its usual difficulty. On a successful check, spend [FP][FP] to deal damage equal to the Inquisitor’s Willpower plus one per [SU]. The attack has a critical rating of 4. Spend [FP] to extend range by one band, [FP] to hit one additional target within range, or [FP] to add 3 damage. These three upgrades can each be activated multiple times.</Description>
+    <Description>As an action, make a Force power check targeting one enemy at short range, combining it with a ranged attack using an [B]Average ([DI][DI]) Discipline check[b] in place of its usual difficulty. If the check succeeds and generates [FP][FP], the attack deals damage equal to the Inquisitor’s Willpower plus one per [SU]. The attack has a critical rating of 4. Spend [FP] to extend range by one band, [FP] to hit one additional target within range, or [FP] to add 3 damage. These three upgrades can each be activated multiple times.</Description>
     <ForcePower>true</ForcePower>
   </InquisitorAbility>
   <InquisitorAbility>
