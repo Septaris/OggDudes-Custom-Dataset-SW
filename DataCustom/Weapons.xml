@@ -9585,6 +9585,39 @@ Crossguard lightsabers are common among students of Makashi and any other Force 
     <Range>Engaged</Range>
   </Weapon>
   <Weapon>
+    <Key>INQLTSABERDBL</Key>
+    <Name>Double-Bladed Lightsaber (Inquisitor Profile)</Name>
+    <Description>[H3]Double-Bladed Lightsaber (Inquisitor Profile)[h3]
+This is the double-bladed lightsaber profile suggested for Inquisitors on page 421 of the Force and Destiny Core Rulebook, with Unwieldy 2. That profile supplies combat stats for the NPC's equipment.</Description>
+    <Source Page="421">Force and Destiny Core Rulebook</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Lightsaber</Type>
+    <Categories>
+      <Category>Lightsaber</Category>
+    </Categories>
+    <SkillKey>LTSABER</SkillKey>
+    <Damage>6</Damage>
+    <Crit>2</Crit>
+    <RangeValue>wrEngaged</RangeValue>
+    <Qualities>
+      <Quality>
+        <Key>BREACH</Key>
+        <Count>1</Count>
+      </Quality>
+      <Quality>
+        <Key>LINKED</Key>
+        <Count>1</Count>
+      </Quality>
+      <Quality>
+        <Key>SUNDER</Key>
+      </Quality>
+      <Quality>
+        <Key>UNWIELDY</Key>
+        <Count>2</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
     <Key>LTSABERDBL</Key>
     <Name>Double-Bladed Lightsaber</Name>
     <Description>[H3]Double-Bladed Lightsaber[h3]
