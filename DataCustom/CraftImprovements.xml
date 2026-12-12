@@ -1,26 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
 <CraftImprovements>
-
-
   <CraftImprovement>
     <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTBRIEF</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Brief Effect</Name>
     <Description>
-      Decrease duration by {0} hour (or round).
+      If the potion has a duration, reduce it by {0} hour(s) in narrative time (minimum half an hour), or {0} round(s) in a structured encounter (minimum one round).
     </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <CostLightDark>-2</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Brief Effect[b]: Decrease duration by {0} hour (or round), to a minimum of 1.</MiscDesc>
+        <MiscDesc>[B]Brief Effect[b]. If the potion has a duration, reduce it by {0} hour(s) in narrative time (minimum half an hour), or {0} round(s) in a structured encounter (minimum one round).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTCOST</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Careful Measuring</Name>
@@ -35,29 +33,30 @@
     <SelectCount>1</SelectCount>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTDIL</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="82">Unlimited Power</Source>
     <Name>Diluted Strength</Name>
     <Description>
-      Reduce difficulty of resistance checks by {0}.
+      If the potion is harmful, reduce the difficulty of checks to resist it by {0}, to a minimum of [B]Simple (–)[b].
     </Description>
     <CostAdvThr>-3</CostAdvThr>
-    <CostTriDes>1</CostTriDes>
+    <CostTriDes>-1</CostTriDes>
     <CostLightDark>-3</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Diluted Strength[b]: Reduce difficulty of resistance checks by {0}, to a minimum of [B]Simple(-)[b].</MiscDesc>
+        <MiscDesc>[B]Diluted Strength[b]. If the potion is harmful, reduce the difficulty of checks to resist it by {0}, to a minimum of [B]Simple (–)[b].</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTDRAIN</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Draining</Name>
     <Description>
-      Target suffers {0} strain when consumed.
+      If the potion is harmful, the target suffers {0} strain when consuming it.
     </Description>
     <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>1</CostAdvThr>
@@ -65,18 +64,18 @@
     <CostLightDark>1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Draining[b]: Target suffers {0} strain when consumed.</MiscDesc>
+        <MiscDesc>[B]Draining[b]. If the potion is harmful, the target suffers {0} strain when consuming it.</MiscDesc>
         <CraftMultiplier>2</CraftMultiplier>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTDUP</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Large Batch</Name>
     <Description>
-      Brew up an additional dose of the potion
+      Brew up an additional dose of the potion.
     </Description>
     <AffectsCost>false</AffectsCost>
     <DuplicateItem>1</DuplicateItem>
@@ -85,27 +84,26 @@
     <CostLightDark>3</CostLightDark>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTEMP</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Empowered</Name>
     <Description>
-      Potion has the same effect for an additional {0} round(s).
+      If the potion is beneficial, it remains in the user's system and applies the same effect again in the following round.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>2</CostTriDes>
     <CostLightDark>5</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Empowered[b]: Potion has the same effect for an additional {0} round(s).</MiscDesc>
+        <MiscDesc>[B]Empowered[b]. If the potion is beneficial, it remains in the user's system and applies the same effect again in the following round.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTEVIL</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="82">Unlimited Power</Source>
     <Name>Empowered by Evil</Name>
     <Description>
@@ -113,11 +111,11 @@
     </Description>
     <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>-3</CostAdvThr>
-    <CostTriDes>1</CostTriDes>
+    <CostTriDes>-1</CostTriDes>
     <CostLightDark>-3</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Empowered by Evil[b]: After consuming, user suffers {0} Conflict.</MiscDesc>
+        <MiscDesc>[B]Empowered by Evil[b]. After consuming, user suffers {0} Conflict.</MiscDesc>
         <CraftMultiplier>2</CraftMultiplier>
       </Mod>
     </Mods>
@@ -128,14 +126,14 @@
     <Source Page="82">Unlimited Power</Source>
     <Name>Fortifying</Name>
     <Description>
-      Target heals {0} wound when consumed.
+      If the potion is beneficial, the target heals {0} wound(s) when consuming it.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fortifying[b]: Target heals {0} wound when consumed.</MiscDesc>
+        <MiscDesc>[B]Fortifying[b]. If the potion is beneficial, the target heals {0} wound(s) when consuming it.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -145,7 +143,7 @@
     <Source Page="82">Unlimited Power</Source>
     <Name>Foul Taste</Name>
     <Description>
-      User suffers {0} strain after benefiting from effects.
+      If the potion is beneficial, the user suffers {0} strain after consuming it and gaining its effects.
     </Description>
     <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>-1</CostAdvThr>
@@ -153,18 +151,18 @@
     <CostLightDark>-1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Foul Taste[b]: User suffers {0} strain after benefiting from effects.</MiscDesc>
+        <MiscDesc>[B]Foul Taste[b]. If the potion is beneficial, the user suffers {0} strain after consuming it and gaining its effects.</MiscDesc>
         <CraftMultiplier>2</CraftMultiplier>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTLONG</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Long-Lasting</Name>
     <Description>
-      Increase duration by {0} hour (or round)
+      If the potion has a duration, extend it by {0} hour(s) in narrative time or {0} round(s) in a structured encounter.
     </Description>
     <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>2</CostAdvThr>
@@ -172,24 +170,24 @@
     <CostLightDark>2</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Long-Lasting[b]: Increase duration by {0} hour (or round).</MiscDesc>
+        <MiscDesc>[B]Long-Lasting[b]. If the potion has a duration, extend it by {0} hour(s) in narrative time or {0} round(s) in a structured encounter.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTPOTENT</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Extra Potency</Name>
     <Description>
-      Increase difficulty to resist potion by {0}.
+      If the potion is harmful, increase the difficulty of checks to resist it by {0}, to a maximum of [B]Formidable ([DI][DI][DI][DI][DI])[b].
     </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>3</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Extra Potency[b]: Increase difficulty to resist potion by {0}, to a maximum of [B]Formidable ([DI][DI][DI][DI][DI])[b].</MiscDesc>
+        <MiscDesc>[B]Extra Potency[b]. If the potion is harmful, increase the difficulty of checks to resist it by {0}, to a maximum of [B]Formidable ([DI][DI][DI][DI][DI])[b].</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -199,7 +197,7 @@
     <Source Page="82">Unlimited Power</Source>
     <Name>Reviving</Name>
     <Description>
-      Target heals {0} strain when consumed.
+      If the potion is beneficial, the target heals {0} strain when consuming it.
     </Description>
     <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>1</CostAdvThr>
@@ -207,7 +205,7 @@
     <CostLightDark>1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Reviving[b]: Target heals {0} strain when consumed.</MiscDesc>
+        <MiscDesc>[B]Reviving[b]. If the potion is beneficial, the target heals {0} strain when consuming it.</MiscDesc>
         <CraftMultiplier>2</CraftMultiplier>
       </Mod>
     </Mods>
@@ -227,31 +225,30 @@
     <Schematic>true</Schematic>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTSIDE</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="82">Unlimited Power</Source>
     <Name>Unexpected Side Effects</Name>
     <Description>
-      GM may select effects of another potion and apply them to the target.
+      After the potion's effects resolve, the GM applies the effects of another alchemical potion. Choose an effect beneficial to the target if the original was harmful, or a harmful effect if it was beneficial.
     </Description>
     <CostAdvThr>0</CostAdvThr>
-    <CostTriDes>2</CostTriDes>
+    <CostTriDes>-2</CostTriDes>
     <CostLightDark>-4</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Unexpected Side Effects[b]: GM may select effects of another potion and apply them to the target.  Harmful potions get beneficial effects and vice versa.</MiscDesc>
+        <MiscDesc>[B]Unexpected Side Effects[b]. After the potion's effects resolve, the GM applies the effects of another alchemical potion. Choose an effect beneficial to the target if the original was harmful, or a harmful effect if it was beneficial.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTSLOP</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Sloppy Brewing</Name>
     <Description>
-      Cannot finish until more supplies are acquired costing {0}% of Material Price
+      Cannot finish until more supplies are acquired costing {0}% of Material Price.
     </Description>
     <DisplayCountMult>25</DisplayCountMult>
     <CostAdvThr>-2</CostAdvThr>
@@ -265,36 +262,36 @@
     <Source Page="82">Unlimited Power</Source>
     <Name>Vile Smell</Name>
     <Description>
-      Characters add {2} to detect use of the potion.
+      If the potion is harmful, add {2} to checks to notice it in food or drink or on a weapon.
     </Description>
     <CostAdvThr>-1</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <CostLightDark>-1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Vile Smell[b]: Characters add {2} to detect use of the potion.</MiscDesc>
+        <MiscDesc>[B]Vile Smell[b]. If the potion is harmful, add {2} to checks to notice it in food or drink or on a weapon.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyPotion</TempType>3
+    <TempType>ctAlchemyPotion</TempType>
     <Key>IMPALCHPOTVIR</Key>
     <Source Page="82">Unlimited Power</Source>
     <Name>Virulent</Name>
     <Description>
-      Upgrade difficulty of resistance checks by {0}.
+      If the potion is harmful, upgrade the difficulty of checks to resist it {0} time(s).
     </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>4</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Virulent[b]: Upgrade difficulty of resistance checks by {0}.</MiscDesc>
+        <MiscDesc>[B]Virulent[b]. If the potion is harmful, upgrade the difficulty of checks to resist it {0} time(s).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALADDL1</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Additional Power - Inflicted</Name>
@@ -306,12 +303,12 @@
     <CostLightDark>3</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Additional Power[b]: Amount of inflicted damage is increased by {0}.</MiscDesc>
+        <MiscDesc>[B]Additional Power[b]. Amount of inflicted damage is increased by {0}.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALADDL2</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Additional Power - Reduced</Name>
@@ -323,13 +320,14 @@
     <CostLightDark>3</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Additional Power[b]: Amount of reduced damage is increased by {0}.</MiscDesc>
+        <MiscDesc>[B]Additional Power[b]. Amount of reduced damage is increased by {0}.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALBAD</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Bad Feeling</Name>
     <Description>
@@ -338,15 +336,14 @@
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <CostLightDark>-2</CostLightDark>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Bad Feeling[b]: User suffers {0} Conflict after using talisman.</MiscDesc>
+        <MiscDesc>[B]Bad Feeling[b]. User suffers {0} Conflict after using talisman.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALCUMB</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Cumbersome</Name>
@@ -359,25 +356,26 @@
     <EncumbranceChange>1</EncumbranceChange>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALDRAIN</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Draining</Name>
     <Description>
-      Character suffers {0} strain after resolving effects of talisman.
+      If the talisman harms another character, they suffer {0} strain after its effects resolve.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Draining[b]: Character suffers {0} strain after resolving effects of talisman.</MiscDesc>
+        <MiscDesc>[B]Draining[b]. If the talisman harms another character, they suffer {0} strain after its effects resolve.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
-    <Key>IMPALCHTALDUP</Key>
+    <TempType>ctAlchemyTalisman</TempType>
+    <Key>IMPALCHTALCLEVER</Key>
+    <Custom>AddedItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Clever Construction</Name>
     <Description>
@@ -390,10 +388,11 @@
     <CostLightDark>3</CostLightDark>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALDUP</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
-    <Name>Clever Construction</Name>
+    <Name>Blueprint</Name>
     <Description>
       Permanently reduce difficulty of checks to create talisman using this template by {0} (to a minimum of [B]Simple [-][b]).
     </Description>
@@ -404,7 +403,7 @@
     <Schematic>true</Schematic>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALEMPOW1</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Empowered - Single Use</Name>
@@ -417,12 +416,12 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Empowered[b]: Talisman can be used 1 additional time before being consumed.</MiscDesc>
+        <MiscDesc>[B]Empowered[b]. Talisman can be used 1 additional time before being consumed.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALEMPOW2</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Empowered - Once per Session</Name>
@@ -435,68 +434,68 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Empowered[b]: Talisman can be used 1 additional time per session.</MiscDesc>
+        <MiscDesc>[B]Empowered[b]. Talisman can be used 1 additional time per session.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALEVIL</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Empowered by Evil</Name>
     <Description>
-      User suffers 2 Conflict after using talisman.
+      The user suffers {0} Conflict after using the talisman.
     </Description>
+    <DisplayCountMult>2</DisplayCountMult>
     <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <CostLightDark>-3</CostLightDark>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Empowered by Evil[b]: User suffers 2 Conflict after using talisman.</MiscDesc>
+        <MiscDesc>[B]Empowered by Evil[b]. The user suffers {0} Conflict after using the talisman.</MiscDesc>
+        <CraftMultiplier>2</CraftMultiplier>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALFAIL</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Failure to Activate</Name>
     <Description>
-      GM can spend 2 Destiny Points to have the talisman fail to work.
+      The GM can spend 2 Destiny Points to cause the talisman to fail when the user tries to activate it. A failure does not count against the duration, uses per session, or uses remaining.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
     <CostLightDark>-4</CostLightDark>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Failure to Activate[b]: GM can spend 2 Destiny Points to have the talisman fail to work.</MiscDesc>
+        <MiscDesc>[B]Failure to Activate[b]. The GM can spend 2 Destiny Points to cause the talisman to fail when the user tries to activate it. A failure does not count against the duration, uses per session, or uses remaining.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
 <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALHARD</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Hard to Control</Name>
     <Description>
-      User must make a [B]Hard ([DI][DI][DI]) Discipline check[b] as an out-of-turn incidental in order for the talisman to activate
+      To activate the talisman, the user must succeed on a [B]Hard ([DI][DI][DI]) Discipline check[b] as an incidental, out of turn if needed.
     </Description>
     <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <CostLightDark>-3</CostLightDark>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Hard to Control[b]: User must make a [B]Hard ([DI][DI][DI]) Discipline check[b] as an out-of-turn incidentalin order for the talisman to activate</MiscDesc>
+        <MiscDesc>[B]Hard to Control[b]. To activate the talisman, the user must succeed on a [B]Hard ([DI][DI][DI]) Discipline check[b] as an incidental, out of turn if needed.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALHID</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Hidden Purpose</Name>
@@ -508,12 +507,12 @@
     <CostLightDark>1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Hidden Purpose[b]: Add {1} to any checks made to determine talisman's true purpose.</MiscDesc>
+        <MiscDesc>[B]Hidden Purpose[b]. Add {1} to any checks made to determine talisman's true purpose.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALINVIG</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Invigorating</Name>
@@ -525,12 +524,12 @@
     <CostLightDark>2</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Invigorating[b]: User recovers {0} strain after using talisman.</MiscDesc>
+        <MiscDesc>[B]Invigorating[b]. User recovers {0} strain after using talisman.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALMAT</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Careful Measuring</Name>
@@ -545,7 +544,7 @@
     <SelectCount>1</SelectCount>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALMIGHTY1</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Mighty - Remove Setback</Name>
@@ -558,12 +557,12 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Mighty[b]: Talisman removes an additional {1} from the check.</MiscDesc>
+        <MiscDesc>[B]Mighty[b]. Talisman removes an additional {1} from the check.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALMIGHTY2</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Mighty - Add Setback</Name>
@@ -576,12 +575,12 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Mighty[b]: Talisman adds an additional {1} to the check.</MiscDesc>
+        <MiscDesc>[B]Mighty[b]. Talisman adds an additional {1} to the check.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALMIGHTY3</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Mighty - Add Boost</Name>
@@ -594,15 +593,12 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Mighty[b]: Talisman adds an additional {2} to the check.</MiscDesc>
+        <MiscDesc>[B]Mighty[b]. Talisman adds an additional {2} to the check.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALNOTICE</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Noticeable</Name>
@@ -614,51 +610,51 @@
     <CostLightDark>-1</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Noticeable[b]: Force users add {2} to checks to determine that talisman is a crafted item and not just decorative jewelry or an ornamental keepsake.</MiscDesc>
+        <MiscDesc>[B]Noticeable[b]. Force users add {2} to checks to determine that talisman is a crafted item and not just decorative jewelry or an ornamental keepsake.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALPOW</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Growing Power</Name>
     <Description>
-      Any enemy skill check required by this talisman has its difficulty increased by {0}.
+      If the talisman opposes an enemy's skill check or causes an enemy to make one, increase that check's difficulty by {0}.
     </Description>
     <CostAdvThr>2</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>2</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Growing Power[b]: Any enemy skill check required by this talisman has its difficulty increased by {0}.</MiscDesc>
+        <MiscDesc>[B]Growing Power[b]. If the talisman opposes an enemy's skill check or causes an enemy to make one, increase that check's difficulty by {0}.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALREDIR</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Redirect Energy</Name>
     <Description>
-      User may make a single maneuver as an out-of-turn incidental when talisman's effects are resolved.
+      If the talisman reduces damage or resists an enemy's influence, the user may perform one maneuver as an out-of-turn incidental after the effect resolves.
     </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <CostLightDark>4</CostLightDark>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Redirect Energy[b]: User may make a single maneuver as an out-of-turn incidental when talisman's effects are resolved.</MiscDesc>
+        <MiscDesc>[B]Redirect Energy[b]. If the talisman reduces damage or resists an enemy's influence, the user may perform one maneuver as an out-of-turn incidental after the effect resolves.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALSLOP</Key>
     <Source Page="85">Unlimited Power</Source>
     <Name>Sloppy Integration</Name>
     <Description>
-      Cannot finish until more supplies are acquired costing {0}% of Material Price
+      Cannot finish until more supplies are acquired costing {0}% of Material Price.
     </Description>
     <DisplayCountMult>25</DisplayCountMult>
     <CostAdvThr>-2</CostAdvThr>
@@ -667,8 +663,9 @@
     <MaterialCostDiscount>-25</MaterialCostDiscount>
   </CraftImprovement>
   <CraftImprovement>
-    <TempType>ctAlchemyTalisman</TempType>3
+    <TempType>ctAlchemyTalisman</TempType>
     <Key>IMPALCHTALTWIST</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Unlimited Power</Source>
     <Name>Twisted Fates</Name>
     <Description>
@@ -677,10 +674,9 @@
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
     <CostLightDark>-4</CostLightDark>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Twisted Fates[b]: User must spend a Destiny Point to use talisman.</MiscDesc>
+        <MiscDesc>[B]Twisted Fates[b]. User must spend a Destiny Point to use talisman.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -690,27 +686,25 @@
     <Source Page="91">Keeping the Peace</Source>
     <Name>Integral Attachment</Name>
     <Description>
-      Add +1 hard point to armor, then install one applicable armor attachment that requires 1 hard point.
+      Add 1 hard point and install an applicable armor attachment that requires exactly 1 hard point. Acquiring it requires no check and costs no credits.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>2</CostTriDes>
     <IntegralAttachment>true</IntegralAttachment>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctArmor</TempType>
     <Key>IMPARMCOMPLEX</Key>
     <Source Page="91">Keeping the Peace</Source>
     <Name>Complex</Name>
     <Description>
-      The armor is difficult to repair.  Increase difficulty of checks to repair armor by {0}.</Description>
+      The armor is difficult to repair. Increase difficulty of checks to repair armor by {0}.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Complex[b]: Increase difficulty of checks to repair this armor by {0}</MiscDesc>
+        <MiscDesc>[B]Complex[b]. Increase difficulty of checks to repair this armor by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -726,7 +720,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Customize[b]: Increase the difficulty of checks to modify attachments on this armor by {0}</MiscDesc>
+        <MiscDesc>[B]Difficult to Customize[b]. Increase the difficulty of checks to modify attachments on this armor by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -736,7 +730,8 @@
     <Source Page="91">Keeping the Peace</Source>
     <Name>Duplicate</Name>
     <Description>
-      Create one additional, identical set of armor at no cost.</Description>
+      Create an identical additional set of armor at no extra cost, including all qualities, improvements, and flaws.
+    </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -782,7 +777,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Expensive[b]: Whenever armor becomes damaged, the cost to repair is doubled</MiscDesc>
+        <MiscDesc>[B]Expensive[b]. Whenever armor becomes damaged, the cost to repair is doubled.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -799,7 +794,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Poor Fit[b]: Donning and doffing this armor requires one additional action</MiscDesc>
+        <MiscDesc>[B]Poor Fit[b]. Donning and doffing this armor requires one additional action.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -809,20 +804,17 @@
     <Source Page="91">Keeping the Peace</Source>
     <Name>Unexpected Flaw</Name>
     <Description>
-      GM may spend 1 Destiny point to cause armor to fail and suffer major damage.  This can be exploited only once.
+      The GM may spend 1 Destiny Point to give the armor major damage and make it unusable. Repairing the armor removes this flaw.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Unexpected Flaw[b]: GM may spend 1 Destiny point to cause armor to fail and suffer major damage.</MiscDesc>
+        <MiscDesc>[B]Unexpected Flaw[b]. The GM may spend 1 Destiny Point to give the armor major damage and make it unusable. Repairing the armor removes this flaw.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctArmor</TempType>
     <Key>IMPARMFRAG</Key>
@@ -836,7 +828,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fragile[b]: Whenever armor becomes damaged, the damage always counts as moderate unless it would be worse</MiscDesc>
+        <MiscDesc>[B]Fragile[b]. Whenever armor becomes damaged, the damage always counts as moderate unless it would be worse.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -883,7 +875,7 @@
     <Source Page="91">Keeping the Peace</Source>
     <Name>Lightweight</Name>
     <Description>
-      Reduce encumbrance by 1.
+      Reduce the armor's encumbrance by {0}, to a minimum of 1.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -943,7 +935,8 @@
     <Source Page="91">Keeping the Peace</Source>
     <Name>Restrictive</Name>
     <Description>
-      Wearer adds automatic [TH] to checks with selected skill.</Description>
+      Wearer adds automatic [TH] to checks with selected skill.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -962,6 +955,7 @@
   <CraftImprovement>
     <TempType>ctArmor</TempType>
     <Key>IMPARMSCHEM</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="91">Keeping the Peace</Source>
     <Name>Armor Schematic</Name>
     <Description>
@@ -970,6 +964,7 @@
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
+    <SelectCount>1</SelectCount>
     <Schematic>true</Schematic>
   </CraftImprovement>
   <CraftImprovement>
@@ -1010,7 +1005,9 @@
     <Key>IMPARMSOAK</Key>
     <Source Page="91">Keeping the Peace</Source>
     <Name>Extra Soak</Name>
-    <Description>Add +1 soak to armor.</Description>
+    <Description>
+      Add +1 soak to armor.
+    </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -1059,12 +1056,13 @@
     <Source Page="85">Special Modifications</Source>
     <Name>Difficult to Install</Name>
     <Description>
-      Increase difficulty of checks to install this cybernetic by {0}.</Description>
+      Increase difficulty of checks to install this cybernetic by {0}.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Install[b]: Increase difficulty of checks to install this cybernetic by {0}</MiscDesc>
+        <MiscDesc>[B]Difficult to Install[b]. Increase difficulty of checks to install this cybernetic by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -1074,7 +1072,7 @@
     <Source Page="85">Special Modifications</Source>
     <Name>Exhausting Effort</Name>
     <Description>
-      Suffer 3 strain when finished with construction.
+      The crafter suffers 5 strain upon completing construction.
     </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>-1</CostAdvThr>
@@ -1086,7 +1084,7 @@
     <Source Page="85">Special Modifications</Source>
     <Name>Integrated Tool</Name>
     <Description>
-      Allows character to make checks with a chosen skill.  It can also count as the right tool for the job.
+      Allows character to make checks with a chosen skill. It can also count as the right tool for the job.
     </Description>
     <CostAdvThr>2</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1098,20 +1096,21 @@
   <CraftImprovement>
     <TempType>ctCyber</TempType>
     <Key>IMPCYBERINWEAP</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Special Modifications</Source>
     <Name>Inbuilt Weapon</Name>
     <Description>
-      Choose a weapon encumbrance 2 or less that the character possesses.  This weapon will be built into the cybernetic.
+      Build a weapon you possess with encumbrance 2 or less into the cybernetic. Add [SE] to checks to discover the concealed weapon.
     </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
-    <SelectCount>1</SelectCount>
     <SelectCount>1</SelectCount>
     <InbuiltWeapon>true</InbuiltWeapon>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctCyber</TempType>
     <Key>IMPCYBERION</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Special Modifications</Source>
     <Name>Ion-Shielded</Name>
     <Description>
@@ -1119,16 +1118,12 @@
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>2</CostTriDes>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Ion-Shielded[b]: This cybernetic does not shut down as normal when affected by weapons with the Ion quality</MiscDesc>
+        <MiscDesc>[B]Ion-Shielded[b]. This cybernetic does not shut down as normal when affected by weapons with the Ion quality.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctCyber</TempType>
     <Key>IMPCYBERPRAC</Key>
@@ -1153,13 +1148,10 @@
     <CostTriDes>-2</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Severe Feedback[b]: When making checks using this cybernetic, character implanted with it suffers {0} strain</MiscDesc>
+        <MiscDesc>[B]Severe Feedback[b]. When making checks using this cybernetic, character implanted with it suffers {0} strain.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctCyber</TempType>
     <Key>IMPCYBERTAIL</Key>
@@ -1183,7 +1175,7 @@
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Unobtrusive[b]: Add {1} to checks to determine that the character has the cybernetic installed</MiscDesc>
+        <MiscDesc>[B]Unobtrusive[b]. Add {1} to checks to determine that the character has the cybernetic installed.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -1205,7 +1197,9 @@
     <Key>IMPDROIDARMORPL</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Armor Plating</Name>
-    <Description>Increase droid's soak by 1.</Description>
+    <Description>
+      Increase droid's soak by 1.
+    </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -1217,7 +1211,7 @@
     <Source Page="81">Special Modifications</Source>
     <Name>Deflective Carapace</Name>
     <Description>
-      Increase droid's melee defense by {0}.
+      Increase the droid's melee defense by {0}, to a maximum of 2.
     </Description>
     <CostAdvThr>2</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1237,7 +1231,9 @@
     <Abilities>
       <Ability>
         <Name>Delicate Mechanisms</Name>
-        <Description>Increase difficulty of checks to repair this droid by {0}.</Description>
+        <Description>
+          Increase difficulty of checks to repair this droid by {0}.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1254,7 +1250,9 @@
     <Abilities>
       <Ability>
         <Name>Difficult to Customize</Name>
-        <Description>Increase difficulty of checks to install cybernetics on this droid by {0}.</Description>
+        <Description>
+          Increase difficulty of checks to install cybernetics on this droid by {0}.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1264,7 +1262,7 @@
     <Source Page="83">Special Modifications</Source>
     <Name>Adaptive Programming</Name>
       <Description>
-        Add 1 rank to a skill the droid already possesses.
+        Add one rank to a skill the droid already has. Minion droids cannot take this improvement.
       </Description>
       <CostAdvThr>2</CostAdvThr>
       <CostTriDes>1</CostTriDes>
@@ -1320,9 +1318,9 @@
     <TempType>ctDroidDirect</TempType>
     <Key>IMPDROIDDIRDEFPROG</Key>
     <Source Page="83">Special Modifications</Source>
-    <Name>Defensive Programming</Name>
+    <Name>Defense Programming</Name>
     <Description>
-      Add one new Combat skill.
+      Add a new Combat skill at rank 1, or add it to the group skills of a minion.
     </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1358,7 +1356,9 @@
     <Abilities>
       <Ability>
         <Name>Limited Programming</Name>
-        <Description>Upgrade the difficulty of skill checks droid has no ranks in by {0}.</Description>
+        <Description>
+          Upgrade the difficulty of skill checks droid has no ranks in by {0}.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1389,7 +1389,9 @@
     <Abilities>
       <Ability>
         <Name>Poor Listening Skills</Name>
-        <Description>Add [SE][SE] to checks to give this droid orders.</Description>
+        <Description>
+          Add [SE][SE] to checks to give this droid orders.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1431,10 +1433,6 @@
     <CostTriDes>2</CostTriDes>
     <Schematic>true</Schematic>
   </CraftImprovement>
-
-
-
-
   <CraftImprovement>
     <TempType>ctDroidDirect</TempType>
     <Key>IMPDROIDDIRUNKFLAW</Key>
@@ -1446,21 +1444,19 @@
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctDroid</TempType>
     <Key>IMPDROIDDOPP</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Doppelganger</Name>
-    <Description>Create 1 additional identical droid as part of the construction process.</Description>
+    <Description>
+      Create 1 additional identical droid as part of the construction process.
+    </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>2</CostTriDes>
     <DuplicateItem>1</DuplicateItem>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctDroid</TempType>
     <Key>IMPDROIDERATCORE</Key>
@@ -1475,7 +1471,9 @@
     <Abilities>
       <Ability>
         <Name>Erratic Power Core</Name>
-        <Description>GM may spend [DE] from any check made by the droid to have it shut down until the end of the encounter.</Description>
+        <Description>
+          GM may spend [DE] from any check made by the droid to have it shut down until the end of the encounter.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1508,7 +1506,9 @@
     <Key>IMPDROIDMODHARD</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Modular Hardware</Name>
-    <Description>Choose one cybernetic implant. The droid is already installed with this implant.</Description>
+    <Description>
+      Choose one cybernetic implant. The droid is already installed with this implant.
+    </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -1520,7 +1520,7 @@
     <Source Page="81">Special Modifications</Source>
     <Name>Narrow Profile</Name>
     <Description>
-      Increase droid's ranged defense by {0}.
+      Increase the droid's ranged defense by {0}, to a maximum of 2.
     </Description>
     <CostAdvThr>2</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1568,7 +1568,9 @@
     <Key>IMPDROIDSIZE</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Unusual Size (Larger)</Name>
-    <Description>Increase droid's silhouette by 1.</Description>
+    <Description>
+      Increase droid's silhouette by 1.
+    </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -1579,7 +1581,9 @@
     <Key>IMPDROIDSIZED</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Unusual Size (Smaller)</Name>
-    <Description>Decrease droid's silhouette by 1.</Description>
+    <Description>
+      Decrease droid's silhouette by 1.
+    </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
@@ -1598,7 +1602,9 @@
     <Abilities>
       <Ability>
         <Name>Specialized Hardware</Name>
-        <Description>Droid suffers {1} on skill checks for skills without a rank.</Description>
+        <Description>
+          Droid suffers {1} on skill checks for skills without a rank.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
@@ -1607,7 +1613,9 @@
     <Key>IMPDROIDSUPHARD</Key>
     <Source Page="81">Special Modifications</Source>
     <Name>Superior Hardware</Name>
-    <Description>Increase any 1 of the droid's characteristics by 1.</Description>
+    <Description>
+      Increase any 1 of the droid's characteristics by 1.
+    </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <IncreaseCharacteristic>1</IncreaseCharacteristic>
@@ -1639,13 +1647,12 @@
     <Abilities>
       <Ability>
         <Name>Volatile Power Core</Name>
-        <Description>When droid suffers Critical Injury, add +50 to result.  If the result kills the droid, it explodes.  Each engaged character suffers 10 damage.</Description>
+        <Description>
+          When droid suffers Critical Injury, add +50 to result. If the result kills the droid, it explodes. Each engaged character suffers 10 damage.
+        </Description>
       </Ability>
     </Abilities>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctDroid</TempType>
     <Key>IMPDROIDWEARTEAR</Key>
@@ -1668,7 +1675,7 @@
       Add a useful feature to the fortification (add feature to description of fortification).
     </Description>
     <CostAdvThr>3</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctFortification</TempType>
@@ -1680,7 +1687,7 @@
     </Description>
     <AddVehicleWeapon>true</AddVehicleWeapon>
     <CostAdvThr>3</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctFortification</TempType>
@@ -1692,25 +1699,21 @@
     </Description>
     <AddWeaponModifier>true</AddWeaponModifier>
     <CostAdvThr>3</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
   </CraftImprovement>
-
   <CraftImprovement>
     <TempType>ctFortification</TempType>
     <Key>IMPFORTARMOR</Key>
     <Source Page="85">Forged in Battle</Source>
     <Name>Reinforced Armor</Name>
     <Description>
-      Increase the fortification's armor by 1.
+      Increase the fortification's armor by 1, if it has an armor value.
     </Description>
     <ArmorChange>1</ArmorChange>
     <CostAdvThr>0</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctFortification</TempType>
     <Key>IMPFORTCAP</Key>
@@ -1721,7 +1724,7 @@
     </Description>
     <PassengerChange>1</PassengerChange>
     <CostAdvThr>1</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctFortification</TempType>
@@ -1733,7 +1736,7 @@
     </Description>
     <RDefChange>1</RDefChange>
     <CostAdvThr>2</CostAdvThr>
-    <CostTriDes>1 </CostTriDes>
+    <CostTriDes>1</CostTriDes>
     <SelectCount>1</SelectCount>
   </CraftImprovement>
   <CraftImprovement>
@@ -1742,11 +1745,11 @@
     <Source Page="85">Forged in Battle</Source>
     <Name>Exhausting Effort</Name>
     <Description>
-      Suffer 3 strain when finished with construction.
+      Each character participating in construction suffers 3 strain.
     </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>-1</CostAdvThr>
-    <CostTriDes>-1 </CostTriDes>
+    <CostTriDes>-1</CostTriDes>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctFortification</TempType>
@@ -1758,7 +1761,7 @@
     </Description>
     <RDefChange>-1</RDefChange>
     <CostAdvThr>-2</CostAdvThr>
-    <CostTriDes>-1 </CostTriDes>
+    <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
   </CraftImprovement>
   <CraftImprovement>
@@ -1771,17 +1774,14 @@
     </Description>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Limited Lifespan[b] - This fortification can protect for a limited number of attacks before it is rendered useless (GM's discretion).</MiscDesc>
+        <MiscDesc>[B]Limited Lifespan[b]. This fortification can protect for a limited number of attacks before it is rendered useless (GM's discretion).</MiscDesc>
         <Count>1</Count>
       </Mod>
     </Mods>
     <SelectCount>1</SelectCount>
     <CostAdvThr>0</CostAdvThr>
-    <CostTriDes>-1 </CostTriDes>
+    <CostTriDes>-1</CostTriDes>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctFortification</TempType>
     <Key>IMPFORTVULN</Key>
@@ -1792,11 +1792,11 @@
     </Description>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Vulnerability[b] - Includes {0} critical flaw(s) that an enemy can use to easily neutralize this fortification.</MiscDesc>
+        <MiscDesc>[B]Vulnerability[b]. Includes {0} critical flaw(s) that an enemy can use to easily neutralize this fortification.</MiscDesc>
       </Mod>
     </Mods>
     <CostAdvThr>-3</CostAdvThr>
-    <CostTriDes>-1 </CostTriDes>
+    <CostTriDes>-1</CostTriDes>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctGadget</TempType>
@@ -1804,7 +1804,7 @@
     <Source Page="84">Special Modifications</Source>
     <Name>Compact</Name>
     <Description>
-      Gadget with encumbrance of 3 or less adds [SE] to checks for others to find this item on the wearer's person (max of [SE][SE][SE]).
+      If the gadget has encumbrance 3 or less, add {1} to checks to find it on the wearer's person, to a maximum of [SE][SE][SE].
     </Description>
     <CostAdvThr>2</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1817,7 +1817,7 @@
     <Source Page="84">Special Modifications</Source>
     <Name>Supreme Craftsmanship</Name>
     <Description>
-      Choose a General skill.  Upgrade checks with that skill made with this tool once.
+      Choose a General skill. Upgrade checks with that skill made with this tool once.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>2</CostTriDes>
@@ -1826,22 +1826,20 @@
       <SkillCount>1</SkillCount>
     </Craftsmanship>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctGadget</TempType>
     <Key>IMPGADGDELICATE</Key>
     <Source Page="84">Special Modifications</Source>
     <Name>Delicate</Name>
     <Description>
-      A [TH][TH] or [DE] result on any check may cause gadget to be damaged one level.</Description>
+      A [TH][TH] or [DE] result on any check may cause gadget to be damaged one level.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Delicate[b]: A [TH][TH] or [DE] result on any check may cause gadget to be damaged {0} level(s)</MiscDesc>
+        <MiscDesc>[B]Delicate[b]. A [TH][TH] or [DE] result on any check may cause gadget to be damaged {0} level(s).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -1851,12 +1849,13 @@
     <Source Page="84">Special Modifications</Source>
     <Name>Difficult to Repair</Name>
     <Description>
-      Increase difficulty of checks to repair gadget by 1.</Description>
+      Increase difficulty of checks to repair gadget by 1.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Repair[b]: Increase difficulty of checks to repair this gadget by {0}</MiscDesc>
+        <MiscDesc>[B]Difficult to Repair[b]. Increase difficulty of checks to repair this gadget by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -1889,23 +1888,20 @@
   <CraftImprovement>
     <TempType>ctGadget</TempType>
     <Key>IMPGADGFAULT</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="84">Special Modifications</Source>
     <Name>Faulty</Name>
     <Description>
-      Upgrade difficulty of checks made using this gadget once.
+      Upgrade the difficulty of checks made with this tool {0} time(s).
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
-    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Faulty[b]: When using this tool for a skill check, upgrade difficulty of check once</MiscDesc>
+        <MiscDesc>[B]Faulty[b]. Upgrade the difficulty of checks made with this tool {0} time(s).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctGadget</TempType>
     <Key>IMPGADGFRAGILE</Key>
@@ -1919,7 +1915,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fragile[b]: Whenever gadget becomes damaged one step, it becomes damaged two steps instead</MiscDesc>
+        <MiscDesc>[B]Fragile[b]. Whenever gadget becomes damaged one step, it becomes damaged two steps instead.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -1938,14 +1934,14 @@
   <CraftImprovement>
     <TempType>ctGadget</TempType>
     <Key>IMPGADGINWEAP</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="84">Special Modifications</Source>
     <Name>Inbuilt Weapon</Name>
     <Description>
-      Choose a weapon encumbrance 2 or less that the character possesses.  This weapon will be built into the item.
+      Build a weapon you possess with encumbrance 2 or less into the gadget. Add [SE] to checks to discover the concealed weapon.
     </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
-    <SelectCount>1</SelectCount>
     <SelectCount>1</SelectCount>
     <InbuiltWeapon>true</InbuiltWeapon>
   </CraftImprovement>
@@ -1967,7 +1963,7 @@
     <Source Page="84">Special Modifications</Source>
     <Name>Lightweight</Name>
     <Description>
-      Reduce encumbrance by 1.
+      Reduce the gadget's encumbrance by {0}, to a minimum of 1.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -1988,6 +1984,7 @@
   <CraftImprovement>
     <TempType>ctGadget</TempType>
     <Key>IMPGADGSAFETY</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="84">Special Modifications</Source>
     <Name>Safety Features</Name>
     <Description>
@@ -1995,7 +1992,6 @@
     </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
-    <SelectCount>1</SelectCount>
     <SelectCount>1</SelectCount>
     <Safety>true</Safety>
   </CraftImprovement>
@@ -2005,7 +2001,8 @@
     <Source Page="84">Special Modifications</Source>
     <Name>Unpresentable</Name>
     <Description>
-      Decrease base price of this item by 50%.</Description>
+      Decrease base price of this item by 50%.
+    </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
@@ -2057,12 +2054,10 @@
     <CostTriDes>2</CostTriDes>
     <IntegralAttachment>true</IntegralAttachment>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctLightsaber</TempType>
     <Key>IMPLTSABERAWK</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="87">Endless Vigil</Source>
     <Name>Awkward Grip</Name>
     <Description>
@@ -2072,6 +2067,7 @@
       <Mod>
         <Key>UNWIELDY</Key>
         <Count>2</Count>
+        <CraftIncrement>1</CraftIncrement>
       </Mod>
     </Mods>
     <CostAdvThr>-3</CostAdvThr>
@@ -2083,7 +2079,7 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Crossguard</Name>
     <Description>
-      Lightsaber gains a crossguard.
+      Gain Defensive 1 or increase existing Defensive by 1. The wielder may spend [AD][AD] or [TR] to hook an opponent's blade and disarm them.
     </Description>
     <CostAdvThr>3</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -2141,13 +2137,14 @@
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Disguised[b]: Add {1} to checks to identify the lightsaber as such when it is not ignited.</MiscDesc>
+        <MiscDesc>[B]Disguised[b]. Add {1} to checks to identify the lightsaber as such when it is not ignited.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctLightsaber</TempType>
     <Key>IMPLTSABERENBLEED</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="87">Endless Vigil</Source>
     <Name>Energy Bleed</Name>
     <Description>
@@ -2157,6 +2154,7 @@
       <Mod>
         <Key>STUN</Key>
         <Count>2</Count>
+        <CraftIncrement>2</CraftIncrement>
       </Mod>
     </Mods>
     <CostAdvThr>4</CostAdvThr>
@@ -2168,14 +2166,14 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Erratic</Name>
     <Description>
-      GM may spend [DE] to damage hilt and wielder.
+      Once per combat encounter, the GM may spend [DE] from a combat check with this lightsaber to damage it by one step and inflict 3 strain on the wielder.
     </Description>
     <CostAdvThr>-4</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Erratic[b]: GM may spend [DE] to damage lightsaber one step and inflict 3 strain on wielder.</MiscDesc>
+        <MiscDesc>[B]Erratic[b]. Once per combat encounter, the GM may spend [DE] from a combat check with this lightsaber to damage it by one step and inflict 3 strain on the wielder.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2197,14 +2195,14 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Faulty Inlay</Name>
     <Description>
-      Increase difficulty of modifying lightsaber crystals
+      Increase difficulty of modifying lightsaber crystals.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Faulty Inlay[b]: Increase difficulty of modifying lightsaber crystals installed in this lightsaber by {0}.</MiscDesc>
+        <MiscDesc>[B]Faulty Inlay[b]. Increase difficulty of modifying lightsaber crystals installed in this lightsaber by {0}.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2220,7 +2218,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fragile Casing[b]: Increase difficulty of checks to repair this lightsaber by {0}</MiscDesc>
+        <MiscDesc>[B]Fragile Casing[b]. Increase difficulty of checks to repair this lightsaber by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2254,10 +2252,6 @@
     <CostTriDes>-2</CostTriDes>
     <SelectCount>1</SelectCount>
   </CraftImprovement>
-
-
-
-
   <CraftImprovement>
     <TempType>ctLightsaber</TempType>
     <Key>IMPLTSABERHVY</Key>
@@ -2276,7 +2270,7 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Inbuilt</Name>
     <Description>
-      Choose an item of encumbrance 1 or more that the character possesses.  This lightsaber will be built into that item.
+      Build the hilt into an appropriate item you possess with encumbrance 1 or more. Increase the item's encumbrance by the hilt's. While the lightsaber is lit, you cannot use the host item for its original purpose. Switching functions takes a maneuver.
     </Description>
     <CostAdvThr>4</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -2289,7 +2283,7 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Learning Experience</Name>
     <Description>
-      (On a failed check) Crafter learns valuable techniques and gains [BO] on the next attempt to craft the hilt.  Does not need to purchase new materials.
+      (On a failed check) Crafter learns valuable techniques and gains [BO] on the next attempt to craft the hilt. Does not need to purchase new materials.
     </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>0</CostAdvThr>
@@ -2302,7 +2296,7 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Lightweight</Name>
     <Description>
-      Reduce encumbrance by 1.
+      Reduce the lightsaber's encumbrance by {0}, to a minimum of 1.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -2314,14 +2308,14 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Misaligned Emitter</Name>
     <Description>
-      Lightsaber requires a maneuver to ignite.
+      Igniting the lightsaber takes a maneuver. Turning it off still takes an incidental.
     </Description>
     <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Misaligned Emitter[b]: Lightsaber requires a maneuver to ignite.  It can still be powered down as an incidental.</MiscDesc>
+        <MiscDesc>[B]Misaligned Emitter[b]. Igniting the lightsaber takes a maneuver. Turning it off still takes an incidental.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2349,11 +2343,11 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Personalized Design</Name>
     <Description>
-      Crafter adds automatic [SU] on successful checks.  Others add [TH].
+      Add an automatic [SU] when the crafter succeeds on a Lightsaber check with this weapon. When anyone else makes a Lightsaber check with it, add an automatic [TH].
     </Description>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Personalized Design[b]: When the lightsaber's creator makes a successful Lightsaber check, an automatic [SU] is added.  All others add automatic [TH].</MiscDesc>
+        <MiscDesc>[B]Personalized Design[b]. Add an automatic [SU] when the crafter succeeds on a Lightsaber check with this weapon. When anyone else makes a Lightsaber check with it, add an automatic [TH].</MiscDesc>
       </Mod>
     </Mods>
     <CostAdvThr>3</CostAdvThr>
@@ -2366,11 +2360,11 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Personalized Inlay</Name>
     <Description>
-      Reduce difficulty of checks to modify installed crystals  by 1.
+      Reduce difficulty of checks to modify installed crystals by 1.
     </Description>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Personalized Inlay[b]: Reduce the difficulty of checks to modify any crystal installed in this lightsaber by 1.</MiscDesc>
+        <MiscDesc>[B]Personalized Inlay[b]. Reduce the difficulty of checks to modify any crystal installed in this lightsaber by 1.</MiscDesc>
       </Mod>
     </Mods>
     <CostAdvThr>0</CostAdvThr>
@@ -2395,27 +2389,29 @@
     <Source Page="87">Endless Vigil</Source>
     <Name>Unstable</Name>
     <Description>
-      GM may spend [DE] from combat checks to short out lightsaber.
+      The GM may spend [DE] from a combat check with this lightsaber to short it out. It remains inoperable until repaired with an [B]Average ([DI][DI]) Mechanics check[b].
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Unstable[b]: GM may spend [DE] from combat checks with this lightsaber to have it short out.  It remains inoperable until repaired with a [B]Average ([DI][DI]) Mechanics check[b].</MiscDesc>
+        <MiscDesc>[B]Unstable[b]. The GM may spend [DE] from a combat check with this lightsaber to short it out. It remains inoperable until repaired with an [B]Average ([DI][DI]) Mechanics check[b].</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctMeleeBrawl</TempType>
     <Key>IMPMELEE2H</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="77">Special Modifications</Source>
     <Name>Two-Handed</Name>
     <Description>
-      The weapon becomes two-handed, increasing damage and encumbrance.
+      Increase damage by 1 and encumbrance by 2. The weapon requires two hands to wield.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
+    <SelectCount>1</SelectCount>
     <TwoHands>true</TwoHands>
     <EncumbranceChange>2</EncumbranceChange>
   </CraftImprovement>
@@ -2449,21 +2445,19 @@
     <CostTriDes>2</CostTriDes>
     <IntegralAttachment>true</IntegralAttachment>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctMeleeBrawl</TempType>
     <Key>IMPMELEEBRITT</Key>
     <Source Page="77">Special Modifications</Source>
     <Name>Brittle</Name>
     <Description>
-      On a [DE] result from a combat check, weapon becomes damaged one level.</Description>
+      On a [DE] result from a combat check, weapon becomes damaged one level.
+    </Description>
     <CostAdvThr>-4</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Brittle[b]: On a [DE] result from a combat check, weapon becomes damaged {0} level(s)</MiscDesc>
+        <MiscDesc>[B]Brittle[b]. On a [DE] result from a combat check, weapon becomes damaged {0} level(s).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2570,12 +2564,13 @@
     <Source Page="77">Special Modifications</Source>
     <Name>Difficult to Repair</Name>
     <Description>
-      The weapon is difficult to repair.  Increase difficulty of checks to repair weapon by 1.</Description>
+      The weapon is difficult to repair. Increase difficulty of checks to repair weapon by 1.
+    </Description>
     <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Repair[b]: Increase difficulty of checks to repair this weapon by {0}</MiscDesc>
+        <MiscDesc>[B]Difficult to Repair[b]. Increase difficulty of checks to repair this weapon by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2628,20 +2623,17 @@
     <Source Page="77">Special Modifications</Source>
     <Name>Hidden Flaw</Name>
     <Description>
-      GM may spend 1 Destiny point to cause weapon to fracture or break, suffering major damage.  This can be exploited only once.
+      GM may spend 1 Destiny point to cause weapon to fracture or break, suffering major damage. This can be exploited only once.
     </Description>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>-2</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Hidden Flaw[b]: GM may spend 1 Destiny point to cause weapon to fracture or break, suffering major damage.</MiscDesc>
+        <MiscDesc>[B]Hidden Flaw[b]. GM may spend 1 Destiny point to cause weapon to fracture or break, suffering major damage.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctMeleeBrawl</TempType>
     <Key>IMPMELEEHARDMOD</Key>
@@ -2654,7 +2646,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Hard to Modify[b]: Increase the difficulty of checks to modify attachments on this weapon by {0}</MiscDesc>
+        <MiscDesc>[B]Hard to Modify[b]. Increase the difficulty of checks to modify attachments on this weapon by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2736,7 +2728,7 @@
     <Source Page="77">Special Modifications</Source>
     <Name>Lightweight</Name>
     <Description>
-      Reduce encumbrance by 1.
+      Reduce the weapon's encumbrance by {0}, to a minimum of 1.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -2880,7 +2872,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Ammunition-Inefficient[b]: In addition to a [DE], [TH][TH][TH] may also cause weapon to run out of ammunition</MiscDesc>
+        <MiscDesc>[B]Ammunition-Inefficient[b]. In addition to a [DE], [TH][TH][TH] may also cause weapon to run out of ammunition.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -2896,9 +2888,6 @@
     <CostTriDes>2</CostTriDes>
     <IntegralAttachment>true</IntegralAttachment>
   </CraftImprovement>
-
-
-
     <CraftImprovement>
     <TempType>ctRanged</TempType>
     <Key>IMPRANGEDAUTOFQ</Key>
@@ -3018,12 +3007,13 @@
     <Source Page="79">Special Modifications</Source>
     <Name>Difficult to Repair</Name>
     <Description>
-      The weapon is difficult to repair.  Increase difficulty of checks to repair weapon by 1.</Description>
+      The weapon is difficult to repair. Increase difficulty of checks to repair weapon by 1.
+    </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Repair[b]: Increase difficulty of checks to repair this weapon by {0}</MiscDesc>
+        <MiscDesc>[B]Difficult to Repair[b]. Increase difficulty of checks to repair this weapon by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3107,12 +3097,12 @@
     <Description>
       Whenever weapon becomes damaged, the cost to repair is doubled.
     </Description>
-    <CostAdvThr>-2 </CostAdvThr>
+    <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Expensive[b]: Whenever weapon becomes damaged, the cost to repair is doubled</MiscDesc>
+        <MiscDesc>[B]Expensive[b]. Whenever weapon becomes damaged, the cost to repair is doubled.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3128,7 +3118,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Hard to Modify[b]: Increase the difficulty of checks to modify attachments on this weapon by {0}</MiscDesc>
+        <MiscDesc>[B]Hard to Modify[b]. Increase the difficulty of checks to modify attachments on this weapon by {0}</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3239,7 +3229,7 @@
     <Source Page="79">Special Modifications</Source>
     <Name>Lightweight</Name>
     <Description>
-      Reduce encumbrance by 1.
+      Reduce the weapon's encumbrance by {0}, to a minimum of 1.
     </Description>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
@@ -3251,7 +3241,7 @@
     <Source Page="79">Special Modifications</Source>
     <Name>Limited Ammo Quality</Name>
     <Description>
-      If weapon has Limited Ammo, decrease by {0}.  If not, gains Limited Ammo 3.
+      If the weapon has Limited Ammo, decrease it by {0}, to a minimum of 1. Otherwise it gains Limited Ammo 5. OggDude's applies Limited Ammo 3 in that case, so adjust it to 5 manually.
     </Description>
     <CostAdvThr>-4</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
@@ -3398,13 +3388,10 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Dangerously Volatile[b]: GM may spend [DE] from any combat check to have this weapon explode.  Weapon is destroyed and wielder and all engaged characters suffer 10 damage</MiscDesc>
+        <MiscDesc>[B]Dangerously Volatile[b]. GM may spend [DE] from any combat check to have this weapon explode. Weapon is destroyed and wielder and all engaged characters suffer 10 damage.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctRanged</TempType>
     <Key>IMPRANGEDWEARTEAR</Key>
@@ -3424,7 +3411,7 @@
     <Source Page="85">Fully Operational</Source>
     <Name>Ahead of Schedule</Name>
     <Description>
-      Reduce the time required for assembly by 25% (to a minimum of one hour)
+      Reduce the time required for assembly by 25% (to a minimum of one hour).
     </Description>
     <AffectsCost>false</AffectsCost>
     <TimeDiscount>25</TimeDiscount>
@@ -3446,7 +3433,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Complex Construction[b]: Increase the difficulty of checks to repair this craft once</MiscDesc>
+        <MiscDesc>[B]Complex Construction[b]. Increase the difficulty of checks to repair this craft once.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3463,12 +3450,10 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Defective Seals[b]: GM may spend [DE][DE] generated by a Piloting check with this craft to have it suffer the "Major Hull Breach" Critical Hit.</MiscDesc>
+        <MiscDesc>[B]Defective Seals[b]. GM may spend [DE][DE] generated by a Piloting check with this craft to have it suffer the "Major Hull Breach" Critical Hit.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleAssembly</TempType>
     <Key>IMPVEHASDISTSTYLE</Key>
@@ -3482,23 +3467,25 @@
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Distinctive Style[b] - Crew of this craft add [BO] to Charm, Coercion, and Negotiations checks made in the presence of the vessel.</MiscDesc>
+        <MiscDesc>[B]Distinctive Style[b]. Crew of this craft add [BO] to Charm, Coercion, and Negotiations checks made in the presence of the vessel.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctVehicleAssembly</TempType>
     <Key>IMPVEHASFINICKY</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Fully Operational</Source>
     <Name>Finicky Interface</Name>
     <Description>
-      Increase the difficulty of checks to modify attachments to this craft by {0}.
+      Increase the difficulty of checks to modify attachments on this craft by 1.
     </Description>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
+    <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Finicky Interface[b]: Increase the difficulty of checks to modify attachments to this craft by {0}</MiscDesc>
+        <MiscDesc>[B]Finicky Interface[b]. Increase the difficulty of checks to modify attachments on this craft by 1.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3508,7 +3495,7 @@
     <Source Page="85">Fully Operational</Source>
     <Name>Customized Controls</Name>
     <Description>
-      Choose a pilot.  That pilot gains [BO] to Piloting checks made with this craft.
+      Choose a pilot. That pilot gains [BO] to Piloting checks made with this craft.
     </Description>
     <SelectCount>1</SelectCount>
     <CostAdvThr>2</CostAdvThr>
@@ -3523,14 +3510,14 @@
     <Source Page="85">Fully Operational</Source>
     <Name>Improved Safety Features</Name>
     <Description>
-      Characters in vehicle suffer less wound and strain.
+      Reduce wounds or strain suffered by a character aboard due to a vehicle Critical Hit, work on the vehicle, or similar circumstances by 2, to a minimum of 1. This does not reduce wounds or strain suffered voluntarily.
     </Description>
     <SelectCount>1</SelectCount>
     <CostAdvThr>1</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Improved Safety Features[b] - Whenever a character in this vehicle would suffer wounds or strain from a Critical Hit the vehicle suffers, as a result of working on the vehicle, or other similar occurrences, the character suffers two fewer wound or strain, to a minimum of 1.</MiscDesc>
+        <MiscDesc>[B]Improved Safety Features[b]. Reduce wounds or strain suffered by a character aboard due to a vehicle Critical Hit, work on the vehicle, or similar circumstances by 2, to a minimum of 1. This does not reduce wounds or strain suffered voluntarily.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -3567,7 +3554,8 @@
     <Source Page="85">Fully Operational</Source>
     <Name>Doesn't Look Like Much</Name>
     <Description>
-      Decrease price that buyer is willing to pay for this craft by 50%.</Description>
+      Decrease price that buyer is willing to pay for this craft by 50%.
+    </Description>
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>-2</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
@@ -3577,17 +3565,17 @@
   <CraftImprovement>
     <TempType>ctVehicleAssembly</TempType>
     <Key>IMPVEHASMASTCONST</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="85">Fully Operational</Source>
     <Name>Masterful Construction</Name>
     <Description>
       If this craft ever suffers the "Vaporized" Critical Hit result, or otherwise be instantaneously destroyed, it instead suffers the "Breaking Up" Critical Hit.
     </Description>
-    <SelectCount>1</SelectCount>
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Masterful Construction[b] - If this craft ever suffers the "Vaporized" Critical Hit result, or otherwise be instantaneously destroyed, it instead suffers the "Breaking Up" Critical Hit.</MiscDesc>
+        <MiscDesc>[B]Masterful Construction[b]. If this craft ever suffers the "Vaporized" Critical Hit result, or otherwise be instantaneously destroyed, it instead suffers the "Breaking Up" Critical Hit.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -3605,15 +3593,13 @@
     <CostTriDes>1</CostTriDes>
     <Schematic>true</Schematic>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleAssembly</TempType>
     <Key>IMPVEHASSPECIAL</Key>
     <Source Page="85">Fully Operational</Source>
     <Name>Specialized</Name>
     <Description>
-      Choose an environment.  Outside this environment, pilot adds [SE] to Piloting checks made with this craft.
+      Choose an environment. Outside this environment, pilot adds [SE] to Piloting checks made with this craft.
     </Description>
     <ChooseEnvironment>true</ChooseEnvironment>
     <CostAdvThr>-3</CostAdvThr>
@@ -3648,7 +3634,7 @@
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Easy To Repair[b]: Reduce difficulty of checks to repair Critical Hits on this vehicle by {0} (to a minimum of [B]Simple (--)[b])</MiscDesc>
+        <MiscDesc>[B]Easy To Repair[b]. Reduce difficulty of checks to repair Critical Hits on this vehicle by {0} (to a minimum of [B]Simple (--)[b]).</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3672,7 +3658,7 @@
     <Source Page="83">Fully Operational</Source>
     <Name>Enhanced Output</Name>
     <Description>
-      Increases the craft's speed by 1.
+      Increase the craft's speed by 1, to a maximum of 6.
     </Description>
     <SpeedChange>1</SpeedChange>
     <CostAdvThr>2</CostAdvThr>
@@ -3716,7 +3702,7 @@
     <SelectCount>1</SelectCount>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fine-Tuned[b]: Remove {1} from Piloting checks caused by navigation hazards and difficult terrain.</MiscDesc>
+        <MiscDesc>[B]Fine-Tuned[b]. Remove {1} from Piloting checks caused by navigation hazards and difficult terrain.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3732,14 +3718,11 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Fuel Hog[b] - When this craft suffers 1 or more system strain, it suffers that amount +{0}.</MiscDesc>
+        <MiscDesc>[B]Fuel Hog[b]. When this craft suffers 1 or more system strain, it suffers that amount +{0}.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctVehicleEngine</TempType>
     <Key>IMPVEHENGLESSON</Key>
@@ -3764,7 +3747,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Prone to Failure[b] - The GM may spend [DE] that a character generates on a Piloting check with this craft to have it suffer the "Engines Down" Critical Hit result.</MiscDesc>
+        <MiscDesc>[B]Prone to Failure[b]. The GM may spend [DE] that a character generates on a Piloting check with this craft to have it suffer the "Engines Down" Critical Hit result.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -3781,8 +3764,6 @@
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>1</CostTriDes>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleEngine</TempType>
     <Key>IMPVEHENGTOUGHONE</Key>
@@ -3810,7 +3791,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Treacherous to Repair[b]: Upgrade the difficulty of checks to repair Critical Hits suffered by this craft once.</MiscDesc>
+        <MiscDesc>[B]Treacherous to Repair[b]. Upgrade the difficulty of checks to repair Critical Hits suffered by this craft once.</MiscDesc>
       </Mod>
     </Mods>
   </CraftImprovement>
@@ -3827,7 +3808,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Unreliable Output[b] - The GM may spend [TH][TH][TH] or [DE] that a character generates on a Piloting check with this craft to have it suffer the "Power Fluctuations" Critical Hit result.</MiscDesc>
+        <MiscDesc>[B]Unreliable Output[b]. The GM may spend [TH][TH][TH] or [DE] that a character generates on a Piloting check with this craft to have it suffer the "Power Fluctuations" Critical Hit result.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -3838,7 +3819,7 @@
     <Source Page="81">Fully Operational</Source>
     <Name>Integrated Improvement</Name>
     <Description>
-      Increase or decrease passenger or crew capacity by one half.
+      Increase or decrease either crew or passenger capacity by half that capacity, rounding the change up.
     </Description>
     <IntegratedImprovement>true</IntegratedImprovement>
     <SelectCount>1</SelectCount>
@@ -3859,6 +3840,20 @@
     </Mods>
   </CraftImprovement>
   <CraftImprovement>
+    <TempType>ctVehicleEngine</TempType>
+    <Key>IMPVEHENGDIFFINT</Key>
+    <Custom>AddedItem</Custom>
+    <Source Page="83">Fully Operational</Source>
+    <Name>Difficult to Integrate</Name>
+    <Description>
+      When a character uses this engine in [B]Assembly[b], upgrade the difficulty of the Mechanics check by {0}.
+    </Description>
+    <CostAdvThr>-2</CostAdvThr>
+    <CostTriDes>-1</CostTriDes>
+    <Mods>
+    </Mods>
+  </CraftImprovement>
+  <CraftImprovement>
     <TempType>ctVehicleFrame</TempType>
     <Key>IMPVEHFRDIFFREP</Key>
     <Source Page="81">Fully Operational</Source>
@@ -3870,7 +3865,7 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Difficult to Repair[b] - Increase the difficulty of checks to repair this vehicle by {0}.</MiscDesc>
+        <MiscDesc>[B]Difficult to Repair[b]. Increase the difficulty of checks to repair this vehicle by {0}.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -3914,14 +3909,11 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Faulty Wiring[b] - The GM may spend [TH][TH][TH] or [DE] that a character generates on a Piloting check with this craft to have it suffer the "Major System Failure" Critical Hit result.</MiscDesc>
+        <MiscDesc>[B]Faulty Wiring[b]. The GM may spend [TH][TH][TH] or [DE] that a character generates on a Piloting check with this craft to have it suffer the "Major System Failure" Critical Hit result.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
-
   <CraftImprovement>
     <TempType>ctVehicleFrame</TempType>
     <Key>IMPVEHFRHARDWORK</Key>
@@ -3970,13 +3962,11 @@
     <CostTriDes>1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Modifiable[b] - Reduce the difficulty of checks to modify attachments on this vehicle by {0} (to a minimum of [B]Easy ([DI])[b]).</MiscDesc>
+        <MiscDesc>[B]Modifiable[b]. Reduce the difficulty of checks to modify attachments on this vehicle by {0} (to a minimum of [B]Easy ([DI])[b]).</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleFrame</TempType>
     <Key>IMPVEHFRREINFCONST</Key>
@@ -4047,7 +4037,7 @@
     <Source Page="84">Fully Operational</Source>
     <Name>Cargo Pods</Name>
     <Description>
-      Increase the craft's encumbrance capacity by its silhouette.  This is doubled if the craft is a freighter.
+      Increase the craft's encumbrance capacity by its silhouette. This is doubled if the craft is a freighter.
     </Description>
     <CargoPods>true</CargoPods>
     <CostAdvThr>1</CostAdvThr>
@@ -4059,7 +4049,7 @@
     <Source Page="84">Fully Operational</Source>
     <Name>Cargo Pods x2</Name>
     <Description>
-      Increase the craft's encumbrance capacity its silhouette.  This is increased to 4x silhouette if the craft is a freighter.
+      Increase the craft's encumbrance capacity its silhouette. This is increased to 4x silhouette if the craft is a freighter.
     </Description>
     <CargoPodsDouble>true</CargoPodsDouble>
     <CostAdvThr>0</CostAdvThr>
@@ -4168,13 +4158,11 @@
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Loose Plating[b] - The GM may spend [DE][DE] that a character generates on a Piloting check with this craft to have it suffer the "Destabilized" Critical Hit result.</MiscDesc>
+        <MiscDesc>[B]Loose Plating[b]. The GM may spend [DE][DE] that a character generates on a Piloting check with this craft to have it suffer the "Destabilized" Critical Hit result.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleHull</TempType>
     <Key>IMPVEHHULLSCHEM</Key>
@@ -4190,17 +4178,18 @@
   <CraftImprovement>
     <TempType>ctVehicleHull</TempType>
     <Key>IMPVEHHULLTIGHT</Key>
+    <Custom>CustomItem</Custom>
     <Source Page="84">Fully Operational</Source>
     <Name>Tight Quarters</Name>
     <Description>
-      Add [SE] to checks made on board this craft.
+      Add [SE] to checks made aboard this vehicle except Piloting and Gunnery checks.
     </Description>
     <SelectCount>1</SelectCount>
-    <CostAdvThr>-2</CostAdvThr>
+    <CostAdvThr>-3</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
     <Mods>
       <Mod>
-        <MiscDesc>[B]Tight Quarters[b] - Add [SE] to all checks except Piloting and Gunnery while on board this craft.</MiscDesc>
+        <MiscDesc>[B]Tight Quarters[b]. Add [SE] to checks made aboard this vehicle except Piloting and Gunnery checks.</MiscDesc>
         <Count>0</Count>
       </Mod>
     </Mods>
@@ -4218,8 +4207,6 @@
     <CostAdvThr>0</CostAdvThr>
     <CostTriDes>1</CostTriDes>
   </CraftImprovement>
-
-
   <CraftImprovement>
     <TempType>ctVehicleHull</TempType>
     <Key>IMPVEHHULLTOUGHONE</Key>
