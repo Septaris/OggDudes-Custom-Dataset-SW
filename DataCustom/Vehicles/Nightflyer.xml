@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>NIGHTFLYER</Key>
+  <Name>Nightflyer</Name>
+  <Description>[H3]Nightflyer[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Salvage scout ship[BR][B]Operators:[b] Yiyar Salvage (captain: Yav Yiyar)
+[P]The Nightflyer is a modified YT-2400 that Yav Yiyar uses for advance salvage scouting, with four Yiyar clan members as crew. Its extended sensors are used to survey debris fields, its shields were strengthened after pirate attacks, and its handling was improved for flying through asteroid fields.
+[P][B]Electronic Countermeasures Suite[b] — Blocks sensors in range and makes the Nightflyer count as one silhouette smaller when it is fired at. It immediately alerts ships throughout the system, or within 100 kilometers planetside, to the attacking craft.</Description>
+  <Source Page="30">Beyond the Rim</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Freighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>25</HullTrauma>
+  <SystemStrain>18</SystemStrain>
+  <Price>160000</Price>
+  <Rarity>5</Rarity>
+  <Consumables>Two months</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/engineer</Crew>
+  <EncumbranceCapacity>95</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

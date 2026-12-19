@@ -3,13 +3,13 @@
   <Key>DARVROLTFR</Key>
   <Name>Darvro-Class Light Freighter</Name>
   <Description>[H3]Darvro-Class Light Freighter[h3]
-[P]Along with the Tallanx fighter, the Darvro is a ship built on stealth and speed commonly used by the Ord Gimmel Defense Fleet. Named after a beast of burden found in the rural regions of Ord Gimmel, the Darvro is a highly effective smuggling vessel. Fitted with a cloaking device and equipped with numerous smuggling compartments and an ECM suite, the ship is designed to evade enemies rather than confront them directly.
-[P]Used by the Rebel Alliance to smuggle high-profile prisoners, passengers, and cargo through Imperial lines, the Darvro is also equipped with a powerful self-destruct mechanism so that its contents—whatever they may be—don’t fall
-into enemy hands.</Description>
+[B]Manufacturer:[b] Gimmellian Shipworks[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Stealth smuggling freighter[BR][B]Operators:[b] Ord Gimmel Defense Fleet, Rebel Alliance
+[P]Like the Tallanx fighter, the Darvro relies on stealth and speed and is common in the Ord Gimmel Defense Fleet. It is named after a beast of burden from Ord Gimmel's rural regions and makes an effective smuggling ship, with a cloaking device, many hidden compartments and an ECM suite. It is built to avoid enemies rather than fight them.
+[P]The Rebel Alliance uses Darvros to move important prisoners, passengers and cargo through Imperial lines. Each carries a powerful self-destruct system so that whatever it carries does not fall into enemy hands.</Description>
   <Source Page="118">Strongholds of Resistance</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
@@ -27,7 +27,7 @@ into enemy hands.</Description>
   <StarFighters />
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
-  <Crew>One pilot, one-co-pilot, one gunner</Crew>
+  <Crew>One pilot, one co-pilot, one gunner</Crew>
   <EncumbranceCapacity>120</EncumbranceCapacity>
   <Passengers>4</Passengers>
   <Consumables>One month</Consumables>
@@ -98,4 +98,8 @@ into enemy hands.</Description>
     <Key>ECMSUITETALLANX</Key>
     <Key>GIMMELSTEALTH</Key>
   </BuiltInAttachments>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="4" available="4" basis="Strongholds of Resistance p118">
+    <hc:Installed attachment="ECMSUITETALLANX" hp="0" removable="false" builtIn="true" basis="SoR p118: ship special rules (cloaking device, ECM suite), not customizations; not counted in the printed hard points" />
+    <hc:Installed attachment="GIMMELSTEALTH" hp="0" removable="false" builtIn="true" basis="SoR p118: ship special rules (cloaking device, ECM suite), not customizations; not counted in the printed hard points" />
+  </hc:HardPoints>
 </Vehicle>

@@ -2,13 +2,17 @@
 <Vehicle>
   <Key>ATST</Key>
   <Name>All Terrain Scout Transport</Name>
-  <Description>
-    [H3]All Terrain Scout Transport[h3]
-
-The Imperial Army's AT-ST is a medium-sized bipedal walker designed as a fast force reconnaissance vehicle. Unlike their larger, heavier AT-AT siblings, AT-STs are quite fast and agile. Deployed either in tandem for long range reconnaissance or in squadrons when supporting troops or armor, the AT-ST consists of a lightly armored, slab-sided command pod set atop a pair of thin reverse-articulated legs. The command pod can rotate through 180 degrees, allowing the walker to bring its weapons quickly to bear without having to change the position of its legs, an extremely useful feature when fighting in rough or broken terrain. They are armed with a versatile mix of blasters and ordnance, and can fill both antipersonnel and light anti-armor roles with ease. While certainly capable, AT-STs have a reputation as relatively fragile, high-maintenance vehicles. Their drive systems are especially finicky, requiring many, many hours of maintenance, and an inattentive pilot can easily become entangled in obstacles or heavy ground cover.</Description>
+  <Description>[H3]All Terrain Scout Transport[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Reconnaissance walker[BR][B]Operators:[b] Galactic Empire (Imperial Army)
+[P]The Imperial Army's AT-ST is a medium bipedal walker built for fast reconnaissance. It is much quicker and more agile than the AT-AT. AT-STs work in pairs on long-range scouting or in squadrons when supporting infantry or armour.
+[P]The lightly armoured, flat-sided command pod sits on two thin, reverse-jointed legs and can turn through 180 degrees, so the walker can bring its weapons to bear without moving its legs. This is very useful in rough or broken terrain. Its mix of blasters and ordnance lets it handle both anti-personnel and light anti-armour work.
+[P]AT-STs are capable but have a reputation for being fragile and needing a lot of upkeep. The drive systems are especially temperamental and take many hours of maintenance, and a careless pilot can easily get caught in obstacles or thick ground cover.
+[P][B]Optional mortar launcher[b] — The AT-ST may be equipped with a port-mounted, forward-firing mortar launcher. It uses personal scale (damage 12, critical 3, Long, Blast 10, Limited Ammo 6, Vicious 2).
+[P][I]Friends Like These[i] (p. 86) profiles the AT-ST without the starboard grenade launcher at 50,000 credits (Restricted), rarity 4.
+[P][B]Source discrepancy:[b] The personal-scale concussion grenade launcher reaches Long range in Starships and Speeders. Age of Rebellion and Onslaught at Arda I list Close.</Description>
   <Source Page="265">Age of Rebellion Core Rulebook</Source>
   <Custom>CustomItem</Custom>
-  <Type>Walker</Type>
+  <Type>Reconnaissance Walker</Type>
   <Categories>
     <Category>Walker</Category>
     <Category>Land Vehicle</Category>
@@ -97,4 +101,8 @@ The Imperial Army's AT-ST is a medium-sized bipedal walker designed as a fast fo
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="32">Starships and Speeders</Source>
+    <Source Page="34, 93">Onslaught at Arda I</Source>
+  </Sources>
 </Vehicle>

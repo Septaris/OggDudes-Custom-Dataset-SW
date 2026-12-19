@@ -3,8 +3,10 @@
   <Key>UWING</Key>
   <Name>UT-60D U-Wing Troop Transport</Name>
   <Description>[H3]UT-60D U-Wing Troop Transport[h3]
-Incom’s UT-60D is a small personnel carrier and light attack craft marketed to planetary governments and private military concerns. A cross between a starfighter and a dropship, the UT-60D, also called the U-wing, was designed to carry squad-sized units into combat zones quickly and safely, then take to the air again and provide air support and instant extraction when needed. It has a squared-off hull that contains a two-seat cockpit and a ventral passenger compartment big enough for a fully equipped squad of soldiers. Two long and slender variable-geometry S-foils run the length of the ship on the port and starboard sides, providing lift and maneuverability while in atmosphere. At the aft of the ship four Incom Mk VIII fusial thrust engines mounted in outboard nacelles provide more than enough power for getting in and out of hot landing zones.
-[P]The laser cannons on U-wings give these ships a powerful punch and good versatility for both shooting their way in and out of landing zones and providing air support to ground troops. U-wings are lightly armored, as they rely more on speed and maneuverability for survival than on bulky armor, but their high-output shield generator provides very good protection against small arms and light anti-aircraft ordnance. Troops are loaded and deployed via port and starboard sliding doors, with a dedicated door gunner using a hard-mounted weapon to provide cover. Rebels have liberated a handful of these extremely useful ships from a sympathetic arms dealer and have been using them to wonderful effect ever since.</Description>
+[B]Manufacturer:[b] Incom Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Troop transport and light attack craft[BR][B]Operators:[b] Planetary governments, private military companies, Rebel Alliance
+[P]Incom's UT-60D is a small troop carrier and light attack craft sold to planetary governments and private military companies. Half starfighter and half dropship, the U-wing was built to deliver squads into combat zones quickly and safely, then take off again to cover them from the air and pull them out when the time came.
+[P]Its square hull holds a two-seat cockpit and a ventral compartment large enough for a fully equipped squad. Two long, slender variable-geometry S-foils run along the port and starboard sides for lift and handling in atmosphere, and four Incom Mk VIII fusial thrust engines in outboard nacelles at the stern give plenty of power for getting in and out of hot landing zones.
+[P]Its laser cannons hit hard and are versatile enough for fighting into and out of landing zones and supporting troops on the ground. It is lightly armoured, relying on speed and agility, but its high-output shields protect well against small arms and light anti-aircraft fire. Troops board and deploy through sliding doors on each side, covered by a door gunner with a fixed weapon. The Rebels have acquired a handful from a sympathetic arms dealer and have used them to great effect.</Description>
   <Source Page="127">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Troop Transport</Type>
@@ -18,7 +20,7 @@ Incom’s UT-60D is a small personnel carrier and light attack craft marketed to
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>The port and starboard hatches can be fitted with one pintle-mounted weapon manned by door-gunner troops, either a heavy ion blaster or a light repeating blaster.</MiscDesc>
+      <MiscDesc>The port and starboard hatches can be fitted with one pintle-mounted weapon manned by door-gunner troops, either a heavy ion blaster or a light repeating blaster. This profile fits the optional port hatch mount with a heavy ion blaster and the starboard hatch mount with a light repeating blaster; the book lists both as alternatives for the hatch mounts.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>2</HyperdrivePrimary>
@@ -57,8 +59,8 @@ Incom’s UT-60D is a small personnel carrier and light attack craft marketed to
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Port</Location>
@@ -70,13 +72,14 @@ Incom’s UT-60D is a small personnel carrier and light attack craft marketed to
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Starboard</Location>
       <Key>LIGHTREPBLASVEH20</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

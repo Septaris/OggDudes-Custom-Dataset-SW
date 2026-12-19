@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>BLOCKADEBANDIT</Key>
+  <Name>Blockade Bandit</Name>
+  <Description>[H3]Blockade Bandit[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Pre-Clone Wars to Galactic Civil War[BR][B]Role:[b] Corvette; hidden base[BR][B]Operators:[b] Corellian security forces; pirates; IsoTech
+[P]The Blockade Bandit was originally the Bright Blast, a well-regarded Corellian security ship that hunted pirates and criminals on the outskirts of the Corellia system. After a few years of service, it followed smugglers to Raxus Prime and was ambushed, disabled, and boarded by pirates. They renamed it the Blockade Bandit and used it for smuggling and gun running through Republic and Trade Federation blockades.
+[P]Before the Clone Wars, Republic cruisers caught the ship raiding Raxus Prime. With its hyperdrive and sublight navigation hit, it crashed into a junk pile on the planet and was abandoned, then gradually buried under more scrap. Reom's father found it half-buried, and IsoTech now uses it as a secret base holding its most important supplies, machine shops, and surgery rooms.
+[P][I]The published CR90 cargo and passenger figures are 2,000 and 100. In its current condition the Blockade Bandit carries 750 encumbrance and 50 passengers. Of its four customization hard points, two are unusable, and only one twin turbolaser mount on each side works.[i]
+[P][B]Junker Starship[b] — Add [SE] to each attack check due to the ship's poor condition. On a [DE] from a Computers, Gunnery, or Mechanics check, the associated system or weapon shuts down for one round, then adds [SE] to subsequent checks until repaired with a [B]Hard ([DI][DI][DI]) Computers or Mechanics check[b]. A [DE] on Piloting (Space) adds [SE] to Piloting checks until the controls are repaired with a [B]Hard ([DI][DI][DI]) Mechanics check[b].</Description>
+  <Source Page="93">Beyond the Rim</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Corvette</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>5</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-2</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>5</Armor>
+  <HullTrauma>50</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <HP>2</HP>
+  <Price>700000</Price>
+  <Rarity>5</Rarity>
+  <Consumables>One month (current stores)</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>Forty</Crew>
+  <EncumbranceCapacity>750</EncumbranceCapacity>
+  <Passengers>50</Passengers>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>11</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>true</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>11</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Ventral</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>true</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Light Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>10</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Light Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>10</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

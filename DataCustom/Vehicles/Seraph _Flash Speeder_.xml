@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>SPEEDERSERAPH</Key>
   <Name>Seraph "Flash Speeder"</Name>
-  <Description>
-    [H3]Seraph "Flash Speeder"[h3]
-
-The Seraph-class landspeeder, colloquially known as the "Flash Speeder," is a small, relatively common model produced by the SoroSuub Corporation. Popular on Corellia for its compact size and speed, the Flash Speeder is a common sight on the streets of Coronet City and other cities, as well as rural areas of the planet. The Seraph is operated by a single driver, with room for three passengers in its open-topped interior. A pair of triple-drive turbine engine pods, which are mounted on an airfoil at the rear of the speeder, provide excellent speed and maneuverability.
-
-[P]CorSec utilizes an armed version of the Flash Speeder for security, patrol, and pursuit duty, mounting a light blaster cannon on a rotating swivel atop the rear spoiler.</Description>
+  <Description>[H3]Seraph "Flash Speeder"[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Role:[b] Landspeeder[BR][B]Operators:[b] Corellian civilians, CorSec
+[P]The Seraph-class landspeeder, usually called the Flash Speeder, is a small and fairly common SoroSuub model. It is popular on Corellia for its size and speed and is seen everywhere from the streets of Coronet City to the countryside.
+[P]One driver and up to three passengers ride in its open-topped interior. Two triple-drive turbine engine pods on an airfoil at the rear give it good speed and handling.
+[P]CorSec uses an armed version for security, patrol and pursuit, with a light blaster cannon on a swivel mount on top of the rear spoiler.
+[P][I]The book's text names SoroSuub as the maker, but the stat block lists Corellian Engineering Corporation. SoroSuub is used here, as in the De Agostini Star Wars Encyclopedia volume Speeders on Land, Sea, and Air.[i]</Description>
   <Source Page="105">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -48,7 +48,7 @@ The Seraph-class landspeeder, colloquially known as the "Flash Speeder," is a sm
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>

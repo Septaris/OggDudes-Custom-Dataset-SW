@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>LUXURYSAILBARGE</Key>
   <Name>Luxury-Class Sail Barge</Name>
-  <Description>[H3]Ubrikkian Industries Luxury-Class Sail Barge[h3]
-
-Few of a Hutt's possessions are more significant than the sail barge. These repulsorcraft are built to order and are perhaps the ultimate symbols of luxury and status among the Hutts. Propelled by powerful triple-chambered repulsorlift engines, these ponderous-looking vessels can glide smoothly over virtually any terrain and are equipped with large, retractable sails that can be used to catch the wind for leisurely cruises. To Hutts, owning a sail barge that serves no practical purpose aside from scenic cruises and the indulgence of hedonistic pleasure is an indicator of success.</Description>
+  <Description>[H3]Luxury-Class Sail Barge[h3]
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Role:[b] Luxury sail barge[BR][B]Operators:[b] Hutts
+[P]Few things a Hutt owns matter more than a sail barge. These repulsorcraft are built to order and are perhaps the ultimate Hutt status symbol. Powerful triple-chambered repulsorlift engines let these heavy-looking craft glide smoothly over almost any terrain, and large retractable sails can catch the wind for relaxed cruising. To a Hutt, owning a sail barge whose only purpose is scenic cruises and indulgence is a sign of success.</Description>
   <Source Page="112">Lords of Nal Hutta</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Sail Barge</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -49,7 +49,7 @@ Few of a Hutt's possessions are more significant than the sail barge. These repu
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>

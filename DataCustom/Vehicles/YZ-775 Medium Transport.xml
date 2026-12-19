@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>YZ775</Key>
   <Name>YZ-775 Medium Transport</Name>
-  <Description>
-    [H3]YZ-775 Medium Transport[h3]
-
-The YZ-775 is a popular medium transport used by independent traders, smugglers and mercenaries across the galaxy. Typical of Corellian Engineering Corporation's transports, it is durable and easily modified. Its substantial defenses required special permission from the Imperial authorities, given that its weapons exceed the firepower typically approved for civilian craft. They are an effective deterrent to pirates, and even give customs cruisers pause. As such, it has also become a favorite craft for mercenaries, Rebel forces, the more successful smugglers, and the occasional bounty hunter. With a first-class hyperdrive, it is also a speedy ship.
-
-[P]The ship has an eight-person cockpit. It has two decks. The lower deck typically holds the living quarters and ship's systems, with the cargo holds on the upper deck. However, owners routinely reconfigure the ship's layout to their liking, and many prefer the holds on the lower deck for easier access.</Description>
+  <Description>[H3]YZ-775 Medium Transport[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Medium transport[BR][B]Operators:[b] Independent traders; smugglers; mercenaries; Rebel forces; bounty hunters
+[P]The YZ-775 is a popular medium transport used across the galaxy by independent traders, smugglers, and mercenaries. Like most Corellian Engineering Corporation transports, it is durable and easy to modify. Its weapons exceed what is normally allowed on civilian ships, so owners need special Imperial permission to carry them. They deter pirates and make even customs cruisers hesitate, which has made the YZ-775 a favourite of mercenaries, Rebel forces, successful smugglers, and the occasional bounty hunter. A class 1 hyperdrive also makes it fast.
+[P]The ship has an eight-person cockpit and two decks. Normally the lower deck holds living quarters and ship systems, with cargo holds on the upper deck, but owners often rearrange the layout, and many move the holds to the lower deck for easier access.</Description>
   <Source Page="68">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -47,10 +45,10 @@ The YZ-775 is a popular medium transport used by independent traders, smugglers 
   <VehicleWeapons>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
@@ -64,48 +62,6 @@ The YZ-775 is a popular medium transport used by independent traders, smugglers 
         </Quality>
       </Qualities>
       <Key>TURBOLT</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>true</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Port</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>true</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Starboard</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -133,4 +89,62 @@ The YZ-775 is a popular medium transport used by independent traders, smugglers 
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>true</Turret>
+        <Location>Port</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>false</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>true</Turret>
+        <Location>Starboard</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>614AVA</Key>
+  <Name>614-AvA Speeder Bike</Name>
+  <Description>[H3]614-AvA Speeder Bike[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Collapsible military speeder bike[BR][B]Operators:[b] Galactic Empire
+[P]Aratech's lightweight scout bike folds down into a cube about one meter across for transport. The Imperial military model has a reinforced frame, stronger thrusters and forward-mounted blasters, and tens of thousands are in use for reconnaissance and military police work.
+[P]Telescoping frame rails let the bike collapse to about a third of its full size at the press of a button, without tools. Its simple control pod, repulsor-thruster pack and variable-geometry control surfaces make it easy to stow aboard a larger vehicle.
+[P][B]Collapsible[b] — Use a maneuver to collapse or expand the bike. While collapsed, it is silhouette 1 and cannot be used.</Description>
+  <Source Page="7">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>2</Speed>
+  <Handling>1</Handling>
+  <HullTrauma>2</HullTrauma>
+  <SystemStrain>5</SystemStrain>
+  <HP>1</HP>
+  <Price>4200</Price>
+  <Rarity>6</Rarity>
+  <MaxAltitude>20 meters</MaxAltitude>
+  <Restricted>true</Restricted>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>6</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Forward Blasters</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>12</Damage>
+      <Crit>2</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>PIERCE</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

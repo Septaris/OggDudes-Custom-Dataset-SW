@@ -2,20 +2,23 @@
 <Vehicle>
   <Key>ETASHUTTLE</Key>
   <Name>Eta-Class Shuttle</Name>
-  <Description>[H3]Cygnus Spaceworks [I]Eta[i]-Class Shuttle[h3]
-Cygnus Spaceworks' [I]Eta[i]-class shuttles are an excellent combination of utility and performance. The precursors to the Imperial Navy's [I]Lambda[i]-class armed shuttles, [I]Eta[i]-class shuttles were operational decades before the outbreak of the Clone Wars. Similar in constuction to the [I]Lambda[i]-class ships, [I]Eta[i]-class shuttles have cut a striking figure through the spacelanes. They have a narrow, rectangular hull that is surprisingly spacious within, with enough space for six passengers, their baggage, ship's stores, and even a pair of small, stowable emergency speeder bikes.
-[P]The small, spherical flight deck is nearly all transparisteel, giving the pilot and co-pilot excellent visibility aroudn the ship. A tall vertical stabilizer is mounted to the hull's dorasl side, and two matching, variable-pitch S-foils similar to the [I]Lambda[i]'s are mounted port and starboard. Propulstion is provided by four CSW Mk .VIII Shrike Major ion engines tuned for long-range efficiencey, and the hsips carry respectable shields and defensive armament.
-[P]Throughout the decades, these small utility vessels saw service primarily with the Galactic Senate and the Republic Ambassadorial Corps  shuttling VIPs about on importan business. Throughout their service they gained a reputation as solid, reliable little ships that, while not particularly large or well-appointed, were comfortable and perfectly suited for their mission. During the Clone Wars, the Jedi Order used many of these ships to shuttle Jedi operatives on both public and clandestine missions throughout the galaxy.
-[P][I]Eta[i]-class shuttle have been increasing in rarity, with their numbers dwindling each year. Production shut down long ago, and the tooling and assembly lines were converted to class vessels as well as Xg-1 Star Wing fighters. Many were lost through attrition, hard usage, accident, or abandonment on Outer Rim planets by their Jedi Users. Those that are left, are typically used by small transport companies or budget minded private survey teams.
-[P][B]Undicurs Aboard:[b] [I]Eta[i]-class shuttles can carry up to four Undicur jumpspeeders in addition to its listed encumbrance and passenger capacities. Thow of these speeder bikes are included as part of the ship's standard purchase price.</Description>
+  <Description>[H3]Eta-Class Shuttle[h3]
+[B]Manufacturer:[b] Cygnus Spaceworks[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Utility shuttle[BR][B]Operators:[b] Galactic Senate and Republic Ambassadorial Corps (formerly), Jedi Order (formerly), small transport companies, private survey teams
+[P]Cygnus Spaceworks' [I]Eta[i]-class shuttles combine utility and performance well. They were forerunners of the Imperial Navy's armed [I]Lambda[i]-class shuttles and were in service decades before the Clone Wars. Built much like the [I]Lambda[i], they cut a striking figure. Its slim, boxy hull holds more than one would expect: as many as ten passengers with their baggage, the ship's stores, and even two small collapsible emergency speeder bikes.
+[P]The small spherical flight deck is almost all transparisteel, giving the pilot and co-pilot excellent all-round visibility. A tall vertical fin sits on top of the hull, and two variable-pitch S-foils like the [I]Lambda[i]'s are mounted port and starboard. Four CSW Mk. VIII Shrike Major ion engines tuned for long-range efficiency drive it, and it has respectable shields and defensive weapons.
+[P]For decades these small utility ships served mainly the Galactic Senate and the Republic Ambassadorial Corps, carrying VIPs on important business. They earned a reputation as solid, reliable little ships, not large or lavish but comfortable and well suited to the job. During the Clone Wars, the Jedi Order used many of them to carry Jedi on both open and covert missions.
+[P][I]Eta[i]-class shuttles grow rarer every year. Production ended long ago, and the tooling and assembly lines were converted to build other craft, including the [I]Lambda[i]-, [I]Delta[i]- and [I]Sentinel[i]-class shuttles and the Xg-1 Star Wing. Many were lost to wear, hard use and accidents, or abandoned on Outer Rim worlds by their Jedi pilots. Most of those left are used by small transport companies or budget-conscious private survey teams.
+[P][I]Some wartime Eta-class shuttles were fitted with hidden weapons and stealth systems for black ops missions. The listed 100 encumbrance is the figure without passengers or embarked speeder bikes. The Undicurs Aboard rule allows up to four Undicurs alongside the listed capacities.[i]
+[P][B]Undicurs Aboard:[b] [I]Eta[i]-class shuttles can carry up to four Undicur jumpspeeders in addition to its listed encumbrance and passenger capacities. Two of these speeder bikes are included as part of the ship's standard purchase price.</Description>
   <Sources>
-    <Source Page="61">Endless Vigil</Source>
+    <Source Page="61-62">Endless Vigil</Source>
     <Source Page="72">Rise of the Separatists</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
+    <Category>Starship</Category>
   </Categories>
   <HP>2</HP>
   <Price>100000</Price>
@@ -23,7 +26,7 @@ Cygnus Spaceworks' [I]Eta[i]-class shuttles are an excellent combination of util
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Undicurs Aboard[b]: Two Undicur Jumpspeeders are included with purchase.  [I]Eta[i]-class shuttles can carry up to four.</MiscDesc>
+      <MiscDesc>[B]Undicurs Aboard:[b] Up to four Undicur jumpspeeders can be carried alongside the listed cargo and passenger capacities. Two are included in the purchase price.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>2</HyperdrivePrimary>

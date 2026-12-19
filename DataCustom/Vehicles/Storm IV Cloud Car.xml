@@ -2,15 +2,18 @@
 <Vehicle>
   <Key>STORMIVCLOUDCAR</Key>
   <Name>Storm IV Cloud Car</Name>
-  <Description>
-      [H3]Storm IV Cloud Car[h3]
-
-The first high-atmospheric airspeeder to be classified as a cloud car, the Storm IV was built by Bespin Motors for use by Cloud City's Bespin Wing Guard. Designed as a fast patrol and interdiction craft, the Storm IV is a sturdy, reliable airspeeder composed of two single-occupant armored pods joined by a central spar. The port side pod holds the pilot and is equipped with a number of sophisticated sensors and an advanced navigation system. The starboard pod holds the craft's gunner along with the targeting and fire-control computers. While the Storm IV can't leave the atmosphere, each pod is pressurized and provides oxygen for high altitude flights. While they are typically used in patrol and interdiction roles, they can also be used in more martial roles to give air support to law enforcement.</Description>
+  <Description>[H3]Storm IV Cloud Car[h3]
+[B]Manufacturer:[b] Bespin Motors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol and interdiction cloud car[BR][B]Operators:[b] Bespin Wing Guard
+[P]The Storm IV was the first high-altitude airspeeder to be classed as a cloud car. Bespin Motors built it for Cloud City's Bespin Wing Guard as a fast patrol and interdiction craft. It is a sturdy, reliable airspeeder made of two single-seat armoured pods joined by a central spar.
+[P]The port pod holds the pilot, with advanced sensors and a navigation system. The starboard pod holds the gunner along with the targeting and fire-control computers. The Storm IV cannot leave the atmosphere, but both pods are pressurised and supply oxygen for high-altitude flight, and its twin ion engines can be overdriven for brief flights into low orbit.
+[P]Cloud cars are mostly used for patrol and interdiction, but they can also give air support to law enforcement in more combative roles.</Description>
   <Sources>
     <Source Page="248">Edge of the Empire Core Rulebook</Source>
     <Source Page="262">Age of Rebellion Core Rulebook</Source>
+    <Source Page="9">Edge of the Empire Game Master's Kit</Source>
+    <Source Page="19">Starships and Speeders</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>100 kilometers</MaxAltitude>
   <SensorRangeValue>srShort</SensorRangeValue>
   <Crew>One Pilot, One Gunner</Crew>

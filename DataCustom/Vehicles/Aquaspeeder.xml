@@ -3,9 +3,10 @@
   <Key>AQUASPEEDER</Key>
   <Name>Aquaspeeder</Name>
   <Description>[H3]Aquaspeeder[h3]
-Repulsorlift vehicles like landspeeders can cross water as easily as land. However, the potential for water to have an unstable surface, with swells and waves, makes for a difficult ride. This can lead to a landspeeder taking on water, growing too heavy as a result, and sinking, For planets where water travel is expected to be common, a dedicated aquaspeeder is preferable.
-[P]Aquaspeeders use a series of specialized repulsors, each constantly adjusting to the surface of the water beneath it, allowing the vessel to maintain stability. The hull and passenger compartment are sealed against water, and the internal workings feature a pump system to constantly expel any liquid that manages to get in, thereby preventing the speeder from foundering.
-[P]Aquaspeeders come in almost as many design options as their land-based cousins, but generally have the following features in common: a closed passenger compartment and stabilizing outriggers with fins that cut downward into the water, to assist with maneuverability.</Description>
+[B]Manufacturer:[b] Various[BR][B]Role:[b] Repulsorlift watercraft
+[P]Repulsorlift vehicles such as landspeeders can cross water as easily as land. But water can have an unstable surface, with swells and waves, which makes for a hard ride. A landspeeder can take on water, become too heavy and sink. Where travel over water is routine, a purpose-built aquaspeeder makes more sense.
+[P]Aquaspeeders use a set of specialised repulsors that constantly adjust to the water surface beneath them to keep the craft stable. The hull and passenger compartment are sealed against water, and a pump system continually expels any water that gets in, so the speeder does not founder.
+[P]They come in almost as many designs as their land-based cousins, but most share a closed passenger compartment and stabilising outriggers with fins that cut down into the water to help with manoeuvring.</Description>
   <Source Page="58">Unlimited Power</Source>
   <Custom>DescOnly</Custom>
   <Type>Aquaspeeder</Type>
@@ -24,5 +25,6 @@ Repulsorlift vehicles like landspeeders can cross water as easily as land. Howev
   <HullTrauma>8</HullTrauma>
   <SystemStrain>6</SystemStrain>
   <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

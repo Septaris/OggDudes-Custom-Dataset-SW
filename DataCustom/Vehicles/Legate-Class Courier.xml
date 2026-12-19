@@ -2,15 +2,17 @@
 <Vehicle>
   <Key>LEGATECOUR</Key>
   <Name>Legate-Class Courier</Name>
-  <Description>[H3]Sienar Fleet Systems [I]Legate[i]-Class Courier[h3]
-The [I]Legate[i]-Class is Sienar Fleet System's latest entry in the courier ship market. Based on SFS's popular [I]Skipray[i]-class hull, the [I]Legate[i]-Class is a medium courier ship designed to carry passengers and medium-sized parcels over long distances. Thanks to their combat ship lineage, [I]Legates[i] are fast, well-built, sturdy vessels that can take a surprising amount of abuse. They have a small crew—only a pilot and co-pilot—and a modular hold that can be configured to carry a small amount of cargo and two human-sized passengers in a solid degree of comfort.
-[P]Like the [I]Skipray[i]-class, from which it is descended, the [I]Legate[i]-class features a sleek forward hull section with stubby, sponson-like wings port and starboard. The ship's aft section is dominated by a small SFS Mk. IX Bantam lightweight ship reactor powering two X.a-14 fusial thrust engines mounted in port and starboard nacelles. Long, thin vertical stabilizers extend from the ventral and dorsal surfaces of the reactor housing reminiscent of the [I]Skipray's[i] cruciform aft S-foil configuration. For self-defense, each mounts a pair of light laser cannons in a fixed mount under the nose and a pair of light ion cannons in a dorsal turret, giving the ship a respectable punch and allowing it to fight off all but the most dedicated attackers.
-[P]Although it has only been on the market for a few years, the [I]Legate[i]-class courier has already proven itself a rugged and reliable ship. Crews report that it is a dream to fly and is easy to maintain, with good support from SFS. Some have also stated that fitting systems from the [I]Skipray[i]-class, such as engines, weapons systems, and shield generators, is surprisingly easy. Indeed of the wiring and many fittings for the military systems are still intact behind the courier's deck, walls, and bulkheads.</Description>
-  <Source Page="62">Endless Vigil</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Legate-Class Courier[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Medium courier[BR][B]Operators:[b] Courier services
+[P]The [I]Legate[i]-class is Sienar Fleet Systems' newest courier ship. Built on SFS's popular Skipray hull, it is a medium courier designed to carry passengers and mid-sized parcels over long distances. Its combat-ship ancestry makes it fast, well built and sturdy, able to take a surprising amount of punishment. It needs only a pilot and co-pilot, and its modular hold can be set up to carry a little cargo and two human-sized passengers in reasonable comfort.
+[P]Like the Skipray, it has a sleek forward hull with short, sponson-like wings on each side. The rear is dominated by a small SFS Mk. IX Bantam lightweight reactor driving two X.a-14 fusial thrust engines in port and starboard nacelles. Long, thin fins extend above and below the reactor housing, echoing the Skipray's cross-shaped rear S-foils. For defence it carries two light laser cannons in a fixed mount under the nose and two light ion cannons in a dorsal turret, enough to fend off all but the most determined attackers.
+[P]It has only been on sale for a few years but has already proven rugged and reliable. Crews say it is a dream to fly, easy to maintain and well supported by SFS. Some also say that fitting Skipray systems such as engines, weapons and shield generators is surprisingly easy, since much of the wiring and many of the fittings for the military systems are still in place behind its decks and bulkheads.</Description>
+  <Source Page="63">Endless Vigil</Source>
+  <Custom>CustomItem</Custom>
   <Type>Courier</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
+    <Category>Starship</Category>
   </Categories>
   <HP>3</HP>
   <Price>65000</Price>
@@ -52,6 +54,7 @@ The [I]Legate[i]-Class is Sienar Fleet System's latest entry in the courier ship
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>

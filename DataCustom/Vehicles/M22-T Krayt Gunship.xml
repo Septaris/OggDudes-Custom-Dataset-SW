@@ -2,15 +2,16 @@
 <Vehicle>
   <Key>M22KRAYT</Key>
   <Name>M22-T Krayt Gunship</Name>
-  <Description>[H3]MandalMotors M22-T Krayt Gunship[h3]
-
-Commissioned by the notorious crime lord Jabba Desilijic Tiure, these impressively armed gunships were parceled out to his favored lieutenants as rewards for loyal service and to help them keep any wayward elements of his organization in line. Since the M22-7 Krayt's debut, other kajidics have recognized the ship's utility—particularly its firepower—and have placed large orders for the craft with MandalMotors.</Description>
+  <Description>[H3]M22-T Krayt Gunship[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Gunship[BR][B]Operators:[b] Jabba the Hutt's lieutenants; other kajidics
+[P]The crime lord Jabba Desilijic Tiure commissioned these heavily armed gunships and handed them out to favoured lieutenants as rewards for loyalty and to help them keep the rest of his organisation in line. Since the M22-T Krayt appeared, other kajidics have recognised its usefulness, especially its firepower, and have placed large orders with MandalMotors.</Description>
   <Source Page="114">Lords of Nal Hutta</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
@@ -49,7 +50,7 @@ Commissioned by the notorious crime lord Jabba Desilijic Tiure, these impressive
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -115,7 +116,12 @@ Commissioned by the notorious crime lord Jabba Desilijic Tiure, these impressive
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>16</Count>
+        </Quality>
+      </Qualities>
       <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>

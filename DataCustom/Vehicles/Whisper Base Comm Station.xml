@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>WHISPERCOMMSTATION</Key>
+  <Name>Whisper Base Comm Station</Name>
+  <Description>[H3]Whisper Base Comm Station[h3]
+[B]Era:[b] Galactic Civil War[BR][B]Role:[b] Fortified communications bunker[BR][B]Operators:[b] Galactic Empire (Whisper Base, Onderon)
+[P]The comm station is a bunker a few kilometres from Whisper Base, housing the comm tower the base uses to send messages. One stormtrooper is normally stationed there to operate its light laser cannon. In the adventure it uses a vehicle profile so the characters can attack it.
+[P][B]Stationary Edifice:[b] The comm station cannot move. The only vehicle actions available to those inside are Aim and Attack with a Vehicle Weapon.</Description>
+  <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Stationary Installation</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Armor>5</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>20</SystemStrain>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Light Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>4</Damage>
+      <Crit>3</Crit>
+      <VehicleWeaponProperties>
+        <FiringArcs />
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <Sources>
+    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
+  </Sources>
+</Vehicle>

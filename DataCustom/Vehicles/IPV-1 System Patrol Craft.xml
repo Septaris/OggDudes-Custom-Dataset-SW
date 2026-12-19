@@ -2,16 +2,16 @@
 <Vehicle>
   <Key>IPV1</Key>
   <Name>IPV-1 System Patrol Craft</Name>
-  <Description>
-    [H3]IPV-1 System Patrol Craft[h3]
-
-Systems Patrol Craft are defined as capital ships without hyperdrives, measuring between 100 and 250 meters in length and with a crew of between four and twenty: a typical example is the IPV-1 produced by Sienar Fleet Systems. Fast and maneuverable, these ships are designed primarily to catch and overpower fleeing ships—especially smugglers—before they can make the jump to lightspeed, but their impressive sublight speed also enables them to intercept attacking forces as they arrive in the star system they are guarding. In such situations, they are capable of skirmishing with small capital ships up to the size of frigates and corvettes, although they are not agile enough to dogfight with starfighters, or powerful enough to take on cruisers. </Description>
+  <Description>[H3]IPV-1 System Patrol Craft[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] System patrol craft[BR][B]Operators:[b] Galactic Empire
+[P]System patrol craft are capital ships without hyperdrives, between 100 and 250 metres long, with crews of four to twenty. Sienar Fleet Systems' IPV-1 is a typical example. These fast, manoeuvrable ships are designed to catch fleeing ships, especially smugglers, before they can jump to lightspeed. Their sublight speed also lets them intercept attackers arriving in the system they guard, and they can fight small capital ships up to corvette and frigate size.</Description>
   <Source Page="93">Beyond the Rim</Source>
   <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
+    <Category>Capital Ship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
@@ -45,7 +45,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -70,7 +70,7 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -152,4 +152,5 @@ Systems Patrol Craft are defined as capital ships without hyperdrives, measuring
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Restricted>true</Restricted>
 </Vehicle>

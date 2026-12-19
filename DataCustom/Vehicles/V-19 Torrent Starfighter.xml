@@ -3,8 +3,10 @@
   <Key>V19TORRENT</Key>
   <Name>V-19 Torrent Starfighter</Name>
   <Description>[H3]V-19 Torrent Starfighter[h3]
-Introduced during the Clone Wars, V-19 Torrent still see use in the Outer Rim among local planetary governments large corporations, free traders, and pirates. Although they were originally produced without hyperdrives, later models were equipped with them and virtually all early models were retrofitted to make them hyperspace capable. Fast and maneuverable, with decent armor and good firepower, Torrents are still respectable starfighters despite their age and lack of deflector shields. The V-19s' distinctive trio of folding airfoils combined with powerful repulsorlift engines make them excellent at vertical take off and landing, though they can also make these ships somewhat tempermental to handle for inexperienced pilots. </Description>
-  <Source Page="58">Savage Spirits</Source>
+[B]Manufacturer:[b] Slayn &amp; Korpil[BR][B]Era:[b] Clone Wars; still in use during the Galactic Civil War[BR][B]Role:[b] Starfighter[BR][B]Operators:[b] Planetary governments; corporations; free traders; pirates
+[P]The V-19 Torrent was introduced during the Clone Wars and is still used in the Outer Rim by planetary governments, large corporations, free traders, and pirates. Early models had no hyperdrive, but later ones did, and nearly all early models were retrofitted with one. Fast and manoeuvrable, with decent armour and good firepower, Torrents remain respectable fighters despite their age and lack of shields. Their distinctive three folding airfoils and powerful repulsorlifts make them excellent at vertical take-off and landing, but they can be temperamental for inexperienced pilots.
+[P][I]The later Collapse of the Republic profile specifies two missile launchers with the same Limited Ammo 12 profile. Savage Spirits lists one.[i]</Description>
+  <Source Page="57-58">Savage Spirits</Source>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -49,16 +51,16 @@ Introduced during the Clone Wars, V-19 Torrent still see use in the Outer Rim am
       <Location>Forward</Location>
       <Qualities>
         <Quality>
-          <Key>GUIDED</Key>
-          <Count>5</Count>
-        </Quality>
-        <Quality>
           <Key>LIMITEDAMMO</Key>
           <Count>12</Count>
         </Quality>
       </Qualities>
       <Key>CML</Key>
+      <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="73-74">Collapse of the Republic</Source>
+  </Sources>
 </Vehicle>

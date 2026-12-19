@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>PELTAFRIG</Key>
+  <Name>Pelta-Class Frigate</Name>
+  <Description>[H3]Pelta-Class Frigate[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Multi-role frigate[BR][B]Operators:[b] Republic Navy
+[P]Pelta-class frigates are versatile, modular sub-capital ships built by Kuat Drive Yards. They are among the most common ships in the Republic Navy and serve as pickets, light assault ships, escorts, freighters, and hospital ships. Their internal compartments are easy to refit, and systems such as power generation and life support are oversized and redundant to make modification easier. In size and capability they are similar to the Consular-class cruiser.
+[P]A Pelta has a long, flat hull with a horizontal cylindrical command deck across the bow. Two variable-geometry wings are mounted aft, along with one large drive thruster surrounded by smaller vectored thrusters. Peltas leave KDY's yards unarmed, but the Republic Navy usually fits them with weapons. This profile represents the most common combat fit, the strike frigate, with light turbolasers, point defence lasers, and tractor beams. Passenger and cargo capacities vary with configuration.
+[P]Peltas are the workhorses of the Navy's sub-capital fleet and the backbone of its logistics. It is often said that ships such as the Acclamator and Venator win battles, but it is the Pelta that wins the war.</Description>
+  <Type>Frigate</Type>
+  <Categories>
+    <Category>Capital Ship</Category>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <HP>4</HP>
+  <Price>7250000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>16</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>900 officers and enlisted crew</Crew>
+  <EncumbranceCapacity>6000</EncumbranceCapacity>
+  <Passengers>300</Passengers>
+  <Consumables>One month</Consumables>
+  <Silhouette>6</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <Armor>4</Armor>
+  <HullTrauma>65</HullTrauma>
+  <SystemStrain>55</SystemStrain>
+  <Starship>true</Starship>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>TRACTLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>TRACTLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Long</SensorRange>
+  <Source Page="75">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

@@ -3,35 +3,11 @@
   <Key>LAVRQH7</Key>
   <Name>LAVR QH-7 Chariot Command Speeder</Name>
   <Description>[H3]LAVR QH-7 Chariot Command Speeder[h3]
-
-The LAVr QH-7 is a combination staff car, VIP transport,
-and command, comms, and control speeder
-used by the Imperial armed forces. Designed and
-built by Uulshos Manufacturing, the Chariot, as it’s
-colloquially known, provides an officer and staff with
-a fast, agile, relatively well-armed and armored vehicle
-from which to observe and guide events on the
-battlefield. Within its wedge-shaped hull, the Chariot
-mounts a powerful sensor and comms array, a continuous
-orbital data uplink, and numerous electronic
-counter-measure and counter-countermeasure systems.
-The hull is heavily shielded against electronic
-attack and disruption caused by ion weapons, and it
-features a number of redundant systems that make
-the vehicle exceptionally difficult to neutralize, short of completely destroying it.
-[P]For non-electronic defense, the vehicle carries respectable
-anti-splinter and anti-small arms armor, and it
-mounts a light laser cannon in a retractable ventral turret.
-The armor, combined with the vehicle’s sloping,
-angular hull and low profile, make the Chariot a remarkably
-tricky target to hit. Despite their respectable
-defenses, Chariots are rarely seen on the front lines.
-Instead, they are typically used to move quickly about a
-battlefield, appearing wherever and whenever they are
-needed at strategically important points to provide assistance,
-or to whisk officers away from dangerous areas.</Description>
+[B]Manufacturer:[b] Uulshos Manufacturing[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Command speeder and staff car[BR][B]Operators:[b] Imperial armed forces
+[P]The LAVr QH-7 is a staff car, VIP transport and command, comms and control speeder in one, used by the Imperial armed forces. Uulshos Manufacturing's design, usually just called the Chariot, gives an officer and staff a fast, nimble, reasonably well armed and armoured platform for observing and directing a battle. Packed into the wedge-shaped hull are a powerful sensor and communications array, an always-on orbital data uplink, and an assortment of electronic countermeasures and counter-countermeasures. The hull is heavily shielded against electronic attack and ion weapons, and many redundant systems make it very hard to put out of action short of destroying it outright.
+[P]Against physical attack it has decent anti-splinter and anti-small-arms armour and a light laser cannon in a retractable ventral turret. The armour, together with its sloped, angular hull and low profile, makes it a surprisingly hard target to hit. Even so, Chariots are rarely seen on the front line. They are usually used to move quickly around a battlefield, turning up at important points when needed or carrying officers away from danger.</Description>
   <Source Page="51">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -43,13 +19,13 @@ or to whisk officers away from dangerous areas.</Description>
   <Restricted>true</Restricted>
   <BaseMods />
   <WeaponModifiers />
-  <MaxAltitude />
+  <MaxAltitude>5 meters</MaxAltitude>
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <StarFighters />
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>One vehicle commander, one driver, one guard/gunner, four coms/electronic warfare droids</Crew>
+  <Crew>One vehicle commander, one driver, one guard/gunner, four comms/electronic warfare droids</Crew>
   <EncumbranceCapacity>20</EncumbranceCapacity>
   <Passengers>3</Passengers>
   <Consumables />
@@ -74,11 +50,11 @@ or to whisk officers away from dangerous areas.</Description>
         <Port>false</Port>
         <Starboard>false</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Ventral</Location>
-      <Retractable>false</Retractable>
+      <Retractable>true</Retractable>
       <Qualities />
       <Key>LASERLT</Key>
       <Count>1</Count>

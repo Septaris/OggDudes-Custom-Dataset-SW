@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>DEWBACK2SLED</Key>
+  <Name>Dewback 2 Repulsor Sled</Name>
+  <Description>[H3]Dewback 2 Repulsor Sled[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Role:[b] Cargo repulsor sled[BR][B]Operators:[b] The Oteroan Sky's crew
+[P]The Dewback 2 is a basic repulsor sled for hauling cargo, made by Aratech Repulsor Company. Hundreds of them were aboard The Oteroan Sky when it was operating at full capacity. They are tough enough that some survived the crash and still work after many years.</Description>
+  <Source Page="94">Ghosts of Dathomir</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Repulsor Sled</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>1</Speed>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>6</SystemStrain>
+  <HP>2</HP>
+  <Price>4000</Price>
+  <Rarity>2</Rarity>
+  <MaxAltitude>5 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>30</EncumbranceCapacity>
+  <Passengers>4</Passengers>
+</Vehicle>

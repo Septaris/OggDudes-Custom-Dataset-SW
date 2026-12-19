@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>YTDART</Key>
+  <Name>YT Dart</Name>
+  <Description>[H3]YT Dart[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Auxiliary tug
+[P]The YT Dart is one of the many optional add-ons for the YT-1300, an unarmed auxiliary tug that fits between the freighter's cargo mandibles. It never sold in large numbers.
+[P][I]Pirates sometimes modify a YT Dart for use as a boarding shuttle.[i]</Description>
+  <Source Page="97">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Tugboat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Armor>2</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>2</HP>
+  <Price>9000</Price>
+  <Rarity>5</Rarity>
+  <Consumables>Three days</Consumables>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>3</Passengers>
+</Vehicle>

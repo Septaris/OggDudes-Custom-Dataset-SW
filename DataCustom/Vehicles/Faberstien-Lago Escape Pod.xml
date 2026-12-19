@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ESCAPEPODFAB</Key>
+  <Name>Faberstien-Lago Escape Pod</Name>
+  <Description>[H3]Faberstien-Lago Escape Pod[h3]
+[B]Manufacturer:[b] Faberstien-Lago[BR][B]Role:[b] Escape pod[BR][B]Operators:[b] Shadow Raptor and other vessels
+[P]A Faberstien-Lago escape pod has no hyperdrive, navicomputer, or weapons. It carries one pilot and five passengers, with consumables for two weeks.</Description>
+  <Source Page="14">Age of Rebellion Game Master's Kit</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Escape Pod</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-1</Handling>
+  <Armor>1</Armor>
+  <HullTrauma>6</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <HP>1</HP>
+  <Price>5000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>Two weeks</Consumables>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>5</Passengers>
+</Vehicle>

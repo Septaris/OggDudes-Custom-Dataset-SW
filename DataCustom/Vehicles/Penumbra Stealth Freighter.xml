@@ -2,8 +2,12 @@
 <Vehicle>
   <Key>PENSTEALTH</Key>
   <Name>Penumbra Stealth Freighter</Name>
-  <Description>[H3][I]Penumbra[i] Stealth Freighter[h3]
-[P]Made in an extremely limited run, the Penumbra remains practically peerless if one wishes to get a small amount of cargo somewhere covertly and quickly. The ship offers limited defenses and offensive power, but if no one ever knows you're there, these points are rendered moot. This freighter requires near-constant maintenence, as even the slightest scratch on its stealth coating can severely undermine the capabilities of this vessel. For the same reason, the craft cannot be significantly customized. However, several captains have boasted that they have been making regular runs to restricted locations for years using a [I]Penumbra[i] without ever having a close call with the authorities. The veracity of these tales is difficult to ascertain, but given the ship's design such claims can certainly not be ruled out altogether.</Description>
+  <Description>[H3]Penumbra Stealth Freighter[h3]
+[B]Manufacturer:[b] Brennkeyes Syndicate[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Stealth freighter[BR][B]Operators:[b] Smugglers and covert operators
+[P]Built in a very small run, the [I]Penumbra[i] has almost no equal for moving a small amount of cargo somewhere quickly and without being seen. Its weapons and defences are limited, but that matters little if nobody knows it is there.
+[P]The ship needs near-constant maintenance, because even a slight scratch in its stealth coating badly weakens it, and for the same reason it cannot be customised much. Several captains claim to have made regular runs to restricted worlds for years in a [I]Penumbra[i] without a single close call. Such stories are hard to check, but the ship's design means they cannot be dismissed out of hand.
+[P][I]The listed encumbrance capacity of 90 applies when the freighter carries no passengers.[i]
+[P][B]Fragile Stealth Systems:[b] Reduce the range at which enemy ships' passive sensors can detect the Penumbra by one range band, to a minimum of close. While it travels at speed 2 or lower, increase the difficulty of active scanner checks to detect it by one. Both benefits are lost when its current hull trauma reaches 5 or more.</Description>
   <Source Page="62">Keeping the Peace</Source>
   <Custom>DescOnly</Custom>
   <Type>Freighter</Type>

@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>SIMIYIARLT</Key>
   <Name>Simiyiar Light Freighter</Name>
-  <Description>
-    [H3]Simiyiar Light Freighter[h3]
-
-One of the more popular ships to come out of the vaunted Mon Calamari Shipyards, the Simiyiar-class light freighter is a study in both form and function. A lovely ship by any standard, this small, nimble freighter shows all the hallmarks of the smooth-edged, quasi-organic styling for which the Mon Calamari shipwrights are so famous. A Simiyiar-class vessel is flat, low-slung, and single-decked, with a bulbous forward section, a narrow midships section. and a flaring, wing-like aft section. The entire forward third of the ship is given over to its cargo hold, a capacious modular space accessed by port and starboard cargo lifts and a ventral loading ramp. The midships section contains crew and passenger berthing and common areas, as well as a ladderway to the small, two-person command deck. In addition to its drive, most of the ship's power, weapons, and hyperspace systems are housed in the outboard wing sections or the flaring forward section, and a pair of escape pods are mounted directly aft, over the primary thrusters.
-
-[P]Relatively heavily armed for a vessel of its class, the Simiyiar is armed with a turret-mounted twin light laser cannon on the dorsal surface and a single light ion cannon in a fixed forward position. Speed and handling are a little above average, and the stout, ablative armor and well-tuned shields provide more than adequate protection. Although popular, Simiyiar-class light freighters suffer many of the downsides common to Mon Calamari ships. Each ship is unique, essentially hand-made, and there is little-to-no parts commonality from one to another. As such, they are among the most expensive light freighters on the market. They are very reliable, however, and achingly beautiful. These two traits alone are enough to explain the popularity of these fine little ships.</Description>
+  <Description>[H3]Simiyiar Light Freighter[h3]
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Independent owners
+[P]One of the more popular ships from Mon Calamari Shipyards, the [I]Simiyiar[i]-class light freighter is a study in form and function. It is a beautiful ship by any standard, small and nimble, with the smooth-edged, organic styling Mon Calamari shipwrights are famous for.
+[P]It is flat, low and single-decked, with a rounded forward section, a narrow midsection and a flared, wing-like stern. The whole front third is a roomy modular cargo hold reached by cargo lifts on each side and a ventral ramp. The midsection holds crew and passenger berths and common areas, with a ladder up to the small two-seat command deck. Most of the power, weapons and hyperspace systems are in the outboard wing sections or the flared forward section, and two escape pods sit directly aft above the main thrusters.
+[P]It is fairly heavily armed for its class, with a turret-mounted twin light laser cannon on top and a single fixed forward light ion cannon. Speed and handling are a little above average, and its thick ablative armour and well-tuned shields give more than adequate protection.
+[P]It shares the usual drawbacks of Mon Calamari ships. Each is unique and essentially handmade, with few if any shared parts, so they are among the most expensive light freighters available. They are, however, very reliable and strikingly beautiful, and those two qualities alone explain their popularity.</Description>
   <Source Page="264">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>

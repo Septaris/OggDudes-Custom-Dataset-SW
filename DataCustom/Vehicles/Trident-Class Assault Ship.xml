@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TRIDENTASSAULT</Key>
+  <Name>Trident-Class Assault Ship</Name>
+  <Description>[H3]Trident-Class Assault Ship[h3]
+[B]Manufacturer:[b] Colicoid Creation Nest[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Boarding and assault ship[BR][B]Operators:[b] Confederacy of Independent Systems navy
+[P]Colicoid Creation Nest's Trident-class assault ship is one of the more unusual vessels in the CIS navy. It was first designed as an armed troop carrier for grappling and boarding large cargo ships and space stations. Later models were given submarine capability and used to besiege underwater cities and facilities. It carries a sizeable force of battle droids and aqua droids and is controlled by a droid brain optimised for anti-ship and boarding actions.
+[P]The ship resembles a gunboat-sized squid, with a long, slim, pyramid-shaped hull and four long, jointed arms on its flat underside. The arms grip metal surfaces with powerful electromagnetic grapples. Light laser cannons are spread around the hull, and a large, high-speed drill between the arms lets it bore through armoured hulls to deliver its droids. Many CIS admirals regard the Trident as a gimmick, but it has repeatedly proven tough and destructive, most famously during the siege of Tipoca City in the Battle of Kamino.</Description>
+  <Type>Assault Craft</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>120000</Price>
+  <Rarity>8</Rarity>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Articulated Tentacles</UnarmedName>
+      <SkillKey>BRAWL</SkillKey>
+      <Damage>4</Damage>
+      <Crit>4</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Ventral</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>true</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>4</VehicleWeaponCount>
+      <Range>Engaged</Range>
+      <RangeValue>wrEngaged</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>High-Speed Boarding Drill</UnarmedName>
+      <SkillKey>MELEE</SkillKey>
+      <Damage>10</Damage>
+      <Crit>2</Crit>
+      <Scale>wsPlanetary</Scale>
+      <VehicleWeaponProperties>
+        <Location>Ventral</Location>
+        <FiringArcs>
+          <Ventral>true</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <Range>Engaged</Range>
+      <RangeValue>wrEngaged</RangeValue>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>SUNDER</Key>
+          <Count>0</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One droid pilot, one droid co-pilot, two droid gunners</Crew>
+  <EncumbranceCapacity>350</EncumbranceCapacity>
+  <Passengers>30</Passengers>
+  <Consumables>72 hours</Consumables>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>2</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>35</HullTrauma>
+  <SystemStrain>20</SystemStrain>
+  <Starship>true</Starship>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Location>Hull</Location>
+      <Key>LASERLT</Key>
+      <Count>8</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="73">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

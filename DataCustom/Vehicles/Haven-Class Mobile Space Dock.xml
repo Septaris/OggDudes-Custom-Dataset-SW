@@ -1,12 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>HAVENDOCK</Key>
-  <Name>Haven-Class Mobile Space Dock</Name>
-  <Description>[H3][I]Haven[i]-Class Mobile Space Dock[h3]
-Rendili StarDrive's [I]Haven[i]-class ship is a true rarity: a hyperspace-capable mobile space dock. Designed as a traveling dry dock and starship maintenance facility, each is a thin vessel of impressive size, appearing more like an elegant building than a starship. Long docking arms with many ports project from the vertical main hull, along with huge horizontal support frames to aid in drydock repairs. A huge superstructure like a small city rises above the docking facilities and houses the ship's crew, passengers, and support facilities. Each docking facility can handle a frigate- or cruiser-sized vessel of up to sihouette 6, and the ship houses enough technicians, workshops, fabrication facilities, laboratories, and other facilities to repair even seriously damaged ships or maintain a small fleet or battle group in space.
-[P]Neither fast nor agile, [I]Haven[i]-class ships are extremely vulnerable to attack. While they have thick armor and a respectable weapons load-out, their weapons are more anti-fighter and anti-boarding weapons than for assault. Due to their vulnerability, these ships are typically escorted by one or more frigates to provide combat support, or are part of a larger battle group and rely on the strength of the other ships to defend them. Although they often have starfighters aboard trom visiting ships that can be scrambled in an emergency, [I]Haven[i]-class ships are not set up to launch and recover fighters; doing so can be a chaotic and dangerous affair. Few of these valuable vessels exist, and almost all of them are in the Imperial Navy. The Alliance Navy currently owns two: a fully operational ship called [I]Sanctum[i], and a heavily damaged recent capture that was known in the Imperial Navy called [I]Reserve[i], currently undergoing repair and refit at an Alliance-controlled shipyard.</Description>
+  <Name>Harbor-Class Mobile Space Dock (Haven-Class)</Name>
+  <Description>[H3]Harbor-Class Mobile Space Dock (Haven-Class)[h3]
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile space dock[BR][B]Operators:[b] Galactic Empire (Imperial Navy), Rebel Alliance
+[P]Rendili StarDrive's [I]Haven[i]-class is a real rarity: a mobile space dock with a hyperdrive. Designed as a travelling dry dock and starship maintenance facility, each is a thin ship of impressive size that looks more like an elegant building than a starship. Long docking arms with many ports and huge horizontal support frames for dry-dock repairs extend from the vertical main hull. A massive superstructure like a small city rises above the docks and houses the crew, passengers and support facilities.
+[P]Each dock can take a frigate or cruiser up to silhouette 6, and the ship carries enough technicians, workshops, fabrication plants, labs and other facilities to repair even badly damaged ships or keep a small fleet or battlegroup running in space.
+[P]They are neither fast nor agile and are very vulnerable to attack. Their armour is thick and their weapons respectable, but those weapons are meant for fending off fighters and boarders rather than attacking. They are usually escorted by one or more frigates or travel within a larger battlegroup. Visiting ships' starfighters aboard can be scrambled in an emergency, but the docks are not set up to launch and recover fighters, and doing so is chaotic and dangerous.
+[P]Few of these valuable ships exist, and almost all belong to the Imperial Navy. The Alliance Navy has two: the fully operational [I]Sanctum[i], and a badly damaged recent capture, known in Imperial service as [I]Reserve[i], now being repaired and refitted at an Alliance shipyard.
+[P][I]The original Fully Operational profile names it Haven-class and gives 10 customization hard points. Starships and Speeders uses the Harbor-class name and gives it 2. The rest of the printed profile agrees. The repair frame fits complete ships of silhouette 6 or smaller, and the dock can still work on individual sections of larger ships.[i]</Description>
   <Source Page="59">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Mobile Space Dock</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -14,7 +18,7 @@ Rendili StarDrive's [I]Haven[i]-class ship is a true rarity: a hyperspace-capabl
     <Category>Starship</Category>
     <Category>Station</Category>
   </Categories>
-  <HP>10</HP>
+  <HP>2</HP>
   <Price>38000000</Price>
   <Rarity>9</Rarity>
   <HyperdrivePrimary>3</HyperdrivePrimary>
@@ -76,10 +80,19 @@ Rendili StarDrive's [I]Haven[i]-class ship is a true rarity: a hyperspace-capabl
         <Fore>true</Fore>
         <Aft>true</Aft>
         <Port>true</Port>
-        <Starboard>true</Starboard>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
       <Key>LASERQUAD</Key>
       <Count>30</Count>
     </VehicleWeapon>
@@ -87,11 +100,20 @@ Rendili StarDrive's [I]Haven[i]-class ship is a true rarity: a hyperspace-capabl
       <FiringArcs>
         <Fore>true</Fore>
         <Aft>true</Aft>
-        <Port>true</Port>
         <Starboard>true</Starboard>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
       <Key>LASERQUAD</Key>
       <Count>30</Count>
     </VehicleWeapon>
@@ -102,10 +124,13 @@ Rendili StarDrive's [I]Haven[i]-class ship is a true rarity: a hyperspace-capabl
         <Port>true</Port>
         <Starboard>true</Starboard>
       </FiringArcs>
-      <Location>Hull</Location>
+      <Location>Unspecified</Location>
       <Key>TRACTHVY</Key>
       <Count>10</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Long</SensorRange>
+  <Sources>
+    <Source Page="134">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

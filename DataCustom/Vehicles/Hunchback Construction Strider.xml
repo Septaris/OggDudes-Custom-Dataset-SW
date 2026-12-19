@@ -2,15 +2,16 @@
 <Vehicle>
   <Key>HUNCHBACK</Key>
   <Name>Hunchback Construction Strider</Name>
-  <Description>
-[H3]Hunchback Construction Strider[h3]
-
-The Hunchback is a lightweight utility walker designed for construction and civil engineering work. Similar to the Republic's AT-PT, the Hunchback is a bipedal walker with a sturdy, lightly armored, slab-sided rectangular command pod perched atop a pair of powerful reverse-articulated legs. That's where the similarities end, however. The Hunchback carries no offensive weapons. Instead, a pair of articulated utility arms are mounted 0n each side of the cockpit. The arms carry a wide array of tools such as plasma cutters, saws, welders, drills, compressed air guns, and small, dextrous manipulators for fine work. Two powerful floodlights flank the viewport, and the walker is equipped with a multi-spectrum sensor suite that contains a thermal imager, passive night vision, ultrasound transceivers, surface penetrating radar, and a number of other sophisticated sensors to assist an engineer in his work.</Description>
-  <Source>Far Horizons</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Hunchback Construction Strider[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Role:[b] Construction and engineering walker[BR][B]Operators:[b] Construction and civil engineering crews
+[P]The Hunchback is a light utility walker built for construction and civil engineering. Like the Republic's AT-PT, it is a two-legged walker with a sturdy, lightly armoured, slab-sided rectangular command pod mounted on powerful reverse-jointed legs. Unlike the AT-PT, it has no offensive weapons.
+[P]Instead, an articulated utility arm is mounted on each side of the cockpit. The arms carry a wide range of tools, including plasma cutters, saws, welders, drills, compressed air guns, and small precision manipulators. Two strong floodlights flank the viewport, and a multi-spectrum sensor suite with a thermal imager, passive night vision, ultrasound transceivers, ground-penetrating radar, and other sensors helps the operator with engineering work.</Description>
+  <Source Page="54">Far Horizons</Source>
+  <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Walker</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>3</HP>
@@ -25,7 +26,7 @@ The Hunchback is a lightweight utility walker designed for construction and civi
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srClose</SensorRangeValue>
   <Crew>One pilot, one co-pilot/engineer</Crew>
-  <EncumbranceCapacity>0</EncumbranceCapacity>
+  <EncumbranceCapacity>12</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables />
   <Silhouette>2</Silhouette>
@@ -45,16 +46,8 @@ The Hunchback is a lightweight utility walker designed for construction and civi
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
       <Key>TRACTMED</Key>
       <Count>1</Count>
     </VehicleWeapon>

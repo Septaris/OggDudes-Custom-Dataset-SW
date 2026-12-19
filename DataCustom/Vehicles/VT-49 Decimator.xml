@@ -3,10 +3,10 @@
   <Key>VT49DECIMATOR</Key>
   <Name>VT-49 Decimator</Name>
   <Description>[H3]VT-49 Decimator[h3]
-
-A heavily armed transport and assault ship used primarily by the Imperial Navy, the VT-49 Decimator is a fearsome foe for smugglers and pirates who come under its guns. Used for long-range reconnaissance, picket duty, and ground and shipboard assaults, the VT-49 is a versatile vessel. Though used principally by the Imperial Navy; these fast, wedge-winged attack ships have also been adopted by other quasi-military arms of the Galactic Empire, from Imperial Customs to the dreaded Imperial Security Bureau.</Description>
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavily armed transport and assault ship[BR][B]Operators:[b] Imperial Navy; Imperial Customs; Imperial Security Bureau
+[P]The VT-49 Decimator is a heavily armed transport and assault ship used mainly by the Imperial Navy, and smugglers and pirates who come under its guns find it a dangerous opponent. It is a versatile ship used for long-range reconnaissance, picket duty, and assaults on the ground and aboard other ships. Besides the Navy, these fast, wedge-winged attack ships are used by other quasi-military branches of the Empire, from Imperial Customs to the feared Imperial Security Bureau.</Description>
   <Source Page="55">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Assault Ship</Type>
   <Categories>
     <Category>Starship</Category>
@@ -70,7 +70,7 @@ A heavily armed transport and assault ship used primarily by the Imperial Navy, 
         </Quality>
         <Quality>
           <Key>LINKED</Key>
-          <Count>1</Count>
+          <Count>3</Count>
           <Index>0</Index>
           <MiscDesc />
           <DefZone />
@@ -113,7 +113,7 @@ A heavily armed transport and assault ship used primarily by the Imperial Navy, 
         </Quality>
         <Quality>
           <Key>LINKED</Key>
-          <Count>1</Count>
+          <Count>3</Count>
           <Index>0</Index>
           <MiscDesc />
           <DefZone />

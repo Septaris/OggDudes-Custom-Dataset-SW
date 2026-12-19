@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>MARAUDER</Key>
   <Name>Marauder-Class Assault Corvette</Name>
-  <Description>
-    [H3]Marauder-Class Assault Corvette[h3]
-
-The reliable Marauder-class corvette is an old, tried-and-true that has seen service in navies the galaxy over since the days of the Galactic Republic. Designed and built by Sienar Technologies, the Marauder was envisioned as a fast, flexible patrol and escort vessel. While these ships were initially slated for the Republic Navy, they decided against the ship, and RSS was left with an unwanted design. Eventually, RSS sold the Marauder's production rights to the Corporate Sector Authority where it found a home among the CSA's navy and numerous planetary governments and law enforcement organizations throughout the Outer Rim.
-
-[P]Today, the venerable Marauder corvettes still see service with numerous governmental, paramilitary, and pirate organizations in the Outer Rim. The ships themselves are long and graceful with a heavily armored, wedge-shaped forward section and broad, downward-sloping wings aft above the drives. Thanks to their favorable power-to-weight ratio, Marauders are relatively quick and agile for their size. With their good handling characteristics, a heavy armament of light turbolasers and tractor beams, and the capability of carrying a squadron of fightercraft, these ships can hold their own against nearly anything in their class.</Description>
+  <Description>[H3]Marauder-Class Assault Corvette[h3]
+[B]Manufacturer:[b] Republic Sienar Systems[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Patrol and escort corvette[BR][B]Operators:[b] Corporate Sector Authority, planetary governments, paramilitary and pirate groups
+[P]The reliable Marauder-class corvette is an old, proven design that has served in navies across the galaxy since the days of the Republic. Sienar designed it as a fast, flexible patrol and escort ship for the Republic Navy, but the Navy decided against it and left RSS with an unwanted design. RSS eventually sold the production rights to the Corporate Sector Authority, and the Marauder found a home in the CSA's fleet and with many planetary governments and law enforcement agencies in the Outer Rim.
+[P]Marauders still serve with many government, paramilitary and pirate groups in the Outer Rim. They are long and graceful, with a heavily armoured, wedge-shaped bow and broad, downswept wings at the stern above the engines. A good power-to-weight ratio makes them fairly quick and agile for their size. With good handling, a heavy armament of light turbolasers and tractor beams, and room for a squadron of fighters, they can hold their own against almost anything in their class.</Description>
   <Source Page="267">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>

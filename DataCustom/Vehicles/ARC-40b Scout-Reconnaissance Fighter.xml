@@ -3,9 +3,11 @@
   <Key>ARC40B</Key>
   <Name>ARC-40b Scout-Reconnaissance Fighter</Name>
   <Description>[H3]ARC-40b Scout-Reconnaissance Fighter[h3]
-Kuat Drive Yards' ARC-40b is one of the unsung heroes of the Clone Wars. Built by KDY to be an escort fighter for the venerable ARC-170, the ARC-40b is a lightweight starfighter absolutely packed with weapon systems and sophisticated avionics. Fast and nimble, the 40b is a three-position multi-role fighter with an astromech socket. Armed to the teeth with laser cannons and ordnance launchers, this medium fighter was designed to fight its way into enemy territory, collect data, amd then fight its way back to base. While most of these old fighters were destroyed during the Clone Wars or were broken up for scrap by the Imperial Navy, some still remain in use in the Outer Rim, where their speed, stamina and respectable loadout make them highly attractive to mercenary survey outfits.</Description>
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars; survivors still in use during the Galactic Civil War[BR][B]Role:[b] Scout-reconnaissance fighter[BR][B]Operators:[b] Grand Army of the Republic (originally); mercenary and survey outfits
+[P]Kuat Drive Yards' ARC-40b is one of the overlooked heroes of the Clone Wars. KDY built it as an escort for the ARC-170: a light starfighter crammed with weapons and advanced avionics. It is fast and nimble, with three seats and an astromech socket. Heavily armed with laser cannons and ordnance launchers, it was designed to fight its way into enemy territory, gather data, and fight its way back.
+[P]Most were destroyed in the Clone Wars or scrapped by the Imperial Navy, but some are still in use in the Outer Rim, where their speed, endurance, and solid armament make them very attractive to mercenary survey outfits.</Description>
   <Source Page="57">Savage Spirits</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -42,7 +44,7 @@ Kuat Drive Yards' ARC-40b is one of the unsung heroes of the Clone Wars. Built b
         </Quality>
       </Qualities>
       <Key>LASERLT</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -54,9 +56,13 @@ Kuat Drive Yards' ARC-40b is one of the unsung heroes of the Clone Wars. Built b
           <Key>LINKED</Key>
           <Count>1</Count>
         </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>4</Count>
+        </Quality>
       </Qualities>
       <Key>CML</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>

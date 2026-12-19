@@ -1,11 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>HAMMERHEADCORVETTE</Key>
-  <Name>Hammerhead-class Corvette</Name>
-  <Description>[H3][I]Hammerhead[i]-class Corvette[h3]
-Old, slow, and as reliable as a pilot’s chrono, Rendili StarDrive’s [I]Hammerhead[i]-class corvettes are a common sight in the galaxy’s spacelanes. Based on a centuries old Rendili Hyperworks design, these staid, workaday vessels have been in space for decades now. Officially classified by Rendili as “Armed Medium Transports.” Hammerheads are big, bulky ships that were built to transport goods and people safely, comfortably, and without the need to costly escorts. They have a beamy, cylinder-shaped hull that contains a number of large modular cargo holds, external docking ports for cargo containers, and an external cargo lift. The flight deck, the crew berths, and a handful of passenger staterooms are located in the angular, vertical bow, which gives these ships their easily recognizable profile and class name. Three large, pylon-mounted RSD 88D-II BrightStar ion engines dominate the ship’s aft.
-[P]In their intended role as armed transports, Hammerheads carry a respectable armament of two heavy lasers and two light ion cannons mounted in the bow. Remarkably heavily armed for ships of their class and role, they carry sturdy shields to better withstand the vagaries and dangers of space travel. Their internal systems are easy to maintain and upgrade, and they are fitted with numerous redundancies to keep the vessels at peak operating efficiency. While they are considered outmoded today, these sturdy vessels have a well-deserved reputation for toughness and reliability not enjoyed by many newer, more advanced ships. Most notably, tales of their survivability in actual collisions have fashioned legends of Hammerheads performing deliberate rams to disable enemy ships. While often acts of desperation, such actions have forced many an Imperial vessel to disengage from combat and allow resistance ships to escape.
-[P]Most [I]Hammerhead[i]-class ships still in operation are in the hands of small, private shipping concerns that use them in low-risk, short-hop transport roles or as backup for newer and larger ships. Thanks to their easily upgradable systems and their tough hulls, a few have found their way into pirate or smuggling fleets, where they are highly modified with more powerful weapons and better cargo-hauling systems, it is rumoured that the resistance has acquired a handful of these ships and is using them to deal surprising damage to the Imperial Navy.</Description>
+  <Name>Hammerhead-Class Corvette</Name>
+  <Description>[H3]Hammerhead-Class Corvette[h3]
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed medium transport[BR][B]Operators:[b] Private shipping firms, pirates, smugglers, Rebel resistance
+[P]Rendili StarDrive's [I]Hammerhead[i]-class corvettes are old, slow and as dependable as a pilot's chrono, and they turn up all over the spacelanes. They are based on a centuries-old Rendili Hyperworks design and have been flying for decades. Rendili officially classes them as armed medium transports: big, bulky ships built to carry cargo and passengers safely and comfortably without needing expensive escorts.
+[P]The wide, cylindrical hull holds several large modular cargo holds, external docking ports for cargo containers and an external cargo lift. The flight deck, crew berths and a few passenger staterooms are in the angular, upright bow that gives the class its distinctive outline and name. Three large RSD 88D-II BrightStar ion engines on pylons dominate the stern.
+[P]As armed transports they carry a solid armament of two heavy lasers and two light ion cannons in the bow, which is a lot for their class, along with strong shields to cope with the hazards of space travel. Their systems are easy to maintain and upgrade and have many redundancies to keep them running well.
+[P]They are considered outdated, but they have a well-earned reputation for toughness and reliability that many newer ships lack. Stories of Hammerheads surviving collisions have led to legends of them ramming enemy ships on purpose. Usually done in desperation, such rams have forced many Imperial ships to break off and let resistance ships escape.
+[P]Most Hammerheads still flying belong to small private shipping firms that use them for low-risk short hauls or as backups for larger, newer ships. Their upgradable systems and tough hulls have also brought a few into pirate and smuggling fleets, where they are heavily modified with stronger weapons and better cargo systems. The resistance is rumoured to have acquired a handful and to be using them to do surprising damage to the Imperial Navy.</Description>
   <Source Page="129">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Corvette</Type>
@@ -20,7 +23,7 @@ Old, slow, and as reliable as a pilot’s chrono, Rendili StarDrive’s [I]Hamme
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Designed to Ram:[b] When a Hammerhead makes a head-on impact, this is always treated as a minor collision for this vessel and so subtracts 30 from the rolll to resolve its Critical Hit. The enemy vessel always treats this as a major collision and also adds 30 to its roll to resolve its own Critical Hit.</MiscDesc>
+      <MiscDesc>[B]Designed to Ram:[b] When a Hammerhead makes a head-on impact, this is always treated as a minor collision for this vessel and so subtracts 30 from the roll to resolve its Critical Hit. The enemy vessel always treats this as a major collision and also adds 30 to its roll to resolve its own Critical Hit.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>3</HyperdrivePrimary>
@@ -57,7 +60,14 @@ Old, slow, and as reliable as a pilot’s chrono, Rendili StarDrive’s [I]Hamme
       <Key>LASERHVY</Key>
     </VehicleWeapon>
     <VehicleWeapon>
-      <FiringArcs />
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
       <Qualities>

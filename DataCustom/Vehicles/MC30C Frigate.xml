@@ -3,12 +3,15 @@
   <Key>MC30C</Key>
   <Name>MC30C Frigate</Name>
   <Description>[H3]MC30C Frigate[h3]
-[P]The MC30c frigate is one of the most powerful midlevel ships in the Rebel Fleet. Capable of launching waves of heavy proton torpedoes in order to bombard enemy ships, it is also one of the fastest frigates manufactured by Mon Calamari Shipyards. Despite its speed and firepower, however, the MC30c possesses very light armor. For this reason, MC30c frigates rarely operate away from the main fleet.
-[P]One unique feature of the MC30c is its use of cluster bombs, which are dispersed by launchers in order
-to destroy and deter enemy fighters. Whenever a ship enters closer range with an MC30c frigate that has dispersed its cluster bombs, it is exposed to the devices. The pilot of such a ship must succeed on a Hard [DI][DI]) Piloting check or suffer a hit for 6 damage. If the pilot generates [TH][TH] on the check, the GM can have another friendly ship nearby suffer 6 damage as well.</Description>
-  <Source Page="118">Strongholds of Resistance</Source>
-  <Sources />
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Attack frigate[BR][B]Operators:[b] Rebel Alliance
+[P]The MC30c is one of the most powerful mid-sized ships in the Rebel fleet. It can launch waves of heavy proton torpedoes to pound enemy ships, and it is also one of the fastest frigates Mon Calamari Shipyards builds. For all its speed and firepower, though, its armour is very light, so MC30cs rarely operate away from the main fleet.
+[P]It began as a small city-ship before Mon Calamari Shipyards refitted it as a high-speed attack frigate. Its Mon Calamari defence shield gives good protection, but once that is breached the lightly armoured ship cannot survive sustained turbolaser or bomber attacks. MC30cs therefore stay with the main fleet and rely on cluster bombs and escort fighters against bombers.
+[P][B]Cluster Bombs[b] — The frigate can disperse cluster bombs around its current position. When a ship enters close range of the frigate in that area, its pilot must succeed on a [B]Hard ([DI][DI][DI]) Piloting check[b] or suffer a hit for 6 damage. With [TH][TH], the GM may have another nearby friendly ship suffer 6 damage as well. If the frigate moves away, the bombs remain where they were deployed. The frigate must disperse a new field to maintain the defense.</Description>
+  <Source Page="118-119">Strongholds of Resistance</Source>
+  <Sources>
+    <Source Page="119">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -21,7 +24,88 @@ to destroy and deter enemy fighters. Whenever a ship enters closer range with an
   <Rarity>6</Rarity>
   <Restricted>true</Restricted>
   <BaseMods />
-  <WeaponModifiers />
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <FiringArcs>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <FiringArcs>
+          <Port>true</Port>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>3</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Aft</Location>
+        <FiringArcs>
+          <Aft>true</Aft>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>3</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
   <MaxAltitude />
   <HyperdrivePrimary>1</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
@@ -93,142 +177,6 @@ to destroy and deter enemy fighters. Whenever a ship enters closer range with an
       <Qualities />
       <Key>TURBOMED</Key>
       <Count>8</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Starboard</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZoneValue>None</DefZoneValue>
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
-          <InnateSkills />
-          <ActiveQualityKey />
-          <Failed>false</Failed>
-          <DefZone />
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>5</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Port</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZoneValue>None</DefZoneValue>
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
-          <InnateSkills />
-          <ActiveQualityKey />
-          <Failed>false</Failed>
-          <DefZone />
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>5</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZoneValue>None</DefZoneValue>
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
-          <InnateSkills />
-          <ActiveQualityKey />
-          <Failed>false</Failed>
-          <DefZone />
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>3</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>true</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Aft</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZoneValue>None</DefZoneValue>
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
-          <InnateSkills />
-          <ActiveQualityKey />
-          <Failed>false</Failed>
-          <DefZone />
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>3</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>

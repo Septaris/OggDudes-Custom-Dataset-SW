@@ -2,18 +2,17 @@
 <Vehicle>
   <Key>CMCDIGGER</Key>
   <Name>CMC Digger Crawler</Name>
-  <Description>
-      [H3]CMC Digger Crawler[h3]
-
-Built by the Corellian Mining Corporation as a massive mobile mining and smelting facility, the digger crawler appears to be a treaded box that towers some 20 meters above the surrounding landscape. Corellian Mining intended the vehicles to serve as semi-autonomous mining operations on rough, frontier worlds: Their primitive but reliable nuclear fusion steam reactors and multiple treads ensure they seldom break down, and their weight and armor means they can survive the harshest environments.
-
-[P]Digger crawlers are robust and customizable enough that they can be found across the galaxy, and put to uses they were not originally designed for. A good example of this can be found on the planet Tatooine. There, countless digger crawlers were left behind by various mining consortiums over the years, only to be salvaged and repurposed by nomadic Jawa clans. Now these "sandcrawlers" roam the wastes of Tatooine, looking for scrap, and selling and trading to moisture farmers and other nomads.</Description>
+  <Description>[H3]CMC Digger Crawler[h3]
+[B]Manufacturer:[b] Corellian Mining Corporation[BR][B]Role:[b] Mobile mining and smelting facility[BR][B]Operators:[b] Mining consortiums, Jawa clans
+[P]Corellian Mining Corporation built the digger crawler as a huge mobile mining and smelting facility, a tracked box towering some 20 meters above the ground. It was meant to run semi-independent mining operations on rough frontier worlds. Its primitive but dependable nuclear fusion steam reactors and multiple treads mean it rarely breaks down, and its weight and armour let it survive the harshest environments.
+[P]Digger crawlers are tough and adaptable enough to turn up all over the galaxy in roles they were never designed for. On Tatooine, for example, mining consortiums abandoned many of them over the years, and nomadic Jawa clans salvaged and converted them. These "sandcrawlers" now roam Tatooine's wastes looking for scrap and trading with moisture farmers and other nomads.
+[P][I]The crawler carries 30 passengers, or 60 Jawas. Its power systems can support heavy repulsor engines, gravity systems and small starship-class ion engines.[i]</Description>
   <Source Page="251">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>
   </MaxAltitude>
   <SensorRangeValue>srMedium</SensorRangeValue>
-  <Crew>50 Miners and Engineers (or 100 Jawas)</Crew>
+  <Crew>50 miners, engineers, and vehicle technicians (or 100 Jawas)</Crew>
   <EncumbranceCapacity>400</EncumbranceCapacity>
   <Passengers>30</Passengers>
   <Silhouette>4</Silhouette>
@@ -31,8 +30,12 @@ Built by the Corellian Mining Corporation as a massive mobile mining and smeltin
   <Rarity>7</Rarity>
   <Categories>
     <Category>Tracked Vehicle</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Type>Mobile Refinery</Type>
   <VehicleWeapons>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="34">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

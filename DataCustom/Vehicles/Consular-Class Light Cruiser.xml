@@ -2,16 +2,17 @@
 <Vehicle>
   <Key>CONSLTCRUIS</Key>
   <Name>Consular-Class Light Cruiser</Name>
-  <Description>[H3][I]Consular[i]-Class Light Cruiser[h3]
-Designed specifically to ferry diplomats and Consulars for the Galactic Republic, the [I]Consular[i]-class light cruiser has been central to some of the most important negotiations and parleys in galactic history. With sufficient armor to survive all but the most concerted attack and sensors, computers, and facilities sufficient to conduct a major system-wide operation, it is easy to see how this ship earned its place in the annals of diplomatic history.
-[P]The long, thin hull of the [I]Consular[i]-class cruiser swells in the middle, containing a comfortable living area and cabin space for important envoys and diplomats as well as quarters for the small, often elite crew. The power and speed of the ship are apparent in the three massive radial atomizer engines. The infamous profile of the [I]Consular[i]-class is completed by the jowly pod that hangs between the ship's towerlike bridge.
-[P]The [I]Consular[i]-class cruiser has no place in the Imperial Fleet today. Those few remaining examples of the class can be found in the Outer Rim. Used primarily by system governments, coporate councils, and trading federations, the ship continues to serve across the galaxy. A major selling point of the [I]Consular[i]-class cruiser is a self-contained module that can act as a completely secure setting for negotiations as well as a fully functional escape pod.</Description>
+  <Description>[H3]Consular-Class Light Cruiser[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Diplomatic cruiser[BR][B]Operators:[b] Galactic Republic (formerly), system governments, corporate councils, trading federations
+[P]Designed specifically to carry diplomats and consulars for the Galactic Republic, the [I]Consular[i]-class has been at the centre of some of the most important negotiations in galactic history. It has enough armour to survive anything short of a determined attack, and the sensors, computers and facilities to run a major system-wide operation, so it is easy to see how it earned its place in diplomatic history.
+[P]Its long, thin hull swells in the middle to hold comfortable living space and cabins for important envoys and diplomats, along with quarters for its small and often elite crew. Three huge radial atomiser engines show its power and speed, and the class's famous profile is completed by the jowly pod that hangs beneath its tower-like bridge.
+[P]The class has no place in today's Imperial fleet. The few that remain are found in the Outer Rim, used mainly by system governments, corporate councils and trading federations, and still serve across the galaxy. A major selling point is a self-contained module that can serve as a completely secure place for negotiations and also as a fully working escape pod.
+[P][I]Depending on its configuration, the cruiser can carry up to 4,000 encumbrance and 24 passengers. Its standard diplomatic configuration is unarmed. See also the Consular-class Cruiser's Salon Pod, Light Assault Cruiser and Charger c70 Refit.[i]</Description>
   <Sources>
-    <Source Page="62">Disciples of Harmony</Source>
     <Source Page="76">Rise of the Separatists</Source>
   </Sources>
   <Source Page="62">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Light Cruiser</Type>
   <Categories>
     <Category>Starship</Category>
@@ -26,7 +27,7 @@ Designed specifically to ferry diplomats and Consulars for the Galactic Republic
   <StarFighters>One salon pod</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srExtreme</SensorRangeValue>
-  <Crew>One captain, one pilot, one co-pilot, one navigator, one comms operator, four engineers</Crew>
+  <Crew>One ship's captain, one pilot, one co-pilot, one navigator, one comms operator, four engineers</Crew>
   <EncumbranceCapacity>4000</EncumbranceCapacity>
   <Passengers>24</Passengers>
   <Consumables>One year</Consumables>

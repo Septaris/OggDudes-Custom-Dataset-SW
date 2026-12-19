@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>FALCONLANDO</Key>
+  <Name>Lando Calrissian's Millennium Falcon</Name>
+  <Description>[H3]Lando Calrissian's Millennium Falcon[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified light freighter[BR][B]Operators:[b] Lando Calrissian
+[P]A YT-1300f cargo freighter that began as an intermodal tug in orbital freight yards, the Falcon changed hands many times before the gambler Lando Calrissian registered it as the Millennium Falcon.
+[P]Under Lando it looked like a polished luxury sports craft, and its comforts helped him win over customs inspectors. When charm failed, he relied on its finely tuned systems and handling, and he fitted a hyperspace-capable YT Dart between the mandibles as an escape craft with room for two.
+[P][I]The printed ship has 6 hard points, 2 available.[i]
+[P][B]Calrissian Chronicles[b] — A character who invokes the Falcon's reputation as Lando's ship may add [BO][BO] to Charm or Deception checks. The targets gain an automatic [SU] on subsequent checks to identify or track that character.</Description>
+  <Source Page="99">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Freighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>26</HullTrauma>
+  <SystemStrain>22</SystemStrain>
+  <HP>2</HP>
+  <Price>265000</Price>
+  <Rarity>10</Rarity>
+  <Consumables>Two months</Consumables>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/engineer, two gunners</Crew>
+  <EncumbranceCapacity>165</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="6" available="2" basis="Starships and Speeders p99: 6 (2 available); modifications not itemised" />
+</Vehicle>

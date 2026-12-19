@@ -2,42 +2,12 @@
 <Vehicle>
   <Key>PTOWER</Key>
   <Name>P-Tower Light Anti-Vehicle Battery</Name>
-  <Description>[H3]1.4 FD P-Tower Light Anti-Vehicle Battery[h3]
-
-The 1.4 FD is a light anti-vehicle and anti-armor laser
-cannon battery first introduced during the opening
-years of the Clone Wars. Initially designed to counter
-medium and heavy armored repulsortanks, the 1.4 FD
-is turret-mounted, single barrel, and roughly twice as
-tall as an average human. Operated by a single gunner
-and maintained by three engineers or technicians,
-this weapon features a seriously outdated and notoriously
-inaccurate targeting computer and fire control
-system linked to a boxy, handheld remote firing unit.
-It has its own integral power generator and low-yield
-ray shield system, and it features a unique series of
-micropower capacitor-routers that store energy in a
-broad dish at the back of the weapon. It is typically
-operated remotely by the gunner while the gunner and
-the weapon’s technicians take cover behind a nearby
-fortification, as the weapon has a tendency to overload
-and burn or electrocute its users.
-[P]Due to its advanced age and a number of design
-peculiarities, the 1.4 FD suffers from a number of
-drawbacks that make it difficult to use effectively. It is
-relatively fragile and inaccurate, has a slow rate of fire,
-requires more than it’s fair share of maintenance and
-repair, and is generally unpleasant and often dangerous
-to operate. In addition, the weapon’s broad dish
-and tendency to glow brightly when fired make it an
-excellent target for enemy anti-battery fire. Despite
-these drawbacks, the 1.4 FD continues to be popular
-among Alliance leadership and quartermasters due
-to its low purchase price and ubiquity, and the fact
-that purchasing these obsolete weapons, even in bulk,
-draws very little attention from the Empire.</Description>
+  <Description>[H3]P-Tower Light Anti-Vehicle Battery[h3]
+[B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Light anti-vehicle laser battery[BR][B]Operators:[b] Rebel Alliance
+[P]The 1.4 FD is a light anti-vehicle and anti-armour laser cannon battery first brought out in the early years of the Clone Wars to counter medium and heavy repulsortanks. It is a single-barrelled, turret-mounted gun about twice the height of a human, run by one gunner and kept working by three engineers or technicians. Its targeting computer and fire control are badly outdated and known for inaccuracy, and are linked to a boxy handheld remote firing unit. It has its own power generator and a low-yield ray shield, and a set of micropower capacitor-routers stores energy in a broad dish at the back. The gunner usually fires it remotely while the crew shelter behind nearby cover, because it tends to overload and burn or electrocute its users.
+[P]Its age and design quirks give it a number of drawbacks. It is fairly fragile and inaccurate, slow to fire, needs more than its share of maintenance and repair, and is unpleasant and often dangerous to use. Its broad dish and bright glow when firing also make it an easy target for enemy counter-battery fire. Even so, it stays popular with Alliance leaders and quartermasters because it is cheap and everywhere, and buying these obsolete guns, even in bulk, draws very little attention from the Empire.</Description>
   <Source Page="46">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Field Equipment</Type>
   <Categories />
   <Encumbrance>0</Encumbrance>
@@ -73,7 +43,7 @@ draws very little attention from the Empire.</Description>
       <BaseMods />
       <VehicleWeaponProperties>
         <Location>Unspecified</Location>
-        <Turret>false</Turret>
+        <Turret>true</Turret>
         <Retractable>false</Retractable>
         <FiringArcs>
           <Fore>true</Fore>

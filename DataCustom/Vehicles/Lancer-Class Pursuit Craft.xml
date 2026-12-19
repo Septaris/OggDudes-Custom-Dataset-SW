@@ -2,12 +2,14 @@
 <Vehicle>
   <Key>LANCERPURS</Key>
   <Name>Lancer-Class Pursuit Craft</Name>
-  <Description>[H3][I]Lancer[i]-Class Pursuit Craft[h3]
-Borrowing liberally from Corellian Engineering's design language and philosophy, the [I]Lancer[i]-class rides the line between civilian freighter and warship. The latest release from MandalMotors, created on special commission for the Black Sun, the [I]Lancer[i] is more an interdiction and patrol vessel than it is a workaday cargo hauler. Designed to chase down fleeing  cargo vessels or outrun other patrol ships, these vessels are fast, tough, and able to withstand hard use with irregular maintenance. They were designed to fly, fight, and survive in the most dangerous and remote parts of the galaxy from understocked, often improvised facilities. To that end, they have numerous redundant systems and are quite easy to maintain. In addition, they are highly modular, allowing for a broad array of modifications to fit the needs of nearly any user. This makes them extremely attactive to smugglers, bouny hunters, and many backwater planetary governments looking for a fast, cheap, and well-armed patrol ship.
-[P]Roughly the size of a YT-1200, the [I]Lancer[i]-class has a thin, suacer-like main hull reminiscent of many of CEC's more popular ships. A narrow, two-position tandem cockpit protrudes from the sucer's forward leading edge, and seats a pilot and co-pilot in cramped but well laid-out surroundings. A bank of powerful sublight engines mounted aft proves the primary thrust, and a pair of high perfromance ion engines are mounted on two short, squat, midships-mounted sponsons, providing a powerful boost when needed. While not as agile as a starfighter, the [I]Lancer[i]'s drives five it exceptional straight-line speed, enough to run down nearly anuthing in its class. While its shields are minimal and its armor is light, the [I]Lancer[i]'s speed and narrow silhoette make it a difficult target to track and hit in the heat of a battle. The ship's primary armament is relatively light—a pair of fire-linked light blaster cannons, a triple light laser turret, and a tractor beam emitter—but a state of the art fire control sustem makes them incredibly potent.</Description>
+  <Description>[H3]Lancer-Class Pursuit Craft[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Pursuit and patrol craft[BR][B]Operators:[b] Black Sun, smugglers, bounty hunters, backwater planetary governments
+[P]Borrowing freely from Corellian Engineering's styling and approach, the [I]Lancer[i]-class sits between civilian freighter and warship. It is MandalMotors' latest release, built on special commission for Black Sun, and is more an interdiction and patrol ship than an everyday cargo hauler. It is built to chase down fleeing freighters or outrun other patrol ships: fast, tough and able to take hard use with irregular maintenance. It was meant to operate, fight and survive in the galaxy's most dangerous and isolated regions while working out of badly supplied, often makeshift bases, so it is full of redundant systems and simple to maintain. It is also very modular, so it can be modified to suit almost any owner. Smugglers, bounty hunters and plenty of backwater planetary governments find it appealing as a patrol ship that is fast, cheap and well armed.
+[P]About the size of a YT-1300, the [I]Lancer[i] has a thin, saucer-like main hull that recalls many of CEC's popular ships. A narrow two-seat tandem cockpit sticks out from the front edge of the saucer, seating a pilot and co-pilot in cramped but well-arranged quarters. A bank of powerful sublight engines at the stern gives the main thrust, and two high-performance ion engines on short, squat sponsons amidships give a strong boost when needed. It is not as agile as a starfighter, but its drives give it outstanding straight-line speed, enough to catch almost anything in its class. Its shields are minimal and its armour light, but its speed and narrow profile make it hard to track and hit in battle. Its armament is modest, just two fire-linked light laser cannons, a turret with three light lasers and a tractor beam emitter, yet an advanced fire control system makes these weapons highly dangerous.
+[P][B]Mk. IV Fire Control System[b]. As a maneuver, the pilot can activate or deactivate the system. While active, the forward twin light laser cannon gains Linked 4 and Tractor 2, and it is the only weapon that can be fired. If damage or ion weapons disable the system, the ship loses all weapon control.</Description>
   <Source Page="61">No Disintegrations</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
@@ -18,7 +20,7 @@ Borrowing liberally from Corellian Engineering's design language and philosophy,
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B][U]Mk.IV Fire Control System[u][b]: As a maneuver, pilot may activate or deactivate the FCS.  When active, ship's twin light laser cannon's Linked quality increases to 4 and it gains Tractor 2 quality, but only this weapon may be fired.</MiscDesc>
+      <MiscDesc>[B]Mk. IV Fire Control System[b]. As a maneuver, the pilot can activate or deactivate the system. While active, the forward twin light laser cannon gains Linked 4 and Tractor 2, and it is the only weapon system that can be fired. If damage or ion weapons disable the system, the ship loses all weapon control.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>2</HyperdrivePrimary>
@@ -83,4 +85,7 @@ Borrowing liberally from Corellian Engineering's design language and philosophy,
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="89">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

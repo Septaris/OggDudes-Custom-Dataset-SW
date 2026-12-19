@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>LAATI</Key>
-  <Name>LAAT/i Infantry Transport</Name>
-  <Description>[H3]LAAT/i Infantry Transport[h3]
-The LAAT/i (infantry) is a variant o f the Low Altitude Assault Transport designed to carry ground troops (originally, Clone Troopers) into battle. Besides delivering the troops to the field, the LAAT/i serves several support roles including air superiority and air-to-ground artillery bombardment.</Description>
-  <Sources>
-    <Source Page="61">Forged in Battle</Source>
-    <Source Page="67">Rise of the Separatists</Source>
-  </Sources>
-  <Custom>DescOnly</Custom>
+  <Name>LAAT/i Infantry Transport (Forged in Battle)</Name>
+  <Description>[H3]LAAT/i Infantry Transport (Forged in Battle)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Infantry gunship[BR][B]Operators:[b] Grand Army of the Republic; Sector Forces; Rebel Alliance; independent factions
+[P]The LAAT/i is the infantry variant of the Low Altitude Assault Transport, built to carry ground troops (originally clone troopers) into battle. Besides delivering troops, it provides air superiority and air-to-ground bombardment.
+[P]The Low Altitude Assault Transport, also called the Republic attack gunship, is a manoeuvrable, shielded gunship dating from the Clone Wars. It is outdated next to the Imperial fleet, but it is durable and adaptable, and updated models still serve across the galaxy with Sector Forces, within the Rebel Alliance, and with various independent groups. Most LAATs can only fly in atmosphere and must be carried to and from orbit by other craft. The design is recognisable by its rounded trapezoidal body, wings sloping down from the spine, and cylindrical pods where they meet, which are either laser cannons or extra engines depending on the model.
+[P]By the time the Republic became the Empire, cheaper dropships had replaced the infantry models, and when the AT-AT replaced the AT-TE, the carrier models were replaced by transports able to lift the larger walkers. Even so, these remain dangerous war machines, and underestimating them because of their age can be a fatal mistake.
+[P][I]This loadout follows Forged in Battle. The mass-driver launcher uses the Short range given for the same weapon in Rise of the Separatists. Both books list four speeder bikes and room for 30 combat-equipped troops. The later Rise of the Separatists configuration uses a different weapon layout, including an aft light laser and a personal-scale door gun, and its published price omits the Restricted designation.[i]</Description>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Assault Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -18,12 +18,12 @@ The LAAT/i (infantry) is a variant o f the Low Altitude Assault Transport design
   <Rarity>4</Rarity>
   <Restricted>true</Restricted>
   <MaxAltitude>100 kilometers</MaxAltitude>
-  <StarFighters>Four speeder bikes</StarFighters>
   <SensorRangeValue>srMedium</SensorRangeValue>
   <Crew>One pilot, one co-pilot/gunner, two to four additional gunners</Crew>
   <EncumbranceCapacity>30</EncumbranceCapacity>
   <Passengers>30</Passengers>
-  <Silhouette>4</Silhouette>
+  <StarFighters>Four speeder bikes</StarFighters>
+  <Silhouette>3</Silhouette>
   <Speed>4</Speed>
   <Handling>-1</Handling>
   <DefFore>1</DefFore>
@@ -45,25 +45,7 @@ The LAAT/i (infantry) is a variant o f the Low Altitude Assault Transport design
         <Fore>true</Fore>
       </FiringArcs>
       <Location>Forward</Location>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-        <Quality>
-          <Key>LIMITEDAMMO</Key>
-          <Count>10</Count>
-        </Quality>
-        <Quality>
-          <Key>BLAST</Key>
-          <Count>4</Count>
-        </Quality>
-        <Quality>
-          <Key>GUIDED</Key>
-          <Count>3</Count>
-        </Quality>
-      </Qualities>
-      <Key>MASSDRIVMSL</Key>
+      <Key>LAATMDMISSILE</Key>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -97,4 +79,11 @@ The LAAT/i (infantry) is a variant o f the Low Altitude Assault Transport design
       <Key>ANTIPERSLASER</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Source Page="61-62">Forged in Battle</Source>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>Vehicle complement: Four speeder bikes.</MiscDesc>
+    </Mod>
+  </BaseMods>
 </Vehicle>

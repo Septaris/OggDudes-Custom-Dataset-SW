@@ -2,11 +2,13 @@
 <Vehicle>
   <Key>AINIKSURVEY</Key>
   <Name>Ainik-Class Scientific Survey Vessel</Name>
-  <Description>[H3][I]Ainik[i]-Class Scientific Survey Vessel[h3]
-SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scientific missions. Designed decades ago, these small and sturdy ships were named for the famous astronomer Renn Ainik. Popular with the galaxy's scientific community, the [I]Ainik[i]-class is a long, broad, three-decked vessel with much of its interior given over to cargo holds, sensor arrays, and laboratory space. The top deck, which houses a lounge and meeting rooms, is covered in transparisteel, giving passengers an unparalleled view of the surroundings. The midships deck offers crew and passenger berthing, a galley, four modular laboratory spaces, and the flight deck. The bottom deck houses storage and engineering facilities.
-[P]As they are primarily survey vessels, [I]Ainik[i]-class ships are relatively lightly armed. They carry two quad laser turrets for self-defense, but largely rely on their shields and hyperdrives to survive hostile interactions. While their hulls are incredibly sturdy and they carry a respectable amount of armor, these ships' power systems have a poor reputation. Brownouts, burned-out equipment, fires, and electrical failures are distressingly common, especially in ships that have been in space for a long time.</Description>
+  <Description>[H3]Ainik-Class Scientific Survey Vessel[h3]
+[B]Manufacturer:[b] SoroSuub[BR][B]Role:[b] Scientific survey vessel[BR][B]Operators:[b] Scientific expeditions
+[P]SoroSuub's [I]Ainik[i]-class is a small survey ship designed decades ago for remote scientific missions and named for the famous astronomer Renn Ainik. These small, sturdy ships are popular with the scientific community.
+[P]The hull is long and broad, spread over three decks, and much of the space inside goes to cargo holds, sensor arrays and laboratories. The top deck holds a lounge and meeting rooms under a transparisteel canopy that gives passengers a superb view. The middle deck has crew and passenger berths, a galley, four modular labs and the flight deck. The bottom deck holds storage and engineering.
+[P]As survey ships they are fairly lightly armed, with two quad laser turrets for self-defence, and rely mostly on shields and hyperdrive to get out of trouble. Their hulls are very sturdy and reasonably well armoured, but their power systems have a bad reputation. Brownouts, burnt-out equipment, fires and electrical failures are worryingly common, especially on older ships.</Description>
   <Source Page="57">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Survey Vessel</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -28,6 +30,7 @@ SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scient
   <Crew>One pilot, one co-pilot, two engineers/scientists</Crew>
   <EncumbranceCapacity>150</EncumbranceCapacity>
   <Passengers>6</Passengers>
+  <StarFighters>Two speeder bikes or one landspeeder</StarFighters>
   <Consumables>Six months</Consumables>
   <Silhouette>4</Silhouette>
   <Speed>3</Speed>
@@ -44,6 +47,7 @@ SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scient
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
@@ -52,8 +56,12 @@ SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scient
           <Key>LINKED</Key>
           <Count>3</Count>
         </Quality>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
       </Qualities>
-      <Key>LASERLT</Key>
+      <Key>LASERQUAD</Key>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -61,6 +69,7 @@ SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scient
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -69,8 +78,12 @@ SoroSuub's [I]Ainik[i]-class is a small survey vessel designed for remote scient
           <Key>LINKED</Key>
           <Count>3</Count>
         </Quality>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
       </Qualities>
-      <Key>LASERLT</Key>
+      <Key>LASERQUAD</Key>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>

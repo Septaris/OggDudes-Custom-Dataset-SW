@@ -3,8 +3,10 @@
   <Key>PODCOCK</Key>
   <Name>Podracer Cockpit</Name>
   <Description>[H3]Podracer Cockpit[h3]
-Podracer cockpits, also known as gondolas, are what pass for a crew compartment on a Podracer. Constucted in a wide variety of styles and colors, they are typically small, open-topped affairs similar in size and shape to one or two person watercraft. They are equipped with a single pilot's chair and restraint harness, a simple avionics and sensor package, control systems for the engines, and low-output repulsorlift generator to provide lift and maneuverablity.
-[P]Podracer cockpits are simply a base upon whihc to build a custom Podracer. Cockpits come only with the listed systems and do not include engines, control cables, or any custom modifications.</Description>
+[B]Manufacturer:[b] Various[BR][B]Role:[b] Podracer gondola[BR][B]Operators:[b] Podracers
+[P]The cockpit, or gondola, is the crew compartment of a Podracer. Cockpits come in many styles and colours but are usually small and open-topped, roughly the size and shape of a one- or two-person watercraft. Each has a pilot's seat and harness, a simple avionics and sensor package, engine controls, and a low-output repulsorlift generator for lift and manoeuvring.
+[P]A cockpit is only the base for building a custom Podracer. It comes with the systems listed and no engines, control cables, or modifications.
+[P][B]Models include[b] Czerka ML-80, GPE Drake repulsor gondola and Collor Pondrat XA-4000 Mastodon hoverpod.</Description>
   <Source Page="61">Endless Vigil</Source>
   <Custom>DescOnly</Custom>
   <Type>Podracer</Type>
@@ -22,4 +24,5 @@ Podracer cockpits, also known as gondolas, are what pass for a crew compartment 
   <SystemStrain>4</SystemStrain>
   <SinglePilot>true</SinglePilot>
   <SensorRange>Close</SensorRange>
+  <SensorRangeValue>srClose</SensorRangeValue>
 </Vehicle>

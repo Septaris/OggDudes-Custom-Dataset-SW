@@ -2,20 +2,15 @@
 <Vehicle>
   <Key>YT1000</Key>
   <Name>YT-1000 Light Freighter</Name>
-  <Description>
-    [H3]YT-1000 Light Freighter[h3]
-
-The third ship of Corellian Engineering's flagship YT class of modular light freighters, the YT-1000 series was the first of the YT-series ships to gain any popularity in the galaxy. A vast improvement over the awkward YT-450a and the undistinguished YT-700, the YT-1000 set the standard to which all subsequent YT-class ships would be held. The first of CEC's ships to be built around the now common Corellian saucer-shaped deck plan, the YT-1000 series possesses many of the features for which CEC is so famous and respected today.
-
-[P]Quicker in its stock configuration and smaller by a few meters than subsequent YT-series ships, these vessels were an instant sensation upon their release. First made available in the waning years of the Old Republic before the outbreak of the Clone Wars, YT-1000s offered a quick, efficient, versatile freighter with a large cargo capacity at a very respectable price. These ships were sold by the thousands, and they served as couriers, light freighters, VIP shuttles, and in countless other roles all across the galaxy. They remained popular even after the introduction of the improved YT-1100 and YT-1200 series and are still in demand today, especially among individuals in the Outer Rim who are just starting out life in the intergalactic trade industry.
-
-[P]YT-1000-series light freighters have the iconic saucer hull that has come to be a trademark of Corellian Engineering's ship-manufacturing arm. Its two-seat cockpit is located dorsally along the forward center line of the ship and is flanked by two cargo-loading mandibles. The main hull spars, corridors, and escape pods are located amidships, and two powerful ion engines dominate the aft section. They were equipped with turret-mounted laser cannons in the dorsal weapons mount from the factory, but as with all CEC ships, the weapons are easily upgraded for more powerful or accurate models.
-
-[P]The crew and passenger berths, while relatively spartan, are comfortable, and the ships are equipped with decent galley, refresher, and head facilities. As with subsequent YT-series ships, the cargo hold is large and modular and can be easily modified to carry any size or shape of cargo that will fit in the ship. Cargo and passengers are loaded from a ventral ramp, and a small hatch abaft the command deck gives access to the ship's dorsal surface.
-
-[P]While the YT-1000s have waned in popularity, especially after the introduction of the YT-1300-series freighters, they still remain in service throughout the Outer Rim and still fetch a respectable price when available for sale.</Description>
+  <Description>[H3]YT-1000 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Independent traders, couriers
+[P]The YT-1000 was the third ship in Corellian Engineering's flagship YT line of modular light freighters and the first to become popular. A big improvement on the awkward YT-450a and the unremarkable YT-700, it set the standard for every YT ship that followed. It was the first CEC ship built around the now-familiar Corellian saucer-shaped deck plan and has many of the features that CEC is known and respected for today.
+[P]Faster in stock form and a few meters smaller than later YT ships, it was an instant hit. Released in the last years of the Old Republic before the Clone Wars, it offered a quick, efficient, versatile freighter with a large hold at a very fair price. Thousands were sold, serving as couriers, light freighters, VIP shuttles and in countless other roles. It stayed popular even after the improved YT-1100 and YT-1200 appeared and is still in demand, especially among newcomers to interstellar trade in the Outer Rim.
+[P]It has the iconic saucer hull that became CEC's trademark. The two-seat cockpit sits on top along the forward centreline between two cargo-loading mandibles. The main hull spars, corridors and escape pods are amidships, and two powerful ion engines dominate the stern. From the factory it came with turret-mounted laser cannons in the dorsal mount, but as with all CEC ships, the weapons are easy to upgrade.
+[P]Crew and passenger berths are plain but comfortable, with a decent galley, refresher and head. As on later YT ships, the large, modular hold is easy to adapt to any cargo that will fit. Cargo and passengers board by a ventral ramp, and a small hatch behind the command deck gives access to the top of the hull.
+[P]The YT-1000 has become less popular, especially since the YT-1300 arrived, but it is still in service across the Outer Rim and still sells for a respectable price.</Description>
   <Source Page="65">Enter the Unknown</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>

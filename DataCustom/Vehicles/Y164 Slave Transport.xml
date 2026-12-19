@@ -3,11 +3,11 @@
   <Key>Y164SLAVE</Key>
   <Name>Y164 Slave Transport</Name>
   <Description>[H3]Y164 Slave Transport[h3]
-
-A common sight in the skies above Nar Shaddaa and Sleheyron, these ominous vessels are used to transport slaves to and from planets throughout the galaxy. These bulky vessels are fitted with large holding pens and cells to keep their cargo alive and relatively healthy, though amenities are kept to the bare minimum. While designed to transport a maximum of 1,200 slaves, particularly vicious and reprehensible slavers have been known to pack in nearly double that, counting on their increased profits to offset any losses incurred during transport due to overcrowding. Though armed with quad laser cannons for self-defense, these sturdy but cumbersome vessels are not intended to be used in combat and are generally escorted by more battle-capable starships to protect the transports and their valuable cargo.</Description>
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Role:[b] Slave transport[BR][B]Operators:[b] Slavers
+[P]These ominous ships are a common sight above Nar Shaddaa and Sleheyron, carrying slaves to and from worlds across the galaxy. They are bulky vessels fitted with large holding pens and cells that keep their captives alive and fairly healthy, with only minimal facilities. They are designed for up to 1,200 slaves, but especially cruel slavers have packed in nearly twice that, counting on the extra profit to cover deaths from overcrowding. They carry quad laser cannons for self-defence but are not meant for combat and are usually escorted by better-armed ships.</Description>
   <Source Page="115">Lords of Nal Hutta</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Transport</Type>
   <Categories>
     <Category>Starship</Category>
@@ -71,7 +71,7 @@ A common sight in the skies above Nar Shaddaa and Sleheyron, these ominous vesse
           <DieModifiers />
         </Quality>
       </Qualities>
-      <Key>LASERLT</Key>
+      <Key>LASERQUAD</Key>
       <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -101,7 +101,7 @@ A common sight in the skies above Nar Shaddaa and Sleheyron, these ominous vesse
           <DieModifiers />
         </Quality>
       </Qualities>
-      <Key>LASERLT</Key>
+      <Key>LASERQUAD</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>

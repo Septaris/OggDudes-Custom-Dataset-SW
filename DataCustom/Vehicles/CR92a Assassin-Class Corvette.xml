@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>CR92ACORVETTE</Key>
   <Name>CR92a Assassin-Class Corvette</Name>
-  <Description>
-    [H3]CR92a Assassin-Class Corvette[h3]
-
-Based on the highly successful CR90 corvette, the CR92a Assassin-class corvette is a more heavily armed and armored variant designed with naval and long-range patrol duties in mind. A sleek, purpose-built capital ship, the Assassin-class has been readily adopted by the Imperial Navy and Corellian defense fleet. These vessels fulfill several roles, serving as pickets and starfighter screens for larger ships, escorting convoys, or patrolling space lanes. Like most CEC-built vessels, the CR92a is fast and agile for a ship of its size, allowing it to rapidly react to threats or chase down pirates.
-
-[P]The corvettes boast six Taim &amp; Bak dual turbolasers, two quad laser cannons for point defense, and a proton torpedo launcher. While the heavy armament of the CR92a allows it to outgun most ships of comparable size and even be a threat to frigates and light cruisers, starfighters can still pose a problem for these vessels. To contend with this shortcoming, Corellian doctrine typically pairs a CR92a with a DP20 gunship for long-range patrols. Such a patrol can readily deal with any threat it is likely to encounter.</Description>
+  <Description>[H3]CR92a Assassin-Class Corvette[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol and escort corvette[BR][B]Operators:[b] Imperial Navy, Corellian defence fleet
+[P]Based on the very successful CR90 corvette, the CR92a [I]Assassin[i]-class is a more heavily armed and armoured version designed for naval and long-range patrol work. A sleek, purpose-built capital ship, it has been readily taken up by the Imperial Navy and the Corellian defence fleet. It fills several roles: picket and starfighter screen for larger ships, convoy escort and space-lane patrol. Like most CEC ships it is fast and agile for its size, so it can react quickly to threats or chase down pirates.
+[P]It carries six Taim &amp; Bak dual turbolasers, two quad laser cannons for point defence and a proton torpedo launcher. Its heavy armament lets it outgun most ships its size and even threaten frigates and light cruisers, but starfighters can still be a problem. To cover this weakness, Corellian doctrine usually pairs a CR92a with a DP20 gunship on long-range patrols, a combination that can readily handle any threat it is likely to meet.</Description>
   <Source Page="113">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Corvette</Type>
   <Categories>
     <Category>Starship</Category>
@@ -98,7 +96,7 @@ Based on the highly successful CR90 corvette, the CR92a Assassin-class corvette 
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -115,7 +113,7 @@ Based on the highly successful CR90 corvette, the CR92a Assassin-class corvette 
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -136,25 +134,44 @@ Based on the highly successful CR90 corvette, the CR92a Assassin-class corvette 
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
+        </Quality>
+      </Qualities>
       <Key>PTL</Key>
       <Count>1</Count>
     </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>TRACTMED</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
   </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Medium Tractor Beam Emitter</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>4</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Forward</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

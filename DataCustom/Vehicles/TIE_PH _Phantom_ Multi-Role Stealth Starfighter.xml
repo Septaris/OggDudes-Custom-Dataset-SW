@@ -3,14 +3,14 @@
   <Key>TIEPH</Key>
   <Name>TIE/PH "Phantom" Multi-Role Stealth Starfighter</Name>
   <Description>[H3]TIE/PH "Phantom" Multi-Role Stealth Starfighter[h3]
-
-Perhaps the most terrifying and dangerous new TIE-series variant, the TIE/ph phantom is the first true stealth fighter fielded by the Imperial Navy. Produced in extremely limited numbers due to the cost and complexity of its systems, and assigned only to the most trusted and experienced Imperial Navy pilots for the same reasons, the TIE phantom is a heavily modified V38 assault fighter with an almost-unheard-of cloaking capability. A deadly-looking fighter. the phantom is a departure from the standard TIE-series design. The cockpit is a truncated cone similar to those found on CEC YT-series freighters, and it is mated to a heavily armored triangular hull that houses the fighter's engines, power generators, and stealth systems. Three TIE Interceptor-style solar collector arrays are arranged around the fighter's fuselage in a way that makes it resemble a Lambda-class utility shuttle.
-
-[P]Remarkably heavily armed, the phantom mounts five forward-mounted linked light laser cannons—three on the wingtips and two beneath the cockpit. In addition, the phantom is equipped with life support, a hyperdrive, shields, and numerous other systems unknown on other TIE variants, which is surprising enough given the Imperial Navy's order of battle and the value they place on their pilots. The most surprising system of all, however, is the recently rediscovered stygium cloaking device.
-
-[P]Banned by the Galactic Republic decades before the rise of the Empire, the production or use of cloaking devices using the rare stygium crystals from Aeten II was aggressively prosecuted by Republic authorities. With the fall of the Republic and the rise of the Empire, both the proscription on stygium crystals and interest in the cloaking technology itself waned. After the Battle of Yavin, however, the Empire began dredging up old ship designs and analyzing them for anything of value. During this mostly fruitless search, SFS engineers rediscovered the plans for a miniaturized stygium cloaking device that could be mounted in a starfighter or shuttlecraft, and they set to work Immediately perfecting this hypothetical device. Only a handful of TIE phantoms are currently in service. and while no one is sure exactly where they are stationed or by whom they are operated, the Rebellion has decided that despite their dangerous potential, the phantoms pose less of a risk to the Alliance than many other, more immediate Imperial threats.</Description>
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Multi-role stealth starfighter[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The TIE/ph phantom may be the most alarming of the new TIE variants, as the Imperial Navy's first genuine stealth fighter. Under the skin it is a much-altered V38 assault fighter, and it can cloak, something almost no other fighter can do. Its costly, complex systems mean very few have been built, and for the same reasons only the Navy's most trusted and experienced pilots fly it. It is a deadly-looking craft and a break from the usual TIE design. The cockpit is a truncated cone like those on CEC's YT-series freighters, joined to a heavily armoured triangular hull that holds the engines, power generators and stealth systems. Around the fuselage sit three solar collector arrays in the TIE interceptor style, giving it something of the look of a [I]Lambda[i]-class shuttle.
+[P]It is remarkably heavily armed, with five forward-firing linked medium laser cannons, three on the wingtips and two under the cockpit. It also carries shields, a hyperdrive, life support and many other systems no other TIE has, which is remarkable in itself given the Imperial Navy's order of battle and the low regard it has for its pilots. The biggest surprise, though, is its recently rediscovered stygium cloaking device.
+[P]The Galactic Republic banned the making or use of cloaking devices based on rare stygium crystals from Aeten II decades before the Empire, and prosecuted offenders hard. After the Republic fell, both the ban on stygium and interest in cloaking technology faded. After Yavin, however, the Empire began digging up old ship designs and studying them for anything useful. During this mostly fruitless search, SFS engineers found plans for a miniaturised stygium cloaking device that could fit in a starfighter or shuttle, and set to work perfecting it at once. Only a handful of phantoms are in service, and no one is sure where they are based or who flies them. The Rebellion has decided that, dangerous as they are, they are less of a risk than many other, more pressing Imperial threats.
+[P][B]Stygium Cloaking Device[b]. The pilot can activate the cloak as an action. Spotting a cloaked Phantom requires a [B]Daunting ([DI][DI][DI][DI]) Perception or Vigilance check[b]. Attacks against the detected fighter treat it as silhouette 0 while it is cloaked. The cloak reduces its speed by 3 and prevents it from using active scanners, communications, or weapons. The pilot can switch the cloak off as a maneuver.
+[P][I]The Polis Massa encounter in Strongholds of Resistance also rules out hyperdrive use while cloaked and mentions a pair of missile launchers in the fiction. Its stat block and the later Starships and Speeders entry list only the laser armament.[i]</Description>
   <Source Page="60">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -76,4 +76,8 @@ Perhaps the most terrifying and dangerous new TIE-series variant, the TIE/ph pha
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="66">Starships and Speeders</Source>
+    <Source Page="127-128">Strongholds of Resistance</Source>
+  </Sources>
 </Vehicle>

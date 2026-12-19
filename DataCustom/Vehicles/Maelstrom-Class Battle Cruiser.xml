@@ -2,64 +2,12 @@
 <Vehicle>
   <Key>MAELSTROM</Key>
   <Name>Maelstrom-Class Battle Cruiser</Name>
-  <Description>[H3][I]Maelstrom[i]-Class Battle Cruiser[h3]
-The Maelstrom-class battle cruiser belongs to the
-family of dagger-shaped proto-Star Destroyers,
-such as the Venator and Acclamator classes, used by
-the Republic Navy at the outset of the Clone Wars.
-Designed as much to inspire awe in allies and dread in
-enemies as to fight, these massive and imposing vessels
-have a long, thin, and heavily armored cranked
-delta hull and graceful twin command suites positioned
-aft over the main drives. At the time of their introduction,
-the Maelstroms were the largest, and arguably
-most impressive, vessels in the Republic Navy. Armed
-to the teeth and heavily armored, they were optimized
-for fleet command duties, with additional fleet carrier
-and planetary siege capabilities. They carried an
-entire wing of starfighters—120 ships and their attendant
-support staff and facilities—and a full army of
-clones with weapons, vehicles, and assorted gear, and
-they were equipped with sophisticated command and
-control systems that granted the ship’s Commander a
-near-limitless view of the theater of command.
-[P]Along with their impressive complement of starfighters
-and ground forces, the Maelstroms carry a staggering
-amount of firepower to operate in their planetary
-bombardment role. They mount various multibarrel
-turbolaser batteries in both broadside turrets and
-fixed forward emplacements. Smaller, lighter weapons
-and torpedo launchers provide anti-starfighter and
-anti-gunboat fire for those small ships that slip through
-the Maelstrom's prodigious fighter screen. The showpiece
-of the vessel’s armament, however, is its array
-of heavy assault concussion missile launchers, used for
-planetary bombardment and anti-space station operations.
-With their thick armor and powerful shields, the
-Maelstrom-class ships were incredibly tough nuts to
-crack, and they fulfilled their roles very well.
-[P]Unfortunately, for the Maelstrom-class ships and their
-crews, at least, these vessels proved unpopular and
-were phased out of use soon after their introduction. By
-that time, the Clone Wars had entered their final phase.
-Newer, faster ships were coming out of KDY, including
-the innovative Victory-class vessels, and the Maelstroms
-were never really deployed in their intended
-roles. They required a massive amount of resources to
-keep running and were generally seen as too expensive
-to operate, despite their vast power. Maelstrom,
-the lead ship of the class, served with distinction at the
-Battle of Kromus and the Battle of Cularin under the
-command of Jedi general Darrus Jeht, but most of the
-others never saw combat. Eventually, with the end of
-the Clone Wars and the rise of the Empire, bringing with
-it a reorganization of the Navy, the Maelstroms remaining
-in service were either broken up, used as technology
-test beds, or laid up in mothballs. A handful of these
-mothballed ships still exist, and at least one of them,
-a scarred old warhorse named Simoom, has found a
-home in the Alliance Navy.</Description>
-  <Source Page="57">Lead by Example</Source>
+  <Description>[H3]Maelstrom-Class Battle Cruiser[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Battle cruiser[BR][B]Operators:[b] Republic Navy (formerly), Rebel Alliance (one ship, the [I]Simoom[i])
+[P]The [I]Maelstrom[i]-class battle cruiser is one of the dagger-shaped forerunners of the Star Destroyer, alongside the [I]Venator[i] and [I]Acclamator[i] classes, that the Republic Navy fielded early in the Clone Wars. Built as much to impress allies and frighten enemies as to fight, these huge ships have a long, thin, heavily armoured cranked-delta hull with two elegant command towers aft above the main drives. When they appeared they were the largest and arguably most impressive ships in the Republic Navy. Heavily armed and armoured, they were built for fleet command, with fleet carrier and planetary siege roles as well. Each carried a full wing of 120 starfighters with their support staff and facilities, and a whole army of clones with weapons, vehicles and gear, and its command and control systems gave the commander an almost limitless view of the theatre.
+[P]Besides fighters and ground troops, the [I]Maelstrom[i] carries enormous firepower for planetary bombardment. Multi-barrelled turbolaser batteries are mounted in broadside turrets and fixed forward emplacements, and lighter guns and torpedo launchers deal with any fighters or gunboats that get through the fighter screen. The centrepiece is its array of heavy assault concussion missile launchers for bombarding planets and attacking space stations. With thick armour and powerful shields, these ships were very hard to crack and did their jobs very well.
+[P]Unfortunately for the ships and their crews, they proved unpopular and were withdrawn soon after their introduction. By then the war was in its final phase, newer and faster ships such as the [I]Victory[i] class were coming out of KDY, and the [I]Maelstroms[i] never really served in their intended roles. They took huge resources to keep running and were seen as too expensive to operate despite their power. The name ship, [I]Maelstrom[i], fought with distinction at Kromus and Cularin under the Jedi general Darrus Jeht, though most of her sisters never went into battle. When the war ended and the Empire reorganised the Navy, the remaining ships were broken up, used as test beds or mothballed. A few mothballed ships survive, and at least one, a battered old warhorse named [I]Simoom[i], now serves in the Alliance Navy.</Description>
+  <Source Page="57-58">Lead by Example</Source>
   <Custom>CustomItem</Custom>
   <Type>Battlecruiser</Type>
   <Categories>
@@ -79,12 +27,11 @@ home in the Alliance Navy.</Description>
       <MiscDesc>[B]Inspiring Presence 2[b]: When this ship is engaged with the enemy, all allies gain [BO][BO] to any Cool or Discipline checks to resist fear caused by combat.</MiscDesc>
     </Mod>
   </BaseMods>
-  <WeaponModifiers />
   <MaxAltitude />
   <HyperdrivePrimary>3</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
   <StarFighters>96 starfighters, numerous shuttles and military craft</StarFighters>
-  <NaviComputer>false</NaviComputer>
+  <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
   <Crew>45,000 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>12500</EncumbranceCapacity>
@@ -100,7 +47,7 @@ home in the Alliance Navy.</Description>
   <Armor>8</Armor>
   <HullTrauma>125</HullTrauma>
   <SystemStrain>65</SystemStrain>
-  <Starship>false</Starship>
+  <Starship>true</Starship>
   <Massive>2</Massive>
   <SinglePilot>false</SinglePilot>
   <VehicleWeapons>
@@ -153,7 +100,7 @@ home in the Alliance Navy.</Description>
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
@@ -202,49 +149,25 @@ home in the Alliance Navy.</Description>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>PTL</Key>
+      <Key>MAELSTROMPTL</Key>
       <Count>10</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
         <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Port</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>PTL</Key>
+      <Key>MAELSTROMPTL</Key>
       <Count>10</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Starboard</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>PTL</Key>
+      <Key>MAELSTROMPTL</Key>
       <Count>10</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -254,7 +177,7 @@ home in the Alliance Navy.</Description>
         <Port>false</Port>
         <Starboard>false</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
@@ -275,7 +198,7 @@ home in the Alliance Navy.</Description>
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
@@ -291,7 +214,7 @@ home in the Alliance Navy.</Description>
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>

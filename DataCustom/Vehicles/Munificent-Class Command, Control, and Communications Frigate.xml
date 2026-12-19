@@ -2,40 +2,13 @@
 <Vehicle>
   <Key>MUNIFICENT</Key>
   <Name>Munificent-Class Command, Control, and Communications Frigate</Name>
-  <Description>[H3][I]Munificent[i]-Class Command, Control, and Communications Frigate[h3]
-
-A rare sight in modern fleet formations, the Munificentclass
-frigates once formed the backbone of the Confederacy
-of Independent Systems (CIS) Navy. Produced
-by Hoersch-Kessel Drive for the CIS during the Clone
-Wars, the Munificent class filled a number of roles in
-the CIS Navy. Initially designed as “pocket cruisers," the first Munificents off the slips were fast, lightly armored,
-and almost comically overgunned vessels. They were
-designed to hunt in packs to take down powerful dreadnoughts
-and other capital ships. As the Munificents'
-capabilities became more apparent, numerous variants
-appeared, trading some of the powerful weapon systems
-for more effective sensors, sophisticated comms
-suites, and hangars filled to bursting with vulture droids.
-[P]Only a handful of Munificent-class frigates are in commission
-today, almost all with the Alliance Navy. The
-most common surviving variant is the command, control,
-and communications (C3) frigate, most of which
-have seen little direct combat. Instead, these vessels
-were originally equipped with what were, state-of-theart
-C3 suites and operated as fast reconnaissance vessels,
-advanced early warning pickets, fleet communications
-vessels, and command ships for small CIS Navy
-formations. Those in service with the Alliance have
-undergone extensive refits, replacing their droid systems
-and installing pressurized, gravity-controlled compartments
-suitable for organic habitation. Providing
-much-needed comms and command capabilities for
-the credit- and ship-strapped Rebellion, they continue
-to prove their worth even after decades of service.
-</Description>
-  <Source Page="52">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Munificent-Class Command, Control, and Communications Frigate[h3]
+[B]Manufacturer:[b] Hoersch-Kessel Drive, Inc.[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Command, control and communications frigate[BR][B]Operators:[b] Confederacy of Independent Systems Navy (formerly), Alliance Navy
+[P]Rare in today's fleets, the [I]Munificent[i]-class frigate was once the backbone of the Confederacy of Independent Systems Navy. Hoersch-Kessel Drive built it for the CIS during the Clone Wars, and it filled a number of roles. The first ships were designed as "pocket cruisers": fast, lightly armoured and almost absurdly overgunned, meant to hunt in packs and bring down dreadnoughts and other capital ships. As their capabilities became clearer, many variants appeared that traded some of the heavy weapons for better sensors, advanced comms suites and hangars packed with vulture droids.
+[P]Only a few are in commission today, nearly all with the Alliance Navy. The most common survivor is the command, control and communications (C3) frigate, and most of these saw little direct combat. They were originally fitted with what were then the latest C3 suites and served as fast scouts, early-warning pickets, fleet communication ships and command ships for small CIS formations. The Alliance's ships have been heavily refitted, with their droid systems replaced and pressurised, gravity-controlled compartments added for living crews. They give the cash- and ship-poor Rebellion badly needed comms and command capability, and they are still proving their worth after decades of service.
+[P][I]The frigate carries up to 850 troops and support staff, depending on how it is configured.[i]</Description>
+  <Source Page="52-53">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -57,7 +30,7 @@ to prove their worth even after decades of service.
   <MaxAltitude />
   <HyperdrivePrimary>1</HyperdrivePrimary>
   <HyperdriveBackup>10</HyperdriveBackup>
-  <StarFighters>Twelve to thirty-six starfighters</StarFighters>
+  <StarFighters>Twelve to thirty-six starfighters depending on configuration, plus assorted shuttles</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
   <Crew>1,100 officers, pilots, and enlisted crew</Crew>

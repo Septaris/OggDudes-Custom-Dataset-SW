@@ -2,10 +2,12 @@
 <Vehicle>
   <Key>MUNIFICENTFRIG</Key>
   <Name>Munificent-Class Heavy Frigate</Name>
-  <Description>[H3][I]Munificent[i] - Class Heavy Frigate[h3]
-Often referred to as “pocket cruisers,” Munificent-class frigates are powerful, multi-role ships used with great effect by the CIS navy. Fast, lightly armored, and almost laughably overgunned, Munificent-class frigates are designed to operate in squadrons with small-ship support to take down larger capital ships. To this end, they mount a large array of turbolasers, ion cannons, flak cannons, and ordnance launchers. Deadly and efficient, they are among the most feared ships in the Confederacy navy.
-[P]Munificent-class frigates are almost entirely automated. They have a nominal crew of around 200, who see to maintenance and daily running of the ship. The rest of the ships’ interior space is given over to machinery, redundant systems, hangar facilities for the four squadrons of vulture droids typically carried, and storage space for thousands of battle droids.
-[P]These ships are more than a match for anything the Republic Navy possesses of similar size and force. Munificents have been at space for decades protecting the Banking Clan’s far-flung assets, and their crews have more experience fighting and surviving in space than most of the Republic Navy and GAR.</Description>
+  <Description>[H3]Munificent-Class Heavy Frigate[h3]
+[B]Manufacturer:[b] Hoersch-Kessel Drive, Inc.[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Heavy frigate[BR][B]Operators:[b] Confederacy of Independent Systems Navy
+[P]Often called "pocket cruisers", [I]Munificent[i]-class frigates are powerful multi-role ships that the CIS Navy uses to great effect. They are fast, lightly armoured and almost comically overgunned, built to work in squadrons with small-craft support to bring down larger capital ships. For this they mount a heavy battery of turbolasers, ion cannons, flak guns and ordnance launchers. Lethal and efficient, they rank among the most dreaded ships the Confederacy fields.
+[P]They are almost completely automated. A nominal crew of about 200 handles maintenance and the day-to-day running of the ship. The rest of the interior is given over to machinery, redundant systems, hangars for the four squadrons of vulture droids they usually carry and storage for thousands of battle droids.
+[P]They are more than a match for any Republic Navy ship of similar size and strength. After decades spent defending the Banking Clan's scattered holdings, [I]Munificent[i] crews know more about combat and survival in space than most of the Republic Navy and the GAR.
+[P][I]See also the Munificent-class Command, Control, and Communications Frigate.[i]</Description>
   <Source Page="77">Rise of the Separatists</Source>
   <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
@@ -160,6 +162,8 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
       <FiringArcs>
         <Fore>true</Fore>
         <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
       </FiringArcs>
       <Turret>true</Turret>
@@ -178,6 +182,8 @@ Often referred to as “pocket cruisers,” Munificent-class frigates are powerf
       <FiringArcs>
         <Fore>true</Fore>
         <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>

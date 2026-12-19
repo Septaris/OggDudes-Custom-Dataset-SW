@@ -2,12 +2,11 @@
 <Vehicle>
   <Key>NE4CLOUDCAR</Key>
   <Name>Needle Ne-4 Cloud Car Interceptor</Name>
-  <Description>
-    [H3]Ne-4 Cloud Car Interceptor[h3]
-
-The Needle is a surprisingly speedy, high-altitude patrol ship designed to arrive on target absolutely as fast as possible. True to its name, it has a narrow, tapered profile and a low bubble canopy. Its powerful engines are notoriously temperamental. The ship trades speed for maneuverability and armor, and takes catastrophic damage at a much higher rate as a result.
-
-[P]Bespin and high-altitude stations and cities deploy the Needle as a counter to smugglers and criminals flying vessels faster than the average cloud car or patrol ship. However, the criminals and smugglers themselves have taken a liking to the ship's speed, and are known to fly a few of their own. An illegal racing circuit has also sprung up, with contestants racing around and through massive cloud structures and storms on gas giants.</Description>
+  <Description>[H3]Needle Ne-4 Cloud Car Interceptor[h3]
+[B]Manufacturer:[b] Bespin Motors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] High-altitude patrol interceptor[BR][B]Operators:[b] Bespin and other high-altitude stations and cities; smugglers and criminals
+[P]The Needle is a fast high-altitude patrol craft built to reach its target as quickly as possible. As the name suggests, it has a narrow, tapered body and a low bubble canopy. Its powerful engines are known for being temperamental. It gives up manoeuvrability and armour for speed, and as a result it suffers catastrophic damage far more often than other craft.
+[P]Bespin and other high-altitude stations and cities use the Needle to catch smugglers and criminals whose ships outrun ordinary cloud cars and patrol craft. Smugglers and criminals like its speed too, and some fly Needles of their own. It has also spawned an illegal racing circuit, with pilots racing around and through huge cloud formations and storms on gas giants.
+[P][B]Fragile Frame:[b] Add +10 to the result whenever the Needle suffers a vehicle Critical Hit.</Description>
   <Source Page="64">Dangerous Covenants</Source>
   <Custom>DescOnly</Custom>
   <Type>Cloud Car</Type>

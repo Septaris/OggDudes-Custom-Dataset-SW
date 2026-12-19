@@ -2,10 +2,12 @@
 <Vehicle>
   <Key>SENTSHUTTLE</Key>
   <Name>Sentinel-Class Landing Shuttle</Name>
-  <Description>
-    [H3]Sentinel-Class Landing Shuttle[h3]
-
-A product of the same SFS/Cygnus Spaceworks collaboration that produced the T-4a Lambda-class shuttle, the Sentinel-class is the Imperial Navy's primary assault ship and landing craft. Similar to the Lambda-class in form and function, these ships are heavily armored and shielded and mount powerful engines that make the ship surprisingly fast and agile for a vessel of its size and mass. Sentinels can carry up to six squads of stormtroopers, along with all of their equipment, or an equivalent amount of cargo including small vehicles such as speederbikes and even AT-ST walkers.</Description>
+  <Description>[H3]Sentinel-Class Landing Shuttle[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems and Cygnus Spaceworks[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Assault shuttle and landing craft[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The Sentinel-class comes from the same Sienar Fleet Systems and Cygnus Spaceworks partnership that produced the Lambda-class T-4A shuttle, and it is the Imperial Navy's main assault ship and landing craft. It resembles the Lambda in form and purpose, with a sloped crew compartment and three wings, but it carries much larger loads of troops and supplies.
+[P]It can carry nearly four times as many stormtroopers as a Lambda: up to six squads with all their equipment, or the same weight in cargo. Its standard hold is enough for routine cargo runs, and special ferrying containers let it carry ground vehicles such as speeder bikes and even AT-ST walkers.
+[P]The Sentinel is a tough shuttle, heavily armoured, well shielded and strongly armed. Its powerful engines make it surprisingly fast and agile for its size.
+[P][B]Modular Cargo Module[b]. With the detachable module fitted, Handling becomes −2 and encumbrance capacity becomes 1,500. The extra space can carry ground vehicles.</Description>
   <Source Page="273">Age of Rebellion Core Rulebook</Source>
   <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
@@ -136,4 +138,7 @@ A product of the same SFS/Cygnus Spaceworks collaboration that produced the T-4a
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="56">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

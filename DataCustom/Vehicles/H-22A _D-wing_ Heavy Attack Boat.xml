@@ -2,11 +2,13 @@
 <Vehicle>
   <Key>H22ADWING</Key>
   <Name>H-22A "D-Wing" Heavy Attack Boat</Name>
-  <Description>[H3]H-22A "D-wing" Heavy Attack Boat[h3]
-Marketed by manufacturer Incom as a heavy attack boat, the H-22A is closer to a shuttle than a true starfighter. A combination of attack fighter and landing craft, it is designed for use in combat environments. To this end, the H-22A is heavily armored and shielded, boasting considerably more protection than a dedicated starfighter. The broad, wide wings that give rise to the "D-wing" designation mount tandem-firing proton torpedo launch tubes, and dual light laser cannons jut from beneath the nose of the craft's extended fuselage, providing the pilot with a dedicated weapon. A transparisteel blister projects above the middle hull, protecting the turret gunner for the craft's twin heavy laser cannons. Finally, the gunner seated in the transparisteel-enclosed turret aft of the boat provides defensive fire and deals with pursuers, allowing the pilot and forward gunner to focus on a primary target or on safely delivering passengers.
-[P]The D-wing excels at blasting its way through fierce opposition in order to deposit a squad of fighters on a surface battlefield or to initiate a boarding action. The craft is a favorite of mercenary companies and certain aggressively minded adventurers, not to mention pirates across the Outer Rim.</Description>
+  <Description>[H3]H-22A "D-Wing" Heavy Attack Boat[h3]
+[B]Manufacturer:[b] Incom Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy attack boat and landing craft[BR][B]Operators:[b] Mercenary companies, adventurers, Outer Rim pirates
+[P]Incom sells the H-22A as a heavy attack boat, but it is nearer to a shuttle than a true starfighter: a mix of attack fighter and landing craft built for use in combat zones. It is heavily armoured and shielded, with much more protection than a dedicated starfighter. The broad wings that give it the "D-wing" name carry tandem-firing proton torpedo tubes, and dual light laser cannons under the nose give the pilot a weapon of their own. A transparisteel blister on top of the mid hull protects the gunner for the twin heavy laser cannons, and a gunner in an enclosed rear turret gives defensive fire and deals with pursuers, so the pilot and forward gunner can concentrate on the main target or on landing their passengers safely.
+[P]The D-wing is at its best fighting through heavy opposition to put a squad down on a battlefield or to start a boarding action. Mercenary companies and aggressive adventurers like it, as do pirates throughout the Outer Rim.
+[P][I]The listed encumbrance capacity of 120 applies when the boat carries no passengers.[i]</Description>
   <Source Page="58">Knights of Fate</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
     <Category>Starship</Category>
@@ -39,6 +41,7 @@ Marketed by manufacturer Incom as a heavy attack boat, the H-22A is closer to a 
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Location>Dorsal</Location>
       <Qualities>
@@ -48,6 +51,7 @@ Marketed by manufacturer Incom as a heavy attack boat, the H-22A is closer to a 
         </Quality>
       </Qualities>
       <Key>LASERHVY</Key>
+      <Turret>true</Turret>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -68,6 +72,16 @@ Marketed by manufacturer Incom as a heavy attack boat, the H-22A is closer to a 
       </FiringArcs>
       <Location>WingMounted</Location>
       <Key>PTL</Key>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>

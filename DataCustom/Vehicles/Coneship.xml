@@ -2,15 +2,16 @@
 <Vehicle>
   <Key>CONESHIP</Key>
   <Name>Coneship</Name>
-  <Description>
-    [H3]Coneship[h3]
-
-Coneships are small, inefficient, and utterly unsafe vessels indigenous to Selonia. These primitive vessels are nothing more than truncated cones with bell-shaped reaction drives on the wide end. The prow contains the cockpit, and room for two pilots and possibly a couple of passengers. Nobody flies coneships anymore if they can help it, though some dens maintain these vessels for dire emergencies.</Description>
-  <Source Page="107">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Transport</Type>
+  <Description>[H3]Coneship[h3]
+[B]Manufacturer:[b] Various Selonian dens[BR][B]Role:[b] Primitive small transport[BR][B]Operators:[b] Selonian dens
+[P]Coneships are small, inefficient and very unsafe craft native to Selonia. They are simply truncated cones with bell-shaped reaction drives at the wide end, and the cockpit in the prow holds two pilots and perhaps a couple of passengers.
+[P]No one flies a coneship today if they can avoid it, but some dens keep them for emergencies.</Description>
+  <Source Page="107-108">Suns of Fortune</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Small Transport</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>0</HP>
@@ -23,7 +24,7 @@ Coneships are small, inefficient, and utterly unsafe vessels indigenous to Selon
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srNone</SensorRangeValue>
   <Crew>One pilot, one co-pilot</Crew>
-  <EncumbranceCapacity>0</EncumbranceCapacity>
+  <EncumbranceCapacity>2</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables>One week</Consumables>
   <Silhouette>3</Silhouette>

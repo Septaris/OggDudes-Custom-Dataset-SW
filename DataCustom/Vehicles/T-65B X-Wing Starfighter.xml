@@ -2,17 +2,17 @@
 <Vehicle>
   <Key>T65BXWING</Key>
   <Name>T-65B X-Wing Starfighter</Name>
-  <Description>
-    [H3]T-65B X-Wing Starfighter[h3]
-
-Incom's T-65B X-wing is the Rebel Alliance's primary force projection starfighter. A powerful, capable, easy to fly starfighter, the X-wing combines speed and hitting power into a potent package. These new fighters were brought into the Alliance Fleet to replace the aging Koensayr Y-wings and to provide more versatility in starfighter operations for Alliance commanders. Designed by Rebel sympathizers within Incom's fighter design bureau, these ships were acquired by the Rebellion after a daring raid orchestrated by Alliance intelligence and Incom executives on a lightly guarded Incom test facility netted the Rebels not only two full squadrons of brand-new fighters, but also the plans for building them. The blueprints were immediately disseminated to numerous shipyards under Rebel control, and production started within weeks of the raid.
-
-[P]X-wings are a true multi-role fighter, extremely effective in numerous missions from reconnaissance to attack to ship-to-ship dogfighting. With its four powerful Incom 4L4 engines and advanced avionics, the X-wing is more than a match for the Imperial TIE fighters, and its loadout of four linked T&amp;B laser cannons and proton torpedo launchers makes it a serious threat to gunboats and small capital ships, especially when X-wings are deployed in large groups. In large battles, the X-wing acts as an escort fighter, keeping enemy fighters away from slower-moving attack fighters and bombers and protecting the precious Alliance capital ships. Thus far, the X-wing has proven to be an incredible asset to the Alliance. Some Rebel tacticians suggest that it is the game changer the Alliance needs to succeed against the Empire. Thanks to its numerous high-profile victories in its short service and to the daring way in which it was acquired, the X-wing has quickly become a symbol of Rebel ingenuity, resilience, and fighting spirit.</Description>
+  <Description>[H3]T-65B X-Wing Starfighter[h3]
+[B]Manufacturer:[b] Incom Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Multi-role starfighter[BR][B]Operators:[b] Rebel Alliance
+[P]Incom's T-65B X-wing is the Rebel Alliance's main starfighter. It is powerful, capable and easy to fly, combining speed and firepower, and it was brought into the fleet to replace ageing Koensayr Y-wings and give commanders more flexibility.
+[P]It was designed by Rebel sympathisers in Incom's fighter design bureau. A raid on a lightly guarded Incom test facility, planned by Alliance Intelligence together with Incom executives, gave the Rebels two full squadrons of new fighters along with the plans to build them. The plans went straight to shipyards under Rebel control, and production started within weeks.
+[P]The X-wing is a true multi-role fighter, effective at everything from reconnaissance to attack runs and dogfighting. Four Incom 4L4 engines and advanced avionics let it outfight TIE fighters, and its four linked Taim &amp; Bak laser cannons and proton torpedo launchers make it a real threat to gunboats and small capital ships, especially in large numbers. In big battles it serves as an escort, keeping enemy fighters away from slower attack craft, bombers and the Alliance's valuable capital ships.
+[P]The X-wing has been a huge asset so far, and some Rebel tacticians believe it is the game changer the Alliance needs. Its many well-known victories and the bold way it was acquired have made it a symbol of Rebel ingenuity, resilience and fighting spirit.</Description>
   <Sources>
     <Source Page="267">Age of Rebellion Core Rulebook</Source>
     <Source Page="261">Force and Destiny Core Rulebook</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -100,4 +100,10 @@ Incom's T-65B X-wing is the Rebel Alliance's primary force projection starfighte
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <BuiltInAttachments>
+    <Key>ASTROMECH</Key>
+  </BuiltInAttachments>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="1" available="1" basis="AoR p267 / F&amp;D p261">
+    <hc:Installed attachment="ASTROMECH" hp="0" removable="false" builtIn="true" basis="navicomputer line reads &quot;astromech droid socket&quot;: built into the hull, not counted in the printed hard points" />
+  </hc:HardPoints>
 </Vehicle>

@@ -2,14 +2,13 @@
 <Vehicle>
   <Key>YT2400</Key>
   <Name>YT-2400 Light Freighter</Name>
-  <Description>
-    [H3]YT-2400 Light Freighter[h3]
-
-Corellian Engineering's YT-2400 class light freighters are an update of the aging, reliable YT-1300 class. Using the lessons learned over the decades since the YT-1300's initial launch, CEC's engineers packed as much power and as many sophisticated flight and cargo handling systems into the YT-2400 as it could possibly hold. The YT-2400 has a saucer-shaped hull with a central circular core surrounded by cargo and passenger modules. Like all YT series freighters, it has a starboard-mounted cockpit connected to the main hull by a pair of reinforced pylons. The cockpit section contains its own access hatch and crew escape pod. Overall, these ships are slightly smaller than the YT-1300, thus they make better, more efficient use of the space available to them. The bow of the ship and forward cockpit pylon contain the ship's main cargo hold and the crew quarters. Opposite the cockpit are the common galley and refresher, and abaft the central core are a number of private cabins, the engineering bay, and the passenger escape pod.
-
-[P]While officially built as a civilian freighter to be used for legitimate business, Corellian Engineering's marketing and development departments are fully aware that the majority of their customers are, perhaps, on the far side of the law. The ship is touted as being "Double Plated," which is essentially advertising-speak for military grade armor. YT-2400s also feature heavy shields, room for larger reactors and ion drives, and a number of dedicated weapon hard points that come out of the shipyard unused.</Description>
+  <Description>[H3]YT-2400 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Independent captains, smugglers
+[P]Corellian Engineering's YT-2400 is an update of the old, reliable YT-1300. Drawing on decades of experience since the YT-1300 launched, CEC's engineers packed as much power and as many advanced flight and cargo-handling systems into it as it could hold.
+[P]Its saucer hull is built around a round central core, with cargo and passenger modules arranged about it. Like all YT freighters, it has a starboard cockpit joined to the main hull by two reinforced pylons, and the cockpit section has its own hatch and crew escape pod. It is slightly smaller than the YT-1300 and makes better, more efficient use of its space. The bow and forward cockpit pylon hold the main cargo hold and crew quarters. Opposite the cockpit are the galley and refresher, and behind the core are several private cabins, the engineering bay and the passenger escape pod.
+[P]It is officially a civilian freighter for legitimate business, but CEC's marketing and development teams know full well that many of their customers operate on the wrong side of the law. The ship is advertised as "Double Plated", sales talk for military-grade armour, and it has heavy shields, room for larger reactors and ion drives, and several dedicated weapon hard points that leave the yard empty.</Description>
   <Source Page="265">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>

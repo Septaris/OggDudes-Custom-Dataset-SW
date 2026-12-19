@@ -2,41 +2,14 @@
 <Vehicle>
   <Key>MC80A</Key>
   <Name>MC80A Home One Type Heavy Star Cruiser</Name>
-  <Description>[H3]MC80A [I]Home One[i] Type Heavy Star Cruiser[h3]
-
-A broadly defined class of large, purpose-built Mon
-Calamari battleships, the Home One type ships are
-among the Alliance Navy’s most powerful capital ships.
-Named for Admiral Ackbar’s flagship, Home One, the
-vessels grouped into this class are larger and, overall,
-more powerful than the Liberty type ships more commonly
-seen in Rebel battle groups. Like their smaller
-cousins, ships of the Home One type began operation
-as civilian craft, mostly passenger liners or deep-space
-exploration vessels. Since these vessels were built in
-different shipyards for different roles and with different
-systems requirements, they varied widely in their
-equipment, fit, and finish. As they were brought into
-military service, they were given extensive refits at the
-Mon Calamari Shipyards that included stiffening their
-keels, adding armor, upgrading sensors and shields,
-converting internal spaces into hangars, upgrading
-launch facilities providing berthing for more crew and
-troops, and adding more powerful weapon systems.
-These refits also brought a certain amount of commonality
-to each vessel, allowing them to be grouped into a
-single type with Home One as its lead vessel.
-[P]Similar in size, strength, and role to the Imperial
-Navy’s Imperial II-class Star Destroyers, the Home
-One type is quite an imposing vessel. While ships
-of this type still vary slightly in size and shape, they
-do share many common design cues and possess
-the same quasi-organic look as other Mon Calamari-
-built ships. Each vessel in the class has a long,
-cylindrical hull tapering to a point at the bow and flaring into a flat fantail at the stern. Weapon batteries and sensor arrays are placed around the hull at strategic points, protected by long, armored blisters. Two massive hanger bays are mounted amidships, and thrust is provided by four massive m8.0-StarDrive and six M4.5-StarDrive ion drives mouned astern below the fantail. While the addition of the heavier hill plates and improved armor does not spoil the ships' graceful lines completely, it does give them a bulky, almost humpbacked appearance.
-[P]Precious few of these ships are currently in service with the Alliance Navy, and High command jealously guards those that are. They are rarely deployed without a heavy escort of smaller cruisers and carriers, and orders are typically given that they are to stay at the rear of an engagement, protected from enemy fire. These orders don't stop bold commanders like Ackbar from running their ships directly into Imperial Navy formations, however. Their powerful weapons and large fighter wings can quickly turn the tide of a battle and their mere presence serves to inspire Alliance personnel, thanks to the grit and bravery of their Mon Calamari crew.</Description>
-  <Source Page="53">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]MC80A Home One Type Heavy Star Cruiser[h3]
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy star cruiser[BR][B]Operators:[b] Rebel Alliance (Alliance Navy)
+[P]The [I]Home One[i] type is a broad class of large Mon Calamari battleships and among the most powerful capital ships in the Alliance Navy. Named for Admiral Ackbar's flagship, [I]Home One[i], these ships are larger and generally more powerful than the [I]Liberty[i] type cruisers more often seen in Rebel battle groups. Like their smaller cousins, they began as civilian ships, mostly passenger liners or deep-space exploration vessels. Because they came from different shipyards, for different roles and with different system needs, their equipment, fit and finish varied widely. When they were taken into military service, the Mon Calamari Shipyards refitted them extensively: stiffening the keels, adding armour, upgrading sensors and shields, turning internal spaces into hangars, improving launch facilities, adding berths for more crew and troops, and fitting heavier weapons. The refits also gave the ships enough in common to group them as one type, with [I]Home One[i] as the lead ship.
+[P]Comparable in size, strength and role to the Imperial Navy's [I]Imperial II[i]-class Star Destroyer, the [I]Home One[i] type is an imposing ship. The individual ships still differ a little in size and shape, but they share many design features and the same organic look as other Mon Calamari ships. Each has a long, cylindrical hull that tapers to a point at the bow and flares into a flat fantail at the stern. Weapon batteries and sensor arrays sit at key points around the hull under long armoured blisters. Two huge hangar bays are amidships, and four large m8.0-StarDrive and six M4.5-StarDrive ion drives are mounted aft below the fantail. The heavier hull plates and extra armour do not entirely spoil the ships' graceful lines, but they do give them a bulky, almost hunchbacked look.
+[P]Very few of these ships are in Alliance service, and High Command guards them closely. They rarely deploy without a heavy escort of smaller cruisers and carriers, and their orders are usually to stay at the rear of an engagement, out of enemy fire. That does not stop bold commanders like Ackbar from driving straight into Imperial formations. Their heavy weapons and large fighter wings can quickly turn a battle, and the courage of their Mon Calamari crews makes their mere presence an inspiration to Alliance personnel.
+[P][B]Source discrepancy:[b] This profile follows Starships and Speeders, which lists 5,402 crew and no aft heavy turbolaser batteries. Lead by Example lists 5,480 crew and seven additional aft quad heavy turbolaser batteries.</Description>
+  <Source Page="54-55">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Star Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -62,7 +35,7 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
   <StarFighters>120 starfighters, numerous shuttles, landing craft, gunboats, assault craft, vehicles, and landing barges</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>5,480 officers, pilots, gunners, and enlisted crew</Crew>
+  <Crew>5,402 officers, pilots, gunners, and enlisted crew</Crew>
   <EncumbranceCapacity>85000</EncumbranceCapacity>
   <Passengers>1200</Passengers>
   <Consumables>Two years</Consumables>
@@ -145,27 +118,6 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>true</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Aft</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>3</Count>
-        </Quality>
-      </Qualities>
-      <Key>TURBOHVY</Key>
-      <Count>7</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
         <Fore>true</Fore>
         <Aft>false</Aft>
         <Port>false</Port>
@@ -176,7 +128,12 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>IONBATT</Key>
       <Count>12</Count>
     </VehicleWeapon>
@@ -192,7 +149,12 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
       <Turret>false</Turret>
       <Location>Port</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>IONBATT</Key>
       <Count>12</Count>
     </VehicleWeapon>
@@ -208,7 +170,12 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
       <Turret>false</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>IONBATT</Key>
       <Count>12</Count>
     </VehicleWeapon>
@@ -278,4 +245,7 @@ cylindrical hull tapering to a point at the bow and flaring into a flat fantail 
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
+  <Sources>
+    <Source Page="140">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>M68LANDSPEEDER</Key>
+  <Name>M-68 Landspeeder</Name>
+  <Description>[H3]M-68 Landspeeder[h3]
+[B]Manufacturer:[b] Mobquet Swoops and Speeders[BR][B]Role:[b] Performance landspeeder[BR][B]Operators:[b] Street racers; collectors
+[P]The M-68 is one of Mobquet's most popular and successful landspeeders. Although it descends from a fairly tame line of low-cost family speeders, it was built for power and straight-line speed. It is a muscular, square-bodied, open-topped coupe with an eye-catching, asymmetrical, and often controversial front end and rear wing. A large turbo-supercharged Mobquet MT-440 turbine drives two M-A833 thrusters, the most powerful drive train in its class when it was released, and an inertial manoeuvring system lets it corner easily at high speed.
+[P]It is expensive but in high demand for its speed and style, and it was recently named the most stolen landspeeder on Corellia, where street racers love it. Because M-68s are collectors' items, owners rarely modify them beyond factory options.
+[P][I]The book treats substantial modifications beyond factory options as capable of causing breakdowns.[i]</Description>
+  <Source Page="16">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Landspeeder</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <HullTrauma>5</HullTrauma>
+  <SystemStrain>4</SystemStrain>
+  <HP>2</HP>
+  <Price>9200</Price>
+  <Rarity>5</Rarity>
+  <MaxAltitude>2 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One driver</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+</Vehicle>

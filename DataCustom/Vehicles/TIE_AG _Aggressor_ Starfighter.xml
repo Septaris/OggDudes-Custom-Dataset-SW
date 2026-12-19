@@ -3,11 +3,11 @@
   <Key>TIEAG</Key>
   <Name>TIE/AG "Aggressor" Starfighter</Name>
   <Description>[H3]TIE/AG "Aggressor" Starfighter[h3]
-
-Introduced into the Imperial Navy just prior to the Battle of Yavin, the TIE/ag Aggressor is an advanced medium strike starfighter and one of a line of newly introduced advanced TIE-series variants. Developed in response to a sharp increase in both smuggling and legal shipping carried out on behalf of the Alliance to Restore the Republic, the Aggressor is a heavily armed fast-attack fighter designed for commerce raiding and interdiction. Longer than a common TIE/In, the TIE/ag is a two-position fighter featuring a number of design features common to all TIE-series ships such as the lack of shields or native hyperdrive capabilities, the signature twin ion engines, the spherical command pod, and the broad solar collector wings. Unlike the TIE/In, the Aggressor features an extended hull that provides room for a dedicated gunner to operate the dorsal turret-mounted light laser cannons which are the fighter's primary weapons. Rounding out the Aggressor's impressive loadout are a pair of medium laser cannons mounted on external hardpoints beneath the solar collector spars.
-[P]Although the Aggressor has only been in Imperial service for a short time, the new fighter has already garnered a reputation as a reliable, easy to fly, and deadly combatant. Flown only by experienced TIE pilots of at least the rank of lieutenant, the combination of TIE-series speed and maneuverability and the heavy punch of the weapons systems makes the Aggressor well-suited for its role. This is, of course, very much to the chagrin of Rebel starfighter pilots and freighter captains who have had the dubious pleasure of tangling with an Aggressor squadron.</Description>
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Medium strike fighter[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The TIE/ag Aggressor joined the Imperial Navy shortly before the Battle of Yavin as an advanced medium strike fighter, part of a new generation of advanced TIE variants. It was developed in response to a sharp rise in smuggling and legal shipping carried out for the Alliance to Restore the Republic, and is a heavily armed fast-attack fighter for commerce raiding and interdiction. It is a two-seater and longer than a standard TIE/ln, yet it keeps much of what marks the TIE series: no shields or hyperdrive, the trademark twin ion engines, the round command pod and wide solar collector wings. Unlike the TIE/ln, its extended hull makes room for a dedicated gunner to work the dorsal turret-mounted light laser cannons, its main weapons. A pair of medium laser cannons on external hardpoints under the solar collector spars round out its heavy loadout.
+[P]Though it has only been in service a short time, it already has a name as a reliable, easy-to-fly and deadly fighter. It is flown only by experienced TIE pilots of at least lieutenant's rank, and its combination of TIE speed and manoeuvrability with heavy firepower suits its role well, much to the dismay of Rebel pilots and freighter captains who have had to face an Aggressor squadron.</Description>
   <Source Page="58">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -24,7 +24,7 @@ Introduced into the Imperial Navy just prior to the Battle of Yavin, the TIE/ag 
   <StarFighters />
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srClose</SensorRangeValue>
-  <Crew>One pilot, one weapon systems operator</Crew>
+  <Crew>One pilot, one gunner</Crew>
   <EncumbranceCapacity>7</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables>One week</Consumables>
@@ -48,11 +48,11 @@ Introduced into the Imperial Navy just prior to the Battle of Yavin, the TIE/ag 
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
-      <Location>Unspecified</Location>
+      <Location>Dorsal</Location>
       <Retractable>false</Retractable>
       <Qualities>
         <Quality>
@@ -103,4 +103,7 @@ Introduced into the Imperial Navy just prior to the Battle of Yavin, the TIE/ag 
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="61">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

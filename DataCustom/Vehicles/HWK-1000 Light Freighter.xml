@@ -2,15 +2,14 @@
 <Vehicle>
   <Key>HWK1000LTFREIGHT</Key>
   <Name>HWK-1000 Light Freighter</Name>
-  <Description>[H3]CEC HWK-1000 Light Freighter[h3]
-
-Though the advent of the Clone Wars virtually doomed sales of the HWK-series of light freighters, designers at Corellian Engineering never abandoned the idea of a sleek, fast transport to match their own love for speed. Encouraged by advances in ion drive technology, CEC instituted plans to revive the HWK-series, constructing several prototypes designated the HWK-1000. While both initial performance and marketing tests delivered promising results for the HWK-290's possible successor, CEC executives scrapped the project after Imperial authorities objected to the speed and performance of the freighter, which rivaled that of some military starfighters. While the HWK-1000 never officially went into production, a clerical error resulted in several hundred prototypes models rolling off the lines of CEC's factory on Halyard 2. To recoup some of their losses, CEC surreptitiously sold the ships through various Outer Rim networks. Most of the prototype freighters ended up in the hands of collectors and smugglers.</Description>
+  <Description>[H3]HWK-1000 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Prototype light freighter[BR][B]Operators:[b] Collectors, smugglers
+[P]The Clone Wars all but killed sales of the HWK series, but CEC's designers, who loved speed themselves, never gave up on the idea of a sleek, fast transport. Encouraged by advances in ion drive technology, CEC planned to revive the line and built several prototypes designated HWK-1000.
+[P]Early performance and marketing tests of the HWK-290's would-be successor were promising, but CEC's executives cancelled the project after Imperial authorities objected that its speed and performance rivalled some military starfighters.
+[P]The HWK-1000 never officially entered production, but a clerical error sent several hundred prototypes off the lines at CEC's factory on Halyard 2. To recover some of the losses, CEC quietly sold them through various Outer Rim networks, and most ended up with collectors and smugglers.</Description>
   <Source Page="59">Fly Casual</Source>
-  <Sources>
-    <Source>Fly Casual</Source>
-  </Sources>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

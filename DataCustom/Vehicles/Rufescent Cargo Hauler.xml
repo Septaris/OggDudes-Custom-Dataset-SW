@@ -2,8 +2,11 @@
 <Vehicle>
   <Key>RUFCARGO</Key>
   <Name>Rufescent Cargo Hauler</Name>
-  <Description>[H3][I]Rufescent[i] Cargo Hauler[h3]
-A widely produced bipedal heavy loader, TaggeCo's [I]Rufescent[i]-class cargo hauler has achieved popularity due to its modular nature and ease of modification. Uts large number of anchor points and sturdy construction have made it a particular favorite of certain criminal groups and desperate vigilantes, who employ it as a mobile heavy weapons platform by attaching ranged armaments to the cargo arms. Though offering minimal protection to the rider, the [I]Rufescent[i] has proven an effective makeshift support vehicle in urban combat, especially for those who cannot afford military-grade walkers. While it is no match for Imperial armor on the battlefield, its small profile makes it extremely useful in environments where heavier walkers cannot easily operate.</Description>
+  <Description>[H3]Rufescent Cargo Hauler[h3]
+[B]Manufacturer:[b] TaggeCo[BR][B]Role:[b] Bipedal heavy cargo loader[BR][B]Operators:[b] Cargo handlers; criminal groups; vigilantes
+[P]TaggeCo's Rufescent-class cargo hauler is a widely produced two-legged heavy loader, popular because it is modular and easy to modify. Its many anchor points and sturdy build make it a favourite of some criminal groups and desperate vigilantes, who bolt ranged weapons to its cargo arms and use it as a mobile heavy weapons platform.
+[P]It offers its rider little protection, but it has proven an effective improvised support vehicle in urban fighting, especially for those who cannot afford military walkers. It is no match for Imperial armour on an open battlefield, but its small size makes it very useful where heavier walkers cannot easily go.
+[P][I]The listed encumbrance capacity of 50 applies when the loader has no weapons fitted.[i]</Description>
   <Source Page="59">Keeping the Peace</Source>
   <Custom>DescOnly</Custom>
   <Type>Heavy Cargo Loader</Type>

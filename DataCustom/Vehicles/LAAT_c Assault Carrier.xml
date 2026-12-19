@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>LAATCASSAULT</Key>
+  <Name>LAAT/c Assault Carrier (Collapse of the Republic)</Name>
+  <Description>[H3]LAAT/c Assault Carrier (Collapse of the Republic)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Vehicle carrier[BR][B]Operators:[b] Grand Army of the Republic
+[P]The LAAT/c is the heavy-lift version of the Grand Army of the Republic's LAAT/i gunship. It was first designed to carry the AT-TE and is a fast, lightly armed carrier that brings walkers and other heavy vehicles to the battlefield for quick deployment.
+[P]It shares the LAAT/i's long, narrow fuselage, armoured flight deck, and high, downward-angled wings, with two large ion engines in armoured nacelles above the wings. The troop compartment is replaced with articulated electromagnetic clamps and cargo-handling equipment. It can carry one AT-TE, four AT-RT walkers, or a comparable load.
+[P][B]Rapid Walker Deployment[b] — As an action while moving, the pilot makes a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b], upgraded a number of times equal to current speed. The walker deploys either way. On failure it immediately suffers a Critical Hit as if it had collided.</Description>
+  <Type>Airspeeder</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>175000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>true</Restricted>
+  <MaxAltitude>100 kilometers</MaxAltitude>
+  <StarFighters>One AT-TE, four AT-RT walkers, or comparable load</StarFighters>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one loadmaster/engineer</Crew>
+  <EncumbranceCapacity>15</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>-2</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <HullTrauma>20</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Medium</SensorRange>
+  <Source Page="65">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+  <Armor>2</Armor>
+</Vehicle>

@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>LAATICW</Key>
+  <Name>LAAT/i Infantry Transport (Rise of the Separatists)</Name>
+  <Description>[H3]LAAT/i Infantry Transport (Rise of the Separatists)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Infantry gunship[BR][B]Operators:[b] Grand Army of the Republic; Sector Forces; Rebel Alliance; independent factions
+[P]The LAAT/i is the infantry variant of the Low Altitude Assault Transport, built to carry ground troops (originally clone troopers) into battle. Besides delivering troops, it provides air superiority and air-to-ground bombardment.
+[P]The Low Altitude Assault Transport, also called the Republic attack gunship, is a manoeuvrable, shielded gunship dating from the Clone Wars. It is outdated next to the Imperial fleet, but it is durable and adaptable, and updated models still serve across the galaxy with Sector Forces, within the Rebel Alliance, and with various independent groups. Most LAATs can only fly in atmosphere and must be carried to and from orbit by other craft. The design is recognisable by its rounded trapezoidal body, wings sloping down from the spine, and cylindrical pods where they meet, which are either laser cannons or extra engines depending on the model.
+[P]By the time the Republic became the Empire, cheaper dropships had replaced the infantry models, and when the AT-AT replaced the AT-TE, the carrier models were replaced by transports able to lift the larger walkers. Even so, these remain dangerous war machines, and underestimating them because of their age can be a fatal mistake.
+[P][I]A deployable rack carries four speeder bikes, and the troop compartment holds 30 clone troopers with full combat gear. The port door mounts a heavy repeating blaster that uses personal scale. The EP-750x Droidbuster launcher can replace the standard mass drivers; see LAAT/i Infantry Transport (Droidbuster).[i]
+[P][B]Source discrepancy:[b] This loadout follows Rise of the Separatists. Forged in Battle lists the same price as Restricted, four forward light laser cannons, and three anti-personnel turrets that cover Port, Starboard, or Aft. That earlier profile omits the separate aft light laser and door gun.</Description>
+  <Custom>AddedItem</Custom>
+  <Type>Airspeeder</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>85000</Price>
+  <Rarity>4</Rarity>
+  <Restricted>false</Restricted>
+  <MaxAltitude>100 kilometers</MaxAltitude>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/gunner, two to four additional gunners, and one deactivated medical droid in storage</Crew>
+  <EncumbranceCapacity>30</EncumbranceCapacity>
+  <Passengers>30</Passengers>
+  <StarFighters>Four speeder bikes</StarFighters>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>-1</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>3</Armor>
+  <HullTrauma>20</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>WingMounted</Location>
+      <Key>ANTIAIR</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Key>ANTIPERSLASER</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Key>ANTIPERSLASER</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Aft</Location>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>VEHBLASTHVYREP</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>Vehicle complement: Four speeder bikes.</MiscDesc>
+    </Mod>
+  </BaseMods>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Mass-Driver Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Dorsal>true</Dorsal>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <Source Page="67-68">Rise of the Separatists</Source>
+</Vehicle>

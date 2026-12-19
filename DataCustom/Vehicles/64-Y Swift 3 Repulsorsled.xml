@@ -3,10 +3,12 @@
   <Key>64YSWIFT</Key>
   <Name>64-Y Swift 3 Repulsorsled</Name>
   <Description>[H3]64-Y Swift 3 Repulsorsled[h3]
-The Swift 3 is a fast, rugged, versatile repulsorsled made by Aratech Repulsor Company. Built more like a one-person landspeeder than a true speeder bike, it is essentially the front part of a speeder bike grafted to a large cargo bed. Powered by Aratech's LM01 high-outpuit ion turbine engine, it is remarkably fast and agile for such a bulky looking vehicle. Designed initially to assist law enforcement agencies in combatting the rise of swoop gang violence throughout the galaxy, the Swift 3 is equipped with a number of unique systems. The rear compartment can be configured to haul cargo, passengers or suspects, or on-board comms or surveillance equipment. An auto-blaster is slung from the vehicle's undercarriage, and a magnetic grapnel launcher is mounted forward of the pilot in the vehicle's fairing.
-[P]The Swift 3 also features a relatively sophisticated communications and sensor suite, allowing the pilot to listen in on or jam other vehicles' comms systems as well as an on board computer with a comprehensive vehicle identification database. While they are built primarily for law enforcement and the military, these vehicles are also available in limited numbers on the civilian market. Both the Imperial Army and Imperial Navy's Military Police branches use Swift 3 as patrol and pursuit vehicles to great effect.</Description>
-  <Source Page="53">Savage Spirits</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol and pursuit repulsorsled[BR][B]Operators:[b] Law enforcement, Imperial Army and Imperial Navy military police
+[P]The Swift 3 is a fast, tough, adaptable repulsorsled made by Aratech Repulsor Company. It is closer to a one-person landspeeder than to a speeder bike, essentially the front half of a speeder bike joined to a large cargo bed. Its Aratech LM01 high-output ion turbine makes it very fast and agile for such a bulky-looking vehicle. It was first designed to help law enforcement deal with rising swoop gang violence across the galaxy, and it has several unusual systems. The rear compartment can be set up to carry cargo, passengers or suspects, or comms and surveillance gear. An auto-blaster hangs under the vehicle, and a magnetic grapnel launcher is mounted in the fairing in front of the pilot.
+[P]It also has a fairly sophisticated comms and sensor suite that lets the pilot listen in on or jam other vehicles' comms, and an on-board computer with a full vehicle identification database. It is built mainly for law enforcement and the military, but small numbers are sold on the civilian market. The military police of both the Imperial Army and the Imperial Navy use it very effectively for patrol and pursuit.
+[P][B]Magnetic Grapnel:[b] The grapnel can capture or hold targets, knock opponents down, move obstacles and entangle large beasts. Using it to control or tow a piloted vehicle takes a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b]. The GM decides the exact result.</Description>
+  <Source Page="53-54">Savage Spirits</Source>
+  <Custom>CustomItem</Custom>
   <Type>Repulsorsled</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -17,7 +19,7 @@ The Swift 3 is a fast, rugged, versatile repulsorsled made by Aratech Repulsor C
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>Using the magnetic grapnel launcher to control or tow a piloted vehicle requires a [B]Hard ([DI][DI][DI]) Piloting - Planetary check[b].</MiscDesc>
+      <MiscDesc>Using the magnetic grapnel launcher to control or tow a piloted vehicle requires a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b].</MiscDesc>
     </Mod>
   </BaseMods>
   <WeaponModifiers>
@@ -66,5 +68,6 @@ The Swift 3 is a fast, rugged, versatile repulsorsled made by Aratech Repulsor C
       <Key>AUTOBLAST</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

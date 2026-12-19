@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>580AVA</Key>
+  <Name>580-AvA Dash Speeder Bike</Name>
+  <Description>[H3]580-AvA Dash Speeder Bike[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Collapsible speeder bike[BR][B]Operators:[b] Jerserra's forces (Dathomir)
+[P]The Dash is a lesser-known variant of Aratech's 610-AvA Dart. It is just as easy to ride but has a collapsible frame for easy storage and transport. Jerserra's forces use this to hide the bikes in transports and other vehicles to shake off pursuit. It gives up some agility for extra armour, so it survives firefights better while still looking like a civilian bike.
+[P][B]Collapsible[b]. Collapsing or expanding the Dash takes a maneuver. While collapsed, it is silhouette 1 and cannot be used.</Description>
+  <Source Page="41">Ghosts of Dathomir</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>2</Speed>
+  <Armor>1</Armor>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>6</SystemStrain>
+  <HP>1</HP>
+  <Price>1800</Price>
+  <Rarity>6</Rarity>
+  <MaxAltitude>20 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>7</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+</Vehicle>

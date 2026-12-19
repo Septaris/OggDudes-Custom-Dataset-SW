@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>PUNISHINGONE</Key>
+  <Name>Punishing One</Name>
+  <Description>[H3]Punishing One[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Bounty hunter's ship[BR][B]Operators:[b] Dengar
+[P]The Punishing One is a JumpMaster 5000 owned by the bounty hunter Dengar. He modified it heavily, including wiring an R2 astromech into the ship as a gunner.
+[P][I]The Punishing One has two hard points, both occupied.[i]
+[P][B]Integrated R2 Droid Gunner[b] — The droid fires the quad laser cannon with Gunnery 4 and Agility 0. In structured play it takes a single action immediately after the pilot's turn.</Description>
+  <Source Page="87">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Patrol Boat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>2</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>3</Armor>
+  <HullTrauma>14</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>0</HP>
+  <Price>380000</Price>
+  <Rarity>10</Rarity>
+  <Consumables>Two months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srExtreme</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>30</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERQUAD</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>IONLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>PTL</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

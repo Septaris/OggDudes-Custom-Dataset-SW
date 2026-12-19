@@ -2,13 +2,17 @@
 <Vehicle>
   <Key>74ZSPEEDERBIKE</Key>
   <Name>Aratech 74-Z Speeder Bike</Name>
-  <Description>
-      [H3]Aratech 74-Z Speeder Bike[h3]
-
-A militarized version of Aratech's successful 74-Y speeder bike, the 74-Z is a high-performance speeder bike used by Imperial military forces as a scout, courier, and fast combat transport vehicle. Roughly four and a half meters long, the 74-Z is, like most speeder bikes and swoops, little more than a powerful repulsorlift engine with a saddle and flight controls strapped to it. The pilot controls its movements via two sets of handlebar mounted controls and two sets of footrest mounted controls. Those in Imperial military service are equipped with comlinks, rudimentary optical sensors, and a close-range comlink jammer, as well as a light repeating blaster.</Description>
+  <Description>[H3]Aratech 74-Z Speeder Bike[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Military scout, courier, and fast transport speeder bike[BR][B]Operators:[b] Imperial military
+[P]The 74-Z is a militarised version of Aratech's successful 74-Y speeder bike. The Imperial military uses this high-performance bike for scouting, courier work, and fast combat transport. About four and a half metres long, it is, like most speeder bikes and swoops, essentially a powerful repulsorlift engine with a seat and flight controls attached. The pilot steers with two sets of handlebar controls and two sets of footrest controls. Imperial bikes carry comlinks, basic optical sensors, a short-range comlink jammer, and a light repeating blaster.
+[P][B]Deep Dark scout troopers[b]. Beyond the Rim lists this same 74-Z and its personal-scale repeater, but marks the 3,000-credit bike Restricted. The pricing designation follows the later Starships and Speeders profile.</Description>
   <Sources>
     <Source Page="250">Edge of the Empire Core Rulebook</Source>
     <Source Page="263">Age of Rebellion Core Rulebook</Source>
+    <Source Page="8">Starships and Speeders</Source>
+    <Source Page="42">Edge of the Empire Beginner Game Rulebook</Source>
+    <Source Page="70-71">Beyond the Rim</Source>
+    <Source Page="86">Friends Like These</Source>
   </Sources>
   <Custom>CustomItem</Custom>
   <MaxAltitude>25 meters</MaxAltitude>

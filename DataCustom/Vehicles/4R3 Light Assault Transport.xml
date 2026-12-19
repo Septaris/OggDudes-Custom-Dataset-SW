@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>4R3LIGHTASSAULT</Key>
   <Name>4R3 Light Assault Transport</Name>
-  <Description>
-    [H3]4R3 Light Assault Transport[h3]
-
-Officially, the 4R3 is classified as light freighter instead of a military assault craft. This major deception actually originated in a deal between Telgorn and the Corporate Sector Authority, who commissioned the ship to carry out surprise attacks on pirates and smugglers. The original ships were delivered to the CSA and recorded into the B.O.S.S. systems as freighters. The deception was eventually discovered, but correcting the designation proved problematic. Subsequent galaxy-wide updates often caused more confusion than clarity in the minds of law enforcement and other agencies. As the 4R3 was slowly delivered to other buyers and trickled out into the galaxy at large, in the minds of most it remained a freighter, if a heavily armed one.
-
-[P]The 4R3's main mission is as a clandestine assault ship. It is designed to look like an unarmed freighter in order to advance on and dock with enemy or pirate craft—before their opponents realize their mistake. The ship's weaponry is completely concealed within the ship's hull, and is deployed within a few seconds when required. The 4R3 is also deployed in pirate-heavy regions of space, as bait in a trap intended to draw the criminals out for a head-on engagement.</Description>
+  <Description>[H3]4R3 Light Assault Transport[h3]
+[B]Manufacturer:[b] Telgorn Corporation[BR][B]Role:[b] Clandestine assault ship[BR][B]Operators:[b] Corporate Sector Authority, other buyers
+[P]Officially the 4R3 is classed as a light freighter, not a military assault craft. The deception began with a deal between Telgorn and the Corporate Sector Authority, which commissioned the ship to make surprise attacks on pirates and smugglers. The first ships were delivered to the CSA and entered into the B.O.S.S. registry as freighters.
+[P]The deception was eventually discovered, but correcting the record proved difficult, and later galaxy-wide updates often confused law enforcement and other agencies more than they helped. As the 4R3 gradually reached other buyers and spread across the galaxy, most people went on thinking of it as a freighter, if a heavily armed one.
+[P]Its main role is covert assault. It is built to look like an unarmed freighter so it can approach and dock with enemy or pirate ships before they realise their mistake. Its weapons are hidden inside the hull and can be deployed within seconds. It is also sent into pirate-infested space as bait, to draw criminals into a straight fight.
+[P][B]Stinger Assault Boarding Tube:[b] After the 4R3 docks with a target, its boarding tube can cut through that ship's hull in three rounds.</Description>
   <Source Page="67">Dangerous Covenants</Source>
   <Custom>DescOnly</Custom>
   <Type>Light Assault Transport</Type>

@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SHADOWRAPTOR</Key>
+  <Name>Shadow Raptor</Name>
+  <Description>[H3]Shadow Raptor[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile intelligence command ship[BR][B]Operators:[b] Rebel Alliance (Alliance Intelligence)
+[P]The Shadow Raptor was originally the Imperial Nebulon-B escort frigate Eccentric Lad. Airen Cracken and his crew captured it at Contruum Shipyard, and it now serves Alliance Intelligence as a mobile command centre, coordinating operations in the Trans-Hydian Borderlands. When Cracken was promoted, command passed to Captain Hylo Sortuli.
+[P]Its sensors and communications have been upgraded to track activity across the region, and its hull has a matte finish with few running lights. Its hangars hold Rebel fighters, and it carries up to 75 operatives and 150 analysts along with droids. The crew is relaxed in manner but disciplined.</Description>
+  <Source Page="13">Age of Rebellion Game Master's Kit</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Frigate</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>6</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>6</Armor>
+  <HullTrauma>71</HullTrauma>
+  <SystemStrain>40</SystemStrain>
+  <HP>0</HP>
+  <Price>8500000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>Two years</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srExtreme</SensorRangeValue>
+  <Crew>683 officers, pilots, and enlisted crew</Crew>
+  <EncumbranceCapacity>3500</EncumbranceCapacity>
+  <Passengers>225</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Key>TURBOMED</Key>
+      <Count>6</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Key>TURBOMED</Key>
+      <Count>6</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Forward</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Aft</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>24 starfighters and 8 transports</StarFighters>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Heavy Tractor Beam Emitter</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>3</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

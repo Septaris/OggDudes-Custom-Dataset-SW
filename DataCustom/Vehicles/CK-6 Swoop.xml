@@ -3,10 +3,11 @@
   <Key>CK6SWOOP</Key>
   <Name>CK-6 Swoop</Name>
   <Description>[H3]CK-6 Swoop[h3]
-Colloquially known as Freeco bikes—clone trooper shorthand for “freezing cold”—CK-6s are small, fast, one-position swoops optimized for use in sub-zero and arctic conditions. Essentially militarized JR-4 swoops, the CK-6s were ordered from Bespin Motors for cold-weather testing on Orto Plutonia, an ice planet known for its savage storms and bitter cold. They are long, thin swoops with a sealed bubble canopy enclosing the pilot and two thrusters mounted aft in port and starboard nacelles. In their short time in service with the GAR, these swoops have gained a reputation for ruggedness and reliability, and their range and agility is nearly unmatched by militarized swoops.
-[P]Most operational CK-6 swoops are in service with the handful of cold-weather assault units fielded by the GAR, which use them for reconnaissance, courier service, and basic battlefield mobility..</Description>
+[B]Manufacturer:[b] Bespin Motors[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Cold-weather military swoop[BR][B]Operators:[b] Grand Army of the Republic (cold-weather assault units)
+[P]CK-6s are nicknamed "Freeco bikes," clone trooper shorthand for "freezing cold." They are small, fast single-seat swoops optimised for sub-zero and arctic conditions. Essentially militarised JR-4 swoops, they were ordered from Bespin Motors for cold-weather trials on Orto Plutonia, an ice world known for violent storms and bitter cold. They are long and thin, with a sealed bubble canopy over the pilot and two thrusters in nacelles at the rear.
+[P]In their short service with the Grand Army of the Republic, CK-6s have earned a reputation for toughness and reliability, and few militarised swoops match their range and agility. Most serve with the GAR's few cold-weather assault units, which use them for reconnaissance, courier work, and general battlefield transport.</Description>
   <Source Page="67">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
+  <Custom>DescOnly</Custom>
   <Type>Swoop</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -43,5 +44,6 @@ Colloquially known as Freeco bikes—clone trooper shorthand for “freezing col
       <Key>LASERLT</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

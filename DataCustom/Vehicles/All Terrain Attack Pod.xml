@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>ATAP</Key>
-  <Name>All Terrain Attack Pod</Name>
-  <Description>[H3]All Terrain Attack Pod[h3]
-Initially produced during the height of the Clone Wars, the AT-AP self-propelled artillery walker is a small, three-position walker developed from both the AT-PT and the AT-TE. Designed as a self-propelled artillery piece, the walker has an angular armored hull perched atop two multi-jointed legs. Its profile resembles that of the forward hull section of an AT-TE. A smaller, retractable third leg mounted forward of the main walking legs is deployed to steady the vehicle when it moves over difficult ground and to brace it when it fires its big artillery gun. Despite its awkward appearance, the AT-AP is relatively well balanced and is no more prone to stability issues than a bipedal walker.
-[P]The AT-AP's main gun is a powerful, long-range mass driver mounted in the forward hull. This big cannon throws a solid durasteel penetrator at hypersonic speeds over extreme distances and, with proper targeting data, can hit targets beyond visual range. To keep the mass driver on target, the AT-AP is equipped with a sophisticated targeting and data-relay suite combined with integrated recoil compensation and gyrostabilization systems. The deadly accuracy exhibited by these walkers during the Clone Wars earned the AT-AP the nickname "Sniper Tank." In addition to the mass driver, the AT-AP mounts a heavy laser cannon in an open-topped, dorsal-mounted turret for short-range anti-vehicle work and an underslung heavy repeating blaster to protect itself from enemy troops and droids.
-[P]Production of the AT-AP has continued since the fall of the Republic, and the dangerous little walker was adopted by the Imperial Army to support its new AT-AT and AT-ST walkers. New units are still produced today, primarily in older Kuat Drive Yards facilities in the Outer Rim Territories.</Description>
-  <Source Page="55">Knights of Fate</Source>
+  <Name>All-Terrain Attack Pod (Knights of Fate)</Name>
+  <Description>[H3]All-Terrain Attack Pod (Knights of Fate)[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Self-propelled artillery walker[BR][B]Operators:[b] Grand Army of the Republic (formerly), Imperial Army
+[P]First built at the height of the Clone Wars, the AT-AP is a small three-crew walker developed from both the AT-PT and the AT-TE as a self-propelled artillery piece. Its angular armoured hull sits on two multi-jointed legs and looks much like the front section of an AT-TE. A smaller retractable third leg in front of the main legs steadies the walker on rough ground and braces it when the big gun fires. It looks awkward, but it is fairly well balanced and no less stable than a two-legged walker.
+[P]The main gun is a powerful long-range mass driver in the forward hull. It throws a solid durasteel penetrator at hypersonic speed over very long distances, and with good targeting data it can hit targets beyond visual range. A sophisticated targeting and data-relay suite, recoil compensation and gyrostabilisers keep it on target. Its accuracy in the Clone Wars earned the AT-AP the nickname "Sniper Tank". It also has a heavy laser cannon in an open-topped dorsal turret for short-range work against vehicles, and an underslung heavy repeating blaster against troops and droids.
+[P]Production carried on after the fall of the Republic, and the Imperial Army adopted the AT-AP to support its new AT-AT and AT-ST walkers. New units are still built, mostly in older Kuat Drive Yards facilities in the Outer Rim Territories.</Description>
+  <Source Page="55-56">Knights of Fate</Source>
   <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
@@ -61,6 +62,7 @@ Initially produced during the height of the Clone Wars, the AT-AP self-propelled
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
@@ -69,6 +71,7 @@ Initially produced during the height of the Clone Wars, the AT-AP self-propelled
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>

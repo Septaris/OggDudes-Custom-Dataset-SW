@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>VICTSTARDEST</Key>
-  <Name>Victory-Class Star Destroyer</Name>
-  <Description>
-    [H3]Victory-Class Star Destroyer[h3]
-
-Old, slow, weak, and roundly despised by most, if not all, officers and enlisted crewmen who have served aboard them over their long service to the Imperial Navy, the Victory-class Star Destroyers are considered the first true Star Destroyers produced by KDY. Built during the height of the Clone Wars, the Victory-class was designed as an all-purpose heavy line of battle ship meant to support planetary landings and take part in fleet actions. While considered fine ships at the time, they were rushed to production after many delays and political wrangling within the Navy and KDY, and the resulting ships required more maintenance and dry dock time than was considered right even in the heavily bureaucratic Republic. They suffered from a rash of problems (from burned-out hyperdrive couplings to a disturbing tendency to electrocute crewmen in their bunks) and the entire class quickly gained a reputation as unlucky ships and spacegoing coffins. When the Emperor ascended the throne and overthrew the Old Republic, the Victory-class ships were given a service life extension program, becoming the Victory II-class and promising increased combat performance and longevity and the elimination of all the old ships' problems.
-
-[P]This was not to be the case, however. Despite thorough rebuilds, the Victory II-class never eliminated all of its predecessor's issues. In addition, the development of new heavy cruisers and the Imperial and Imperial II-class Star Destroyers quickly rendered the old Victories obsolete despite their upgrades. Unloved by nearly everyone, many Victories were relegated to planetary garrison and light patrol duty in the farthest reaches of the Empire, and command of or assignment to one of the old Victories was seen as death to a Navy man's career. Those that weren't sent out to the galactic backwater were sold out of the Imperial Navy to private organizations (such as the Corporate Sector Authority) or broken up for salvage. At the beginning of the Rebellion, a handful of Victory II-class ships were purchased or seized and used to great effect against the Empire. The location and condition of these vessels is currently unknown, and most are presumed to have been lost or captured.</Description>
+  <Name>Victory II-Class Star Destroyer</Name>
+  <Description>[H3]Victory II-Class Star Destroyer[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Star Destroyer[BR][B]Operators:[b] Galactic Empire (Imperial Navy), Corporate Sector Authority
+[P]Old, slow, weak and disliked by nearly everyone who has served aboard them, the Victory-class ships are considered KDY's first true Star Destroyers. They were built at the height of the Clone Wars as general-purpose heavy battleships to support planetary landings and fight in fleet actions.
+[P]They were thought good ships at the time, but after long delays and political infighting in the Navy and KDY they were rushed into production, and they needed more maintenance and dry-dock time than even the bureaucratic Republic found acceptable. Problems ranged from burnt-out hyperdrive couplings to a tendency to electrocute crew in their bunks, and the class soon became known as unlucky ships and flying coffins.
+[P]After the Emperor overthrew the Republic, the ships went through a life-extension programme and became the Victory II-class, which promised better combat performance, a longer service life and an end to the old problems. It did not deliver. Extensive rebuilds failed to cure many of the original flaws, and the arrival of new heavy cruisers and of the Imperial and Imperial II-class Star Destroyers quickly left the Victories outdated.
+[P]Many were sent to planetary garrison and light patrol duty on the far edges of the Empire, and a posting to one was seen as the end of a naval career. Others were sold to private organisations such as the Corporate Sector Authority or scrapped. Early in the Rebellion a few Victory IIs were bought or captured and used to good effect against the Empire. Their current whereabouts and condition are unknown, and most are presumed lost or captured.</Description>
   <Sources>
     <Source Page="283">Age of Rebellion Core Rulebook</Source>
     <Source Page="267">Force and Destiny Core Rulebook</Source>
+    <Source Page="144">Starships and Speeders</Source>
   </Sources>
   <Custom>CustomItem</Custom>
   <Type>Star Destroyer</Type>
@@ -27,10 +28,10 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
   <MaxAltitude />
   <HyperdrivePrimary>1</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
-  <StarFighters>24 starfighters</StarFighters>
+  <StarFighters>24 starfighters, plus shuttles, landing craft, utility vehicles, and AT-series walkers</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>6107 officers, pilots, and enlisted</Crew>
+  <Crew>6,107 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>6500</EncumbranceCapacity>
   <Passengers>1600</Passengers>
   <Consumables>One year</Consumables>
@@ -50,22 +51,13 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
         <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Port</Location>
-      <Retractable>false</Retractable>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
           <Count>3</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
         </Quality>
       </Qualities>
       <Key>TURBOLT</Key>
@@ -74,22 +66,13 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Starboard</Location>
-      <Retractable>false</Retractable>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
           <Count>3</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
         </Quality>
       </Qualities>
       <Key>TURBOLT</Key>
@@ -98,22 +81,12 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Forward</Location>
-      <Retractable>false</Retractable>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
           <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
         </Quality>
       </Qualities>
       <Key>TURBOMED</Key>
@@ -122,47 +95,17 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
         <Dorsal>true</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Dorsal</Location>
-      <Retractable>false</Retractable>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
           <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
         </Quality>
       </Qualities>
       <Key>TURBOMED</Key>
       <Count>10</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Unspecified</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LIMITEDAMMO</Key>
-          <Count>0</Count>
-        </Quality>
-      </Qualities>
-      <Key>ACML</Key>
-      <Count>20</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -170,15 +113,51 @@ Old, slow, weak, and roundly despised by most, if not all, officers and enlisted
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Hull</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
       <Key>TRACTHVY</Key>
       <Count>10</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Assault Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>7</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>5</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>INACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+        <Location>Forward</Location>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>20</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ATDT</Key>
+  <Name>All-Terrain Defense Turret (AT-DT)</Name>
+  <Description>[H3]All-Terrain Defense Turret (AT-DT)[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Self-propelled artillery walker[BR][B]Operators:[b] Imperial Army
+[P]The AT-DT is a self-propelled artillery piece used by the Imperial Army. It is derived from KDY's AT-ST, a tall and ungainly walker built on the AT-ST's drivetrain and sharing features with the rest of the AT series. Instead of the AT-ST's armoured cabin and laser cannons, it carries a large-calibre, long-range, self-loading artillery cannon on an open-topped platform. A single pilot moves the walker into position and opens fire, while the cannon's fire-control systems handle loading, aiming corrections, and firing.
+[P]AT-DTs are rare on the front lines. Their only armour is a thick composite plate protecting the front of the cannon, leaving the rest open to the weather and enemy fire. The cannon is devastating, but the walker is temperamental and shares the AT-ST's drivetrain flaws. Used well, it gives excellent support to infantry and light armour; used carelessly, it can do as much harm to its own side as to the enemy.
+[P][B]Long-Range Support[b] — Upgrade the difficulty of ranged combat checks using the artillery cannon once if the target is within medium range on the personal scale.</Description>
+  <Source Page="30">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Artillery Walker</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Walker</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>1</Speed>
+  <Handling>-1</Handling>
+  <DefFore>1</DefFore>
+  <Armor>1</Armor>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <HP>1</HP>
+  <Price>44000</Price>
+  <Rarity>7</Rarity>
+  <Restricted>true</Restricted>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot/gunner</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Self-Loading Artillery Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>INACCURATE</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

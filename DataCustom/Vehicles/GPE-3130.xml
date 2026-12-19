@@ -3,8 +3,11 @@
   <Key>GPE3130</Key>
   <Name>GPE-3130</Name>
   <Description>[H3]GPE-3130[h3]
-Galactic Power Engineering's 3130-series  factory custom is one of the stranger Podracers currently on the market. Designed for straight-line speed and little else, the 3130 is powered by a pair of GPE ThrustMaster 9000 aerospike rocket engines augmented by a pair of smaller ramjet engines on nacelle-mounted outriggers. The aerospike engines provide primary thrust, thile the ramjets provide short burst of boost and power the multitude of attitude jets scattered around the racers's hull. It is an awkward-looking vehicle with its flat nosed, wedge-shaped engines and almost comical smaller outrigger-mounted ramjets, but its looks are decieving. The 3130 is an absolute terror on open, high-speed tracks with long straightways and broad, gentle curves.
-[P]Despite its blistering speed and an aggressive marketing campaign by GPE, the 3130 is relatively unpopular. The rocket engines are maintenance hogs that burn an extremely volatile fuel that detonates at the slightest provacation. The raw speed and the power control curve of the engines make the 3130 incredibly hard to control, especially in sharp turns and tight spaces, and the attitude thrusters do little more than make noise. The cockpit is uncomfortable and the control layout is an unintuitive mess seemingly deisnged to keep the important detials of the racer's operation—altitude, airspeed, and so on—a  secret from the pilot. It is swift and affordable, however, being among the fastest and least expensive of the current factory customs and a number of smaller racing teams field them for just those reasons.</Description>
+[B]Manufacturer:[b] Galactic Power Engineering[BR][B]Era:[b] Old Republic[BR][B]Role:[b] Podracer[BR][B]Operators:[b] Small racing teams
+[P]Galactic Power Engineering's 3130-series is one of the stranger factory-custom Podracers on the market. Built for straight-line speed and little else, it is driven by two GPE ThrustMaster 9000 aerospike rocket engines, supported by two smaller ramjets on outrigger mounts. The rockets give the main thrust, while the ramjets provide short boosts and power the many attitude jets around the hull.
+[P]With its flat-nosed, wedge-shaped engines and almost comical little ramjets it looks awkward, but looks deceive: on open, fast tracks with long straights and wide, gentle curves, the 3130 is a terror.
+[P]Despite its speed and an aggressive GPE marketing campaign, it is fairly unpopular. The rocket engines need constant maintenance and burn a very volatile fuel that explodes at the slightest provocation. Between its sheer speed and the engines' power curve it is very difficult to control, above all in sharp turns and confined spaces, and its attitude thrusters contribute little beyond noise. The cockpit is uncomfortable and the controls are a confusing mess that seems designed to hide vital information such as altitude and airspeed from the pilot.
+[P]It is, however, fast and affordable, one of the quickest and cheapest current factory customs, and several smaller teams race it for exactly those reasons.</Description>
   <Source Page="56">Endless Vigil</Source>
   <Custom>DescOnly</Custom>
   <Type>Podracer</Type>
@@ -23,5 +26,6 @@ Galactic Power Engineering's 3130-series  factory custom is one of the stranger 
   <HullTrauma>3</HullTrauma>
   <SystemStrain>4</SystemStrain>
   <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

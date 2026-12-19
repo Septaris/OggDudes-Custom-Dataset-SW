@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>STAPASSAULT</Key>
+  <Name>STAP Assault Platform</Name>
+  <Description>[H3]STAP Assault Platform[h3]
+[B]Manufacturer:[b] Baktoid Armor Workshop[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Light armed reconnaissance and patrol[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]The Single Trooper Aerial Platform (STAP) is descended from the cheap and common civilian airhook. It is a light, single-position repulsorlift craft developed by Baktoid Armor Workshop and used widely by the CIS military for light armed reconnaissance and patrol.
+[P]The STAP's body is a thin vertical spar slightly taller than a B1 battle droid. At the top is a simple control pod with handlebars, hand controls, a basic instrument panel, and a pair of light blasters for use against infantry. Two small turbines powered by rechargeable energy cells sit midway down the spar, and a short platform below them serves as both wing and footrest, carrying the foot controls. Its twin light repeating blasters use personal scale.</Description>
+  <Type>Landspeeder</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <HP>1</HP>
+  <Price>2500</Price>
+  <Rarity>4</Rarity>
+  <MaxAltitude>75 meters</MaxAltitude>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>4</EncumbranceCapacity>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <HullTrauma>2</HullTrauma>
+  <SystemStrain>3</SystemStrain>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTLTREP</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Close</SensorRange>
+  <Source Page="66">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+  <SensorRangeValue>srClose</SensorRangeValue>
+</Vehicle>

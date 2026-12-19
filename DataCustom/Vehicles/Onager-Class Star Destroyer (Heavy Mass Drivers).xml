@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ONAGERDRIVER</Key>
+  <Name>Onager-Class Star Destroyer (Heavy Mass Drivers)</Name>
+  <Description>[H3]Onager-Class Star Destroyer (Heavy Mass Drivers)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering, under licence from Kuat Drive Yards[BR][B]Era:[b] Early Empire to Galactic Civil War[BR][B]Role:[b] Siege Star Destroyer[BR][B]Operators:[b] Imperial Navy
+[P]Once the Clone Wars ended, the Empire wanted a warship able to cut long, expensive planetary sieges short. The Onager-class Star Destroyer, also called the Imperial Siege Breaker, was developed to break the planetary shields of Separatist holdouts and rebellious Core Worlds quickly and brutally. It has the tapered wedge shape of many Star Destroyers, but with a large hammerhead-like structure at the bow that carries its siege weapons: either a pair of capital-scale mass drivers or high-powered composite beam turbolasers, guided by advanced targeting and sensor arrays. These systems and their power amplifiers take up much of the interior, so the Onager carries only a fraction of the secondary weapons, starfighters, and troops of comparable Star Destroyers.
+[P]The main weapons need enormous amounts of power, and the power conduits are vulnerable. A well-aimed strike on the main weapon system can cause a catastrophic failure that cripples or even destroys the ship. To guard against this, more than half of the Onager's shield generators face forward, leaving its flanks and engines exposed, a trade-off its designers accept. It is an uncommon ship, used mostly over dissident worlds protected by planetary shields, and it is always deployed with escorts to cover its flanks and stern.
+[P][I]This version carries the paired heavy mass drivers, used to shatter the most dangerous enemy ship outright. See Onager-Class Star Destroyer (Composite Beam Turbolasers) for the other option.[i]
+[P][B]Overload Vulnerability[b] — When a Critical Hit damages the primary weapon system, the Onager suffers an additional Critical Hit.</Description>
+  <Source Page="141">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Star Destroyer</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>8</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-2</Handling>
+  <DefFore>4</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>7</Armor>
+  <HullTrauma>100</HullTrauma>
+  <SystemStrain>45</SystemStrain>
+  <HP>2</HP>
+  <Price>376500000</Price>
+  <Rarity>8</Rarity>
+  <Consumables>One year</Consumables>
+  <HyperdrivePrimary>1.75</HyperdrivePrimary>
+  <HyperdriveBackup>6</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srExtreme</SensorRangeValue>
+  <Crew>25,200 officers, crew members, and pilots</Crew>
+  <EncumbranceCapacity>14000</EncumbranceCapacity>
+  <Passengers>240</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOHVY</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOHVY</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>TURBOHVY</Key>
+      <Count>12</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>TURBOHVY</Key>
+      <Count>12</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Aft</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <Massive>1</Massive>
+  <StarFighters>36 TIE-series starfighters and six Lambda-class shuttles</StarFighters>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Heavy Mass Drivers</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>20</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>15</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrExtreme</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

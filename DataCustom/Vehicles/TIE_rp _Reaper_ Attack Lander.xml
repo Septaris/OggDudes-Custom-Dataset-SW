@@ -2,12 +2,15 @@
 <Vehicle>
   <Key>TIERP</Key>
   <Name>TIE/rp "Reaper" Attack Lander</Name>
-  <Description>[H3]TIE/RP "Reaper" Attack Lander[h3]
-The TIE/rp "Reaper" attack lander is easily recognizable for its trademark Sienar solar collectors, while its hull presents a marked departure from other craft in the TIE line. Forward angled collector panels serve the same aerodynamic function as those on the TIE/sk striker and, in fact, TIE strikers often serve as escorts for a Reaper during atmospheric insertions. Unlike the TIE/sk, the TIE/rp functions equally well in atmosphere and vacuum. Reapers primarily serve as transports for the Empire's elite troops, delivering them into the thick of combat, from amphibious planetary landings to deep-space boarding actions. Despite the menacing appearance of its blade-like solar collectors and coffin-like hull, the Reaper likely earned its unofficial moniker from its association with the Empire's infamous Death Troopers.
-[P]In accordance with its primary role, the craft sports considerably better defenses than others in the TIE line.
-[P]The TIE Reaper's advanced comm systems and powerful scanners are equally effective in relaying orders and monitoring a battle's progress, allowing it to fulfill a secondary function as a mobile command bunker. When it is used in this capacity, a Reaper's passenger complement might serve as bodyguards for an officer.</Description>
-  <Source Page="59">Knights of Fate</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]TIE/rp "Reaper" Attack Lander[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Attack lander and troop transport[BR][B]Operators:[b] Galactic Empire (elite troops, including death troopers)
+[P]The TIE/rp is easy to recognise by its Sienar solar collectors, though its hull is quite unlike the rest of the TIE line. Its forward-angled collector panels do the same aerodynamic job as those on the TIE/sk striker, and strikers often escort a Reaper during atmospheric insertions. Unlike the TIE/sk, though, the Reaper works just as well in vacuum as in atmosphere. Its main job is carrying the Empire's elite troops into the thick of battle, from amphibious landings to boarding actions in deep space. Its blade-like collectors and coffin-shaped hull look menacing, but it most likely got its unofficial name from its link with the Empire's feared death troopers.
+[P]The Reaper is one of the few TIE craft with shields, and its electronic countermeasures interfere with enemy communications and targeting computers. Its weapons are light, so it usually depends on fighter escorts, often TIE/in fighters or TIE/sk strikers.
+[P]Its advanced comms and powerful scanners are just as good for passing on orders and following the course of a battle, so it can also serve as a mobile command bunker. Used this way, its passengers may act as an officer's bodyguard.
+[P][I]This profile uses the Class 1 hyperdrive from Starships and Speeders. The earlier Knights of Fate profile lists no hyperdrive.[i]
+[P][B]Electronic Countermeasures[b]. Add [BO][BO] to checks to spoof missiles or jam enemy communications. Upgrade the difficulty of Computers checks to bypass the Reaper's jamming once.</Description>
+  <Source Page="59-60">Knights of Fate</Source>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -18,7 +21,7 @@ The TIE/rp "Reaper" attack lander is easily recognizable for its trademark Siena
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Electronic Countermeasures[b]: Comms systems add [BO][BO] to checks to spoof missiles or jam enemy communications.  Upgrade the difficulty of Computers checks to bypass a TIE/ Reaper's jamming once.</MiscDesc>
+      <MiscDesc>[B]Electronic Countermeasures[b]. Add [BO][BO] to checks to spoof missiles or jam enemy communications. Upgrade the difficulty of Computers checks to bypass the Reaper's jamming once.</MiscDesc>
     </Mod>
   </BaseMods>
   <SensorRangeValue>srMedium</SensorRangeValue>
@@ -51,4 +54,8 @@ The TIE/rp "Reaper" attack lander is easily recognizable for its trademark Siena
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>
+  <Sources>
+    <Source Page="67">Starships and Speeders</Source>
+  </Sources>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
 </Vehicle>

@@ -2,8 +2,9 @@
 <Vehicle>
   <Key>PHANTOM</Key>
   <Name>Phantom</Name>
-  <Description>[H3][I]Phantom[i][h3]
-The [I]Phantom[i] served the Spectres well, until it was unfortunately lost in a mission to recover mothballed Y-wings that were slated for destruction. It's hyperdrive capability made it especially valulable as it allowed the Spectres to split up or launch small missions where the larger [I]Ghost[i] might be impractical or too easily noticed.</Description>
+  <Description>[H3]Phantom[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Auxiliary shuttle[BR][B]Operators:[b] The Spectres (Phoenix Cell)
+[P]The Phantom is the Ghost's original auxiliary shuttle. Its hyperdrive was especially useful because it let the Spectres split up or run small missions where the larger Ghost would be impractical or too conspicuous. It was lost during a mission to recover mothballed Y-wings that were scheduled for destruction.</Description>
   <Source Page="77">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Shuttle</Type>
@@ -48,7 +49,7 @@ The [I]Phantom[i] served the Spectres well, until it was unfortunately lost in a
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
@@ -56,4 +57,10 @@ The [I]Phantom[i] served the Spectres well, until it was unfortunately lost in a
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Close</SensorRange>
+  <EncumbranceCapacity>5</EncumbranceCapacity>
+  <Passengers>8</Passengers>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Sources>
+    <Source Page="91">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

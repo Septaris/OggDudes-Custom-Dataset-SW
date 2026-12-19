@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>DARDANOTIEBOMBER</Key>
+  <Name>Dardano's Modified TIE Bomber</Name>
+  <Description>[H3]Dardano's Modified TIE Bomber[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified tactical bomber[BR][B]Operators:[b] Moff Dardano
+[P]Moff Dardano keeps this modified TIE/sa bomber in reserve. It carries an experimental proton bomb meant to destroy Whisper Base.
+[P][I]The adventure gives the bomb a scenario effect and supplies a combat weapon profile for the forward laser cannons.[i]</Description>
+  <Source Page="45">Operation Shadowpoint</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-1</Handling>
+  <Armor>3</Armor>
+  <HullTrauma>9</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <Price>110000</Price>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <Passengers>0</Passengers>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Forward-Mounted Light Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

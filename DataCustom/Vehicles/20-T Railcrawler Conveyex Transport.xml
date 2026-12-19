@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>20TRAILCRAWLER</Key>
+  <Name>20-T Railcrawler Conveyex Transport</Name>
+  <Description>[H3]20-T Railcrawler Conveyex Transport[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Role:[b] Conveyex cargo hauler[BR][B]Operators:[b] Frontier settlements and freight operators
+[P]Kuat Drive Yards' 20-T Railcrawler is one of the galaxy's leading conveyex cargo haulers. Conveyex systems are a modern version of ancient freight trains: a powerful engine pulling a line of modular cargo containers. Instead of steel wheels, they use narrow endless link belts like tank treads to run along narrow elevated tracks. Because the belts grip the rails instead of riding on top, the trains can travel very fast without derailing, and engines and cars can run on either side of the rail.
+[P]Railcrawlers are usually used on undeveloped frontier worlds to move supplies cheaply between distant settlements, and to reach places that speeders and walkers cannot. They rely mainly on speed and heavy armour for protection, with laser weapons to hold off determined thieves.
+[P][B]Cargo Containers[b] — A Railcrawler can tow any number of containers without changing its encumbrance capacity, speed, or handling. Each container is stationary without a hauler and can be targeted separately. It has silhouette 4, armor 4, hull trauma threshold 20, and encumbrance capacity 400.
+[P][B]Trackbound[b] — The Railcrawler travels along the track and can switch to an available branch. It must slow to speed 0 before reversing.</Description>
+  <Source Page="24">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Conveyex</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-5</Handling>
+  <Armor>4</Armor>
+  <HullTrauma>35</HullTrauma>
+  <SystemStrain>28</SystemStrain>
+  <HP>2</HP>
+  <Price>140000</Price>
+  <Rarity>7</Rarity>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One driver, one co-driver/engineer</Crew>
+  <EncumbranceCapacity>75</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

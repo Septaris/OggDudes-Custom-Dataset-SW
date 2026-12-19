@@ -2,12 +2,13 @@
 <Vehicle>
   <Key>VINDCRUISER</Key>
   <Name>Vindicator-Class Heavy Cruiser</Name>
-  <Description>
-    [H3]Vindicator-Class Heavy Cruiser[h3]
-
-The Vindicator-class heavy cruisers were designed by Sienar Fleet Systems to take the place of the elderly Dreadnought-class heavy cruisers as the standard, multi-role fleet cruiser for the Imperial Navy. Described as "A Star Destroyer that's been shrunk in the wash" by Alliance commanders, the Vindicator has the same thin, menacing, arrowhead-shaped hull as its larger Victory-class and Imperial-class siblings. With a thickly armored hull, heavy shields, and a broad and versatile array of offensive and defensive weaponry, Vindicators are assigned both as escorts and light battleships as well as solitary cruisers sent to hunt Alliance ships and maintain order in distant regions of the Empire. Many dashing young Imperial officers prefer the command of a Vindicator over that of a larger line of battle ship like the Imperial-II, as they often have more exciting missions and their common status as lone cruisers offer a much greater chance of personal glory and promotion for an enterprising and ambitious commander.</Description>
+  <Description>[H3]Vindicator-Class Heavy Cruiser[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Multi-role heavy cruiser[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]Sienar Fleet Systems designed the Vindicator-class to replace the ageing Dreadnought as the Imperial Navy's standard multi-role cruiser. Alliance commanders describe it as "a Star Destroyer that's been shrunk in the wash": it has the same narrow, menacing arrowhead hull as the Victory and Imperial classes.
+[P]With thick armour, heavy shields and a wide range of weapons, Vindicators serve as escorts and light battleships, and as lone cruisers sent to hunt Alliance ships and keep order in remote regions.
+[P]Many ambitious young Imperial officers would rather command a Vindicator than a larger battleship like the Imperial II. The missions are often more exciting, and operating alone gives an enterprising commander a far better chance at personal glory and promotion.</Description>
   <Source Page="280">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Cruiser</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -48,8 +49,8 @@ The Vindicator-class heavy cruisers were designed by Sienar Fleet Systems to tak
         <Aft>false</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Dorsal</Location>

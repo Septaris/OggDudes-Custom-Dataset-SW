@@ -3,11 +3,11 @@
   <Key>GX1HAULER</Key>
   <Name>GX1 Short Hauler</Name>
   <Description>[H3]GX1 Short Hauler[h3]
-
-Originally designed by Lantillian ShipWrights as an affordable yet luxurious pleasure craft, the GX1 is easily converted into an excellent short hauler by removing most of its guest rooms and amenities to make way for additional cargo holds. The GX1 never met its sales forecasts, but the vessel's solid engineering and reliability make it attractive to free traders and smugglers on a budget. Though equipped with adequate shields and armaments, most owners living on the fringe opt to upgrade the ship's weaponry for added defense against pirates and other dangers.</Description>
+[B]Manufacturer:[b] Lantillian ShipWrights[BR][B]Role:[b] Short-range freighter[BR][B]Operators:[b] Free traders; smugglers
+[P]Lantillian ShipWrights originally designed the GX1 as an affordable but luxurious pleasure craft. Removing most of its guest cabins and amenities to make room for more cargo holds easily turns it into a good short hauler. The GX1 never reached its sales targets, but its solid engineering and reliability appeal to free traders and smugglers on a budget. It comes with adequate shields and weapons, but most owners on the fringe upgrade its armament for extra protection against pirates and other threats.</Description>
   <Source Page="56">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

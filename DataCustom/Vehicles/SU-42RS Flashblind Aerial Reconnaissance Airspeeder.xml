@@ -3,33 +3,12 @@
   <Key>SU42RS</Key>
   <Name>SU-42RS Flashblind Aerial Reconnaissance Airspeeder</Name>
   <Description>[H3]SU-42RS Flashblind Aerial Reconnaissance Airspeeder[h3]
-
-The SU-42RS Flashblind, a militarized version of Soro-
-Suub’s SU-40 high-performance airspeeder, is built for
-high-altitude penetration and aerial reconnaissance.
-Using the plans for a basic, preorder SU-40 civilian airspeeder
-as its base, SoroSuub engineers with Alliance
-sympathies produce the SU-42RS in small numbers.
-The vehicles are distributed to Rebel cells through various
-black market channels. This highly illegal act of corporate
-largesse provides the Rebellion with a fast and
-reliable reconnaissance speeder packed with technologies
-that it would otherwise not have access to.
-[P]Like its civilian cousin, the SU-42RS is built around
-SoroSuub’s powerful, high-performance IN-780 ion
-turbofan engine. Whereas the IN-780s used in the
-SU-40 are tuned for all-around performance, those in
-the SU-42RS are tuned for straight-line speed and
-maximum lifting thrust. This reduces the Flashblind’s
-overall agility, but allows the airspeeder to climb to altitude
-quickly and to outrun nearly any fighter or missile
-sent to intercept it. The Flashblind retains the long, graceful, needlelike fuselage, short, razor-thin wings,
-and two-position cockpit of its civilian cousin. It is
-slightly larger, however, featuring a stiffened, lengthened
-fuselage and light, anti-splinter armor around the
-cockpit, the engine, and the sensor systems bay.</Description>
-  <Source Page="50">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] SoroSuub[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Reconnaissance airspeeder[BR][B]Operators:[b] Rebel cells
+[P]The SU-42RS [I]Flashblind[i] is a military version of SoroSuub's SU-40 high-performance airspeeder, built for high-altitude penetration and aerial reconnaissance. SoroSuub engineers who sympathise with the Alliance build it in small numbers from the plans of a basic pre-order SU-40, and the speeders reach Rebel cells through various black market channels. This highly illegal act of corporate generosity gives the Rebellion a fast, reliable reconnaissance speeder full of technology it could not otherwise get.
+[P]Like the civilian model, it is built around SoroSuub's powerful IN-780 ion turbofan engine. In the SU-40 the engines are tuned for all-round performance; in the SU-42RS they are tuned for straight-line speed and maximum lift. That costs some agility, but lets the [I]Flashblind[i] climb quickly and outrun almost any fighter or missile sent after it. It keeps the long, slender needle-like fuselage, short razor-thin wings and two-seat cockpit of the civilian model, but is a little larger, with a stiffened, lengthened fuselage and light anti-splinter armour around the cockpit, engine and sensor bay.
+[P][B]Fabritech ARS-6b Reconnaissance Suite:[b] Designed for use in atmosphere, it combines long-range tachyon detection, short-range threat analysis and multispectral cameras with a signals intelligence system that can listen in on encrypted enemy communications.</Description>
+  <Source Page="49-50">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -41,7 +20,7 @@ cockpit, the engine, and the sensor systems bay.</Description>
   <Restricted>false</Restricted>
   <BaseMods />
   <WeaponModifiers />
-  <MaxAltitude>130 km</MaxAltitude>
+  <MaxAltitude>130 kilometers</MaxAltitude>
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <StarFighters />

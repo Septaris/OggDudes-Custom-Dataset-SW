@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ACCLAMATORASSAULT</Key>
+  <Name>Acclamator-Class Planetary Assault Ship</Name>
+  <Description>[H3]Acclamator-Class Planetary Assault Ship[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Heavy strategic armed transport and planetary assault ship[BR][B]Operators:[b] Republic Navy; Grand Army of the Republic
+[P]Rothana Heavy Engineering's Acclamator-class is the Republic Navy's main heavy strategic armed transport. A single ship can carry a full clone trooper legion, with its combat gear, vehicles, and logistics equipment, across the galaxy at high speed. It can descend through a gravity well and land on a planet as easily as a light freighter, then unload its troops and cargo within hours. Its legion consists of 9,000 combat troops and 6,000 support and headquarters personnel.
+[P]The bridge sits high above the stern on an armoured pylon. Almost the whole interior is cargo space and passenger berthing, with large hangar bays and holds whose automated cargo systems track everything the legion needs in the field. To support landings, it carries cruiser-grade weapons including turbolasers, torpedo tubes, point defence lasers, and tractor beams.</Description>
+  <Type>Planetary Assault Ship</Type>
+  <Categories>
+    <Category>Capital Ship</Category>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>110000000</Price>
+  <Rarity>8</Rarity>
+  <Restricted>true</Restricted>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Assault Proton Torpedo Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>12</Damage>
+      <Crit>2</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>8</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>4</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <HyperdrivePrimary>0.6</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <StarFighters>320 speeder bikes, 66 LAAT/i, 14 LAAT/c, 48 AT-TE, and 36 SPHA walkers</StarFighters>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>700 officers and enlisted crew</Crew>
+  <EncumbranceCapacity>10000</EncumbranceCapacity>
+  <Passengers>15000</Passengers>
+  <Consumables>Six months</Consumables>
+  <Silhouette>7</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <DefFore>3</DefFore>
+  <DefAft>2</DefAft>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <Armor>6</Armor>
+  <HullTrauma>80</HullTrauma>
+  <SystemStrain>65</SystemStrain>
+  <Starship>true</Starship>
+  <Massive>1</Massive>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>6</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>LASERHVY</Key>
+      <Count>12</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>LASERHVY</Key>
+      <Count>12</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Long</SensorRange>
+  <Source Page="74">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

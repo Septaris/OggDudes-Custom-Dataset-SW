@@ -1,16 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>COURYACHT</Key>
-  <Name>Courier-Class Yacht</Name>
-  <Description>
-    [H3]Courier-Class Yacht[h3]
-
-Courier ships can range in size from small, one- or two-man ships like, all the way up to larger ships like the YKL-37R Nova and BR-23 that could transport troops and bulk cargo. In addition, courier ships were often well-armed to provide security for their important shipments.</Description>
+  <Name>The Venture (Modified Courier-Class Yacht)</Name>
+  <Description>[H3]The Venture (Modified Courier-Class Yacht)[h3]
+[B]Manufacturer:[b] Nubia Star Drives[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Courier yacht[BR][B]Operators:[b] Arend Shen
+[P]The Venture is Arend Shen's Nubia Star Drives Courier-class yacht, modified for luxury and speed. Shen's own people crew it, and it carries three separate light blaster batteries.
+[P]Courier ships range from small one- or two-person craft to larger ships such as the YKL-37R Nova and BR-23 that can carry troops and bulk cargo. Couriers are often well armed to protect their important cargo.</Description>
   <Source Page="91">Jewel of Yavin</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Yacht</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>3</HP>
@@ -24,7 +25,7 @@ Courier ships can range in size from small, one- or two-man ships like, all the 
   <StarFighters />
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
-  <Crew>19 crew</Crew>
+  <Crew>One pilot, one co-pilot, one engineer, five gunners, eleven crew</Crew>
   <EncumbranceCapacity>50</EncumbranceCapacity>
   <Passengers>25</Passengers>
   <Consumables>One month</Consumables>

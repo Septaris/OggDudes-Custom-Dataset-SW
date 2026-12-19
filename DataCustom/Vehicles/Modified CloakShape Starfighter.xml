@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>CLOAKSHAPEMOD</Key>
+  <Name>Modified CloakShape Starfighter</Name>
+  <Description>[H3]Modified CloakShape Starfighter[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Pirate starfighter[BR][B]Operators:[b] Captain Jostero's pirates
+[P]Captain Jostero's pirates fly these modified CloakShape fighters in the Corellian Shuffle. Their forward ion cannons can disable target ships so the pirates can board them.</Description>
+  <Source Page="144">Suns of Fortune</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Armor>3</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <Price>38000</Price>
+  <Rarity>4</Rarity>
+  <Consumables>One day</Consumables>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>12</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

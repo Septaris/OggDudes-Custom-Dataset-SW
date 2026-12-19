@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>LANDOYTDART</Key>
+  <Name>Lando Calrissian's YT Dart</Name>
+  <Description>[H3]Lando Calrissian's YT Dart[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Escape craft[BR][B]Operators:[b] Lando Calrissian
+[P]Lando Calrissian fitted this YT Dart between the cargo mandibles of his Millennium Falcon as an escape craft with room for two. Unlike a standard Dart it has a hyperdrive and navicomputer, so it can get away on its own.
+[P][I]The printed vehicle has 2 hard points, both occupied.[i]</Description>
+  <Source Page="99">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Tugboat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <Armor>2</Armor>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>0</HP>
+  <Price>16000</Price>
+  <Rarity>5</Rarity>
+  <Consumables>Three days</Consumables>
+  <HyperdrivePrimary>4</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>3</Passengers>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="2" available="0" basis="Starships and Speeders p99: 2 (0 available); modifications not itemised" />
+</Vehicle>

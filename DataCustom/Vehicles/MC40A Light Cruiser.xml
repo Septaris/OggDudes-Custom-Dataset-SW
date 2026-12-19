@@ -3,10 +3,15 @@
   <Key>MC40A</Key>
   <Name>MC40A Light Cruiser</Name>
   <Description>[H3]MC40A Light Cruiser[h3]
-[P]The MC40a was a Mon Calamari capital ship commonly seen in the company of the much larger MC80a star cruiser. Considered by most commanders as a fleet support vessel, the MC40a was equipped with exceptionally powerful shields given its size. Each of these light cruisers is equipped with a squadron of starfighters to provide close support, along with several tractor beams and ion cannons for capturing enemy vessels.</Description>
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Fleet support light cruiser[BR][B]Operators:[b] Rebel Alliance
+[P]The MC40a is a Mon Calamari capital ship often seen alongside the much larger MC80a star cruiser. Most commanders think of it as a fleet support ship, and its shields are exceptionally strong for its size. Every one carries a starfighter squadron for close support, plus a number of tractor beams and ion cannons for taking enemy ships intact.
+[P]The later Starships and Speeders account describes it as a rounded support and command ship built on the same original keel as the MC30c. Its strong shields and redundant systems help it take punishment and resist system failures. In battle it usually opens with turbolasers at long range, then closes to use missiles, ion cannons and tractor beams while its fighter squadron covers it.
+[P][I]The later Starships and Speeders profile gives the tractor emitters Tractor 6, while Strongholds of Resistance gives them Tractor 4. Both profiles call the missile quality Burst 4. The sheet uses the standard concussion missile launcher's Blast 4 and its stock ammo rating, and leaves ammunition capacity unspecified as in both profiles.[i]</Description>
   <Source Page="119">Strongholds of Resistance</Source>
-  <Sources />
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="120">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Light Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -19,7 +24,40 @@
   <Rarity>6</Rarity>
   <Restricted>true</Restricted>
   <BaseMods />
-  <WeaponModifiers />
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
   <MaxAltitude />
   <HyperdrivePrimary>1</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
@@ -69,28 +107,12 @@
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
       <Qualities />
       <Key>TURBOMED</Key>
       <Count>7</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>CML</Key>
-      <Count>2</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>

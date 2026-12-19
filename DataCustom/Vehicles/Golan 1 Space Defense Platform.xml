@@ -1,21 +1,23 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>GOLAN1SPACEDEF</Key>
-  <Name>Golan 1 Space Defense Platform</Name>
-  <Description>[H3]Golan 1 Space Defense Platform[h3]
-
-A very large, heavily armed and armored space platform, the Golan I is the first in a series of planetary space defense platforms built by Golan Arms. Designed to protect planets and important locations, the Golan I was developed during the Clone Wars to free up naval vessels for the war effort. While unable to contend with the overwhelming firepower of modern battle cruisers and Star Destroyers, the Golan I is more than a match for smaller capital vessels such as corvettes, frigates, and light cruisers, and its complement of starfighters and patrol ships can contend with starfighters and fast attack craft.
-
-[P]Since being surpassed by the larger, and much more heavily armed, Golan II and Golan III defense platforms (dozens of which can be found in orbit around Coruscant and other important Core Worlds), the Golan I has been largely relegated to protecting less critical planets and locations of secondary importance. The Imperial Customs Service acquired many of these space platforms, as well as several of their larger cousins, to serve as systems stations, coordinating operations for their ships and personnel across a wide area. Stationed in orbit around planets or along busy hyperlane routes, these stations monitor the flow of goods and traffic through their jurisdiction.</Description>
+  <Name>Golan I Space Defense Platform</Name>
+  <Description>[H3]Golan I Space Defense Platform[h3]
+[B]Manufacturer:[b] Golan Arms[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Space defence platform[BR][B]Operators:[b] Planetary defence forces, Imperial Customs Service
+[P]The Golan I is a very large, heavily armed and armoured space platform, the first in Golan Arms' series of planetary defence platforms. It was developed during the Clone Wars to guard planets and key sites and free warships for the war. It cannot stand up to the firepower of modern battlecruisers and Star Destroyers, but it is more than a match for smaller capital ships such as corvettes, frigates and light cruisers, and its starfighters and patrol craft can deal with fighters and fast attack craft.
+[P]Since being overtaken by the larger and far better armed Golan II and Golan III, dozens of which orbit Coruscant and other important Core Worlds, the Golan I has mostly been assigned to less critical planets and secondary sites.
+[P]The Imperial Customs Service acquired many of them, and several of their larger cousins, as system stations to coordinate its ships and personnel over wide areas. Placed in orbit around planets or along busy hyperlanes, they monitor the flow of goods and traffic through their territory.
+[P][B]Source discrepancy:[b] The heavy tractor emitters use Short range in Starships and Speeders. Fly Casual lists Medium range.
+[P][B]Sectional damage (optional):[b] The GM may let attackers disable one or two sections of the station by inflicting roughly one-quarter to one-half of its total hull trauma threshold, or by spending an appropriate number of [AD]. The station retains its printed total hull trauma threshold.</Description>
   <Source Page="61">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Space Station</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Space Defense Platform</Type>
   <Categories>
     <Category>Capital Ship</Category>
     <Category>Station</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
-  <HP>40</HP>
+  <HP>4</HP>
   <Price>26000000</Price>
   <Rarity>9</Rarity>
   <Restricted>true</Restricted>
@@ -355,4 +357,7 @@ A very large, heavily armed and armored space platform, the Golan I is the first
       <Count>3</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="133">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

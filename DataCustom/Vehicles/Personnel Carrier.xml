@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>PERSCARR</Key>
   <Name>Personnel Carrier</Name>
-  <Description>
-      [H3]Personnel Carrier[h3]
-
-Many smaller or poorer fringe worlds can not afford military or law enforcement vehicles with expensive repulsorlift technology or construct the heavy walkers utilized by the Imperial Army. Instead, many of these worlds supply their militaries or self-defense forces with transports utilizing older but reliable wheeled or treaded propulsion. These personnel carriers are usually extremely simple, which does have the advantage of making them more reliable.</Description>
+  <Description>[H3]Personnel Carrier[h3]
+[B]Manufacturer:[b] Various manufacturers[BR][B]Role:[b] Wheeled or tracked troop transport[BR][B]Operators:[b] Militaries and self-defence forces of poorer fringe worlds
+[P]Many small or poor fringe worlds cannot afford military or police vehicles that use expensive repulsorlift technology, or build heavy walkers like those of the Imperial Army. Instead they equip their militaries and defence forces with transports that use older but reliable wheels or treads. These personnel carriers are usually very simple, which has the advantage of making them more dependable.
+[P][I]The book gives its passenger capacity as 4–15, depending on configuration; the maximum of 15 is used here. Its 100 encumbrance capacity applies without passengers.[i]</Description>
   <Source Page="252">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>
   </MaxAltitude>
   <SensorRangeValue>srNone</SensorRangeValue>
@@ -29,6 +29,7 @@ Many smaller or poorer fringe worlds can not afford military or law enforcement 
   <Rarity>2</Rarity>
   <Categories>
     <Category>Wheeled Vehicle</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Type>Groundcar</Type>
   <VehicleWeapons>

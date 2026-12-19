@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>MC-2CMMNDSPDR</Key>
+  <Name>MC-2 Mobile Command Speeder</Name>
+  <Description>[H3]MC-2 Mobile Command Speeder[h3]
+[B]Manufacturer:[b] Mekuun[BR][B]Role:[b] Mobile command airspeeder[BR][B]Operators:[b] Mercenaries, paramilitary groups, planetary defence forces, large law enforcement agencies
+[P]The Overwatch is an armoured command airspeeder used to direct battlefield and covert operations, either from a distance or from the middle of the fighting. It carries a compact suite of sensors and communications gear for its main job, plus weapons mainly meant for defending itself at range.
+[P]Mekuun sells it to paramilitary groups, mercenaries, planetary defence forces and large law enforcement agencies. Because it is built for communication, coordination and battlefield analysis, pirates and criminal organisations rarely use it, and it has stayed with its intended buyers far better than most military hardware. Mercenaries especially like its mix of mobility and coordination.
+[P]The Overwatch is about the size of a medium speeder truck and has its own crew in addition to the command staff. One speeder can direct several divisions, but it also works well for tactical operations and supporting precision strikes. The command staff work in a self-contained armoured compartment full of tactical displays, comm stations and holographic battle trackers. It is not a stealth vehicle, but it is usually painted in camouflage to suit the expected terrain, or in mottled grey.</Description>
+  <Source Page="64">Dangerous Covenants</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Airspeeder</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Encumbrance>0</Encumbrance>
+  <HP>2</HP>
+  <Price>80000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>false</Restricted>
+  <MaxAltitude>200 km</MaxAltitude>
+  <HyperdrivePrimary>0</HyperdrivePrimary>
+  <HyperdriveBackup>0</HyperdriveBackup>
+  <StarFighters />
+  <NaviComputer>false</NaviComputer>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one gunner, two communications techs, two sensor techs, one tactical officer, one commander</Crew>
+  <EncumbranceCapacity>4</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+  <Consumables />
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-2</Handling>
+  <DefFore>0</DefFore>
+  <DefAft>0</DefAft>
+  <DefPort>0</DefPort>
+  <DefStarboard>0</DefStarboard>
+  <Armor>3</Armor>
+  <HullTrauma>15</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <Starship>false</Starship>
+  <Massive>0</Massive>
+  <SinglePilot>false</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Unspecified</Location>
+      <Retractable>false</Retractable>
+      <Qualities />
+      <Key>MINCONCLNCH</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Unspecified</Location>
+      <Retractable>false</Retractable>
+      <Qualities />
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

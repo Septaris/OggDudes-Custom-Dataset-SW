@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>STARVIPERATTACK</Key>
+  <Name>StarViper-Class Attack Platform</Name>
+  <Description>[H3]StarViper-Class Attack Platform[h3]
+[B]Manufacturer:[b] MandalMotors (Mandal Hypernautics)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy starfighter[BR][B]Operators:[b] Black Sun, Zann Consortium
+[P]The StarViper is built by Mandal Hypernautics, a division of MandalMotors. It is used by criminal organisations such as Black Sun and the Zann Consortium.
+[P][B]Maneuvering Mode[b] — The pilot may enter or leave maneuvering mode as a maneuver. While in this mode, increase speed and handling by 1. The arm-mounted heavy laser cannons can fire only forward.</Description>
+  <Source Page="58">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>2</DefAft>
+  <Armor>2</Armor>
+  <HullTrauma>14</HullTrauma>
+  <SystemStrain>7</SystemStrain>
+  <HP>0</HP>
+  <Price>160000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>One week</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>12</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Unspecified</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>PTL</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

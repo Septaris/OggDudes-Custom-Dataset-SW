@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>FIRESPRAYBG</Key>
+  <Name>Firespray Patrol Craft (Beginner Game)</Name>
+  <Description>[H3]Firespray Patrol Craft (Beginner Game)[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Customised patrol boat
+[P]Kuat Systems Engineering designed the Firespray-class system patrol craft at the end of the Clone Wars era. Six prototypes were built shortly before the Battle of Naboo, and one was stolen by the bounty hunter Jango Fett. KSE recently brought the Firespray back into production to meet demand for law enforcement and patrol ships from Imperial-controlled worlds. This version is customised with extra firepower.
+[P][I]This is the customized Firespray from the Edge of the Empire Beginner Game. The Beginner Game uses simplified stats: it lists a single Defense value, no hard points, rarity, encumbrance, or hyperdrive class, and only the forward auto-blasters. Those missing values are taken from the standard Firespray Patrol Craft.[i]</Description>
+  <Source Page="43">Edge of the Empire Beginner Game Rulebook</Source>
+  <Custom>AddedItem</Custom>
+  <HyperdrivePrimary>3</HyperdrivePrimary>
+  <HyperdriveBackup>15</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One Pilot, Two Guards</Crew>
+  <EncumbranceCapacity>40</EncumbranceCapacity>
+  <Passengers>4</Passengers>
+  <Consumables>One month</Consumables>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>0</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <DefPort>0</DefPort>
+  <DefStarboard>0</DefStarboard>
+  <Armor>4</Armor>
+  <HullTrauma>15</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <HP>4</HP>
+  <Price>40000</Price>
+  <Rarity>4</Rarity>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Type>Patrol Boat</Type>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <Key>AUTOBLAST</Key>
+      <Location>Forward</Location>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>false</Aft>
+        <Port>false</Port>
+        <Starboard>false</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Forward Mounted Concussion Missile Launchers</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>7</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

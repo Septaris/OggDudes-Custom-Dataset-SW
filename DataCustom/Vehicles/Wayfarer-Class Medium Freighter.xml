@@ -2,19 +2,18 @@
 <Vehicle>
   <Key>WAYFARER</Key>
   <Name>Wayfarer-Class Medium Freighter</Name>
-  <Description>
-    [H3]Wayfarer-Class Medium Freighter[h3]
-
-Kuat Systems Engineering's Wayfarer class, is a relatively new entry to the medium transport market. Designed accommodate unique modular shipping containers built specifically for the ship, the Wayfarer was designed to revolutionize galactic shipping. In reality these ships had a rocky development process. By the time the first Wayfarers came off the stocks for their shakedown cruise's, the project was terribly over budget and behind schedule. Only one of the many types of shipping container was actually built, the bulk cargo container. This, combined with the fact that the Wayfarer's cargo containers are bespoke and the ship can't carry standard shipping containers, limited its usefulness. Although they never revolutionized shipping, they have found a niche among wealthy shipping conglomerates in the developed parts of the galaxy where their owners have custom containers fabricated.
-
-[P]The vessel itself has a strange, ungainly design, with the modular cargo container hung from an armature that extends from the port side of the ship's hull. The ship is slightly unbalanced and requires a talented and even-handed pilot to make the most of it.</Description>
+  <Description>[H3]Wayfarer-Class Medium Freighter[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Role:[b] Medium freighter[BR][B]Operators:[b] Wealthy shipping conglomerates
+[P]Kuat Systems Engineering's Wayfarer class is a fairly new medium transport, designed around special modular cargo containers built just for it, and intended to revolutionise galactic shipping.
+[P]In practice its development was troubled. By the time the first Wayfarers left the yards for their shakedown cruises, the project was far over budget and behind schedule, and only one of the planned container types, the bulk cargo container, had actually been built. That, and the fact that the ship cannot carry standard containers, limited its usefulness. It never revolutionised shipping, but it has found a niche with wealthy shipping conglomerates in the galaxy's developed regions, whose owners have custom containers made.
+[P]The ship has an odd, ungainly design, with the cargo container hanging from an arm extending from the port side of the hull. It is slightly unbalanced and needs a skilled, steady pilot to get the best from it.</Description>
   <Source Page="263">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>14</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srShort</SensorRangeValue>
-  <Crew>One Captain, One Pilot, One Co-Pilot, One Engineer, One Cargo Master, Six Crew</Crew>
+  <Crew>One pilot, one co-pilot, one engineer, one cargo master, six crew</Crew>
   <EncumbranceCapacity>850</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Consumables>Three Months</Consumables>
@@ -46,11 +45,22 @@ Kuat Systems Engineering's Wayfarer class, is a relatively new entry to the medi
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>
-        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
       </Qualities>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="93">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

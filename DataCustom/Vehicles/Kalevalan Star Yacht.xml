@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>KALEVELANYACHT</Key>
+  <Name>Kalevalan Star Yacht</Name>
+  <Description>[H3]Kalevalan Star Yacht[h3]
+[B]Manufacturer:[b] Kalevala Spaceworks[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Luxury star yacht[BR][B]Operators:[b] Wealthy private owners, such as Dryden Vos
+[P]The Nau'ur class, whose name means "illumination" in Mando'a, is usually just called a Kalevalan, because each one is built to order and no two are quite alike. The hull follows Kalevala Spaceworks' vertical design, with engineering and service spaces on the lower decks and luxury accommodations above.
+[P]The upper decks are lit by large transparisteel windows, and the top deck, ringed with windows, is used as an observation lounge or office. Sturdy plating, strong shields and two anti-starfighter turrets protect the yacht, and the turrets retract when not in use to keep its clean lines.
+[P]Every yacht shares the same basic space frame but is finished to the buyer's taste, and the society press often features them, from the black plating of Dryden Vos's First Light to the chrome trim on Aurelia Tagge's.</Description>
+  <Source Page="88">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Star Yacht</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>5</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-4</Handling>
+  <DefFore>1</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>38</HullTrauma>
+  <SystemStrain>24</SystemStrain>
+  <HP>4</HP>
+  <Price>850000</Price>
+  <Rarity>8</Rarity>
+  <Consumables>Six months</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>15</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one engineer, two gunners, and service crew</Crew>
+  <EncumbranceCapacity>350</EncumbranceCapacity>
+  <Passengers>40</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERQUAD</Key>
+      <Count>1</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERQUAD</Key>
+      <Count>1</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

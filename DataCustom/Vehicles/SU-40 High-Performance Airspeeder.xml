@@ -3,19 +3,19 @@
   <Key>SU40SPEEDER</Key>
   <Name>SU-40 High-Performance Airspeeder</Name>
   <Description>[H3]SU-40 High-Performance Airspeeder[h3]
-
-Where the AV-21 is among the most highly sought after high-performance landspeeders in the galaxy, SoroSuub's SU-40 is its airborne counterpart. Built for sporting and racing, the SU-40 is a lightweight airspeeder with a long, dart-like fuselage, short truncated wings, and a two-position cockpit covered by a polarized bubble canopy. The SU-40's heart is a single SoroSuub IN-780 supercharged ion turbofan engine delivering power through a precision-vectored thrust nozzle and various attitude thrusters scattered around the hull. Nearly as fast as a TIE/In starfighter, the SU-40 is all engine, with nearly every comfort and safety feature sacrificed in the name of raw speed and handling.
-
-[P]SU-40s are custom-built to each individual customer's specifications, and as such are both rare and frightfully expensive. Coveted by the wealthy and powerful, most of these airspeeders are sold in the Core Worlds and on Coruscant where they fetch exorbitant prices.</Description>
+[B]Manufacturer:[b] SoroSuub[BR][B]Role:[b] High-performance sport airspeeder[BR][B]Operators:[b] Wealthy private owners
+[P]SoroSuub's SU-40 is the airborne equivalent of the AV-21 landspeeder. It is a light sport and racing airspeeder with a long dart-shaped body, short wings and a two-seat cockpit under a polarised bubble canopy.
+[P]A single supercharged SoroSuub IN-780 ion turbofan drives it through a vectored-thrust nozzle and attitude thrusters around the hull. It is almost as fast as a TIE/ln, with nearly every comfort and safety feature given up for speed and handling.
+[P]Each SU-40 is built to the buyer's specifications, so they are rare and very expensive. Most are sold to the wealthy in the Core Worlds and on Coruscant.</Description>
   <Source Page="51">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
-  <Price>150000</Price>
+  <Price>15000</Price>
   <Rarity>5</Rarity>
   <Restricted>false</Restricted>
   <BaseMods />

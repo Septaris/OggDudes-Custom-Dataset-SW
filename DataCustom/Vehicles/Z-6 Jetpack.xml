@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>Z6JETPACK</Key>
+  <Name>Z-6 Jetpack</Name>
+  <Description>[H3]Z-6 Jetpack[h3]
+[B]Manufacturer:[b] Mitrinomon Transports[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Jetpack[BR][B]Operators:[b] Soldiers; Mandalorians
+[P]The Z-6 jetpack lets a soldier arrive quickly and unexpectedly. Its thrusters can lift the wearer up to 70 metres, and it is controlled by voice and wrist controls. It has a mount point for a single rocket-fired missile, with the payload chosen to suit the mission. Along with the JT-12, it is popular with traditionally minded Mandalorians.
+[P][B]Vehicle Profile:[b] This is the vehicle profile of the Z-6 gear item. In atmosphere, the wearer functions as a silhouette 1 vehicle with speed 2, handling 0, and system strain threshold 3, using Piloting (Planetary). The integrated missile uses Ranged (Heavy) and personal scale.</Description>
+  <Type>Jet Pack</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Encumbrance>0</Encumbrance>
+  <HP>0</HP>
+  <Price>5250</Price>
+  <Rarity>7</Rarity>
+  <Restricted>false</Restricted>
+  <BaseMods />
+  <MaxAltitude>70 meters</MaxAltitude>
+  <NaviComputer>false</NaviComputer>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <Silhouette>1</Silhouette>
+  <Speed>2</Speed>
+  <Handling>0</Handling>
+  <DefFore>0</DefFore>
+  <DefAft>0</DefAft>
+  <DefPort>0</DefPort>
+  <DefStarboard>0</DefStarboard>
+  <Armor>0</Armor>
+  <HullTrauma>0</HullTrauma>
+  <SystemStrain>3</SystemStrain>
+  <Starship>false</Starship>
+  <Massive>0</Massive>
+  <SinglePilot>true</SinglePilot>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Integrated Missile Launcher</UnarmedName>
+      <SkillKey>RANGHVY</SkillKey>
+      <Damage>15</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>INACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>PREPARE</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <Source Page="59">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+  <Sources>
+    <Source Page="181">Edge of the Empire Core Rulebook</Source>
+  </Sources>
+</Vehicle>

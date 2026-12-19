@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>TIESA</Key>
   <Name>TIE/SA Tactical Bomber</Name>
-  <Description>
-    [H3]TIE-SA Tactical Bomber[h3]
-
-An uncommon sight within the Imperial Navy fighter community, the TIE/sa is a dedicated bomber and attack fighter equivalent to the Alliances Y-wing and B-wing fighters. Slow and relatively sturdy for a TIE series fighter, TIE bombers feature a twin-boom hull design that contains the pilot and all the ship's control systems in the starboard pod and a multi-purpose launcher and ordnance magazine in the port pod. Coupled with their elongated form and their canted solar collectors, they are unmistakable in a formation, a trait that is both a blessing and a curse to their pilots. While their shape announces them as the heavy hitters and lets their enemies know that the gloves are, in fact, off, it also makes them incredibly conspicuous, standing out as primary targets for enemy interceptors and anti-fighter weapons.
-
-[P]Despite their slow speed, lack of agility, and reliance on faster fighters to escort them to their targets, TIE bombers are incredibly effective attack craft. Their ability to carry numerous types of ordnance makes them quite versatile, and although not designed as such, they can pose quite a threat to enemy fighters, especially as their slow speed allows them to out-maneuver faster ships. Their proton bombs are death to even the most well-armored light capital ship or space station; it's a rare planetary fortification that can stand up to a concentrated bombing campaign by these fighters.</Description>
+  <Description>[H3]TIE/SA Tactical Bomber[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Bomber and attack fighter[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The TIE/sa is an uncommon sight in the Imperial Navy. It is a dedicated bomber and attack craft, the Imperial equivalent of the Alliance's Y-wing and B-wing. It is slow and fairly tough for a TIE, with a twin-pod hull: the starboard pod holds the pilot and the ship's controls, and the port pod holds a multi-purpose launcher and ordnance magazine.
+[P]Its long shape and angled solar collectors make it unmistakable in a formation, which is both good and bad for its pilots. Its silhouette tells the enemy that the heavy hitters have arrived, but it also marks the bombers as priority targets for interceptors and anti-fighter weapons.
+[P]Despite its low speed, poor agility and dependence on faster escorts, the TIE bomber is a very effective attack craft. It can carry many kinds of ordnance, which makes it versatile, and although it was not designed for it, it can threaten enemy fighters, since its low speed lets it out-turn faster ships. Its proton bombs can destroy even well-armoured light capital ships and space stations, and few planetary defences can withstand a sustained bombing campaign.
+[P][B]Ordnance loadout[b]. The forward launchers can fire concussion missiles or proton torpedoes. The torpedo option has Fire Arc Forward, Damage 8, Critical 2, Range Short, Blast 6, Breach 6, Guided 2, Limited Ammo 12, Linked 1, and Slow-Firing 1. The listed weapon uses the concussion missile loadout.</Description>
   <Source Page="272">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -68,7 +68,7 @@ An uncommon sight within the Imperial Navy fighter community, the TIE/sa is a de
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
+        <Fore>true</Fore>
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>
@@ -103,8 +103,8 @@ An uncommon sight within the Imperial Navy fighter community, the TIE/sa is a de
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>false</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>

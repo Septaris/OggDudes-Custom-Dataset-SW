@@ -2,12 +2,13 @@
 <Vehicle>
   <Key>LAF250</Key>
   <Name>LAF-250 Starfighter</Name>
-  <Description>
-    [H3]LAF-250 Starfighter[h3]
-
-The Light Attack Fighter Model 250 is the primary starfighter used by the Corellian Defense Force and CorSec. Designed to combine the roles of space superiority fighter and patrol craft, the LAF-250 fulfills these functions adequately, but excels at neither. While a capable, well-made starfighter, its engines and shields are somewhat underpowered and its armament consists of just a twin-linked pair of laser cannons, leaving the LAF-250 at a disadvantage against faster, more heavily-armed craft.</Description>
+  <Description>[H3]LAF-250 Starfighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Light attack fighter and patrol craft[BR][B]Operators:[b] Corellian Defense Force, CorSec
+[P]The Light Attack Fighter Model 250 is the main starfighter of the Corellian Defense Force and CorSec. It was designed to serve as both a space superiority fighter and a patrol craft, and does both adequately without excelling at either.
+[P]It is a capable, well-built fighter, but its engines and shields are somewhat underpowered and it carries only a pair of linked laser cannons, which puts it at a disadvantage against faster or better-armed craft.
+[P][I]See also the HLAF-500 Starfighter.[i]</Description>
   <Source Page="108">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -23,7 +24,7 @@ The Light Attack Fighter Model 250 is the primary starfighter used by the Corell
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srShort</SensorRangeValue>
   <Crew>One pilot</Crew>
-  <EncumbranceCapacity>0</EncumbranceCapacity>
+  <EncumbranceCapacity>6</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables>Two days</Consumables>
   <Silhouette>3</Silhouette>

@@ -3,10 +3,11 @@
   <Key>M12KIM</Key>
   <Name>M12-L Kimogila Heavy Starfighter</Name>
   <Description>[H3]M12-L Kimogila Heavy Starfighter[h3]
-A long-range, multipurpose starfighter more durable than most craft used by the cartels, the Kimogila is the product of a contract between the Hutts and MandalMotors to design and build a ship to meet the kajidics' needs. The result was the M12-L Kimogila, a robust, heavily armed and armored starfighter able to fill the role of patrol ship, space superiority fighter, or attack craft. Though not as compact or nimble as earlier vessels built by MandalMotors for the Hutt kajidics, the Kimogila's strength, flexibility, and sheer firepower make it a match for virtually any other starfighter in the galaxy and a favorite of many freelance mercenaries, privateers, and wandering blades for hire.
-[P][I]Note: Proton torpedo can be swapped with a concussive missile launcher.[i]</Description>
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy starfighter[BR][B]Operators:[b] Hutt kajidics; mercenaries; privateers
+[P]MandalMotors built the M12-L Kimogila under contract to the Hutts, to meet the needs of the kajidics. It is a long-range, multi-purpose starfighter, tougher than most cartel craft, heavily armed and armoured, and able to serve as a patrol ship, space superiority fighter, or attack craft. It is less compact and nimble than earlier MandalMotors designs for the Hutts, but its toughness, flexibility, and firepower let it match almost any other starfighter, and it is a favourite of freelance mercenaries, privateers, and other blades for hire.
+[P][I]The printed armament offers either a proton torpedo launcher or a concussion missile launcher. This configuration uses proton torpedoes; see M12-L Kimogila Heavy Starfighter (Concussion Missiles) for the other version.[i]</Description>
   <Source Page="60">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -88,11 +89,19 @@ A long-range, multipurpose starfighter more durable than most craft used by the 
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
+        </Quality>
+      </Qualities>
       <Key>PTL</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
   <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="52">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

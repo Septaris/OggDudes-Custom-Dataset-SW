@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>MISTHUNTER</Key>
+  <Name>Mist Hunter</Name>
+  <Description>[H3]Mist Hunter[h3]
+[B]Manufacturer:[b] Byblos Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Bounty hunter's transport[BR][B]Operators:[b] Zuckuss, 4-LOM
+[P]The Mist Hunter is a G-1A starfighter owned by the bounty-hunting team of Zuckuss and the droid 4-LOM. The cabin is kept filled with the ammonia atmosphere Zuckuss needs to breathe, and the ship carries prison cells for captured targets.
+[P][I]The Mist Hunter holds up to three prisoners. Four of its hard points are occupied.[i]
+[P][B]Astrogation Droid Brain[b] — The brain can make or assist with Astrogation checks using Astrogation 3 and Intellect 0.</Description>
+  <Source Page="50">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Patrol Boat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>15</HullTrauma>
+  <SystemStrain>11</SystemStrain>
+  <HP>0</HP>
+  <Price>162900</Price>
+  <Rarity>10</Rarity>
+  <Consumables>One month</Consumables>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/gunner</Crew>
+  <EncumbranceCapacity>25</EncumbranceCapacity>
+  <Passengers>3</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Assault Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

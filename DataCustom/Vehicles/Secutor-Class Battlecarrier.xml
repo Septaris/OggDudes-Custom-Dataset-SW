@@ -3,12 +3,11 @@
   <Key>SECUTORCARR</Key>
   <Name>Secutor-Class Battlecarrier</Name>
   <Description>[H3]Secutor-Class Battlecarrier[h3]
-
-Perhaps the largest dedicated starhghter carrier a: the Imperial arsenal, the massive Secutor-class battlecarrier is an old design from the earliest days of the Imperial Navy. Ostensibly one of the many types of Star Destroyer, these multi-kilometer long vessels share more in common with the earlier Venator-class carriers of the Galactic Republic Navy than anything designed by Imperial Era KDY. Like all Star Destroyers, the Secutor-class has the instantly recognizable arrowhead-shaped hull with two gaping ventral hangar bays. Unique to this ship class is the command superstructure mounted amidships (rather than aft over the ion drives as it is on modern Star Destroyers), a feature that makes these big vessels stand out in ways beyond their size.
-
-[P]Derived from an earlier battlecruiser-class vessel, Secutor-class carriers are armed to the teeth with a wide variety of turbolasers, heavy ion cannons, ordnance launchers, and tractor beams. They are extremely heavily-armored and their shields can absorb a whole battlegroup's worth of damage with little effort. Within their cavernous hangars are two full wings of starfighters, 144 TIE-series fighters, and numerous shuttles and utility craft. In addition, Secutors carry the usual complement of Imperial Army walkers, troopers, armored fighting vehicles, and assorted materiel: enough to easily lay siege to eplanet. While they are relatively rare in the modern Imperial Navy, Secutor-class carriers and their attendant battlegroups still have a distressing tendency to appear when least expected to lay waste to a Rebel stronghold or to provide support to a beleaguered Imperial Navy battlegroup.</Description>
-  <Source Page="62">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Battlecarrier[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The enormous [I]Secutor[i]-class battlecarrier may be the biggest purpose-built starfighter carrier the Empire has, and its design goes back to the Imperial Navy's first days. Nominally one of the many types of Star Destroyer, these ships, several kilometres long, have more in common with the Republic Navy's earlier [I]Venator[i]-class carriers than with anything KDY designed in the Imperial era. Like all Star Destroyers, it has the instantly recognisable arrowhead-shaped hull with two huge ventral hangar bays. Unlike them, its command superstructure is amidships rather than aft above the ion drives, which makes these big ships stand out for more than their size.
+[P]Derived from an earlier battlecruiser design, it bristles with turbolasers, heavy ion cannons and tractor beams. Its armour is extremely thick, and its shields can soak up the fire of an entire battle group without much strain. Its cavernous hangars hold two full wings of fighters, 144 TIEs, plus many shuttles and utility craft, and it carries the usual Imperial Army complement of walkers, troops, armoured vehicles and supplies, enough to besiege a planet with ease. [I]Secutor[i]s are fairly rare in the modern Navy, but they and their battle groups still have an unwelcome habit of turning up when least expected to flatten a Rebel stronghold or support a hard-pressed Imperial battle group.</Description>
+  <Source Page="62-63">Stay on Target</Source>
+  <Custom>CustomItem</Custom>
   <Type>Battlecruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -27,9 +26,9 @@ Perhaps the largest dedicated starhghter carrier a: the Imperial arsenal, the ma
   <StarFighters>144 starfighters</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>40,000 officers, pilots, and enlisted</Crew>
+  <Crew>40,000 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>28000</EncumbranceCapacity>
-  <Passengers>140000</Passengers>
+  <Passengers>14000</Passengers>
   <Consumables>Two years</Consumables>
   <Silhouette>8</Silhouette>
   <Speed>2</Speed>
@@ -111,7 +110,7 @@ Perhaps the largest dedicated starhghter carrier a: the Imperial arsenal, the ma
         <Aft>false</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -222,13 +221,18 @@ Perhaps the largest dedicated starhghter carrier a: the Imperial arsenal, the ma
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
       <Retractable>false</Retractable>
-      <Qualities />
-      <Key>AFCML</Key>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONBATT</Key>
       <Count>5</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -280,4 +284,7 @@ Perhaps the largest dedicated starhghter carrier a: the Imperial arsenal, the ma
       <Count>12</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="142">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

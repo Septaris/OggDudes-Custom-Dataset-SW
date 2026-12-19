@@ -1,11 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>AIRSPEEDERARROW7</Key>
-  <Name>Arrow 7 Airspeeder</Name>
-  <Description>
-    [H3]Arrow 7 Airspeeder[h3]
-
-The Arrow-7 airspeeder is manufactured and sold by Aratech Repulsor Company. It requires one pilot to operate, and has room for three passengers. The back of the airspeeder contains enough room to mount a rack of blaster rifles.</Description>
+  <Name>Arrow-7 Airspeeder (Customized)</Name>
+  <Description>[H3]Arrow-7 Airspeeder (Customized)[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified civilian airspeeder[BR][B]Operators:[b] Arend Shen's agents
+[P]Arend Shen's agents use this modified Aratech Repulsor Company airspeeder. It carries a pilot and up to six passengers and has an aft-firing light repeating blaster that uses personal scale.</Description>
   <Source Page="87">Jewel of Yavin</Source>
   <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
@@ -24,7 +23,7 @@ The Arrow-7 airspeeder is manufactured and sold by Aratech Repulsor Company. It 
   <StarFighters />
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srNone</SensorRangeValue>
-  <Crew>One Pilot</Crew>
+  <Crew>One pilot</Crew>
   <EncumbranceCapacity>20</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Consumables />

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>WLO5TANK</Key>
+  <Name>WLO-5 Light Speeder Tank</Name>
+  <Description>[H3]WLO-5 Light Speeder Tank[h3]
+[B]Manufacturer:[b] Ubrikkian Ord Pedrovia[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Light infantry support tank[BR][B]Operators:[b] Planetary governments; private military concerns
+[P]The WLO-5 is an uncommon light infantry support tank made by Ubrikkian Ord Pedrovia, a subsidiary of Ubrikkian Transports. It was intended as an affordable, mass-produced light tank for planetary governments and private military firms, and it is well made for something so cheap. It has a squat, oval hull with a ram prow, two large thruster nacelles at the rear, and two short rear wings for stability at low speed. A simple UBR-14a reactor powers it, and most of its systems are off-the-shelf parts chosen to keep costs down. Sales were much lower than expected, and the line was discontinued after only a few years.
+[P]The WLO-5 has no shields. It is armed with two forward light blaster cannons and a heavy laser cannon in a top turret. The cramped crew compartment holds a pilot and two gunners, and the simple controls are easy to learn. Passengers can ride on the outside of the hull, which has many handholds for infantry.</Description>
+  <Type>Repulsor Tank</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>115000</Price>
+  <Rarity>7</Rarity>
+  <Crew>One pilot, two gunners</Crew>
+  <EncumbranceCapacity>18</EncumbranceCapacity>
+  <Passengers>4</Passengers>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <Armor>2</Armor>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Close</SensorRange>
+  <Source Page="66">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+  <SensorRangeValue>srClose</SensorRangeValue>
+</Vehicle>

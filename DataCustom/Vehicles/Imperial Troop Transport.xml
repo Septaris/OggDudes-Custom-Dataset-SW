@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>IMPTROOPTRANS</Key>
-  <Name>Imperial Troop Transport</Name>
-  <Description>[H3]Imperial Troop Transport[h3]
-The Imperial Troop Transport, sometimes called the Recon Troop Transport, is a large, heavy-duty landspeeder used to move stormtroopers, prisoners, and supplies among planetside locations. Its design is blocky and unassuming, with six racks on the sides
-that stormtroopers can ride into battle, embarking and disembarking quickly. Doors toward the front of each side lead into the cab, which seats a pilot, co-pilot, and commanding officer; the rear of the ITT
-features a cargo com partm ent which can be used to house additional stormtroopers, cargo, or even prisoners. The roof of the transport can also be loaded with additional cargo.
-[P]The ITT is heavily armored, durably constructed, and dead simple in design—it is effectively a floating box with racks on the sides. Its heavy-duty repulsor engines keep it steady at 10-20 centimeters above ground, whether lightly occupied or fully packed, emitting a distinct hum at all times. Because of its large size and low ground clearance, the ITT cannot deal with adverse terrain as well as walkers or smaller speeders, but it can reach a brisk 150 kilometers per
-hour in the open.</Description>
+  <Name>K79-S80 Imperial Troop Transport</Name>
+  <Description>[H3]K79-S80 Imperial Troop Transport[h3]
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armoured troop transport[BR][B]Operators:[b] Galactic Empire
+[P]Also known as the Recon Troop Transport, the Imperial Troop Transport is a big, heavy-duty landspeeder that carries stormtroopers, prisoners and supplies from place to place on a planet. It is blocky and plain, with six racks on the sides that stormtroopers ride into battle so they can get on and off quickly. A door at the front of each flank opens into the cab, where the pilot, co-pilot and commanding officer sit. A rear compartment can carry more troops, cargo or prisoners, and more cargo can be loaded on the roof.
+[P]It is heavily armoured, tough and extremely simple: essentially a floating box with racks on the sides. Its heavy-duty repulsors hold it steady 10 to 20 centimetres above the ground whether empty or fully loaded, with a constant distinctive hum. Its size and low ground clearance make it worse on rough terrain than walkers or smaller speeders, but in the open it can reach a brisk 150 kilometres per hour.
+[P]ITTs serve as armoured personnel carriers and prisoner transports and can also haul bulk cargo. They are common throughout Imperial territory, including some that have been abandoned. In an encounter, an ITT can block the characters' path, carry an opposing squad or become a vehicle the characters capture and use.
+[P][I]The passenger capacity includes 10 inside and six on the exterior racks.[i]</Description>
   <Source Page="59">Forged in Battle</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Armored Transport</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -20,7 +20,7 @@ hour in the open.</Description>
   <MaxAltitude>5 meters</MaxAltitude>
   <Crew>One pilot, one co-pilot, one commander</Crew>
   <EncumbranceCapacity>55</EncumbranceCapacity>
-  <Passengers>10</Passengers>
+  <Passengers>16</Passengers>
   <Silhouette>3</Silhouette>
   <Speed>2</Speed>
   <Handling>-2</Handling>
@@ -33,8 +33,30 @@ hour in the open.</Description>
         <Fore>true</Fore>
       </FiringArcs>
       <Location>Forward</Location>
-      <Key>LASERLT</Key>
+      <Key>BLASTCANLT</Key>
       <Count>2</Count>
     </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Unspecified</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Sources>
+    <Source Page="13">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

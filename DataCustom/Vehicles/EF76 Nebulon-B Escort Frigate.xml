@@ -2,21 +2,22 @@
 <Vehicle>
   <Key>EF76</Key>
   <Name>EF76 Nebulon-B Escort Frigate</Name>
-  <Description>
-    [H3]EF76 Nebulon-B Escort Frigate[h3]
-
-Kuat Drive Yards' Nebulon-B frigates were designated escort frigates by the Imperial Navy, and typically assigned to roles such as convoy escort, scouting, and picket duties. Long and deceptively fragile-looking, these vessels consist of a multi-deck forward section mated to a bulky aft engineering section by a single thin spar, and carry a surprising amount of weaponry for their size including a dozen turbolasers, numerous light laser cannons, and even a trio of tractor beams. Along with the energy weapons, those frigates in Imperial service carry two squadrons of twelve TIE fighters. Along with their heavy armor and sturdy shields, this makes Nebulon-B frigates formidable opponents.</Description>
+  <Description>[H3]EF76 Nebulon-B Escort Frigate[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Escort frigate[BR][B]Operators:[b] Imperial Navy
+[P]The Imperial Navy classes Kuat Drive Yards' Nebulon-B frigates as escort frigates and normally uses them for convoy escort, scouting, and picket duty. They are long and look fragile: a multi-deck forward section joined to a bulky rear engineering section by a single thin spar. They are heavily armed for their size, with a dozen turbolasers, many light laser cannons, and three tractor beams. In Imperial service they also carry two squadrons of twelve TIE fighters, and together with heavy armour and strong shields this makes them dangerous opponents.
+[P][I]The frigate's encumbrance capacity of 4,000 depends on its configuration.[i]
+[P][B]Source discrepancy:[b] The tractor beams reach Short range in Starships and Speeders. Edge of the Empire and Age of Rebellion list Medium.</Description>
   <Sources>
     <Source Page="268">Edge of the Empire Core Rulebook</Source>
-    <Source Page="278">Age of Rebellion Core Rulebook</Source>
+    <Source Page="278-279">Age of Rebellion Core Rulebook</Source>
+    <Source Page="114">Starships and Speeders</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
   <Crew>920 Officers, Pilots, and Enlisted Crew</Crew>
-  <Starfighters>Twenty-Four Starfighters</Starfighters>
   <EncumbranceCapacity>4000</EncumbranceCapacity>
   <Passengers>75</Passengers>
   <Consumables>Two Years</Consumables>
@@ -146,4 +147,5 @@ Kuat Drive Yards' Nebulon-B frigates were designated escort frigates by the Impe
       </FiringArcs>
     </VehicleWeapon>
   </VehicleWeapons>
+  <StarFighters>24 starfighters</StarFighters>
 </Vehicle>

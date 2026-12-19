@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TIEADVANCEDX1</Key>
+  <Name>TIE Advanced x1</Name>
+  <Description>[H3]TIE Advanced x1[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Advanced starfighter[BR][B]Operators:[b] Galactic Empire
+[P]The TIE Advanced x1 builds on what Sienar Fleet Systems learned developing the v1. It keeps the v1's shields, armour and hyperdrive, but its longer fuselage carries larger solar panels, making it faster and more manoeuvrable than the v1 and almost every other TIE.
+[P]The prototype went to Darth Vader, who had several systems added, including life support that works with his armour. His success with it led the Empire to put the x1 into wider production for flight barons and a few elite squadrons, whose pilots are closely vetted by the Imperial Security Bureau for loyalty.
+[P][B]Darth Vader's prototype[b] — His unique life-support integration occupies the fighter's one hard point. While Vader pilots it, increase handling by 1, system strain threshold by 2, and give every mounted weapon Accurate 1.</Description>
+  <Source Page="60">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>6</Speed>
+  <Handling>3</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>3</Armor>
+  <HullTrauma>8</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <HP>1</HP>
+  <Price>180000</Price>
+  <Rarity>8</Rarity>
+  <Consumables>One week</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>4</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>10</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>12</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>CML</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

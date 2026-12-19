@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>SELTISS2</Key>
   <Name>Seltiss-2 Caravel</Name>
-  <Description>[H3]Ubrikkian Industries Seltiss-2 Caravel[h3]
-
-A high-end pleasure yacht with an equally high pricetag, the Seltiss-2 Caravel has enjoyed such success among the Hutts that it is unofficially known as the Hutt Caravel. Designed to look like a space-going sail barge, this craft is opulently appointed, finished in greel wood, chall-crystal, and aurodium. Usually not equipped with a hyperdrive, most of these vessels shuttle their owners and their courtiers between Nal Hutta and Nar Shaddaa, though some Hutts add hyperdrives to convert the caravel into an interstellar pleasure yacht. These ships come with discreet laser cannons that retract behind concealed armored plates when not in use, and many Hutts add custom defenses and hidden weapons within the corridors. In the event of an emergency, the main cabin can actually eject from the body of the ship, acting as a life boat for the owner and his closest hangers-on, though there are no additional life pods aboard (after all, a Hutt can always find new servants).</Description>
+  <Description>[H3]Seltiss-2 Caravel[h3]
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Pleasure yacht[BR][B]Operators:[b] Hutts
+[P]The Seltiss-2 is a high-end pleasure yacht with a price to match. It has sold so well among the Hutts that it is unofficially called the Hutt Caravel. Designed to look like a sail barge in space, it is lavishly fitted out with greel wood, chall-crystal and aurodium. Most have no hyperdrive and carry their owners and courtiers between Nal Hutta and Nar Shaddaa, though some Hutts add a hyperdrive to turn it into an interstellar yacht. It comes with discreet laser cannons that retract behind hidden armoured plates when not in use, and many Hutts add their own defences and hidden weapons in the corridors. In an emergency the main cabin can eject from the hull as a lifeboat for the owner and their closest hangers-on. There are no other escape pods aboard; after all, a Hutt can always find new servants.</Description>
   <Source Page="115">Lords of Nal Hutta</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Transport</Type>
   <Categories>
     <Category>Starship</Category>
@@ -30,7 +30,7 @@ A high-end pleasure yacht with an equally high pricetag, the Seltiss-2 Caravel h
   <EncumbranceCapacity>200</EncumbranceCapacity>
   <Passengers>12</Passengers>
   <Consumables>One month</Consumables>
-  <Silhouette>5</Silhouette>
+  <Silhouette>4</Silhouette>
   <Speed>3</Speed>
   <Handling>-1</Handling>
   <DefFore>2</DefFore>

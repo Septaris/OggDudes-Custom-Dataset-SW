@@ -2,17 +2,16 @@
 <Vehicle>
   <Key>PPB</Key>
   <Name>PPB Pocket Patrol Boat</Name>
-  <Description>
-    [H3]PPB Pocket Patrol Boat[h3]
-
-A peculiar vessel, CEC's Pocket Patrol Boat is really an oversized starfighter designed for long-range, intersystem patrol duty. Used primarily by the Corellian Defense Force, the PPB can be found throughout the Corellian Sector, patrolling and policing the space lanes. Equipped with sophisticated sensors, the fast and relatively maneuverable PPB can overtake most free traders and blockade runners. The PPB's speed comes at the cost of armor, leaving it vulnerable to starfighters and well-armed attack craft.
-
-[P]Mounted in a turret atop the small PPB is a Taim Bak heavy laser cannon, which gives the patrol boat a powerful punch for a ship of its size. Unfortunately, the power requirements of this weapon on a starfighter's power plant means it has a hefty recharge time. While useful against light and medium freighters, this high-powered, slow-firing armament is far less effective against starhghters. This limitation hates one quite a bit to establish the PPB as a "second-rate" starfighter when compared to other vessels.</Description>
+  <Description>[H3]PPB Pocket Patrol Boat[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Intersystem patrol craft[BR][B]Operators:[b] Corellian Defense Force
+[P]CEC's Pocket Patrol Boat is an odd craft: really an oversized starfighter built for long-range intersystem patrol. Used mainly by the Corellian Defense Force, it can be found all over the Corellian sector patrolling and policing the space lanes. With sophisticated sensors, the fast and fairly manoeuvrable PPB can catch most free traders and blockade runners. Its speed comes at the cost of armour, leaving it vulnerable to starfighters and well-armed attack craft.
+[P]A turret on top of the small boat holds a Taim &amp; Bak heavy laser cannon, which hits very hard for a ship its size. Unfortunately, the gun demands so much of a starfighter-sized power plant that it takes a long time to recharge. That high-powered, slow-firing gun is useful against light and medium freighters but much less effective against starfighters, which has done a lot to give the PPB a reputation as a second-rate starfighter.</Description>
   <Source Page="109">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
@@ -24,7 +23,7 @@ A peculiar vessel, CEC's Pocket Patrol Boat is really an oversized starfighter d
   <StarFighters />
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>Onen pilot, one sensor officer/gunner</Crew>
+  <Crew>One pilot, one sensor officer/gunner</Crew>
   <EncumbranceCapacity>12</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables>Two weeks</Consumables>
@@ -47,13 +46,18 @@ A peculiar vessel, CEC's Pocket Patrol Boat is really an oversized starfighter d
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Dorsal</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>LASERHVY</Key>
       <Count>1</Count>
     </VehicleWeapon>

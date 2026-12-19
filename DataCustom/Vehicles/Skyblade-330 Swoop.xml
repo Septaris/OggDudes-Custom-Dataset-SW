@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SKYBLADE330</Key>
+  <Name>Skyblade-330 Swoop</Name>
+  <Description>[H3]Skyblade-330 Swoop[h3]
+[B]Manufacturer:[b] Caelli-Merced Repulsorcraft[BR][B]Role:[b] High-altitude racing swoop[BR][B]Operators:[b] Swoop racers; sky pirates; mercenaries
+[P]The Skyblade-330 is a high-performance, high-altitude racing swoop from relative newcomer Caelli-Merced Repulsorcraft. It is large for a swoop and looks so much like Aratech's 74-series speeder bikes that Aratech's legal department is asking where C-MR's designers got the idea. Long and lean, it is little more than a powerful ion turbine with controls and a seat attached, using conventional control surfaces fore and aft backed by a proprietary repulsorlift system. The open saddle offers little comfort or safety, and it is hard to master. That does not stop it being popular with some swoop racers and sky pirates.</Description>
+  <Source Page="18">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Swoop</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>4</Speed>
+  <HullTrauma>3</HullTrauma>
+  <SystemStrain>3</SystemStrain>
+  <HP>3</HP>
+  <Price>4800</Price>
+  <Rarity>4</Rarity>
+  <MaxAltitude>350 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>5</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+</Vehicle>

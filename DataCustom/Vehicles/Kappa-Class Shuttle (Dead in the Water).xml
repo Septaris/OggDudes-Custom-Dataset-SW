@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>KAPPASHUTKIT</Key>
+  <Name>Kappa-Class Shuttle (Dead in the Water)</Name>
+  <Description>[H3]Kappa-Class Shuttle (Dead in the Water)[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] General-purpose shuttle[BR][B]Operators:[b] Galactic Republic; Galactic Empire; Rebel Alliance
+[P]The Kappa-class shuttle is an older general-purpose design, used through the Clone Wars and into the Empire's first years. It can perform escort, logistics, and combat drop duties, and it is still effective even though newer, specialised shuttles have replaced it. The Shadow Raptor's aft hangar holds six of them.
+[P][B]Shuttle Pods:[b] The rear vehicle bay holds two ISP-6 shuttle pods, each of which can launch as a maneuver.</Description>
+  <Source Page="20">Age of Rebellion Game Master's Kit</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Shuttle</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>25</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <HP>2</HP>
+  <Price>80000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>Two months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>18</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, and two gunners</Crew>
+  <EncumbranceCapacity>150</EncumbranceCapacity>
+  <Passengers>40</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>AUTOBLAST</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>Two silhouette 2 support vehicles</StarFighters>
+</Vehicle>

@@ -3,15 +3,17 @@
   <Key>L2783</Key>
   <Name>L-2783 Deep Space Recovery Vessel</Name>
   <Description>[H3]L-2783 Deep Space Recovery Vessel[h3]
-Starships of all types and sizes can encounter trouble anywhere in the galaxy. Much like planetside recovery service craft, the L-2783 can travel to  a remot site to repair, or recover a damaged starship, sometimes as salvage. Based on a bulk cargo capital ship, the cavernous cargo hold of the L-2783 is capable of containing and carrying ships and debris up to the size of an old-style cruiser. Powerful tractor beams pull in ships or wreckage as needed. and the hold can be partitioned off by enormous force feilds. The tractor beam can tow smaller craft at sublight speeds.
-[P]A small fleet of twin seated scavenger pods operate from an aft-facing hanger bay. The pods are armed with plasma cutters and clamps, enabling them to retrieve smaller objects and deposit them into L-2783's pair of large dorsal holds. An array of repair shops and supply vaults allow the ship to make repairs to other craft vessel when needed. The L-2783 comes standard with minimal weaponry, but its strong shields protect it from pirates and aggressive scavengers. A regular crew can reach into the hundreds, though it can operate with a skeleton crew of twenty-five.
-[P]Over the years, many scavengers have converted the L-2783 to be full-time salvage craft, making their living by harvesting materials from wrecks new and old. A few Outer Rim crime lords and mercenary groups have refitted these vessels as small cariers, which also requires substantial upgrades to weaponry and shielding. Pirates occasionally use ships of this model to waylay and abscond with entire freighters, using the pods as makeshift assault craft, though they are easy targets for any serious military vessel. A few true entrepreneurs use L-2783s as massive mobile repair centers, regularly servicing orbital space stations and deep space outposts, and even carrying out in-flight repairs.</Description>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Deep-space recovery and salvage vessel[BR][B]Operators:[b] Recovery services, scavengers, Outer Rim crime lords and mercenaries, pirates
+[P]Starships of every size can run into trouble anywhere in the galaxy. Much like recovery vehicles on a planet's surface, the L-2783 goes out to remote locations to repair a damaged ship or haul it back, sometimes claiming it as salvage. Its design comes from a bulk cargo capital ship, and the enormous hold can swallow ships and wreckage as large as an old-style cruiser. Powerful tractor beams pull in ships or wreckage as needed, the hold can be divided by enormous force fields, and the tractor beam can tow smaller craft at sublight speeds.
+[P]A small fleet of two-seat scavenger pods works from an aft-facing hangar. Armed with plasma cutters and clamps, they collect smaller objects and drop them into the ship's two large dorsal holds. Repair shops and supply vaults let it repair other craft when needed. It comes with very few weapons as standard, but its strong shields protect it from pirates and aggressive scavengers. Fully crewed it carries hundreds, but twenty-five people are enough to keep it running.
+[P]Over the years many scavengers have turned L-2783s into full-time salvage ships, making a living stripping wrecks old and new. A few Outer Rim crime lords and mercenary groups have refitted them as small carriers, which needs major upgrades to weapons and shields. Pirates have been known to use them to waylay entire freighters and haul them away, turning the pods into improvised assault craft, although any real warship makes short work of them. A few real entrepreneurs use them as huge mobile repair centres, regularly servicing orbital stations and deep-space outposts and even making repairs in flight.</Description>
   <Source Page="64">Special Modifications</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Bulk Cruiser</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
   </Categories>
   <HP>7</HP>
   <Price>6500000</Price>
@@ -20,7 +22,7 @@ Starships of all types and sizes can encounter trouble anywhere in the galaxy. M
   <HyperdriveBackup>15</HyperdriveBackup>
   <StarFighters>50 maintenance/scavenger pods, 4 cargo shuttles</StarFighters>
   <NaviComputer>true</NaviComputer>
-  <SensorRangeValue>srNone</SensorRangeValue>
+  <SensorRangeValue>srLong</SensorRangeValue>
   <Crew>100 officers and crew</Crew>
   <EncumbranceCapacity>5000</EncumbranceCapacity>
   <Passengers>100</Passengers>
@@ -54,6 +56,7 @@ Starships of all types and sizes can encounter trouble anywhere in the galaxy. M
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Port</Location>
+      <Qualities><Quality><Key>BREACH</Key><Count>2</Count></Quality><Quality><Key>SLOWFIRING</Key><Count>1</Count></Quality></Qualities>
       <Key>LASERMED</Key>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -65,15 +68,17 @@ Starships of all types and sizes can encounter trouble anywhere in the galaxy. M
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Starboard</Location>
+      <Qualities><Quality><Key>BREACH</Key><Count>2</Count></Quality><Quality><Key>SLOWFIRING</Key><Count>1</Count></Quality></Qualities>
       <Key>LASERMED</Key>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Location>Ventral</Location>
       <Key>TRACTHVY</Key>
     </VehicleWeapon>
   </VehicleWeapons>
-  <SensorRange>No Sensors</SensorRange>
+  <SensorRange>Long</SensorRange>
 </Vehicle>

@@ -2,15 +2,15 @@
 <Vehicle>
   <Key>GYMSNOR4</Key>
   <Name>Gymsnor-4 Light Freighter</Name>
-  <Description>[H3]Corellispace Gymsnor-4 Light Freighter[h3]
-
-The Gymsnor-4 was CorelliSpace's fourth and final model in its light freighter series. A radical redesign from previous models, the Gymsnor-4 is a flying wing with a cockpit (which, like that of its predecessor, can separate and act as an escape pod) attached to the body by a narrow neck, giving the vessel an appearance resembling a mynock, something not lost on most spacers. Despite boasting several significant improvements over its predecessor, the Gymsnor-4 never managed to make a large impact on the light freighter market, spelling the end for CorelliSpace's aspirations to challenge CEC. While few Gymsnor-4 freighters can be found outside of Corellian space, the pilots and traders who operate them tend to view the ships fondly.
-
-[H4]Modular Cockpit[h4]
-As an action, the pilot may disconnect the cockpit, abandoning the rest of the vessel.  The craft's silhouette becomes 2 and its encumbrance capacity becomes 10.  Anything in the back of the ship (potentially including systems and attachments) is left behind.</Description>
+  <Description>[H3]Gymsnor-4 Light Freighter[h3]
+[B]Manufacturer:[b] CorelliSpace[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Corellian traders
+[P]The Gymsnor-4 was CorelliSpace's fourth and last light freighter. It was a radical redesign: a flying wing with a cockpit on a narrow neck, which, like its predecessor's, can separate and act as an escape pod. The result looks like a mynock, which most spacers notice.
+[P]Despite several major improvements over the Gymsnor-3, it never made much impact on the light freighter market, and that ended CorelliSpace's hopes of challenging CEC. Few Gymsnor-4s are found outside Corellian space, but the pilots and traders who fly them tend to be fond of them.
+[P][B]Modular Cockpit:[b] As an action, the pilot may detach the cockpit and abandon the rest of the ship. The craft becomes silhouette 2 with an encumbrance capacity of 10. Anything in the rest of the ship, possibly including systems and attachments, is left behind.
+[P][I]See also the Gymsnor-3 Light Freighter.[i]</Description>
   <Source Page="59">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

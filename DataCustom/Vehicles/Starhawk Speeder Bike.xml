@@ -3,11 +3,12 @@
   <Key>STARHAWKSPEED</Key>
   <Name>Starhawk Speeder Bike</Name>
   <Description>[H3]Starhawk Speeder Bike[h3]
-
-A tried and true design, the Ikas-Adno Starhawk speeder bike is popular throughout the galaxy, utilized by everyone from smugglers and swoop gangs to merchants and moisture farmers. Rugged and reliable, Starhawks appeal to those who desire a powerful speeder bike as well as those looking for a relatively inexpensive workhorse. Though technically classified as a speeder bike, the Starhawk's powerful engine pushes it into the swoop category, though it is unable to achieve the altitude of most swoops. The Starhawk has an unusual feature: it can be fitted with a sidecar, allowing it to carry an additional passenger or transport extra cargo. The speeder bike also comes equipped with a rear tractor beam coupler to allow it to tow a repulsorsled for even more cargo capacity.</Description>
+[B]Manufacturer:[b] Ikas-Adno[BR][B]Role:[b] Speeder bike[BR][B]Operators:[b] Smugglers; swoop gangs; merchants; moisture farmers
+[P]The Ikas-Adno Starhawk is a proven design that is popular across the galaxy with everyone from smugglers and swoop gangs to merchants and moisture farmers. It is rugged and reliable, attracting both riders who want a powerful bike and those who want an inexpensive workhorse. Its strong engine puts it close to swoop territory, although it cannot reach the altitude of most swoops.
+[P]The Starhawk can be fitted with a sidecar to carry an extra passenger or more cargo. It also has a rear tractor beam coupler for towing a repulsorsled.</Description>
   <Source Page="53">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Landspeeder</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Swoop</Type>
   <Categories>
     <Category>Land Vehicle</Category>
   </Categories>

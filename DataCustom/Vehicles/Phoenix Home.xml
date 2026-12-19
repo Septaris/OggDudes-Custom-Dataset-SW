@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>PHOENIXHOME</Key>
+  <Name>Phoenix Home</Name>
+  <Description>[H3]Phoenix Home[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Command ship (converted Pelta-class frigate)[BR][B]Operators:[b] Rebel Alliance (Phoenix fleet, Commander Sato)
+[P]Phoenix Home is an Alliance command ship converted from a Clone Wars-era Pelta-class frigate. Peltas are versatile, modular sub-capital ships that served the Republic Navy as pickets, light assault ships, escorts, freighters, and hospital ships. Phoenix Home keeps the standard long, flat hull with a horizontal cylindrical command deck in the bow, two variable-geometry wings aft, and one large drive thruster ringed by smaller vectored thrusters.
+[P]Standard Peltas are unarmed, but Phoenix Home has been refitted with light turbolasers, point defence lasers, and tractor beams, and its shields are stronger than stock. It has also been modified to carry a demi-squadron of starfighters: Phoenix Squadron's A-wings launch from a forward hangar, and each pilot's berth is next to their fighter. The conversion has made it a capable command ship, able to fight light warships and nearly immune to anything short of a starfighter squadron attack, and the Alliance hopes to give more frigates the same "Phoenix conversion." It usually operates near the Lothal sector under Commander Sato.</Description>
+  <Source Page="121">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Frigate</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>6</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>3</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>65</HullTrauma>
+  <SystemStrain>55</SystemStrain>
+  <HP>2</HP>
+  <Price>7265000</Price>
+  <Rarity>9</Rarity>
+  <Consumables>Five months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>16</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>900 officers and enlisted crew</Crew>
+  <EncumbranceCapacity>5400</EncumbranceCapacity>
+  <Passengers>200</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>Eight starfighters</StarFighters>
+</Vehicle>

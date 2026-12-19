@@ -3,12 +3,13 @@
   <Key>V19BDART</Key>
   <Name>V-19b Dart Personal Flyer</Name>
   <Description>[H3]V-19b Dart Personal Flyer[h3]
-Once a mainstay of military forces across the galaxy, the V-19 Torrent was eventually replaced by more versatile and heavily armored starfightsers, and the V-19 fell out of use in all but the poorest, most backwater systems. Eventually, even the most disadvantaged systems replaced their Torrents with more modern fighters, and these beautiful ships were left behind. However, some enterprising aftermarket corporations refurbished the fighters, removing their weapon systems and upgrading their navicomputers and sensor suites, and marketed them as fast, inexpensive courier ships.
-[P]With its forward-percherd, for-and-after cockpit, the V-19b's distinctive thin hull is often perceived as cramped, even without the two passengers the official manifests claim it can hold. Emergency gear, rations, and very limited storage space occupy the oddly shaped spaces in and around the turbine engines housed in a flaring cowl at the rear of the ship. Its thick, short wings (more vanes housing its repulsor lift generators than actual control surfaces) contributed to the ship's nickname as well as its reputation for poor handling in thicker atmospheres.
-[P]When one is searching for a means of transportation that will be able to penetrate a hostile system, anything from a tense border situation to an active war zone, the V-19b Dart is a perfect choice. With the handling and armor of a fighter, this ship will be able to withstand nearly anything the galaxy can throw at it, delivering its crew with a minimum of fuss. The repurposed V-19b Dart Personal Flyer is ideal when timing is critical, danger is high, and the need is great for an envoy or small party to arrive safely.</Description>
-  <Source Page="60">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Starfighter</Type>
+[B]Manufacturer:[b] Slayn &amp; Korpil (refurbished by aftermarket firms)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Courier and personal flyer[BR][B]Operators:[b] Couriers, envoys
+[P]The V-19 Torrent was once widely used by military forces across the galaxy but was eventually replaced by more capable and better-armoured starfighters, surviving only in the poorest backwater systems until even they replaced it. Some enterprising aftermarket companies then refurbished the old fighters, removing their weapons, upgrading their navicomputers and sensors, and selling them as fast, cheap courier ships.
+[P]The fore-and-aft cockpit sits far forward on the thin hull, which feels cramped even without the two passengers the official documents say it can carry. Emergency gear, rations and a little storage fill the awkward spaces around the turbine engines in the flared cowling at the rear. Its short, thick wings, which are more vanes housing the repulsorlift generators than true control surfaces, helped give it its nickname and its reputation for poor handling in thick atmospheres.
+[P]For getting into a hostile system, whether a tense border or an active war zone, the V-19b Dart is a good choice. With a fighter's handling and armour it can survive almost anything and get its crew through with little fuss, making it ideal when timing is critical, the danger is high and an envoy or small party must arrive safely.</Description>
+  <Source Page="60-61">Disciples of Harmony</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Fighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>

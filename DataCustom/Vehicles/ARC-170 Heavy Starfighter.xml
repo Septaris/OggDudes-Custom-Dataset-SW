@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ARC170STAR</Key>
+  <Name>ARC-170 Heavy Starfighter</Name>
+  <Description>[H3]ARC-170 Heavy Starfighter[h3]
+[B]Manufacturer:[b] Incom Corporation and Subpro Corporation[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Heavy starfighter for armed reconnaissance, attack, and anti-ship missions[BR][B]Operators:[b] Republic Navy
+[P]Incom's Aggressive ReConnaissance-170, developed together with Subpro, is the Republic Navy's main heavy starfighter. It is a large, square-shouldered ship built for long-range armed reconnaissance, attack, and anti-ship missions. Like other Incom designs of the period, it has a long, narrow fuselage with large engine nacelles mounted at the rear. The nacelles hold its ion engines and support the S-foils, which split into three to improve handling in atmosphere and shed heat from the engines.
+[P]The three-seat cockpit runs most of the length of the fighter. The pilot sits at the front, the co-pilot in the middle handles electronics and weapons, and a gunner faces backwards at the rear. An astromech socket between the middle and rear seats takes most common astromech droids for in-flight maintenance or backup hyperspace navigation.
+[P]The ARC-170 is heavily armoured for its class and protected by a triple-redundant shield system. It is armed with wingtip medium laser cannons, forward proton torpedo tubes, and rear-facing lasers.</Description>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>180000</Price>
+  <Rarity>5</Rarity>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>1.5</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one gunner, one astromech droid</Crew>
+  <EncumbranceCapacity>30</EncumbranceCapacity>
+  <Consumables>One month</Consumables>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>18</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <Starship>true</Starship>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Wingtip</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>PTL</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Long</SensorRange>
+  <Source Page="70">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

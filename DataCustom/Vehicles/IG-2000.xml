@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>IG2000</Key>
+  <Name>IG-2000</Name>
+  <Description>[H3]IG-2000[h3]
+[B]Manufacturer:[b] Trilon Inc. (modified by IG-88)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Bounty hunter's patrol craft[BR][B]Operators:[b] IG-88
+[P]The IG-2000 is a Trilon Aggressor-class patrol boat that the assassin droid IG-88 rebuilt for his own use. He fitted it with a far larger engine taken from a Nebulon-B frigate, which gives it speed well beyond a standard Aggressor.
+[P]The ship carries prison cells and a stasis pod for holding captured bounties, an FX-series medical droid to keep them alive, and spare droid brains in place of crew.
+[P][B]Droid Brains[b] — The ship has a rating of 0 in all characteristics and Astrogation 4, Computers 4, Gunnery 4, and Piloting (Space) 4. It can take vehicle actions or maneuvers and assist on checks. In structured play it receives a full turn immediately after its pilot each round. If both tractor beams lock onto the same target, upgrade the Piloting check to break free twice.
+[P][B]Safety Limiters[b] — As a maneuver, the pilot can switch off the safety limiters and inertial dampers, changing handling to +3. Each pilot-only maneuver then causes each character aboard to suffer 3 strain. Droids, and characters with four or more cybernetic enhancements at the GM's discretion, suffer 1 strain instead.</Description>
+  <Source Page="40">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Patrol Boat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>6</Speed>
+  <Handling>-1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>31</HullTrauma>
+  <SystemStrain>14</SystemStrain>
+  <HP>0</HP>
+  <Price>203100</Price>
+  <Rarity>10</Rarity>
+  <Consumables>Three months</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>15</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one droid brain autopilot, one gunnery droid brain, one medical droid</Crew>
+  <EncumbranceCapacity>20</EncumbranceCapacity>
+  <Passengers>8</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="3" available="0" basis="Starships and Speeders p40: 3 (0 available); modifications not itemised" />
+</Vehicle>

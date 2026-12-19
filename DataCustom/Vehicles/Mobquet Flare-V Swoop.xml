@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>FLAREVSWOOP</Key>
-  <Name>Mobquet Flare-V Swoop</Name>
-  <Description>
-      [H3]Mobquet Flare-V Swoop[h3]
-The Mobquet Flare-V is among the fastest swoops on the market, and it is notoriously difficult to pilot. As this combination makes for a highly dangerous vehicle, the Flare-V is generally used only by gangs and truly reckless thrill-seekers. </Description>
+  <Name>Mobquet Flare-V Swoop Bike</Name>
+  <Description>[H3]Mobquet Flare-V Swoop Bike[h3]
+[B]Manufacturer:[b] Mobquet Swoops and Speeders[BR][B]Role:[b] Swoop[BR][B]Operators:[b] Swoop gangs; thrill-seekers
+[P]The Mobquet Flare-V is one of the fastest swoops available and is notoriously hard to pilot. Because this makes it very dangerous, it is mostly used by gangs and reckless thrill-seekers. Lor Keln, leader of the Crimson Kreehawks, rides one.</Description>
   <Source Page="58">Chronicles of the Gatekeeper</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>400 meters</MaxAltitude>
   <SensorRangeValue>srNone</SensorRangeValue>
-  <Crew>One Pilot</Crew>
+  <Crew>One pilot</Crew>
   <EncumbranceCapacity>3</EncumbranceCapacity>
   <Passengers>1</Passengers>
   <Silhouette>2</Silhouette>

@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>MC80STARCRUIS</Key>
   <Name>MC80 Liberty Type Star Cruiser</Name>
-  <Description>
-    [H3]MC80 Liberty Type Star Cruiser[h3]
-
-Long and sleek with a decidedly bulbous, organic silhouette, these lovely vessels are among the few heavy line of battle ships possessed by the Rebel Alliance. Produced by Mon Calamari Shipyards, the MC80 ships were initially designed as long range exploration or pleasure craft, civilian vessels designed to cruise the stars for knowledge or carry passengers in luxury and style. Each one is unique, hand-crafted by talented Mon Calamari shipwrights to exacting specifications. Rivaling the Imperial II-class Star Destroyers in length and mass, these ships fell into the hands of the Alliance as the Mon Calamari people were liberated from their Imperial oppressors. Sturdy, well-built, and over-engineered, they were designed to stand up to the rigors of constant interstellar travel, a type of shipbuilding that took surprisingly well to combat roles.
-
-[P]Beneath the graceful, rolling lines of their hull plates, these ships mount a frightful array of heavy weapons, and their firepower and thickly armored hulls have taken more than one Imperial battlegroup by surprise. In addition to their firepower, MC80 ships also carry up to ten squadrons of fighters, along with numerous shuttles, landing ships, and utility craft. Extremely powerful and versatile, they are also difficult to maintain, as they are all unique and there is hardly any component commonality between ships. This fact more than anything causes the Alliance to show caution in how and where they deploy these vessels, as each one is nearly irreplaceable. </Description>
-  <Source Page="284">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]MC80 Liberty Type Star Cruiser[h3]
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy star cruiser[BR][B]Operators:[b] Rebel Alliance
+[P]Long and smooth, with a rounded, organic shape, the MC80 cruisers are among the few heavy battleships the Rebel Alliance has. Mon Calamari Shipyards first built them as civilian ships for long-range exploration or luxury travel. Each one is unique, handcrafted by skilled Mon Calamari shipwrights to exacting standards.
+[P]They rival Imperial II-class Star Destroyers in length and mass, and they came to the Alliance as the Mon Calamari freed themselves from Imperial rule. They are sturdy, well built and over-engineered to withstand constant interstellar travel, a style of construction that turned out to suit combat surprisingly well.
+[P]Beneath their smooth, flowing hull plates they carry a fearsome array of heavy weapons, and their firepower and thick armour have surprised more than one Imperial battlegroup. They can also carry up to ten fighter squadrons along with shuttles, landing craft and utility vessels.
+[P]They are powerful and adaptable but hard to maintain, because each ship is unique and few parts are shared between them. This, more than anything, makes the Alliance careful about how and where it uses them, since each one is nearly irreplaceable.</Description>
+  <Source Page="284-285">Age of Rebellion Core Rulebook</Source>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Star Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -26,7 +26,7 @@ Long and sleek with a decidedly bulbous, organic silhouette, these lovely vessel
   <StarFighters>36 starfighters</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>5400 officers, pilots, and enlisted</Crew>
+  <Crew>5400 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>70000</EncumbranceCapacity>
   <Passengers>1200</Passengers>
   <Consumables>Two years</Consumables>
@@ -241,8 +241,8 @@ Long and sleek with a decidedly bulbous, organic silhouette, these lovely vessel
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Hull</Location>

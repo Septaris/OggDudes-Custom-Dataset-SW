@@ -3,11 +3,12 @@
   <Key>IMPCUSTFRIG</Key>
   <Name>Imperial Customs Frigate</Name>
   <Description>[H3]Imperial Customs Frigate[h3]
-
-Though designated as a frigate, Imperial Customs employs this ship as a large patrol boat to police the space lanes and starports of the Empire. Well-armored and -armed, the ship can contend with most pirates and smugglers it is likely to encounter, Imperial Customs frigates are typically captained by a customs inspector (see page 397 of the [B]Edge of the Empire[b] Core Rulebook), with a pilot, engineer, comms officer, and a squad of troopers. While customs frigates typically operate alone or in pairs, they sometimes provide support for the larger light corvettes operated by the Imperial Customs Office (see page 74 for more information). Pirates who manage to get their hands on a customs frigate will often use them to stop and capture freighters and transports without ever firing a shot.</Description>
-  <Source Page="54">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Frigate</Type>
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Customs patrol boat[BR][B]Operators:[b] Imperial Customs; pirates (captured ships)
+[P]Although it is classed as a frigate, Imperial Customs uses this ship as a large patrol boat to police the Empire's space lanes and starports. It is well armed and armoured and can handle most pirates and smugglers it is likely to meet. A customs frigate is usually commanded by a customs inspector (see the Edge of the Empire Core Rulebook, page 397), with a pilot, an engineer, a comms officer, and a squad of troopers.
+[P]Customs frigates usually operate alone or in pairs, but sometimes support the larger light corvettes of the Imperial Customs Office. Pirates who get hold of one often use it to stop and capture freighters and transports without firing a shot.</Description>
+  <Source Page="54-55">Fly Casual</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
@@ -106,35 +107,35 @@ Though designated as a frigate, Imperial Customs employs this ship as a large pa
       <Key>LASERHVY</Key>
       <Count>1</Count>
     </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Light Tractor Beam Emitter</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Scale>wsPlanetary</Scale>
       <Qualities>
         <Quality>
           <Key>TRACTOR</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
+          <Count>3</Count>
         </Quality>
       </Qualities>
-      <Key>TRACTLT</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-  </VehicleWeapons>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Forward</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

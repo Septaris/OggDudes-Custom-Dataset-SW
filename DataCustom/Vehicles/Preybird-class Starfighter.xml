@@ -1,13 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>PREYBIRD</Key>
-  <Name>Preybird-class Starfighter</Name>
-  <Description>
-    [H3]Preybird-class Starfighter[h3]
-
-SoroSuub always intended for the Preybird-class starfighter to be sold on the open market, rather than to a specific buyer or defense force. Unfortunately, the ship fell victim to design and manufacturing conflicts, forcing it over budget. Though the production run was limited, it proved to be a popular craft in some circles. Pirates in particular like the distinctive, intimidating look of the craft, and like its powerful weapons systems even more.</Description>
+  <Name>Preybird-Class Starfighter</Name>
+  <Description>[H3]Preybird-Class Starfighter[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Starfighter[BR][B]Operators:[b] Pirates and other independent buyers
+[P]SoroSuub always meant to sell the Preybird-class starfighter on the open market rather than to a single customer or defence force. Design and manufacturing problems pushed the project over budget, and only a limited number were built. Even so, the Preybird became popular in some circles, especially with pirates, who like its distinctive, intimidating look and even more its powerful weapons. Its navicomputer can store five jumps.</Description>
   <Source Page="66">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -23,7 +22,7 @@ SoroSuub always intended for the Preybird-class starfighter to be sold on the op
   <StarFighters />
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srClose</SensorRangeValue>
-  <Crew>One pilot</Crew>
+  <Crew>One pilot and one gunner</Crew>
   <EncumbranceCapacity>8</EncumbranceCapacity>
   <Passengers>0</Passengers>
   <Consumables>Four days</Consumables>
@@ -104,7 +103,7 @@ SoroSuub always intended for the Preybird-class starfighter to be sold on the op
       <Qualities>
         <Quality>
           <Key>LIMITEDAMMO</Key>
-          <Count>1</Count>
+          <Count>6</Count>
           <Index>0</Index>
           <MiscDesc />
           <DefZone />

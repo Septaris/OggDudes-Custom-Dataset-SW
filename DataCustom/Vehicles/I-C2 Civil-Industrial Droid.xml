@@ -3,13 +3,17 @@
   <Key>IC2IND</Key>
   <Name>I-C2 Civil-Industrial Droid</Name>
   <Description>[H3]I-C2 Civil-Industrial Droid[h3]
-
-Produced by Veril Line Systems for use in the construction and civil engineering fields, the I-C2 is the latest in a long line of autonomous construction and fabrication droids. Designed to replace the towering, dim-witted but reliable EVS construction droid, the I-C2 is a massive, slow moving vehicle similar in size and shape to the ancient CMC Digger-Crawlers. Commonly found building far flung Outer Rim colonies or performing massive construction projects on heavily populated worlds, these droids are long, stoutly built, slab-sided affairs propelled by massive independently suspended tread arrays. They are equipped with a versatile fabricating furnace that can produce finished building materials from raw materials, and countless retractable building, lifting, and fabricating appendages. The droid brain that controls the majority of the I-C2's systems is highly intelligent and analytical, programmed for engineering and construction expertise with powerful analysis and problem solving sub-routines. In terms of personality, I-C2 droids tend to be slow and methodical individuals who speak in an impenetrable mix of technical lingo and jargon, when they bother to speak at all. In addition to the droid operator, a small crew of engineers and technicians are assigned to each vehicle, keeping an eye on the simpler propulsion, power, and control systems while the droid does the heavy intellectual lifting and actual construction.</Description>
+[B]Manufacturer:[b] Veril Line Systems[BR][B]Role:[b] Droid-operated civil engineering vehicle[BR][B]Operators:[b] Construction and civil engineering firms, colonies
+[P]Veril Line Systems built the I-C2 for construction and civil engineering work, the newest of the company's many autonomous construction and fabrication droids. It was designed to replace the towering, slow-witted but reliable EVS construction droid.
+[P]It is a huge, slow vehicle about the size and shape of an old CMC digger crawler, often found building remote Outer Rim colonies or working on massive projects on crowded worlds. It is long, solidly built and slab-sided, driven by huge independently suspended tread arrays. It carries a versatile fabricating furnace that turns raw materials into finished building materials, along with countless retractable building, lifting and fabricating arms.
+[P]The droid brain that controls most of its systems is highly intelligent and analytical, programmed with engineering and construction expertise and powerful analysis and problem-solving routines. I-C2s tend to be slow and methodical and, when they bother to speak at all, talk in an impenetrable mix of technical jargon. Every unit also carries a few engineers and technicians to look after the simpler propulsion, power and control systems, leaving the thinking and the building to the droid.
+[P][B]Droid Operator (Rival):[b] Brawn 1, Agility 1, Intellect 3, Cunning 1, Willpower 2, Presence 2. Computers 2, Knowledge (Education) 3, Knowledge (Civil Engineering) 3, Piloting (Planetary) 2. No talents or abilities.</Description>
   <Source Page="53">Far Horizons</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Groundcar</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Droid Operated Civil Engineering Vehicle</Type>
   <Categories>
     <Category>Wheeled Vehicle</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>1</HP>

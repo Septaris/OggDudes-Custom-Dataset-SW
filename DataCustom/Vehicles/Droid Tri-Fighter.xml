@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>DROIDTRIFIGHT</Key>
+  <Name>Droid Tri-Fighter</Name>
+  <Description>[H3]Droid Tri-Fighter[h3]
+[B]Manufacturer:[b] Colla Designs/Phlac-Arphocc Automata Industries[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Droid superiority fighter[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]Colicoid Creation Nest designed this automated Separatist superiority fighter, and Colla Designs and Phlac-Arphocc built it in large numbers. Its smart droid brain is programmed to fight aggressively.
+[P]A spherical fuselage joins three spars, each ending in a heavy engine nacelle and each carrying one of three linked light lasers. The hull also mounts a forward heavy laser and two ventral flex ordnance launchers, which can carry other ordnance but are often loaded with buzz droids.
+[P][I]See also the Droid Tri-Fighter (Buzz Droids).[i]
+[P][B]Droid Vehicles[b] — Use 1 in every characteristic, with Astrogation 2, Computers 2, Gunnery 3, Perception 2, Piloting (Planetary) 3, Piloting (Space) 3, Ranged (Heavy) 3, and Vigilance 2. The GM can adjust the ratings. A minion only gains skill ranks in a group. A rival or nemesis can make a weapon attack and a pilot-only action or attack with two weapons in the same turn. Upgrade both checks once when doing so. See the droid vehicle rules in [I]Collapse of the Republic[i], p. 67.</Description>
+  <Type>Droid Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>40000</Price>
+  <Rarity>8</Rarity>
+  <Restricted>true</Restricted>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Flex Ordnance Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Hull</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>None (Integrated droid brain)</Crew>
+  <Consumables>48 hours</Consumables>
+  <Silhouette>3</Silhouette>
+  <Starship>true</Starship>
+  <Speed>5</Speed>
+  <Handling>2</Handling>
+  <Armor>2</Armor>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="70-71">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

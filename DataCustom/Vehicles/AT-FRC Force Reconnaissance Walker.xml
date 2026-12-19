@@ -3,59 +3,16 @@
   <Key>ATFRC</Key>
   <Name>AT-FRC Force Reconnaissance Walker</Name>
   <Description>[H3]AT-FRC Force Reconnaissance Walker[h3]
-
-KDY’s AT-FRC is a small, two-position walker designed
-for use by ARC troopers toward the end of the Clone
-Wars. Derived from the smaller, one-position AT-RT,
-the force reconnaissance walker features a narrow,
-lightly armored body slung low between two
-reverse-articulated legs, giving the walker a surprisingly
-small silhouette and allowing it to utilize cover
-better. The two crew members sit in tandem—the
-driver in the higher, rear seat and the reconnaissance
-systems operator (RSO) in the lower, forward
-position—beneath a transparisteel bubble canopy
-that provides excellent visibility around the walker,
-with few blind spots.
-[P]The AT-FRC is fitted with a sophisticated reconnaissance
-sensor suite, Fabritech’s LongView-341 .A, and a highpowered
-encrypted comms system, which allow the
-vehicle’s crew to gather information and transmit their
-intel back to base quickly and securely. The LongView
-is a scaled-down version of FabriTech’s LongView-382.X
-sensor array. It is packed with numerous light, energy,
-sound, pressure, and seismic sensors mated to an
-encrypted recording device that can compress telemetry
-into small data packets for easy transmission. In
-addition to its sensor suite, the AT-FRC is fitted with a
-number of stealth systems, including a sound-baffling system to muffle the noise of its
-engine and drive servos, a thermal/EMP dampening
-system that hides the vehicle’s energy emissions, and a
-simple variable optical camouflage system that allows
-the walker to blend in with its surroundings.
-[P]While ostensibly an observation walker designed
-to survive by dint of speed and stealth rather than
-brute strength, the AT-FRC mounts a small assortment
-of defensive weaponry. Mounted in a ball turret
-beneath the walker’s chin is a double-barrel autoblaster
-for anti-personnel work, as well as a rapid-fire
-concussion grenade launcher for heavy infantry and
-light anti-armor defense. The walker’s light,
-armorplast-coated durasteel hull is proof against
-small arms, splinters, and even some light repeating
-blasters, but it can’t stand up to concentrated heavy
-fire or ordnance attacks. The driver’s position contains
-all piloting controls, as well as the controls for
-the weapon systems, leaving the RSO free to concentrate
-on scanners and telemetry. In an emergency,
-control can be transferred to the forward RSO position,
-but this is typically only used to escape in dire
-combat situations.</Description>
-  <Source Page="51">Lead by Example</Source>
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Reconnaissance walker[BR][B]Operators:[b] Grand Army of the Republic (ARC troopers)
+[P]KDY's AT-FRC is a small two-seat walker designed for ARC troopers toward the end of the Clone Wars. It was developed from the smaller one-seat AT-RT and has a narrow, lightly armoured body slung low between two reverse-jointed legs, which gives it a surprisingly small silhouette and lets it make good use of cover. Its two crew sit in tandem beneath a transparisteel bubble canopy that gives an excellent view in every direction with hardly any blind spots; the reconnaissance systems operator (RSO) takes the lower front seat and the driver the raised seat behind.
+[P]It carries a sophisticated Fabritech LongView-341.A reconnaissance sensor suite and a high-powered encrypted comms system, so the crew can gather information and send it back to base quickly and securely. The LongView-341.A is a scaled-down version of Fabritech's LongView-382.X array, packed with light, energy, sound, pressure and seismic sensors and linked to an encrypted recorder that compresses telemetry into small packets for easy transmission. It also has stealth systems: sound baffling to muffle the engine and drive servos, thermal and EMP damping to hide its energy emissions, and a simple variable optical camouflage system that helps it blend into its surroundings.
+[P]It is meant to survive by speed and stealth rather than strength, but it does carry some defensive weapons. A ball turret under the chin holds a double-barrelled auto-blaster against personnel and a rapid-fire concussion grenade launcher for use against heavy infantry and light armour. Its light, armorplast-coated durasteel hull stops small arms, splinters and even some light repeating blasters, but not concentrated heavy fire or ordnance. The driver has all the flight and weapon controls, leaving the RSO free to work the scanners and telemetry. In an emergency, control can be passed to the RSO's seat, though this is usually only done to escape from a desperate fight.</Description>
+  <Source Page="51-52">Lead by Example</Source>
   <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Walker</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>1</HP>
@@ -65,7 +22,7 @@ combat situations.</Description>
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Sound-Dapening Camouflage System[b]: Skill checks made to detect the AT-FRC have the difficulty upgraded once.</MiscDesc>
+      <MiscDesc>[B]Sound-Dampening Camouflage System[b]: Skill checks made to detect the AT-FRC have the difficulty upgraded once.</MiscDesc>
     </Mod>
   </BaseMods>
   <WeaponModifiers />

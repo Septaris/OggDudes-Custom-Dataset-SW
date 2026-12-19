@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>HYENADROIDBOMB</Key>
+  <Name>Hyena-Class Droid Bomber</Name>
+  <Description>[H3]Hyena-Class Droid Bomber[h3]
+[B]Manufacturer:[b] Baktoid Armor Workshop[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Droid bomber[BR][B]Operators:[b] Confederacy of Independent Systems navy
+[P]The Hyena-class droid bomber is the CIS navy's main bomber. It was developed from the vulture droid fighter and is larger, tougher, and more heavily armed. Like the vulture, it has a flat, semicircular main hull with broad vertical wings on each side, which can transform into legs so the bomber can walk on solid surfaces and park in hangars.
+[P]The main difference besides its heavy ordnance load is its droid brain. Vulture droids rely on simple brains controlled by a central command ship, but the Hyena's brain is smarter and can act independently. Combined with its missiles, torpedoes, and bombs, this makes it a dangerous opponent. Its proton bomb release mechanism can only be used against surface targets.
+[P][B]Droid Vehicles[b] — Use 1 in every characteristic, with Astrogation 2, Computers 2, Gunnery 3, Perception 2, Piloting (Planetary) 3, Piloting (Space) 3, Ranged (Heavy) 3, and Vigilance 2. The GM can adjust the ratings. A minion only gains skill ranks in a group. A rival or nemesis can make a weapon attack and a pilot-only action or attack with two weapons in the same turn. Upgrade both checks once when doing so. See the droid vehicle rules in [I]Collapse of the Republic[i], p. 67.</Description>
+  <Type>Droid Fighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <HP>1</HP>
+  <Price>120000</Price>
+  <Rarity>7</Rarity>
+  <Restricted>true</Restricted>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>[B]Variable Geometry[b]:  A hyena droid can change between its starfighter and walker configurations as a maneuver.  In its walker configuration, a hyena droid's speed becomes 2, and it can cling to starship hulls or scale sheer surfaces.  A hyena droid in its walker configuration can attack using its legs.</MiscDesc>
+    </Mod>
+  </BaseMods>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Proton Bomb Release Mechanism</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>2</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>8</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>4</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Ventral</Location>
+        <FiringArcs>
+          <Ventral>true</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+      <Range>Close</Range>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Walker Legs (Walker Only)</UnarmedName>
+      <SkillKey>BRAWL</SkillKey>
+      <Damage>9</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>ENSNARE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>KNOCKDOWN</Key>
+        </Quality>
+      </Qualities>
+      <Range>Engaged</Range>
+      <RangeValue>wrEngaged</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>None, integrated droid brain</Crew>
+  <Consumables>48 hours</Consumables>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Armor>3</Armor>
+  <HullTrauma>14</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>WingMounted</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <Key>CML</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <Key>PTL</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="72">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

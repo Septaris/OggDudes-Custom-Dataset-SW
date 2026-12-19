@@ -2,10 +2,13 @@
 <Vehicle>
   <Key>BARLOZFREIGHT</Key>
   <Name>Barloz-Class Medium Freighter</Name>
-  <Description>[H3][I]Barloz[i]-Class Medium Freighter[h3]
-[P]One of the most popular freighters produced in the decades prior to the Clone Wars, the Barloz-class is a basic, no-frills cargo transport that still sees use in many parts of the galaxy. Designated as a medium freighter while still in production, the Barloz-class was the predecessor of the Corelliann Engineering Corporation YT-series light freighters, introducing many of the features that would make the YT-series so successful. Though not particularly maneuverable and poorly armed, the Barloz-class possesses decent cargo capacity, reliable ion drives, and a durable hull. Pilots have found it relatively customizable, which has sustained the venerable freighters continued use by smugglers and free traders operating throughout the Mid Rim and Outer Rim Territories. These features also make it appealing to anyone who wants to stay under the radar while traveling on the fringes of society. After all, discretion is often the better part of valor, and this vessel lets Guardians hide in plainsight, obscured only by the veneer of unremarkability.</Description>
+  <Description>[H3]Barloz-Class Medium Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Medium freighter[BR][B]Operators:[b] Smugglers, free traders
+[P]One of the most popular freighters of the decades before the Clone Wars, the [I]Barloz[i]-class is a basic, no-frills cargo transport still used in many parts of the galaxy. It was classed as a medium freighter while in production and was the forerunner of CEC's YT series, introducing many of the features that made the YT line so successful.
+[P]It handles poorly and is lightly armed, but it has decent cargo space, reliable ion drives and a tough hull. Pilots find it fairly easy to customise, which keeps it in use with smugglers and free traders across the Mid and Outer Rim.
+[P]The same qualities make it attractive to anyone who wants to stay unnoticed on the fringes of society. Discretion is often the better part of valour, and a [I]Barloz[i] lets Guardians hide in plain sight behind a veneer of unremarkableness.</Description>
   <Source Page="61">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -48,7 +51,7 @@
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -61,4 +64,7 @@
   </VehicleWeapons>
   <BuiltInAttachments />
   <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="79">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

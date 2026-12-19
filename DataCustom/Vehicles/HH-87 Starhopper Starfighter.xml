@@ -3,11 +3,13 @@
   <Key>HH87STARHOPPER</Key>
   <Name>HH-87 Starhopper Starfighter</Name>
   <Description>[H3]HH-87 Starhopper Starfighter[h3]
-
-A long-range, multipurpose starfighter introduced shortly before the Clone Wars, the HH-87 is popular among the Hutt crime families for its durability and versatility. Well-armored for a ship its size, the starhopper is a tough, capable snubfighter. Equipped with a pair of twin laser cannons and able to operate equally well in space or atmosphere, the fighter is suited for several roles. from patrolling the skies above Nal Hutta and Nar Shaddaa to hunting down debtors and other fugitives from Hutt "justice."</Description>
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Introduced shortly before the Clone Wars[BR][B]Role:[b] Multi-purpose starfighter[BR][B]Operators:[b] Hutt crime families
+[P]The HH-87 is a long-range, multi-purpose starfighter introduced shortly before the Clone Wars. The Hutt crime families like it for its durability and versatility. It is well armoured for its size, carries two twin laser cannons, and works equally well in space and atmosphere, so it can fill many roles, from patrolling the skies over Nal Hutta and Nar Shaddaa to hunting down debtors and others fleeing Hutt "justice."</Description>
   <Source Page="114">Lords of Nal Hutta</Source>
-  <Sources />
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="57">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

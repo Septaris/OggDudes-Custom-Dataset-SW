@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>CPHPATROL</Key>
+  <Name>C-PH Patrol Speeder</Name>
+  <Description>[H3]C-PH Patrol Speeder[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Military police speeder bike[BR][B]Operators:[b] Imperial Armed Forces
+[P]The C-PH is a dedicated law enforcement speeder bike developed by Aratech's Law Enforcement Technology Division for the Imperial Armed Forces. It is a slab-sided, brutal-looking machine somewhere between a speeder bike and a full landspeeder, built to Imperial specifications for straight-line speed and intimidation. Military police riders patrol large Imperial-controlled cities, monitoring traffic, harassing citizens, and generally enforcing Imperial rule. A favourite tactic is to wait behind billboards or in alleys and then burst out on passers-by.
+[P]The C-PH is a heavy block of durasteel and ablative plating on a reinforced frame, with double-redundant systems. It is nearly as long and heavy as a commuter landspeeder, but its tall, narrow shape lets it fit into tight urban spaces. An Aratech A-W351 quad-coil repulsorlift engine carries the weight, a single high-output ion thruster provides thrust, and a variable-coil manoeuvring system gives it what agility it has. Other equipment includes traffic monitoring, encrypted communications with a short-range comlink jammer, a retractable lamp, a reinforced ramming plate and a BlasTech Ax-25 blaster cannon. It has been very successful and is fast becoming one of the most visible signs of Imperial power.
+[P][B]Mobile Cover:[b] Patrol troopers use their C-PH bikes as cover in a shoot-out. With the repulsor field engaged, they can slowly move the bike to take that cover with them.</Description>
+  <Source Page="11">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <Armor>1</Armor>
+  <HullTrauma>3</HullTrauma>
+  <SystemStrain>4</SystemStrain>
+  <HP>1</HP>
+  <Price>5200</Price>
+  <Rarity>5</Rarity>
+  <MaxAltitude>10 meters</MaxAltitude>
+  <Restricted>true</Restricted>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>4</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>VEHBLASTHVYREP</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

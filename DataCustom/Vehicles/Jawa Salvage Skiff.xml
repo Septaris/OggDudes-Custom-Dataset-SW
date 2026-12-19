@@ -2,11 +2,12 @@
 <Vehicle>
   <Key>JAWASALSKIFF</Key>
   <Name>Jawa Salvage Skiff</Name>
-  <Description>
-    [H3]Jawa Salvage Skiff[h3]</Description>
+  <Description>[H3]Jawa Salvage Skiff[h3]
+[B]Manufacturer:[b] Ubrikkian[BR][B]Role:[b] Cargo skiff[BR][B]Operators:[b] Jawas of Scrapheap Point, Raxus Prime
+[P]The Jawa salvage skiff is an unarmed Ubrikkian Cargo Floater 3z. The Jawas at Scrapheap Point use these skiffs to carry passengers and salvage around the junkyards of Raxus Prime.</Description>
   <Source Page="87">Beyond the Rim</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Cargo Floater</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Skiff</Type>
   <Categories>
     <Category>Land Vehicle</Category>
   </Categories>

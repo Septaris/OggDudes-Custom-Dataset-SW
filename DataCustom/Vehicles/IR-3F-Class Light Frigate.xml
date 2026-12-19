@@ -2,16 +2,14 @@
 <Vehicle>
   <Key>IR3FFRIG</Key>
   <Name>IR-3F-Class Light Frigate</Name>
-  <Description>
-    [H3]IR-3F-Class Light Frigate[h3]
-
-The predecessor to Republic Sienar Systems' IPV-1-class corvette, the IR-3F-class light frigate is an old and outdated patrol craft first introduced during the later decades of the Old Republic. Long and sleek, the IR-3F is a short-range patrol craft designed for intra-system picket and customs duty. Fitted from the shipyard with a high-output power system and powerful sublight engines usually fitted to larger, cruiser-sized vessels, these ships had a reputation for blistering speed and relatively good maneuverability for vessels of their size. This, along with limited atmospheric capabilities, gives the IR-3F-class a well-deserved reputation as a dangerous and hard-to-elude ship, especially when handled by a competent crew.
-
-[P]While its speed and maneuverability are certainly respectable, this ship also carries a flexible and powerful array of weapons. Armed with a combination of medium laser cannons and light turbolaser batteries, the IR-3F-class punches well above its weight, allowing it to engage and defeat opponents considered impossible for a ship of its size.
-
-[P]It is lightly armored, a compromise made to wring more speed out of the vessel, but its Novaldex shield systems are quite robust and make up for any deficiencies in its armor. If this ship has a major flaw it is that, being designed as short-range craft, it has no hyperdrive or navicomputer. In addition. Its power and computer systems are designed in a way that makes retrofitting these systems quite difficult. Despite their advanced age, lack of hyperspace capabilities, and scarcity of parts, many of these ships are still serving throughout the galaxy.</Description>
+  <Description>[H3]IR-3F-Class Light Frigate[h3]
+[B]Manufacturer:[b] Republic Sienar Systems[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Short-range patrol frigate[BR][B]Operators:[b] System patrol and customs forces
+[P]The predecessor of Republic Sienar Systems' IPV-1, the IR-3F-class light frigate is an old, outdated patrol ship first introduced in the later decades of the Old Republic. It is a long, sleek, short-range craft designed for in-system picket and customs duty.
+[P]It came from the yards with a high-output power system and powerful sublight engines normally used on larger cruisers, giving it a reputation for blistering speed and fairly good handling for its size. Together with its limited ability to fly in atmosphere, this has earned it a well-deserved reputation as a dangerous ship that is hard to escape, especially with a capable crew.
+[P]It also carries a flexible and powerful weapon fit of medium laser cannons and light turbolaser batteries, letting it punch well above its weight and beat opponents thought far too strong for a ship its size.
+[P]It is lightly armoured, a trade-off for more speed, but its strong Novaldex shields make up for it. Its main flaw is that, as a short-range ship, it has no hyperdrive or navicomputer, and its power and computer systems make fitting them very difficult. Despite its age, lack of hyperdrive and scarce parts, many are still in service across the galaxy.</Description>
   <Source Page="267">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Starship</Category>
@@ -55,7 +53,7 @@ The predecessor to Republic Sienar Systems' IPV-1-class corvette, the IR-3F-clas
         <Port>false</Port>
         <Starboard>false</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -95,7 +93,7 @@ The predecessor to Republic Sienar Systems' IPV-1-class corvette, the IR-3F-clas
         <Fore>false</Fore>
         <Aft>false</Aft>
         <Port>true</Port>
-        <Starboard>false</Starboard>
+        <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
@@ -115,7 +113,7 @@ The predecessor to Republic Sienar Systems' IPV-1-class corvette, the IR-3F-clas
       <FiringArcs>
         <Fore>false</Fore>
         <Aft>false</Aft>
-        <Port>false</Port>
+        <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>

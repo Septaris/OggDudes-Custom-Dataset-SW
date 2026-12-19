@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>JT12CJETPACK</Key>
+  <Name>JT-12C Jet Pack</Name>
+  <Description>[H3]JT-12C Jet Pack[h3]
+[B]Manufacturer:[b] Merr-Sonn Munitions[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Military jetpack[BR][B]Operators:[b] Grand Army of the Republic
+[P]Clone troopers who need to deploy quickly in the field are often issued the JT-12C. Merr-Sonn builds this JT-12 variant in larger numbers for the Grand Army of the Republic, fitting hardened intakes, turbines and nozzles so it is more reliable and needs less servicing in the field. The changes make it somewhat bulkier, so troopers may discard a pack once its fuel cells are empty.
+[P][B]Vehicle Profile:[b] This is the vehicle profile of the JT-12C gear item. In atmosphere, the wearer functions as a silhouette 1 vehicle with speed 2, handling 0, and system strain threshold 4, using Piloting (Planetary).</Description>
+  <Type>Jet Pack</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Encumbrance>0</Encumbrance>
+  <HP>0</HP>
+  <Price>4750</Price>
+  <Rarity>7</Rarity>
+  <Restricted>false</Restricted>
+  <BaseMods />
+  <WeaponModifiers />
+  <NaviComputer>false</NaviComputer>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <Silhouette>1</Silhouette>
+  <Speed>2</Speed>
+  <Handling>0</Handling>
+  <DefFore>0</DefFore>
+  <DefAft>0</DefAft>
+  <DefPort>0</DefPort>
+  <DefStarboard>0</DefStarboard>
+  <Armor>0</Armor>
+  <HullTrauma>0</HullTrauma>
+  <SystemStrain>4</SystemStrain>
+  <Starship>false</Starship>
+  <Massive>0</Massive>
+  <SinglePilot>true</SinglePilot>
+  <Source Page="58">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

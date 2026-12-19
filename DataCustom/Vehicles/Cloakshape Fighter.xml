@@ -2,14 +2,13 @@
 <Vehicle>
   <Key>CLOAKSHAPE</Key>
   <Name>Cloakshape Fighter</Name>
-  <Description>
-      [H3]Cloakshape Fighter[h3]
-
-The KSE CloakShape is an aerospace fighter first built by the now-defunct Kuat Systems Engineering in the decades leading up to the Clone Wars. With their relatively aerodynamic, lifting body fuselages, CloakShapes were designed as aerospace superiority fighters with an emphasis on atmospheric and near-orbital combat. They are powered by a pair of KSE 807b/9 afterburning ion engines backed up by a light repulsorlift, a setup that gives the fighter respectable speed but marginal agility. They have no hyperdrive and carry no shields; to compensate, CloakShape fighters have reinforced, heavily armored hulls, which makes them incredibly durable. Despite their lackluster performance, short range, and limited scope, CloakShape fighters have soldiered on for decades now thanks to two important features: they are inexpensive and are easily customizable.
-
-[P]It's often said that there's no such thing as a stock Cloak-Shape fighter. The fighter's simple design, modular components, and plethora of universal power and computer couplings make these ships prime candidates for modification. Over the decades, numerous aftermarket systems have been designed and sold for the CloakShape, and their ease of installation and use has allowed these fighters to compete against modern starfighters with some success. The most common are upgraded powerplants, hyperdrives and navicomputers, shield generators, heavier weapons, and more sophisticated communications and sensor systems. This makes the nominally obsolete starfighter an attractive option to budget-minded individuals.</Description>
+  <Description>[H3]Cloakshape Fighter[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Aerospace fighter[BR][B]Operators:[b] Budget-minded pilots, planetary defence forces, independents
+[P]The CloakShape is an aerospace fighter that the now-defunct Kuat Systems Engineering first produced in the decades before the Clone Wars. Its fairly aerodynamic lifting-body fuselage was designed for superiority in atmospheric and near-orbital combat. A pair of KSE 807b/9 afterburning ion engines and a light repulsorlift give it decent speed but only marginal agility. It has no hyperdrive or shields, so to compensate its hull is reinforced and heavily armoured, making it very durable.
+[P]Despite its mediocre performance, short range and limited role, the CloakShape has kept flying for decades for two reasons: it is cheap and it is easy to customise.
+[P]It is often said that there is no such thing as a stock CloakShape. Its simple design, modular parts and many universal power and computer couplings make it very easy to modify. Over the years many aftermarket systems have been made for it, and because they are easy to fit and use, CloakShapes can still compete with modern fighters to some degree. The most common upgrades are better power plants, hyperdrives and navicomputers, shield generators, heavier weapons and improved comms and sensors, which makes this nominally obsolete fighter attractive to anyone on a budget.</Description>
   <Source Page="254">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <SensorRangeValue>srClose</SensorRangeValue>
   <Crew>One Pilot</Crew>
   <EncumbranceCapacity>12</EncumbranceCapacity>
@@ -75,4 +74,5 @@ The KSE CloakShape is an aerospace fighter first built by the now-defunct Kuat S
       </Qualities>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Consumables>One day</Consumables>
 </Vehicle>

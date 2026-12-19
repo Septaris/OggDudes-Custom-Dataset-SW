@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>STORMIVWINGGUARD</Key>
+  <Name>Storm IV Cloud Car (Wing Guard)</Name>
+  <Description>[H3]Storm IV Cloud Car (Wing Guard)[h3]
+[B]Manufacturer:[b] Bespin Motors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol cloud car[BR][B]Operators:[b] Bespin Wing Guard; civilian owners
+[P]Although it is classed as a cloud car, the Storm IV is really a high-atmosphere airspeeder that can exceed 1,500 kilometres per hour. It was originally designed and built only for Cloud City's Wing Guard but proved so popular that civilian versions soon followed. This is the reinforced Wing Guard version with two separate pods: the pilot sits in the port pod and the gunner in the starboard pod.
+[P][B]Stripping the Armour:[b] Removing the additional armour takes six hours and an [B]Average ([DI][DI]) Mechanics check[b]. This increases Speed from 4 to 5.</Description>
+  <Source Page="44, 95">Jewel of Yavin</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Cloud Car</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <Armor>2</Armor>
+  <HullTrauma>5</HullTrauma>
+  <SystemStrain>7</SystemStrain>
+  <HP>2</HP>
+  <Price>30000</Price>
+  <Rarity>5</Rarity>
+  <MaxAltitude>100 kilometers</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one gunner</Crew>
+  <EncumbranceCapacity>8</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

@@ -3,23 +3,10 @@
   <Key>AA70COMM</Key>
   <Name>AA-70 Observation and Command Speeder</Name>
   <Description>[H3]AA-70 Observation and Command Speeder[h3]
-
-The AA-70 is simply a medium-duty civilian speeder
-truck, typically the ubiquitous A-A5, modified for use
-by Alliance military personnel. Used primarily as a
-mobile command post and observation vehicle, the
-AA-70 is operated by a crew of four. It features a
-small but well-equipped command center complete
-with a comms suite, environmental protection, storage,
-and command and control systems. The command
-center has enough room and workstations for a
-general officer and staff to operate in relative ease
-and comfort for days on end. These vehicles are also
-equipped with light armor, proof against small arms
-and shrapnel, and they mount a light auto-blaster in a
-remote-controlled turret.</Description>
-  <Source Page="50">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Trast Heavy Transports (base vehicle)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile command post and observation vehicle[BR][B]Operators:[b] Rebel Alliance
+[P]The AA-70 is an ordinary medium-duty civilian speeder truck, usually the common A-A5, modified for Alliance military use. It serves mainly as a mobile command post and observation vehicle and has a crew of four. Its small but well-equipped command centre includes a comms suite, environmental protection, storage, and command and control systems, with enough room and workstations for a general and staff to work in reasonable comfort for days. It has light armour that stops small-arms fire and shrapnel, and a light auto-blaster in a remote-controlled turret.</Description>
+  <Source Page="50">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -44,23 +31,35 @@ remote-controlled turret.</Description>
   <Starship>false</Starship>
   <Massive>0</Massive>
   <SinglePilot>false</SinglePilot>
-  <VehicleWeapons>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>true</Aft>
-        <Port>true</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>true</Turret>
-      <Location>Unspecified</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>AUTOBLAST</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-  </VehicleWeapons>
   <BuiltInAttachments />
+  <MaxAltitude>3 meters</MaxAltitude>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Auto-Blaster</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>3</Damage>
+      <Crit>5</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Unspecified</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

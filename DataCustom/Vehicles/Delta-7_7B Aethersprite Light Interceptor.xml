@@ -2,16 +2,17 @@
 <Vehicle>
   <Key>DELTA7STAR</Key>
   <Name>Delta-7/7B Aethersprite Light Interceptor</Name>
-  <Description>
-    [H3]Delta-7/7B Aethersprite Light Interceptor[h3]
-
-Released with much fanfare three decades ago, Kuat Systems Engineering's Delta-7 Aethersprite-class light interceptor was a revolution in small starfighters. The Aethersprite was designed to replace the aging Delta-6 in military, paramilitary, and private defense forces. Like its Delta-6 forebear, the Delta -7 has a long, narrow, arrowhead-shaped hull with two forward-mounted medium laser cannons and an aft-mounted cockpit with bubble canopy. Longer than the old Sprite interceptor, the Aethersprite features more powerful engines, better maneuvering systems. a higher-resolution sensor suite, and improved targeting and life support systems. The most dramatic evident change is the inclusion of an astromech droid to handle fire control and hyperspace navigation duties. The droid allows the Delta-7 to interface with the Syliure-31 hyperspace docking ring, giving the tiny ship good medium-range hyperspace capabilities.
-[P]From the outset, the Delta-7 showed excellent promise as a light interceptor and reconnaissance starfighter. Purchased in large numbers by the Republic Judicial Department and fielded by the Jedi Order, the Delta-7 quickly proved its worth. Most Aethersprites were lost in action during the Clone Wars, and many that survived have languished for decades In hangars and scrapyards throughout the Outer Rim.</Description>
+  <Description>[H3]Delta-7/7B Aethersprite Light Interceptor[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Light interceptor[BR][B]Operators:[b] Jedi Order and Republic Judicial Department (formerly)
+[P]Launched with much fanfare three decades ago, Kuat Systems Engineering's Delta-7 [I]Aethersprite[i]-class light interceptor was a revolution in small starfighters, designed to replace the ageing Delta-6 in military, paramilitary and private defence forces.
+[P]Like the Delta-6, it has a long, narrow arrowhead hull with two forward medium laser cannons and a rear cockpit under a bubble canopy. Compared with the old [I]Sprite[i] it is longer, with stronger engines, better manoeuvring systems, sharper sensors, and upgraded targeting and life support. The most visible change is an astromech droid that handles fire control and hyperspace navigation, letting the Delta-7 dock with a Syliure-31 hyperspace ring for good medium-range hyperspace capability.
+[P]From the start it showed great promise as a light interceptor and reconnaissance fighter. The Republic Judicial Department bought it in large numbers and the Jedi Order flew it, and it quickly proved its worth. Most were lost in action during the Clone Wars, and many survivors have spent decades sitting in hangars and scrapyards across the Outer Rim.
+[P][I]Docking with a Syliure-31 ring is an action and requires an Easy ([DI]) Piloting (Space) check. The separate ring provides the Class 1 hyperdrive.[i]</Description>
   <Sources>
-    <Source Page="258">Force and Destiny Core Rulebook</Source>
+    <Source Page="258-259">Force and Destiny Core Rulebook</Source>
     <Source Page="71">Rise of the Separatists</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

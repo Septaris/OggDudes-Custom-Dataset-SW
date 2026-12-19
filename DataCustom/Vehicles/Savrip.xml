@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SAVRIP</Key>
+  <Name>Savrip</Name>
+  <Description>[H3]Savrip[h3]
+[B]Manufacturer:[b] Republic Sienar Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Assault corvette and fighter carrier[BR][B]Operators:[b] Veiled Sorority
+[P]The Savrip, a Marauder-class assault corvette, is the oldest ship in the Veiled Sorority fleet and was the pirates' original flagship. When the previous Queen retired, Noira changed things to strengthen her position, and the Savrip lost its flagship status. It is still the fleet's heavy hitter: it carries most of the Sorority's fighters and is sent straight into the fight to suppress enemy ships with turbolaser and ion fire. Its hull is dull green and light brown, with stylised Mantellian savrips painted on its wings. Besides its upgraded weapons, it carries an electronic countermeasures suite. It is not available for sale.</Description>
+  <Source Page="83">Mask of the Pirate Queen</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Corvette</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>5</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>1</DefFore>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>5</Armor>
+  <HullTrauma>65</HullTrauma>
+  <SystemStrain>35</SystemStrain>
+  <HP>0</HP>
+  <Rarity>5</Rarity>
+  <Consumables>Three months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>120 officers, pilots, and crew</Crew>
+  <EncumbranceCapacity>175</EncumbranceCapacity>
+  <Passengers>40</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>4</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Unspecified</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>4</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>IONMED</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>Twelve Cutlass-9 patrol fighters</StarFighters>
+</Vehicle>

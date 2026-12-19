@@ -1,13 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>IMMOB418</Key>
-  <Name>Immobilizer 418 Cruiser</Name>
-  <Description>
-    [H3]Immobilizer 418 Cruiser[h3]
-
-The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the most feared vessels currently in service with the Imperial Navy. It is infamous not for its weaponry (which is only useful in self defence) but for its gravity well projectors. Using these powerful gravity generation systems, an Interdictor can prevent fleeing starships from entering hyperspace in a certain region of space. When combined with more powerful warships such as Imperial Star Destroyers, the Interdictor cruiser can pin enemy fleets in place long enough for them to be destroyed.</Description>
-  <Source Page="186">Age of Rebellion Beta Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Name>Interdictor-Class Heavy Cruiser (Immobilizer 418)</Name>
+  <Description>[H3]Interdictor-Class Heavy Cruiser (Immobilizer 418)[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Interdictor heavy cruiser[BR][B]Operators:[b] Imperial Navy
+[P]The Interdictor-class heavy cruiser is one of the Imperial Navy's most feared ships, not because of its weapons but because of its four gravity well projectors. They can stop fleeing ships from entering hyperspace in an area, and can even pull ships out of hyperspace by creating a false mass shadow that most ships' collision avoidance systems read as a planet or star. For the Rebel Alliance, which relies on hit-and-run tactics, a ship that can trap its vessels in realspace is a terrifying prospect.
+[P]Interdictors usually travel in small battle groups, supporting heavier battleships and supported in turn by frigates and starfighters. In battle they hold fleeing ships in place while the rest of the fleet destroys them. They are not helpless, carrying many anti-starfighter quad laser turrets, but they are rare because their systems are so complex. They are used to blockade worlds, close hyperlanes for inspection, and keep Alliance ships from escaping.
+[P][B]SFS G7-X gravity well projectors[b]. The cruiser creates a gravity bubble centered on itself that extends to extreme range. Ships within that range cannot enter hyperspace. The GM decides how ships pulled from hyperspace are affected and may allow a crew with sufficient warning to attempt to avoid the bubble.
+[P][B]Massive 1[b]. When this cruiser is targeted by an attack, increase the attacking weapon's Critical rating by 1.</Description>
+  <Source Page="137">Starships and Speeders</Source>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Cruiser</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -16,7 +18,7 @@ The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the 
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>0</HP>
-  <Price>10400000</Price>
+  <Price>15400000</Price>
   <Rarity>8</Rarity>
   <Restricted>true</Restricted>
   <MaxAltitude />
@@ -30,15 +32,15 @@ The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the 
   <Passengers>80</Passengers>
   <Consumables>Sixteen months</Consumables>
   <Silhouette>7</Silhouette>
-  <Speed>3</Speed>
-  <Handling>-1</Handling>
+  <Speed>2</Speed>
+  <Handling>-2</Handling>
   <DefFore>3</DefFore>
   <DefAft>2</DefAft>
-  <DefPort>2</DefPort>
-  <DefStarboard>2</DefStarboard>
-  <Armor>6</Armor>
-  <HullTrauma>85</HullTrauma>
-  <SystemStrain>55</SystemStrain>
+  <DefPort>3</DefPort>
+  <DefStarboard>3</DefStarboard>
+  <Armor>5</Armor>
+  <HullTrauma>75</HullTrauma>
+  <SystemStrain>65</SystemStrain>
   <Starship>true</Starship>
   <Massive>1</Massive>
   <VehicleWeapons>
@@ -48,7 +50,7 @@ The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the 
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -65,7 +67,7 @@ The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the 
         <Port>false</Port>
         <Starboard>false</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -120,7 +122,7 @@ The Immobilizer 418—commonly known as the Interdictor cruiser—is one of the 
       <Retractable>false</Retractable>
       <Qualities />
       <Key>LASERQUAD</Key>
-      <Count>3</Count>
+      <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
 </Vehicle>

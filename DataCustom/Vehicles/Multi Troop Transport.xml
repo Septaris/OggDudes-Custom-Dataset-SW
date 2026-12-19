@@ -3,10 +3,11 @@
   <Key>MULTITROOPTRANS</Key>
   <Name>Multi Troop Transport</Name>
   <Description>[H3]Multi Troop Transport[h3]
-Produced by Baktoid Armor Workshop, the Multi Troop Transport is a heavy, broad-shouldered, snub-nosed vehicle designed to transport battle droids into combat. A massive, lumbering, imposing vehicle, the MTT is part troop carrier, part tank, and part siege ram. It is extremely hard to stop, and compared to the AAT, it is extremely capable in its role.
-[P]With its hulking forward hull, sloping front end, and small aft hull, the MTT has a vaguely elephantine silhouette. A small armored cockpit is mounted atop the towering hull, just above a huge, thick, circular hatch. Most of the vehicle’s internal space is given over to the droid deployment rack, a long rotating assembly that holds more than one hundred deactivated battle droids. To deploy its droids, an MTT must come to a halt, open its hatch, and extend the rack. From there, the droids quickly deploy and activate, creating an instant infantry formation.</Description>
+[B]Manufacturer:[b] Baktoid Armor Workshop[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Droid troop transport[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]Baktoid Armor Workshop's Multi Troop Transport is a heavy, snub-nosed, broad-shouldered vehicle that brings battle droids to the fight. It is huge, slow and imposing: part troop carrier, part tank and part battering ram. It is very hard to stop, and compared with the AAT it does its job very well.
+[P]With its massive forward hull, sloping front and small rear hull, the MTT has a vaguely elephant-like profile. A small armoured cockpit sits on top of the tall hull, just above a huge, thick, round hatch. Most of the inside is taken up by the droid deployment rack, a long rotating assembly holding more than a hundred deactivated battle droids. To unload, the MTT has to stop, open its hatch and extend the rack, and the droids then quickly deploy and switch on, forming an instant infantry unit.</Description>
   <Source Page="68">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -18,11 +19,11 @@ Produced by Baktoid Armor Workshop, the Multi Troop Transport is a heavy, broad-
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Droid Deployment[b]:  As a maneuver, a crew member can begin deployment of the MTT's complement of battle droid, which will be deployed and actrive at the end of the following round.</MiscDesc>
+      <MiscDesc>[B]Droid Deployment[b]:  As a maneuver, a crew member can begin deployment of the MTT's complement of battle droids, which will be deployed and active at the end of the following round.</MiscDesc>
     </Mod>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Ram Prow[b]:  An MTT traveling at top speed may ram a stationary target of silhouette 2 or greater by ussing a maneuver to engate it.  If the target is mobile, this instead requires an action and a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b].  Use collision rules to determine the effects of a collision.  Add +20 to any Critical Hit rolls the MTT inflicts on its target.</MiscDesc>
+      <MiscDesc>[B]Ram Prow[b]:  An MTT traveling at top speed may ram a stationary target of silhouette 2 or greater by using a maneuver to engage it.  If the target is mobile, this instead requires an action and a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b].  Use collision rules to determine the effects of a collision.  Add +20 to any Critical Hit rolls the MTT inflicts on its target.</MiscDesc>
     </Mod>
   </BaseMods>
   <Crew>One pilot, one co-pilot/gunner/engineer, one deployment rack operator, one vehicle commander</Crew>
@@ -63,5 +64,6 @@ Produced by Baktoid Armor Workshop, the Multi Troop Transport is a heavy, broad-
       <Key>BLASTCANHVY</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

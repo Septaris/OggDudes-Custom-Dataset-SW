@@ -2,18 +2,19 @@
 <Vehicle>
   <Key>NEUTRON</Key>
   <Name>Neutron Star-Class Bulk Cruiser</Name>
-  <Description>
-    [H3]Neutron Star-Class Bulk Cruiser[h3]
-
-Rendili StarDrive's Neutron Star-class bulk cruiser was once a popular warship with planetary defense forces throughout the galaxy. Though lacking the punch of modem capital ships, the Neutron Star does sport enough turbolasers and laser cannons to be useful as an all-around warship for planets with tight defense budgets. They are effective pirate deterrents, and decent support vessels in larger fleets. Mercenaries often adapt the ship to their own specifications, and concoct methods to purchase older vessels from defense forces and then upgrade to more effective designs. The Neutron Star can be armed with a host of different weaponry, although typically they come equipped with a mix of heavy laser cannons and turbolasers.
-
-[P]With the rise of the Empire, many military forces (including the Rebel Alliance find themselves scrambling for whatever capital ships they can find. Neutron Star cruisers are no match for Imperial Star Destroyers, but cash-strapped navies often have to take what they can get.</Description>
+  <Description>[H3]Neutron Star-Class Bulk Cruiser[h3]
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Role:[b] Bulk cruiser[BR][B]Operators:[b] Planetary defence forces, mercenaries, Rebel Alliance
+[P]Planetary defence forces throughout the galaxy once favoured Rendili StarDrive's Neutron Star-class bulk cruiser as a warship. It lacks the firepower of modern capital ships, but it carries enough turbolasers and laser cannons to be a useful all-round warship for worlds on tight defence budgets. It deters pirates well and makes a decent support ship in larger fleets.
+[P]Mercenaries often refit these ships to their own requirements and find ways to buy older ones from defence forces and upgrade them. A Neutron Star can carry many kinds of weapons, but most come with a mix of heavy laser cannons and turbolasers.
+[P]Since the rise of the Empire, many military forces, the Rebel Alliance among them, have been scrambling for any capital ships they can find. A Neutron Star is no match for a Star Destroyer, but navies short on credits often have to take what they can get.
+[P][B]Massive 1:[b] Increase the critical rating of attacks targeting the Neutron Star by 1.</Description>
   <Source Page="69">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Bulk Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>6</HP>
@@ -150,10 +151,10 @@ Rendili StarDrive's Neutron Star-class bulk cruiser was once a popular warship w
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>

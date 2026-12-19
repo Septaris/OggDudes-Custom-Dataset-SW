@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>AA4BSPEEDERTRUCK</Key>
+  <Name>A-A4B Speeder Truck</Name>
+  <Description>[H3]A-A4B Speeder Truck[h3]
+[B]Manufacturer:[b] Trast Heavy Transports[BR][B]Role:[b] Short-haul cargo speeder[BR][B]Operators:[b] Small businesses, smugglers
+[P]Trast's boxy A-A4B is a popular short-haul cargo speeder, mostly used by small businesses for local deliveries. A long, narrow forward section holds the cockpit and a powerful T-RA950 MagnaDrive engine, with a larger reinforced cargo box at the rear.
+[P]The cargo box comes with a reinforced door and extendable ramp, and can be fitted with a hydraulic lift, lockable side doors and armour. A modular handling system inside secures palletised, crated or loose cargo for quick loading and unloading.
+[P]The same features appeal to smugglers and crime syndicates. The truck is sturdy, reasonably fast and roomy, with space in the hull for hidden compartments, retractable weapons and other illegal modifications.</Description>
+  <Source Page="9">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Speeder Truck</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-2</Handling>
+  <Armor>1</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>4</HP>
+  <Price>15000</Price>
+  <Rarity>3</Rarity>
+  <MaxAltitude>3 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>300</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+</Vehicle>

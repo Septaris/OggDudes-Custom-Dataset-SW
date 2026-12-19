@@ -2,16 +2,13 @@
 <Vehicle>
   <Key>YT1210FREIGHTER</Key>
   <Name>YT-1210 Light Freighter</Name>
-  <Description>
-    [H3]YT-1210 Light Freighter[h3]
-
-An older, reliable light freighter, the YT-1210 was a variant of another freighter in the YT series, the 1200. Since the release of the famous YT-1300, sales of the YT-1210 have slipped; doubly so because the ship competes with its close cousin, the YT-1200.
-
-[P]After the successful release of the YT-1200 (a reliable stock light freighter), Corellian Engineering Corporation designed a derivative design in an attempt to appeal directly to Corellians. Simply put, the YT-1210 is much like the YT-1200, only faster. A third main engine in the rear propels the ship to higher speeds, giving a freighter that can match some starfighters on a straight run.
-
-[P]Sadly, the freighter did not prove any more maneuverable, and the added engine reduced cargo space and armor-carrying capacity. The cost of manufacturing the YT-1210 also proved higher than anticipated. While the model still sells reasonably well, sales tend to be limited to Corellia and the surrounding sector.</Description>
+  <Description>[H3]YT-1210 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Corellian owners
+[P]The YT-1210 is an older but dependable light freighter, derived from the YT-1200 of the same YT series. Since the famous YT-1300 came out, sales of the YT-1210 have fallen, all the more so because it competes with its close cousin, the YT-1200.
+[P]Once the YT-1200 had proved itself as a dependable stock light freighter, Corellian Engineering Corporation followed it with a derivative pitched directly at Corellian buyers. Put simply, the YT-1210 is a faster YT-1200. A third main engine at the rear pushes it to higher speeds, giving a freighter that can keep up with some starfighters on a straight run.
+[P]Unfortunately, it is no more manoeuvrable, and the extra engine cuts into cargo space and armour capacity. It also proved more expensive to build than expected. It still sells reasonably well, but mostly on Corellia and in the surrounding sector.</Description>
   <Source Page="112">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -50,7 +47,7 @@ An older, reliable light freighter, the YT-1210 was a variant of another freight
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>

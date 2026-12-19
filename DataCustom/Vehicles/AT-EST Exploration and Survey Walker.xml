@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>ATEST</Key>
   <Name>AT-EST Exploration and Survey Walker</Name>
-  <Description>
-      [H3]AT-EST Exploration and Survey Walker[h3]
-
-Developed by Rothana Heavy Engineering to serve the needs of the Old Republic's civilian exploratory corps, the AT-EST is a six-legged, low-slung walker designed to haul both passengers and cargo through rough terrain and hazardous environments. Resembling a scaled-down version of the Old Republic's AT-TE combat walker, the AT-EST consists of a bulbous, heavily armored hull supported by six sturdy multi-jointed legs with broad, four-toed feet. The hull contains a forward cockpit, a central living and working area with tiny, two-person private berths, a common area, a workshop, and a secure cargo hold.
-
-[P]In its role as an exploration and survey vehicle, the AT-EST is equipped with a number of sophisticated computers and sensors that can detect sound, radiation, and energy, as well as take samples and assess the exact nature of a world's environment. Since it is designed to operate on untamed worlds and in hostile environments, the entire vehicle is environmentally sealed. These walkers are a common sight among the worlds of the Outer Rim, and are in high demand among militaries and civilian groups alike.</Description>
+  <Description>[H3]AT-EST Exploration and Survey Walker[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Exploration and survey walker[BR][B]Operators:[b] Explorers, military and civilian groups
+[P]Rothana Heavy Engineering built the AT-EST for the Old Republic's civilian exploration corps. It is a low-slung, six-legged walker for carrying passengers and cargo through rough ground and hazardous environments. It looks like a scaled-down AT-TE, with a rounded, heavily armoured hull on six sturdy jointed legs with broad four-toed feet. The hull holds a forward cockpit, a central living and work area with tiny two-person berths, a common room, a workshop and a secure cargo hold.
+[P]For exploration and survey work it carries advanced computers and sensors that can detect sound, radiation and energy, take samples and analyse a world's environment. Since it is meant for wild worlds and hostile conditions, the whole vehicle is environmentally sealed. AT-ESTs are common in the Outer Rim and in high demand with both military and civilian groups.</Description>
   <Source Page="253">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>
   </MaxAltitude>
   <SensorRangeValue>srLong</SensorRangeValue>
@@ -31,6 +29,7 @@ Developed by Rothana Heavy Engineering to serve the needs of the Old Republic's 
   <Rarity>5</Rarity>
   <Categories>
     <Category>Walker</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Type>Walker</Type>
   <VehicleWeapons>
@@ -47,4 +46,5 @@ Developed by Rothana Heavy Engineering to serve the needs of the Old Republic's 
       </FiringArcs>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Consumables>One month</Consumables>
 </Vehicle>

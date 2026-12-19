@@ -2,15 +2,12 @@
 <Vehicle>
   <Key>T47ALLIANCE</Key>
   <Name>Alliance T-47 Airspeeder</Name>
-  <Description>
-      [H3]Alliance T-47 Airspeeder[h3]
-
-Initially designed as a cargo tender and shipyard tug, the T-47 is a rugged, wedge-shaped airspeeder that is both reliable and easy to modify. Built for low altitude work, this vehicle seats two crew members back to back in a cramped but well laid out cockpit, with the pilot facing forward and the systems operator facing aft. While ostensibly an industrial labor vehicle, the T-47 was designed with an eye toward end-user modification. Numerous redundant systems, universal power couplings, and modular data input areas allow the vehicle's abilities and systems to be tailored to many tasks, including combat. The Rebel Alliance uses modified T-47s as fast ground attack airspeeders. Loaded with heavy blaster cannons and heavy armor, they make excellent fightercraft despite their low altitude, and they have shown a surprising ability to operate in extremes of heat and cold with little problem.</Description>
-  <Source Page="249">Age of Rebellion Core Rulebook</Source>
-  <Sources>
-    <Source>Age of Rebellion Core Rulebook</Source>
-  </Sources>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Alliance T-47 Airspeeder[h3]
+[B]Manufacturer:[b] Incom Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Cargo tender and shipyard tug; ground-attack airspeeder[BR][B]Operators:[b] Civilian industry; Rebel Alliance
+[P]The T-47 was originally designed as a cargo tender and shipyard tug. It is a reliable, wedge-shaped airspeeder built for low-altitude work, with two crew seated back to back in a cramped cockpit: the pilot faces forward and the systems operator faces aft.
+[P]Although it is an industrial vehicle, the T-47 was designed to be modified. Redundant systems, universal power couplings, and modular data inputs let owners adapt it to many tasks, including combat. The Rebel Alliance fits T-47s with heavy blaster cannons and heavy armour and uses them as fast ground-attack airspeeders. They perform well as fighters despite their low ceiling, and operate in extreme heat and cold with few problems.</Description>
+  <Source Page="263">Age of Rebellion Core Rulebook</Source>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>175 meters</MaxAltitude>
   <SensorRangeValue>srClose</SensorRangeValue>
   <Crew>One Pilot, One Co-Pilot/Rear Gunner</Crew>

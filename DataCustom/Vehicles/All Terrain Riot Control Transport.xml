@@ -3,13 +3,16 @@
   <Key>ATRIOT</Key>
   <Name>All Terrain Riot Control Transport</Name>
   <Description>[H3]All Terrain Riot Control Transport[h3]
-
-First introduced in 19 BBY, the AT-RCT is a small, two-man, open-topped walker used by Imperial police forces as a crowd control and anti-riot vehicle. Twice as tall as a man, the AT-RCT is a fast, heavily armored walker based on the AT-RT reconnaissance walker used by the Grand Army of the Republic. These agile all-terrain walkers can maneuver quickly and easily through urban environments and thanks to a specially designed gyro-stabilization system, they can traverse broken ground and barricades with remarkable ease. The light durasteel armor that protects the walkers' delicate inner workings is designed with numerous slopes and .complex angles to deflect incoming ordnance and blaster fire. These walkers mount a twin linked blaster cannon in the front of the hull, and two sets of twin linked suppression cannons on articulated arms mounted to the port and starboard sides. Although they are mainly used by Imperial police forces, many planetary and system governments field a handful of these powerful walkers to keep their citizens in line.</Description>
-  <Source Page="53">Far Horizons</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Riot control walker[BR][B]Operators:[b] Imperial police forces, planetary and system governments
+[P]The AT-RCT entered service in 19 BBY: a small, open-topped walker for two that Imperial police forces use to control crowds and riots. Twice the height of a human, it is a fast, heavily armoured walker based on the Grand Army of the Republic's AT-RT reconnaissance walker.
+[P]These agile walkers move quickly and easily through cities, and a specially designed gyrostabiliser lets them cross broken ground and barricades with ease. The light durasteel armour over their delicate workings is shaped with many slopes and complex angles to deflect ordnance and blaster fire.
+[P]Armament is a linked twin blaster cannon in the hull's nose plus linked twin suppression cannons mounted on jointed arms, two sets per side. They are mostly used by Imperial police, but many planetary and system governments keep a few to keep their citizens in line.</Description>
+  <Source Page="53-54">Far Horizons</Source>
+  <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Walker</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
@@ -80,7 +83,12 @@ First introduced in 19 BBY, the AT-RCT is a small, two-man, open-topped walker u
       <Turret>true</Turret>
       <Location>Port</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>SUPPRESSCANNON</Key>
       <Count>1</Count>
     </VehicleWeapon>
@@ -96,7 +104,12 @@ First introduced in 19 BBY, the AT-RCT is a small, two-man, open-topped walker u
       <Turret>true</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>SUPPRESSCANNON</Key>
       <Count>1</Count>
     </VehicleWeapon>

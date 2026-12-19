@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ARDA1AILASER</Key>
+  <Name>Arda I Anti-Infantry Laser Cannon</Name>
+  <Description>[H3]Arda I Anti-Infantry Laser Cannon[h3]
+[B]Era:[b] Galactic Civil War[BR][B]Role:[b] Fixed anti-infantry emplacement[BR][B]Operators:[b] Rebel Alliance (Arda Base)
+[P]This is a fixed Rebel defensive emplacement at Arda I. Its anti-infantry laser cannon covers all fire arcs and uses personal scale.</Description>
+  <Source Page="34">Onslaught at Arda I</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Field Equipment</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Armor>1</Armor>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>2</SystemStrain>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew />
+  <EncumbranceCapacity>0</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Anti-Infantry Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>16</Damage>
+      <Crit>2</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>8</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrExtreme</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TEMPLEHEAVYFR</Key>
+  <Name>Temple-Class Heavy Freighter</Name>
+  <Description>[H3]Temple-Class Heavy Freighter[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modular heavy freighter[BR][B]Operators:[b] Galactic Empire, commercial operators
+[P]Kuat Drive Yards built this nearly 400-meter freighter around three detachable cargo bays joined by ventral corridors. Depending on its fittings, each bay holds up to 90,000 metric tons, and most have their own life support. Cargo and passenger capacity depend on which bays are fitted. Imperial convoy freighters may carry sensor-jamming equipment to hide their cargo.
+[P][B]Modular holds[b]. The captain can detach individual holds in open space. They have no propulsion of their own, and most have self-contained life support.[BR][B]Bulk cargo[b]. Holds carry varied freight with temperature and humidity adjustable within ordinary limits.[BR][B]Detention block[b]. General confinement normally houses up to 50 prisoners. Overcrowding can double or triple this number, with severe living conditions. A detention hold also provides cramped accommodation for up to 50 additional security personnel, varying with the prisoners aboard.[BR][B]Environmentally conditioned[b]. Specialized holds maintain climates for sensitive materials or unusual alien requirements. Airlocks separate these atmospheres from the rest of the ship. Personnel entering them need appropriate protective equipment.[BR][B]Hazardous materials[b]. Shielded holds safely contain volatile, explosive, fuel or radioactive cargoes, including shielding against dangerous emissions.[BR][B]Passenger compartment[b]. These carry fewer people in greater comfort than detention holds. They can accommodate VIPs or high-value prisoners with security details.</Description>
+  <Source Page="443-444">Age of Rebellion Core Rulebook</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Heavy Freighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>6</Silhouette>
+  <Speed>1</Speed>
+  <Handling>-3</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>3</Armor>
+  <HullTrauma>75</HullTrauma>
+  <SystemStrain>24</SystemStrain>
+  <HP>6</HP>
+  <Price>950000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>Four months</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>18</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>Fifty crew</Crew>
+  <EncumbranceCapacity>30000</EncumbranceCapacity>
+  <Passengers>150</Passengers>
+</Vehicle>

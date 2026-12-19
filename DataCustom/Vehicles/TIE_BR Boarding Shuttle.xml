@@ -2,10 +2,12 @@
 <Vehicle>
   <Key>TIEBR</Key>
   <Name>TIE/BR Boarding Shuttle</Name>
-  <Description>
-    [H3]TIE/BR Boarding Shuttle[h3]
-
-The TIE/sa is, perhaps, the most versatile of the TIE starfighters. With its second hull and modular components supplied by SFS, the TIE/sa can be converted to a number of different configurations. Two of the more common are the /sh VIP shuttle and the /br boarding shuttle. The VIP shuttle replaces the ordnance launchers and the bomb delivery system with a small, well-appointed passenger pod suitable for up to four individuals. These small craft are typically used as ships' boats to ferry admirals, captains, and other high-ranking Imperial Navy officers to and from their commands. The TIE/br trades the heavy ordnance for an extended passenger pod capable of carrying a full squad of stormtroopers and all of their equipment. The pod is also equipped with a forward boarding hatch with docking clamps and powerful plasma cutters for cutting through ship hulls. These variants have the same performance characteristics as the standard TIE/sa, and the TIE/sh mounts a shield generator that provides defense value of 1/1.</Description>
+  <Description>[H3]TIE/BR Boarding Shuttle[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Boarding shuttle[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The TIE/sa may be the most versatile TIE. Its second hull and SFS-supplied modular components let it be refitted in several ways, two of the most common being the /sh VIP shuttle and the /br boarding shuttle.
+[P]The TIE/br replaces the heavy ordnance with a longer passenger pod that holds a full stormtrooper squad and its equipment. At the front of the pod is a boarding hatch fitted with docking clamps and powerful plasma cutters that slice through hulls. It performs the same as a standard TIE/sa.
+[P][I]See also the TIE/sh VIP Shuttle.[i]
+[P][B]Passenger capacity[b]. The book specifies one stormtrooper squad and its equipment. OggDude’s represents the squad as 12 seats.</Description>
   <Source Page="272">Age of Rebellion Core Rulebook</Source>
   <Sources />
   <Custom>DescOnly</Custom>

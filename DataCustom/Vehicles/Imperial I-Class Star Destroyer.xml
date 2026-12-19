@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>STARDESTI</Key>
   <Name>Imperial I-Class Star Destroyer</Name>
-  <Description>
-    [H3]Imperial I-Class Star Destroyer[h3]
-
-Considered the "face of the Imperial Navy," and one of the most powerful ships in current service, KDY's Imperial I-class Star Destroyer is the latest in a long line of frighteningly powerful line of battleships fielded by the Imperial Navy. Massive, imposing ships with a long arrowhead-shaped hull and a towering, heavily armored superstructure, these vessels were designed as much to intimidate and sow fear as they were to fight other battleship-type vessels. Probably the most common vessel in the Imperial fleet, they are over a kilometer long, heavily shielded, bristling with weapons, and manned by the best and brightest officers and crew the Navy has to offer. Along with their offensive weaponry. they carry six squadrons of TIE fighters, typically a mix of standard /In fighters, interceptors, and bombers, along with a variety of shuttlecraft, landing craft, and numerous ground vehicles. A single Imperial I can take control of an entire planet, or simply lay it to waste with a powerful orbital bombardment, and a battlegroup led by such a vessel can lock an entire sector down with ease.
-
-[P]Despite their well-deserved reputation for power and resilience, and despite what the Imperial admiralty would have the galaxy believe, Imperial-class ships are far from indestrucible. Even though their hulls are littered with various sizes of turbolaser turrets, ion cannons, tractor beam projectors, and anti-fighter weapons batteries, there are still blind spots where weapons can't reach. A well-flown fighter or small gunboat can squeeze through and deliver deadly blows with bombs and torpedoes. In addition, thanks to cost-saving measures and quirks of design, a few important parts of the hull are surprisingly lightly armored; a battlegroup commander with a brave squadron and a working knowledge of Imperial tactics can neutralize one of these massive vessels with surprising ease. However, they are not to be underestimated, and their fighter squadrons, the battlegroups with which they invariably travel, and the tactical know-how of their commanders make them incredibly tough nuts to crack.</Description>
+  <Description>[H3]Imperial I-Class Star Destroyer[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Star Destroyer[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]KDY's Imperial I-class Star Destroyer is often called the face of the Imperial Navy. It is one of the most powerful ships in service and the latest in a long line of powerful Imperial battleships. These huge ships, with their long arrowhead hulls and tall, heavily armoured superstructures, were designed as much to intimidate as to fight other capital ships.
+[P]They are probably the most common ships in the Imperial fleet: over a kilometre long, heavily shielded, covered in weapons and crewed by the Navy's best officers and spacers. Each carries six TIE squadrons, usually a mix of TIE/ln fighters, interceptors and bombers, along with shuttles, landing craft and many ground vehicles. A single Imperial I can take control of a whole planet or devastate it from orbit, and a battlegroup led by one can lock down an entire sector.
+[P]Despite their reputation, and despite what the Imperial admiralty would like the galaxy to believe, they are not invulnerable. For all the turbolasers, ion cannons, tractor beams and anti-fighter batteries on their hulls, there are blind spots that their weapons cannot cover, where a well-flown fighter or small gunboat can slip in and strike with bombs and torpedoes. Cost-cutting and design quirks have also left some important parts of the hull surprisingly lightly armoured.
+[P]A commander with a brave squadron and a good grasp of Imperial tactics can disable one more easily than expected. Even so, their fighter squadrons, escorting battlegroups and experienced commanders make them extremely hard targets.</Description>
   <Source Page="281">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Star Destroyer</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -98,7 +98,7 @@ Considered the "face of the Imperial Navy," and one of the most powerful ships i
         <Aft>false</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -173,7 +173,7 @@ Considered the "face of the Imperial Navy," and one of the most powerful ships i
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Port</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -189,7 +189,7 @@ Considered the "face of the Imperial Navy," and one of the most powerful ships i
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -203,12 +203,17 @@ Considered the "face of the Imperial Navy," and one of the most powerful ships i
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>IONBATT</Key>
       <Count>10</Count>
     </VehicleWeapon>

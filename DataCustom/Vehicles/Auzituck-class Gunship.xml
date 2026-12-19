@@ -1,10 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>AUZITUCKGUNSHIP</Key>
-  <Name>Auzituck-class Gunship</Name>
-  <Description>[H3][I]Auzituck[i]-class Gunship[h3]
-Produced by Appazanna Engineering Works, a small, highly respected shipyard on the Wookiee homeworld of Kashyyyk, the [I]Auzituck[i]-class gunship is a prime example of Wookiee engineering. Used primarily for patrol and interdiction, these ships are commonly put to use chasing down and destroying slavers who prey on Wookiees in and around Kashyyyk’s system. Like most gunships, the [I]Auzituck[i] class (“Auzituck” translates roughly as “liberated one” in Shyriiwook) is a relatively fast, well-armored, heavily armed vessel with a narrow profile, big engines, and an ability to punch well above its weight class. It has a two-position tandem cockpit that houses the pilot in the upper position and the co-pilot/gunner in the lower forward position. Aft of the cockpit is room for up to eight individuals on wall mounted benches for hauling troops or beings rescued from slavery. Two powerful ion drives are mounted outboard on swooping pylons fitted to the aft dorsal section of the hull, and a single boarding hatch is mounted aft.
-[P]In its role as both a patrol boat and antislaver vessel, the [I]Auzituck[i]-class carries a repectable weapons loadout. Two fire-linked medium laser cannons are mounted on either side of the hull beneath the gunner’s canopy, a dorsal turret houses twin medium ion cannons, and a single-tube concussion missile launcher is mounted beneath the vessel’s chin in an amored housing. These weapons give the [I]Auzituck[i]-class good flexibility and the ability to easily disable or destroy the kinds of ships typically used by pirates and slavers, especially when working in groups. Their thick armor and high-output shield generators can shrug off quite a bit of damage, and their sturdy build and redundant systems make them incredibly hard to disable.</Description>
+  <Name>Auzituck-Class Gunship</Name>
+  <Description>[H3]Auzituck-Class Gunship[h3]
+[B]Manufacturer:[b] Appazanna Engineering Works[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol and anti-slaver gunship[BR][B]Operators:[b] Wookiees of Kashyyyk
+[P]The [I]Auzituck[i]-class gunship is built by Appazanna Engineering Works, a small, well-respected shipyard on Kashyyyk, and is a fine example of Wookiee engineering. It is used mainly for patrol and interdiction, especially hunting down and destroying slavers who prey on Wookiees in and around the Kashyyyk system. In Shyriiwook, "Auzituck" roughly means "liberated one".
+[P]Like most gunships, it is fairly fast, well armoured and heavily armed, with a narrow profile and big engines, and it hits well above its weight. A tandem cockpit puts the pilot above and the co-pilot/gunner below and forward. Behind the cockpit, wall-mounted benches seat up to eight, whether troops or people freed from slavers. Two powerful ion drives sit on curved pylons on the rear dorsal hull, and there is a single boarding hatch at the stern.
+[P]For its patrol and anti-slaver work it carries a solid weapon load: two linked medium laser cannons on either side of the hull below the gunner's canopy, twin medium ion cannons in a dorsal turret and a single concussion missile tube in an armoured housing under the chin. This lets it disable or destroy the kinds of ships pirates and slavers use, especially when working in groups. Thick armour, strong shields, a sturdy build and redundant systems make it very hard to put out of action.
+[P][I]The armament in this profile follows the printed stat block, which differs from the description's dorsal ion turret and chin-mounted missile launcher.[i]</Description>
   <Source Page="123">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Gunship</Type>
@@ -35,6 +38,7 @@ Produced by Appazanna Engineering Works, a small, highly respected shipyard on t
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Location>Dorsal</Location>
       <Qualities>
@@ -49,6 +53,20 @@ Produced by Appazanna Engineering Works, a small, highly respected shipyard on t
       <FiringArcs>
         <Fore>true</Fore>
         <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Location>Port</Location>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
         <Starboard>true</Starboard>
       </FiringArcs>
       <Turret>true</Turret>
@@ -59,6 +77,7 @@ Produced by Appazanna Engineering Works, a small, highly respected shipyard on t
         </Quality>
       </Qualities>
       <Key>LASERMED</Key>
+      <Location>Starboard</Location>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>

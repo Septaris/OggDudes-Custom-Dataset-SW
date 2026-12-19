@@ -3,9 +3,11 @@
   <Key>BARRGUN</Key>
   <Name>Barrage Gunship</Name>
   <Description>[H3]Barrage Gunship[h3]
-[P]The [I]Barrage[i]-class gunship was designed to provide long-distance, overwhelming missile barrages against key enemy starships. While its design maximizes full broadside potential, this comes at the cost of a relatively fragile frame. Thus, this gunshop must be closely protected by more durable craft. Certain tacticians have learned that a carefully placed [I]Barrage[i] gunship can utterly incapacitate a key enemy vessel before the foe realizes that the first volley is away. Many buyers shy away from the vessel due to the high maintenence costs (and the high costs of ammunition). However, owners of [I]Barrage[i] gunships always speak highly of these vessels, and perhaps more tellingly, so do those who have faced them.</Description>
+[B]Manufacturer:[b] Alto Systems[BR][B]Role:[b] Missile gunship
+[P]The Barrage-class gunship was designed to deliver overwhelming long-range missile barrages against important enemy starships. Its layout maximises broadside firepower but leaves it with a fairly fragile frame, so it needs to be closely protected by tougher ships. Some tacticians have found that a well-placed Barrage can cripple a key enemy ship before the enemy realises the first volley has been fired. Many buyers avoid it because of its high maintenance and ammunition costs, but its owners speak highly of it, and so do those who have fought against it.
+[P][B]Interior Ordnance[b]. As an action, anyone aboard may make an [B]Average ([DI][DI]) Athletics check[b] to reload one proton torpedo launcher from the ship's reserves.</Description>
   <Source Page="62">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Gunship</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -21,7 +23,7 @@
       <Key />
       <Count>1</Count>
       <Index>0</Index>
-      <MiscDesc>[B]Interior Ordnance[b]: Unlike most ship-mounted weapons, a [I]Barrage[i]'s torpedo tubes can be manually reloaded from internal reserves.  As an action, anyone onboard may make an [B]Average ([DI][DI]) Athletices check[b] to reload one proton torpedo launcher.</MiscDesc>
+      <MiscDesc>[B]Interior Ordnance[b]: Unlike most ship-mounted weapons, a [I]Barrage[i]'s torpedo tubes can be manually reloaded from internal reserves.  As an action, anyone onboard may make an [B]Average ([DI][DI]) Athletics check[b] to reload one proton torpedo launcher.</MiscDesc>
       <DefZoneValue>None</DefZoneValue>
       <QualReplace>false</QualReplace>
       <SkillIsCareer>false</SkillIsCareer>
@@ -72,9 +74,18 @@
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>4</Count>
+        </Quality>
+      </Qualities>
       <Key>CML</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -106,9 +117,13 @@
           <Failed>false</Failed>
           <DefZone />
         </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>1</Count>
+        </Quality>
       </Qualities>
       <Key>PTL</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -140,9 +155,13 @@
           <Failed>false</Failed>
           <DefZone />
         </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>1</Count>
+        </Quality>
       </Qualities>
       <Key>PTL</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />

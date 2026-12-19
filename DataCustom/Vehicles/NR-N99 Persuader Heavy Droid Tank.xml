@@ -1,0 +1,177 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>NRN99TANK</Key>
+  <Name>NR-N99 Persuader Heavy Droid Tank</Name>
+  <Description>[H3]NR-N99 Persuader Heavy Droid Tank[h3]
+[B]Manufacturer:[b] Techno Union[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Heavy droid tank[BR][B]Operators:[b] Corporate Alliance; Confederacy of Independent Systems
+[P]The NR-N99 Persuader is one of the deadliest vehicles in the CIS military. The Techno Union first designed it for Corporate Alliance security forces to defend installations and suppress labour riots. As the Clone Wars escalated, production increased and Persuaders were soon deployed across the galaxy.
+[P]The Persuader has a massive, heavily armoured hull shaped like a snail's shell, riding on a broad central drive track. Two sensor pods on top hold its scanners, comms gear, and optic sensors. Port and starboard outriggers carry secondary tracks and space for battle droids to ride. Its main weapons are two heavy shock cannons that fire clouds of energised pellets, which are very effective against infantry at close range. Repeating blasters back them up, and flex ordnance launchers give it anti-armour capability.
+[P][B]Droid Vehicles[b] — Use 1 in every characteristic, with Astrogation 2, Computers 2, Gunnery 3, Perception 2, Piloting (Planetary) 3, Piloting (Space) 3, Ranged (Heavy) 3, and Vigilance 2. The GM can adjust the ratings. A minion only gains skill ranks in a group. A rival or nemesis can make a weapon attack and a pilot-only action or attack with two weapons in the same turn. Upgrade both checks once when doing so. See the droid vehicle rules in [I]Collapse of the Republic[i], p. 67.</Description>
+  <Type>Tank Droid</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Tracked Vehicle</Category>
+  </Categories>
+  <HP>4</HP>
+  <Price>120000</Price>
+  <Rarity>5</Rarity>
+  <Restricted>true</Restricted>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Shock Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+      <Range>Close</Range>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Shock Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+      <Range>Close</Range>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Flex Ordnance Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>None (Integrated Droid Brain)</Crew>
+  <Passengers>8</Passengers>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <Armor>4</Armor>
+  <HullTrauma>25</HullTrauma>
+  <SystemStrain>18</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONLT</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>VEHBLASTHVYREP</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="68">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

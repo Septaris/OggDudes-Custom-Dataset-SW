@@ -2,23 +2,25 @@
 <Vehicle>
   <Key>CR90</Key>
   <Name>CR90 Corvette</Name>
-  <Description>
-    [H3]CR90 Corvette[h3]
-
-A versatile light capital ship, Corellian Engineering's fast, reliable CR90 class corvette is a small multi-purpose vessel popular with both militaries and civilian organizations. Long and sleek, the CR90 has a distinctive, wasp-waisted profile with a narrow midships section flanked by a massive bank of eleven Girodyne ion turbine engines aft and a broad, hammerhead bridge and crew section forward. CR9Os are remarkably fast and agile for ships of their size, and can be configured as a troop carrier, cargo hauler, a passenger liner or consular ship, or even a heavily armed escort vessel.
-
-[P]The corvettes usually mount a pair of T&amp;B twin turbolasers in dorsal and ventral midships turrets as their main weapons. Along with the turbolasers are four light turbolasers, two to a side, mounted dorsally in turrets on the midships hull section. This makes them well suited to running blockades and acting as heavy escorts for cash-strapped militaries.</Description>
+  <Description>[H3]CR90 Corvette[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Corvette[BR][B]Operators:[b] Military and civilian organisations
+[P]Corellian Engineering's fast, reliable CR90 is a versatile light capital ship, a small multi-purpose vessel popular with both military and civilian organisations. Long and sleek, it has a distinctive narrow-waisted shape, with a slim midsection between a massive bank of eleven Girodyne ion turbine engines at the stern and a broad hammerhead bridge and crew section at the bow.
+[P]CR90s are very fast and agile for their size and can be set up as troop carriers, cargo haulers, passenger liners or consular ships, or as heavily armed escorts.
+[P]Their main weapons are usually two Taim &amp; Bak twin turbolasers in dorsal and ventral midship turrets, backed by four light turbolasers, two per side, in dorsal turrets on the midsection. This makes them well suited to running blockades and to serving as heavy escorts for militaries short on credits.
+[P][I]Crew, cargo and passenger capacity depend on the interior configuration. The published maximums are 2,500 encumbrance and 600 passengers.[i]
+[P][B]Source discrepancy:[b] Both light turbolaser groups cover Port and Starboard in Starships and Speeders. The Edge of the Empire and Force and Destiny core rules list Port or Starboard arcs.</Description>
   <Sources>
     <Source Page="266">Edge of the Empire Core Rulebook</Source>
-    <Source Page="274">Age of Rebellion Core Rulebook</Source>
-    <Source Page="266">Force and Destiny Core Rulebook</Source>
+    <Source Page="274-275">Age of Rebellion Core Rulebook</Source>
+    <Source Page="266-267">Force and Destiny Core Rulebook</Source>
+    <Source Page="110">Starships and Speeders</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>30-165 Crew</Crew>
+  <Crew>30–165, depending on configuration</Crew>
   <EncumbranceCapacity>2500</EncumbranceCapacity>
   <Passengers>600</Passengers>
   <Consumables>One Year</Consumables>
@@ -89,7 +91,7 @@ A versatile light capital ship, Corellian Engineering's fast, reliable CR90 clas
         <Fore>false</Fore>
         <Aft>false</Aft>
         <Port>true</Port>
-        <Starboard>false</Starboard>
+        <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
@@ -102,7 +104,7 @@ A versatile light capital ship, Corellian Engineering's fast, reliable CR90 clas
       <FiringArcs>
         <Fore>false</Fore>
         <Aft>false</Aft>
-        <Port>false</Port>
+        <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>

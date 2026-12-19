@@ -3,11 +3,13 @@
   <Key>KIHRAXZLTSTAR</Key>
   <Name>Kihraxz Light Starfighter</Name>
   <Description>[H3]Kihraxz Light Starfighter[h3]
-The Kihraxz starfighter is, perhaps, the most versatile starfighter currently on the galactic market. Designed and built by TransGalMeg Incorporated, the KLS was commissioned by the powerful Black Sun organization. Since the fighers would be deployed in a number of roles in various environments throughout the galaxy, Black Sun requested a simple, reliable, lightweight, easy to operate ship that could be easily modified to fit roles ranging from escort to interception to space superiority. Under Black Sun's guidance, and with their nearly bottomless coffers providing ample capital, TransGalMeg produced an extremely potent and versatile fighter of a kind nearly unknown in ship building circles.
-[P]The base model Kihraxz bears a striking resemblance to Incom's X-wing and Z-95 fighters. It has a short, narrow fuselage with a single-position cockpit mounted amidships. Two powerful ion engines are slung in nacelles beneath a pair of sharply-angled dorsal-mounted wings located aft of the cockpit, and a pair of smaller canards mounted to the nose provide extra stability. The fighter's primary weapons—a pair of high-output blaster cannons—are mounted at the wingtips, with an ordnance launcher and ion cannon mounted in the starboard and port wings roots respectively. Although lightly armored and fragile, the base ship's loadtout, speed, and agility make it a formidable opponent, especially when fielded in large groups.
-[P]The Kihraxz's real strength lies in its modification potential. The ship's primary structures and systems—fuselage, wingbox, weapons systems, drives—are all unit-constructed and designed to be easily installed and removed with basic shipyard facilities. This allows the fighters to be tailored to their user's exact specifications. TransGelMeg sells aftermarket modification kits with significant upgrades to the base platform.</Description>
+[B]Manufacturer:[b] TransGalMeg Incorporated[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modular light starfighter[BR][B]Operators:[b] Black Sun
+[P]The Kihraxz may be the most versatile starfighter on the market today. TransGalMeg Incorporated designed and built it on commission from the powerful Black Sun organisation. Because the fighters would serve in many roles and environments across the galaxy, Black Sun asked for a simple, reliable, light, easy-to-fly ship that could easily be modified for anything from escort to interception to space superiority. With Black Sun's guidance and almost bottomless funding, TransGalMeg produced a very potent and versatile fighter of a kind almost unknown among shipbuilders.
+[P]The base model looks a lot like Incom's X-wing and Z-95. It has a short, narrow fuselage with a single-seat cockpit amidships. Two powerful ion engines hang in nacelles under a pair of sharply angled wings mounted on top behind the cockpit, and two smaller canards on the nose add stability. The main weapons, a pair of high-output blaster cannons, are at the wingtips, with an ordnance launcher in the starboard wing root and an ion cannon in the port wing root. It is lightly armoured and fragile, but its weapons, speed and agility make it a dangerous opponent, especially in large numbers.
+[P]Its real strength is how easily it can be modified. Its main structures and systems, including the fuselage, wingbox, weapons and drives, are built as units that can be fitted and removed with basic shipyard facilities, so each fighter can be built to its owner's exact needs. TransGalMeg sells aftermarket kits that greatly upgrade the base model.
+[P][I]The No Disintegrations profile lists the wing-mounted blaster pair as Linked 1. The later Starships and Speeders stat block omits Linked.[i]</Description>
   <Source Page="60">No Disintegrations</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -48,6 +50,12 @@ The Kihraxz starfighter is, perhaps, the most versatile starfighter currently on
       </FiringArcs>
       <Location>Forward</Location>
       <Key>CML</Key>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -57,5 +65,9 @@ The Kihraxz starfighter is, perhaps, the most versatile starfighter currently on
       <Key>IONLT</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
+  <Sources>
+    <Source Page="51">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

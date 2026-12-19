@@ -3,7 +3,8 @@
   <Key>TIESABINE</Key>
   <Name>Sabine's TIE Fighter</Name>
   <Description>[H3]Sabine's TIE Fighter[h3]
-Sabine considers the vibrant paint job she gave to a TIE fighter the Spectres stole to be perhaps her finest work. She has also applied her skills to allow it to carry a passenger (or two in a tight squeeze) as well as have customization potential for specialized missions.</Description>
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified starfighter[BR][B]Operators:[b] The Spectres (Phoenix Cell)
+[P]The Spectres stole this TIE fighter, and Sabine Wren considers the bright paint job she gave it some of her best work. She also modified it to carry a passenger, or two in a tight squeeze, and to accept customisation for special missions.</Description>
   <Source Page="79">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
@@ -48,5 +49,6 @@ Sabine considers the vibrant paint job she gave to a TIE fighter the Spectres st
       <Key>LASERMED</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

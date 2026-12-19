@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ISP6SHUTTLEPOD</Key>
+  <Name>ISP-6 Shuttle Pod</Name>
+  <Description>[H3]ISP-6 Shuttle Pod[h3]
+[B]Manufacturer:[b] Cygnus Spaceworks[BR][B]Role:[b] Short-range utility pod[BR][B]Operators:[b] Kappa-class shuttles; Shadow Raptor
+[P]The ISP-6 is a short-range, single-seat utility pod built by Cygnus Spaceworks. It is used to survey external hull damage, assist crews on spacewalks, and provide light ground support. Launching a pod from its bay takes one maneuver.</Description>
+  <Source Page="21">Age of Rebellion Game Master's Kit</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Shuttle</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>4</Speed>
+  <Armor>1</Armor>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>6</SystemStrain>
+  <HP>1</HP>
+  <Price>15000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>Two weeks</Consumables>
+  <Restricted>true</Restricted>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>8</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

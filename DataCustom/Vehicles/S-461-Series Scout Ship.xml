@@ -1,12 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>S461SCOUT</Key>
-  <Name>S-461-Series Scout Ship</Name>
-  <Description>[H3]S-461-Series Scout Ship[h3]
-This S-46I series ship is approximately T-shaped. It has sensors, transmitters, and receivers built into the underside of the crossbar in the form of three large concave, dish-like sections depressed into the hull. The top side of the hull has a transmitter shaped into one larger concave section at the intersection of the T. The Darkflare’s hull is matte black with dark-gray depressions. Beyond the typical rooms required by any starship, the Darkflare has three dedicated sensor suites and a sophisticated communications and analysis control room. The crew includes communications specialists, sensor savants, field analysts, and a variety of maintenance, protocol, and analysis droids.</Description>
+  <Name>Darkflare (S-46I-Series Scout Ship)</Name>
+  <Description>[H3]Darkflare (S-46I-Series Scout Ship)[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Sensor and communications scout ship
+[P]The Darkflare is a roughly T-shaped S-461-series scout ship. Three large concave sensor and transmitter dishes are set into the underside of the crossbar, and a larger concave transmitter sits on top where the two arms of the T meet. The hull is matte black with dark grey recesses.
+[P]In addition to the usual starship compartments, it has three dedicated sensor suites and an advanced communications and analysis control room. Its crew includes communications specialists, sensor experts, field analysts, and maintenance, protocol, and analysis droids.</Description>
   <Source Page="88">Cyphers and Masks</Source>
-  <Custom>AddedItem</Custom>
-  <Type>Scout Ship</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Medium Scout Ship</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
@@ -19,7 +21,7 @@ This S-46I series ship is approximately T-shaped. It has sensors, transmitters, 
   <HyperdriveBackup>14</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>One pilot, one co-pilog/engineer, two turret gunners, 30 crew and droids, 10 probe droids</Crew>
+  <Crew>One pilot, one co-pilot/engineer, two turret gunners, 30 crew and droids, 10 probe droids</Crew>
   <EncumbranceCapacity>300</EncumbranceCapacity>
   <Passengers>10</Passengers>
   <Consumables>Six Months</Consumables>

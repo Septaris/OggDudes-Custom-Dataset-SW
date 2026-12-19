@@ -2,22 +2,21 @@
 <Vehicle>
   <Key>CUTLASS9</Key>
   <Name>Cutlass-9 Patrol fighter</Name>
-  <Description>[H3][I]Cutlass-9[i] Patrol fighter[h3]
-Produced in vast quantities by the SoroSuub Corporation prior to the rise of the Empire, these fighters were intended for use by SoroSuub alone. During
-the Clone Wars, however, SoroSuub supplied them to
-the Confederacy of Independent Systems. Following
-the defeat of the Separatists, SoroSuub ceased production. However, thousands of Cutlass-9s remain in
-planetary arsenals and pirate fleets across the galaxy.</Description>
+  <Description>[H3]Cutlass-9 Patrol fighter[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Pre-Empire and Clone Wars; still common during the Galactic Civil War[BR][B]Role:[b] Patrol fighter[BR][B]Operators:[b] SoroSuub (originally); Confederacy of Independent Systems; planetary arsenals; pirate fleets, including the Veiled Sorority
+[P]SoroSuub built the Cutlass-9 in large numbers before the rise of the Empire, originally for its own use only. During the Clone Wars it supplied them to the Confederacy of Independent Systems, and it stopped production after the Separatists were defeated. Thousands of Cutlass-9s are still in service with planetary forces and pirate fleets throughout the galaxy.
+[P]The Veiled Sorority uses the Cutlass-9 as its main starfighter, and nearly all of its fighters have been upgraded with a high-output ion turbine, the only modification the Sorority makes.
+[P][I]The ion turbine is listed as a built-in attachment, which supplies the +1 Speed and -1 System Strain Threshold; its cost is included in the price. It occupies one of the ship's three customization hard points, so 2 remain free.[i]</Description>
   <Source Page="78">Mask of the Pirate Queen</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
-  <HP>3</HP>
-  <Price>34700</Price>
-  <Rarity>3</Rarity>
+  <HP>2</HP>
+  <Price>40000</Price>
+  <Rarity>4</Rarity>
   <Restricted>false</Restricted>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
@@ -54,7 +53,7 @@ planetary arsenals and pirate fleets across the galaxy.</Description>
         </Quality>
       </Qualities>
       <Key>LASERMED</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -66,11 +65,20 @@ planetary arsenals and pirate fleets across the galaxy.</Description>
           <Key>LINKED</Key>
           <Count>1</Count>
         </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
+        </Quality>
       </Qualities>
       <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <BuiltInAttachments />
+  <BuiltInAttachments>
+    <Key>IONTURBINE</Key>
+  </BuiltInAttachments>
   <SensorRange>Close</SensorRange>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="3" available="2" basis="Mask of the Pirate Queen p78">
+    <hc:Installed attachment="IONTURBINE" hp="1" removable="true" builtIn="true" basis="MotPQ p78: +1 speed, -1 system strain, occupies one hard point" />
+  </hc:HardPoints>
 </Vehicle>

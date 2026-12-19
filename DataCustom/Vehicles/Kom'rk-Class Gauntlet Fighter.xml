@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>KOMRKGAUNTLET</Key>
+  <Name>Kom'rk-Class Gauntlet Fighter</Name>
+  <Description>[H3]Kom'rk-Class Gauntlet Fighter[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Gauntlet fighter and assault transport[BR][B]Operators:[b] Death Watch, criminal groups
+[P]The Kom'rk-class fighter was built by a breakaway faction within MandalMotors for the Death Watch. At 68 meters it is large for a fighter, and its wings rotate as it shifts between flight and landing.
+[P]After the Clone Wars, many of these craft were sold off and ended up in the hands of criminals.</Description>
+  <Source Page="53">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Transport</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>2</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>22</HullTrauma>
+  <SystemStrain>16</SystemStrain>
+  <HP>2</HP>
+  <Price>190000</Price>
+  <Rarity>9</Rarity>
+  <Consumables>Two months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one navigator, one engineer</Crew>
+  <EncumbranceCapacity>70</EncumbranceCapacity>
+  <Passengers>24</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Aft</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

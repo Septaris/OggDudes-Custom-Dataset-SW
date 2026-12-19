@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TIERBBRUTE</Key>
+  <Name>TIE/rb Brute Heavy Starfighter</Name>
+  <Description>[H3]TIE/rb Brute Heavy Starfighter[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy starfighter[BR][B]Operators:[b] Galactic Empire
+[P]The TIE/rb is a heavy TIE fighter with outrigger-mounted H-s9.3 cannons. Each one costs about four times as much as a TIE/ln and they come from a single factory, so they are rare and mostly assigned to system defence.
+[P][B]MGX-300 Droid Brain[b] — The brain can assist the pilot or make its own checks with Agility 0, Gunnery 3, and Piloting (Space) 3. In structured play, the droid acts immediately after the pilot's turn.</Description>
+  <Source Page="63">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Armor>3</Armor>
+  <HullTrauma>14</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>0</HP>
+  <Price>188000</Price>
+  <Rarity>4</Rarity>
+  <Consumables>Two days</Consumables>
+  <Restricted>true</Restricted>
+  <Starship>true</Starship>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot, one droid brain assistant</Crew>
+  <EncumbranceCapacity>8</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Unspecified</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

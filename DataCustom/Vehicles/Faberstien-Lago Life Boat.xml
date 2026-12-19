@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>FABLIFEBOAT</Key>
+  <Name>Faberstien-Lago Life Boat</Name>
+  <Description>[H3]Faberstien-Lago Life Boat[h3]
+[B]Manufacturer:[b] Faberstien-Lago[BR][B]Role:[b] Lifeboat[BR][B]Operators:[b] Shadow Raptor and other vessels
+[P]A Faberstien-Lago life boat carries one pilot and up to twenty-five passengers, with consumables for two months. It has a class 12 hyperdrive but no navicomputer; an astromech droid socket is used for astrogation. It carries no weapons.</Description>
+  <Source Page="14">Age of Rebellion Game Master's Kit</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Life Boat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-2</Handling>
+  <Armor>2</Armor>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <HP>2</HP>
+  <Price>15000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>Two months</Consumables>
+  <HyperdrivePrimary>12</HyperdrivePrimary>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>50</EncumbranceCapacity>
+  <Passengers>25</Passengers>
+  <BuiltInAttachments>
+    <Key>ASTROMECH</Key>
+  </BuiltInAttachments>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="2" available="2" basis="AoR GM Kit p14">
+    <hc:Installed attachment="ASTROMECH" hp="0" removable="false" builtIn="true" basis="AoR GM Kit p14: &quot;Navicomputer: None; astromech droid socket&quot;; socket is built into the hull, not counted in the 2 hard points" />
+  </hc:HardPoints>
+</Vehicle>

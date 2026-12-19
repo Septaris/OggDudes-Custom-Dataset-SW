@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>AD1SMOD</Key>
   <Name>AD-1S Modular Multi-Role Starfighter</Name>
-  <Description>[H3]Koensayr AD-1S Modular Multi-Role Starfighter[h3]
-As one of the galaxy's major starship parts suppliers, Koensayr seeks to maximize profits through the combination of parts expertise and supply distribution system. One result of this union of skills is the AD-1S Modular Multi-Role Starfighter. It was designed around a standard selection of modules users can employ to adapt the fighter as needed for different missions. Corporate designers believed that
-governments and militaries would like the economics of purchasing of one central chassis to build around, rather than paying for multiple classes of specialized ships for each task that might not always be needed. Thus, they developed the magnetic modular rail system that came to define the AD-1 S, which lets users rapidly equip new attachments.
-[P]Unfortunately, the cost to actually equip the fighter with components that meet military standards and Koensayr's noncompetitive lock on its proprietary parts and maintenance supplies diminished interest in the ship. However, the AD-1S found some success as a defender on board corporate and exploration
-starships with limited hangar space, where its multimission capability became an asset. A starfighter of otherwise average capabilities, the AD-1S has always been more popular with Technicians than pilots. Its adaptable nature makes it very easy to swap in and out custom-made modules, many of which are
-scratch-built by enterprising owners. Despite Koensayr's attempted monopoly on the parts, many Technicians have found and modified similar products that work just as well with the ship’s magnetic modular rails, if not better.</Description>
-  <Source Page="62">Special Modifications</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]AD-1S Modular Multi-Role Starfighter[h3]
+[B]Manufacturer:[b] Koensayr Manufacturing[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modular multi-role starfighter[BR][B]Operators:[b] Corporate and exploration starships, technicians
+[P]As one of the galaxy's major starship parts suppliers, Koensayr tries to maximise profits by combining its parts know-how with its distribution network. One result is the AD-1S Modular Multi-Role Starfighter, built around a standard range of modules that users can fit to adapt it to different missions. Koensayr's designers believed governments and militaries would prefer the economy of buying one central chassis to build on, rather than several classes of specialised ships for tasks that might not always come up. So they developed the magnetic modular rail system that defines the AD-1S and lets users fit new attachments quickly.
+[P]Unfortunately, the cost of fitting it with components up to military standard, together with Koensayr's tight hold on its proprietary parts and maintenance supplies, put buyers off. It did find some success defending corporate and exploration starships with little hangar space, where its multi-mission ability was an asset. Otherwise an average fighter, it has always been more popular with technicians than pilots. Its adaptable design makes it very easy to swap custom modules in and out, many of them scratch-built by enterprising owners, and despite Koensayr's attempted monopoly on parts, many technicians have found and adapted similar products that work just as well with the magnetic rails, if not better.</Description>
+  <Source Page="62-63">Special Modifications</Source>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -20,7 +18,7 @@ scratch-built by enterprising owners. Despite Koensayr's attempted monopoly on t
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Magnetic Module Rails[b]: Adding or removing an attachment takes 10 minutes and requires a successful [B]Average ([DI][DI]) Mechanics check[b].  Each [SU] reduces time by 1 minute, and each [TH] inflicts 1 system strain on vehicle.</MiscDesc>
+      <MiscDesc>[B]Magnetic Module Rails[b]: Adding or removing an attachment takes 10 minutes and requires a successful [B]Average ([DI][DI]) Mechanics check[b].  Each [SU] reduces time by 1 minute (to a minimum of 1 minute), and each [TH] inflicts 1 system strain on vehicle.</MiscDesc>
     </Mod>
   </BaseMods>
   <SensorRangeValue>srNone</SensorRangeValue>

@@ -3,12 +3,14 @@
   <Key>FARREACH</Key>
   <Name>Far*Reach Reconnaissance Ship</Name>
   <Description>[H3]Far*Reach Reconnaissance Ship[h3]
-Ships from Loronar's Far*Reach line of scout ships are among the most popular short range scout/reconnaissance vessels in the galaxy. Known for ships that are tough, easy to fly, and easy to maintain, the Far*Reach line is well respected in both civilian and government circles. Slightly larger than Sienar Fleet Systems' Skipray, these vessels have a long, oblong hull with short, truncate wings mounted amid-ships, smaller stabilizing wings aft, and a pair of high-output LR-850a ion drives mounted aft and fully ecnlosed within the hull. A large sensor dome dominating the dorsal side of the ship is padcked with sophisticated observation, communications, and imaging systems that give the ship the ability to see an record the smallest target from nearly a system away. While they carry little in the way of armament (only a factory fitted light-laser turret), these ships are fast and agile enought to evade all but the most dedicated pursuers.</Description>
+[B]Manufacturer:[b] Loronar Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Short-range scout and reconnaissance ship[BR][B]Operators:[b] Civilian and government users
+[P]Loronar's Far*Reach line is among the most popular short-range scout and reconnaissance ships in the galaxy. Known for being tough, easy to fly and easy to maintain, the line is well respected by civilian and government users alike. Slightly larger than the Skipray, the ship has a long, oblong hull with short, truncated wings amidships, smaller stabilising wings aft, and a pair of high-output LR-850a ion drives fully enclosed in the stern. A large sensor dome dominates the dorsal side and is packed with sophisticated observation, comms and imaging systems that let the ship see and record the smallest target from almost a system away. It carries little in the way of weapons, only a factory-fitted light laser turret, but it is fast and agile enough to escape all but the most determined pursuit.</Description>
   <Source Page="57">Savage Spirits</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <HP>3</HP>
   <Price>60000</Price>
@@ -21,6 +23,7 @@ Ships from Loronar's Far*Reach line of scout ships are among the most popular sh
   <Passengers>2</Passengers>
   <Consumables>Six months</Consumables>
   <Silhouette>4</Silhouette>
+  <Starship>true</Starship>
   <Speed>3</Speed>
   <Handling>-1</Handling>
   <DefFore>2</DefFore>
@@ -49,4 +52,5 @@ Ships from Loronar's Far*Reach line of scout ships are among the most popular sh
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Extreme</SensorRange>
+  <NaviComputer>true</NaviComputer>
 </Vehicle>

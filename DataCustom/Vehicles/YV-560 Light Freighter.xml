@@ -2,18 +2,14 @@
 <Vehicle>
   <Key>YV560</Key>
   <Name>YV-560 Light Freighter</Name>
-  <Description>
-    [H3]YV-560 Light Freighter[h3]
-
-The spiritual successor to CEC's ancient YG series, the new YV-560 series is a modern take on the old idea of medium-sized long-range exploration ships. Designed with planetary exploration in mind, the YV-560 is geared toward providing a stable and reliable platform from which explorers, scholars, and archaeologists can base their remote research. While officially classified as a freighter, they were essentially purposely built to carry small and delicate cargoes, samples, and artifacts of the kind unearthed by scientists and scholars.
-
-[P]The cargo holds aboard the YV-560 series are smaller than those found on other CEC ships. They are compartmentalized and distributed around the ship to provide balance and structural reinforcement to the hull. Each one is isolated from the others and from the ship's general atmosphere, possessing individual atmosphere processors and heating and cooling systems. They are also airtight, lockable, and can be completely sealed and walled off behind bulk-heads in case of an emergency.
-
-[P]The vessels themselves have all the hallmarks of CEC's ship-architecture philosophy. Similar in size and shape to the venerable YT-1000, the YV-560 series has the iconic saucer-shaped hull possessed by most of CEC's light freighters. While they are lightly armed and armored, they have sturdy hulls and can withstand a surprising amount of punishment. The two-position command pod is centrally mounted on the dorsal side of the vessel, and two powerful sensor booms extend forward from the hull, for an appearance slightly reminiscent of the YT-1300's loading mandibles. The interior of the ship is laid out in a similar fashion to other CEC-series ships, with good accommodations for passengers and crew and comfortable, if perhaps a touch limited, common areas, galleys, and heads.
-
-[P]Along with its common monitoring systems, the ship contains a powerful scientific computer designed to aid explorers in scientific pursuits, with a main terminal in the common area and smaller remote terminals in each passenger berth. Along with its regular navigation sensors, the YV-560 is also equipped with a powerful, high-definition, precision planetary-scanning array that allows it to survey a new planet from orbit. While they have only been on the market for a few years, the YV-560s have lived up to their advertis-ing and more than one scientific expedition is based out of these new ships.</Description>
+  <Description>[H3]YV-560 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Exploration freighter[BR][B]Operators:[b] Explorers, scholars, archaeologists
+[P]The new YV-560 is the spiritual successor to CEC's ancient YG series, a modern version of the medium-sized long-range exploration ship. It was designed for planetary exploration as a stable, reliable base for explorers, scholars and archaeologists doing remote research. It is officially a freighter, but it was really built to carry small, delicate cargo such as the samples and artefacts scientists dig up.
+[P]Its holds are smaller than on other CEC ships, divided up and spread around the ship to balance it and reinforce the hull. Each is isolated from the others and from the main atmosphere, with its own atmosphere processor and heating and cooling. They are airtight and lockable, and in an emergency can be fully sealed behind bulkheads.
+[P]The ship shows all the hallmarks of CEC design. It is similar in size and shape to the old YT-1000, with the saucer hull of most CEC light freighters. It is lightly armed and armoured, but its hull is sturdy and takes a surprising amount of punishment. The two-seat command pod is mounted centrally on top, and two powerful sensor booms extend forward, looking a little like a YT-1300's mandibles. Inside it is laid out like other CEC ships, with good accommodation for passengers and crew and comfortable, if somewhat limited, common areas, galleys and heads.
+[P]Besides the usual monitoring systems, it has a powerful scientific computer to help with research, with a main terminal in the common area and smaller terminals in each passenger berth. Alongside its normal navigation sensors, a powerful high-definition planetary scanning array lets it survey a new world from orbit. It has only been on sale for a few years, but it has lived up to its advertising, and several scientific expeditions already operate from YV-560s.</Description>
   <Source Page="66">Enter the Unknown</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -51,7 +47,7 @@ The spiritual successor to CEC's ancient YG series, the new YV-560 series is a m
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>

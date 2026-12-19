@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SUNFLARESWOOP</Key>
+  <Name>Sunflare (Sunny Bounder’s Racing Swoop)</Name>
+  <Description>[H3]Sunflare (Sunny Bounder’s Racing Swoop)[h3]
+[B]Manufacturer:[b] Mobquet Swoops and Speeders[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Racing swoop[BR][B]Operators:[b] Sunny Bounder
+[P]Sunflare is the racing swoop Sunny Bounder flies herself, a Mobquet Flare-S that she and Grinder have modified so heavily it is close to its engineering limits. As it stands, it is extremely fast on the straights and very nimble through corners and obstacle courses.
+[P][I]The book lists its cost and rarity as Unique.[i]</Description>
+  <Source Page="130">Suns of Fortune</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Swoop</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>4</Speed>
+  <Handling>2</Handling>
+  <HullTrauma>1</HullTrauma>
+  <SystemStrain>4</SystemStrain>
+  <MaxAltitude>50 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>2</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+</Vehicle>

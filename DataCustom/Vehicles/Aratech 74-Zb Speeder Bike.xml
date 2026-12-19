@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ARATECH74ZB</Key>
+  <Name>Aratech 74-Zb Speeder Bike</Name>
+  <Description>[H3]Aratech 74-Zb Speeder Bike[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol speeder bike[BR][B]Operators:[b] Galactic Empire (Whisper Base, Onderon)
+[P]The 74-Zb is an uncommon variant of the Aratech 74-Z speeder bike. It carries a much heavier weapon than the standard model, which lets it attack heavily armoured targets but shortens how long it can operate in the field. Whisper Base keeps eight working 74-Zbs in its garage for jungle patrols.
+[P][B]Beginner Game:[b] A check to hit the pilot rather than the bike is [B]Hard ([DI][DI][DI])[b]. The adventure profile omits Critical ratings; its weapons have Critical 3 (AoR Beginner Game Adventure Book p43).</Description>
+  <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <HullTrauma>2</HullTrauma>
+  <SystemStrain>3</SystemStrain>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Forward-Mounted Light Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>4</Damage>
+      <Crit>3</Crit>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <Sources>
+    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
+  </Sources>
+</Vehicle>

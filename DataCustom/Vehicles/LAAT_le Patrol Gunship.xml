@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>LAATLEPATROL</Key>
+  <Name>LAAT/le Patrol Gunship</Name>
+  <Description>[H3]LAAT/le Patrol Gunship[h3]
+[B]Manufacturer:[b] Santhe/Rothana Heavy Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Law enforcement gunship[BR][B]Operators:[b] Urban law enforcement agencies
+[P]The LAAT/le is a slimmed-down, demilitarised member of the powerful LAAT gunship family, built for police work in dense urban areas. Like the larger LAAT/c it is sturdy and lightly armoured, but it is heavily armed for a supposedly civilian speeder, with two ball-turret laser cannons, missile launchers, and an aft laser cannon. It carries up to twelve officers in full riot gear, can unload them in seconds, and then hangs back to provide air support. It is fairly agile for its size, and more than one gang has been surprised by an LAAT/le appearing out of nowhere to break up its business.
+[P][I]The equipment profile lists the forward laser turrets and missile launchers; the aft gun mentioned in the description is not included.[i]</Description>
+  <Source Page="14">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Atmospheric Patrol Craft</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>1</DefFore>
+  <Armor>2</Armor>
+  <HullTrauma>15</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <HP>2</HP>
+  <Price>62000</Price>
+  <Rarity>5</Rarity>
+  <MaxAltitude>30 kilometers</MaxAltitude>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one gunner</Crew>
+  <EncumbranceCapacity>40</EncumbranceCapacity>
+  <Passengers>12</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Missile Launchers</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>4</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

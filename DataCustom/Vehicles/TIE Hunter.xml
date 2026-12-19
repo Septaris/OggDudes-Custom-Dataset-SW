@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>TIEHUNT</Key>
-  <Name>TIE/HU Hunter</Name>
-  <Description>[H3]TIE Hunter[h3]
-
-The Hunter is a recently developed TIE unit designed to compete with the speed, mobility, and ordnance of the Alliance X-wing, featuring S-foils that close when the ship is flying at top speed as well as a hyperdrive.</Description>
-  <Source Page="42">Onslaught at Arda I</Source>
+  <Name>Tam Blackstar's TIE Hunter</Name>
+  <Description>[H3]Tam Blackstar's TIE Hunter[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Multi-role starfighter[BR][B]Operators:[b] Galactic Empire (Tam Blackstar)
+[P]The TIE Hunter is a recently developed TIE model meant to rival the speed, manoeuvrability, and ordnance of the Alliance X-wing. Its S-foils close when it flies at top speed, and unlike most TIEs it has a hyperdrive. This one is flown by the Imperial pilot Tam Blackstar.</Description>
+  <Source Page="43">Onslaught at Arda I</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -127,6 +127,10 @@ The Hunter is a recently developed TIE unit designed to compete with the speed, 
           <VehicleWeaponUpgrades />
           <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
           <DieModifiers />
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
         </Quality>
       </Qualities>
       <Key>PTL</Key>

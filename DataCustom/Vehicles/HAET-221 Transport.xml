@@ -1,35 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>HAET221</Key>
-  <Name>HAET-221 Transport</Name>
-  <Description>[H3]HAET-221 Transport[h3]
-The High-Altitude Entry Transport-221 is a military
-dropship that dates back to the Clone Wars. These
-highly aerodynamic craft sport a smooth, bubbled
-nose and a long, thin tail, which allow them to maintain stability even at incredible velocity. From ground
-level, the HAET-221 has a relatively weak repulsorlift
-flight system that cannot achieve more than a few hundred meters of altitude, but the craft’s main purpose
-is to be launched from cruisers in orbit. From there,
-the HAET-221 descends upon unknown territory at a
-terrifying clip. Enemies often don't see the craft until
-it is almost upon them, but the HAET-221 's superb
-sensor array gives it plenty of forewarning of upcoming obstacles, its main laser cannon ready to pick off
-other vehicles as soon as they come into range.
-[P]As it arrives in the target area, the High-Altitude
-Entry Transport can deploy its crew of five through
-the top-rear hatch, then circle around the battlefield
-providing reconnaissance and medium-range support. The craft is surprisingly durable, although its
-utilitarian construction precludes the use of deflector
-shields. The HAET-221 has grown uncommon following the Republic’s transform ation into the Galactic
-Empire. Stormtroopers tend to treat the HAET-221
-with suspicion, having swapped many tales of dropships that were abandoned to the atmosphere after
-the interstellar cruiser that deposited them fled a battle turning sour. In truth, the disuse of the HAET-221
-has more to do with the Empire's position, where it
-wages more defensive battles over territory already in
-its control. Still, the Alliance to Restore the Republic
-has found more than a few fully functional craft abandoned on the surfaces of various planets, corroborating the stories of the stranded soldiers.</Description>
+  <Name>High-Altitude Entry Transport-221</Name>
+  <Description>[H3]High-Altitude Entry Transport-221[h3]
+[B]Manufacturer:[b] Mekuun Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Orbital dropship and recon airspeeder[BR][B]Operators:[b] Galactic Republic (formerly), Galactic Empire
+[P]The High-Altitude Entry Transport-221 is a military dropship dating from the Clone Wars. Its smooth bubble nose and long, thin tail keep it stable even at tremendous speeds. Its repulsorlift is fairly weak and cannot climb more than a few hundred meters from the ground, but the craft is really meant to be launched from cruisers in orbit, diving into unknown territory at a terrifying rate.
+[P]Enemies often spot it only when it is nearly upon them; meanwhile its excellent sensors warn of obstacles well in advance, and its main laser cannon can pick off other vehicles the moment they come into range.
+[P]Over the target area it can drop its five troops through a hatch at the top rear, then circle the battlefield providing reconnaissance and medium-range support. It is surprisingly tough, though its utilitarian build rules out deflector shields.
+[P]The HAET-221 has become uncommon since the Republic became the Empire. Stormtroopers tend to distrust it, having heard many stories of dropships left stranded in the atmosphere when the cruiser that launched them fled a losing battle. In fact, its decline has more to do with the Empire mostly fighting defensive battles over territory it already holds. Still, the Alliance has found quite a few fully working HAET-221s abandoned on various planets, which supports the stranded soldiers' stories.</Description>
   <Source Page="63">Forged in Battle</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Recon Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -51,13 +31,6 @@ has found more than a few fully functional craft abandoned on the surfaces of va
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-      </FiringArcs>
-      <Location>Dorsal</Location>
-      <Key>LASERMED</Key>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
@@ -66,4 +39,22 @@ has found more than a few fully functional craft abandoned on the surfaces of va
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Dorsal>true</Dorsal>
+        </FiringArcs>
+        <Location>Dorsal</Location>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

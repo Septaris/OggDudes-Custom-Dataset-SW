@@ -3,11 +3,13 @@
   <Key>YT2000</Key>
   <Name>YT-2000 Light Freighter</Name>
   <Description>[H3]YT-2000 Light Freighter[h3]
-
-Intended to be the pinnacle of the YT-series, the YT-2000 is by any measure an impressive light freighter. Retaining the distinctive saucer shape and powerful Girodyne engines of previous models, the YT-2000 features an in-line cockpit, giving the vessel a symmetrical appearance. The YT-2000 also boasts better armaments, improved maneuverability, and greater cargo capacity than its predecessors. Unfortunately for Corellian Engineering, however, industrial espionage resulted in the ship's designs leaking to its competitors, causing CEC to rush the YT-2000 into production before working out all of the avionics and component integration issues. As a consequence, the freighter is more temperamental than other YT models, causing grief for the mechanics and engineers tasked with keeping these ships in working order. Nevertheless, the YT-2000 was well-received by the public. The ship saw substantial sales prior to Corellian Engineering discontinuing it in favor of the newer YT-2400, the designs of which CEC kept closely under wraps until it entered production.</Description>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Independent captains
+[P]Meant to be the peak of the YT series, the YT-2000 is an impressive light freighter by any measure. It keeps the distinctive saucer shape and powerful Girodyne engines of earlier models but has an in-line cockpit, giving it a symmetrical look. It also has better weapons, better handling and more cargo space than its predecessors.
+[P]Unfortunately for CEC, industrial espionage leaked the designs to competitors, and CEC rushed the YT-2000 into production before all its avionics and integration problems were solved. As a result it is more temperamental than other YT models, much to the frustration of the mechanics who keep them running.
+[P]Even so, the public liked it, and it sold well before CEC dropped it in favour of the newer YT-2400, whose design CEC kept tightly secret until it entered production.</Description>
   <Source Page="60">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

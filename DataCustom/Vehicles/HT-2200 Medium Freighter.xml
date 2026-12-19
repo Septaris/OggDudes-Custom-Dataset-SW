@@ -3,15 +3,16 @@
   <Key>HT2200</Key>
   <Name>HT-2200 Medium Freighter</Name>
   <Description>[H3]HT-2200 Medium Freighter[h3]
-
-Corellian Engineering Corporation's HT-2200 is a lumbering, slab-sided medium freighter initially designed to capitalize on the success of CEC's wildly popular YT-series of light freighters. Solidly built and packed with state of the art avionics and cargo handling systems, these massive vessels are shaped like a tuning fork with the crew, weapons, and engineering sections in the central hull and four airtight cargo holds in the port and starboard booms. The trademark CEC conical cockpit is located amidships between the booms, giving the pilot and co-pilot a nearly 180 degree view of their surroundings. The ship's primary selling point, aside from its vast cargo capacity for a ship of its size, is the design of its holds. Each of the four holds is shielded, reinforced, and contains a number of modular cargo systems that allow them to be configured for different types of cargo. In addition, each hold has its own environmental systems, allowing the crew to adjust the temperature, atmospheric makeup, and gravity of each hold separately.
-
-[P]Initial reviews were favorable, and orders steadily came in from large shipping concerns in the mid and Outer Rim territories. As pilots and crews became more familiar with them, however, they reported a number of serious shortcomings. While the hull and power distribution systems were designed to allow the types of modification and hot-rodding that CEC ships are famous for, the ships' primary power generator was woefully underpowered. In addition, thanks to these power shortcomings and the choice of Koensayr's single-tube ion drive as its primary drive, the HT-2200 proved slow and sluggish with poor acceleration and even poorer maneuverability. This, along with its surprisingly light weapons loadout, made the freighters easy pickings for pirates. Despite all of their inherent flaws, HT-2200s remain in limited production, thanks to their advanced cargo systems and sturdy hull.</Description>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Medium freighter[BR][B]Operators:[b] Large shipping concerns in the Mid and Outer Rim
+[P]Corellian Engineering Corporation's HT-2200 is a slow, slab-sided medium freighter originally designed to cash in on the success of CEC's YT series. It is solidly built and full of advanced avionics and cargo-handling systems.
+[P]The huge ship has a tuning-fork shape: crew quarters, weapons and engineering occupy the central hull, while the port and starboard booms hold four airtight cargo holds. CEC's trademark conical cockpit sits amidships between the booms, giving the pilot and co-pilot a view of nearly 180 degrees.
+[P]Apart from its large capacity for its size, its main selling point is its holds. Each of the four is shielded and reinforced and has modular cargo systems that can be set up for different kinds of cargo, and each has its own environmental controls, so the crew can set temperature, atmosphere and gravity separately in each.
+[P]Early reviews were good, and orders came steadily from large shipping firms in the Mid and Outer Rim. As crews got to know the ship, though, they reported serious problems. The hull and power distribution were designed for the modifications CEC ships are known for, but the main power generator was badly underpowered. That, and the choice of a Koensayr single-tube ion drive, made the HT-2200 slow and sluggish, with poor acceleration and worse handling. Together with its surprisingly light weapons, this made it an easy target for pirates. Despite its flaws, it remains in limited production thanks to its advanced cargo systems and sturdy hull.</Description>
   <Sources>
     <Source Page="56">Far Horizons</Source>
     <Source Page="264">Force and Destiny Core Rulebook</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -56,7 +57,7 @@ Corellian Engineering Corporation's HT-2200 is a lumbering, slab-sided medium fr
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Dorsal</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -72,7 +73,7 @@ Corellian Engineering Corporation's HT-2200 is a lumbering, slab-sided medium fr
         <Dorsal>false</Dorsal>
         <Ventral>true</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Ventral</Location>
       <Retractable>false</Retractable>
       <Qualities />

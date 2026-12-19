@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>NN01SPEEDER</Key>
+  <Name>NN-01 Imperial Enforcement Airspeeder</Name>
+  <Description>[H3]NN-01 Imperial Enforcement Airspeeder[h3]
+[B]Manufacturer:[b] Rothana Heavy Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Troop transport airspeeder for law enforcement[BR][B]Operators:[b] Galactic Empire (stormtrooper units)
+[P]The NN-01 is only lightly armed and armoured, but it has carried many stormtroopers safely on successful missions against those who defy Imperial law. On Toydaria, stormtroopers with jetpacks often jump from it while it is still airborne to surprise their enemies. Some squads fit screaming sirens into its air intakes to frighten targets as they arrive, much like the roar of TIE/ln engines.
+[P][B]Secure holding[b]. The airspeeder has secure holding capacity for 10 in addition to the listed passenger capacity.</Description>
+  <Source Page="58">Ghosts of Dathomir</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Airspeeder</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <Armor>2</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>5</SystemStrain>
+  <HP>1</HP>
+  <Price>31500</Price>
+  <Rarity>7</Rarity>
+  <MaxAltitude>300 kilometers</MaxAltitude>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>40</EncumbranceCapacity>
+  <Passengers>10</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

@@ -2,42 +2,12 @@
 <Vehicle>
   <Key>ASSERTOR</Key>
   <Name>Assertor-Class Command Dreadnought</Name>
-  <Description>[H3][I]Assertor[i]-Class Command Dreadnought[h3]
-Second only to the massive Executor-class dreadnought
-in size and power, the Assertor-class dreadnought is
-a powerful, imposing warship optimized for fleet and
-Sector Command duties. It is the largest vessel in a
-family of Imperial Navy dreadnoughts that includes
-the Mandator- and Bellator-class ships. The Assertor
-class has a long, thin, arrowhead-shaped hull with a
-broad ridge running from just forward of the tapering
-fantail, which overhangs the primary ion drives, roughly
-three-quarters along the dorsal face of the ship. Both
-the dorsal and ventral surfaces are crowded with laser,
-ion, and turbolaser batteries, providing each vessel of
-the Assertor class nearly enough firepower to destroy
-an entire planet. A combination command vessel and
-powerful mobile weapons platform, the Assertor is
-designed with an eye toward conventional fleet operations
-and Sector Command duties. To this end, it is
-equipped with a number of sophisticated communications
-and sensor suites, and it features command and
-control systems that allow its Commander a nearly
-unparalleled view of the battlefield.
-[P]Both the lead ship, Assertor, and her sister ship
-Wrath were laid down at Kuat Drive Yards some time
-before the Battle of Yavin. Both ships are currently
-deployed with large battle groups to provide support
-for anti-Alliance operations along the border between
-the Outer Rim and Mid Rim territories. The exact composition
-of these battle groups is currently unknown,
-but it can be assumed that Assertor and Wrath are
-traveling with dozens of other ships, including smaller
-dreadnoughts, Imperial I-class and Imperial II-class
-vessels, various cruiser-sized vessels, and numerous
-support ships.</Description>
-  <Source Page="56">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Assertor-Class Command Dreadnought[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Command dreadnought[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]Second only to the huge [I]Executor[i]-class in size and power, the [I]Assertor[i]-class is an imposing warship built for fleet and Sector Command duties. It is the largest of a family of Imperial Navy dreadnoughts that also includes the [I]Mandator[i] and [I]Bellator[i] classes. The hull is a long, slim arrowhead; a wide ridge runs along roughly three-quarters of its upper surface, starting just forward of the tapered fantail that juts out over the main ion drives. Both the dorsal and ventral faces are crowded with laser, ion and turbolaser batteries, giving each ship almost enough firepower to destroy a planet. It is both a command ship and a powerful mobile weapons platform, designed for conventional fleet operations and Sector Command duties, with sophisticated communications and sensor suites and command and control systems that give its commander an almost unmatched view of the battle.
+[P]Kuat Drive Yards began building the first of the class, [I]Assertor[i], and her sister ship [I]Wrath[i] at some point before the Battle of Yavin. Both now serve with large battle groups supporting operations against the Alliance along the border of the Outer Rim and Mid Rim. The exact makeup of these groups is not known, but they can be assumed to include dozens of other ships: smaller dreadnoughts, [I]Imperial I[i]- and [I]Imperial II[i]-class Star Destroyers, various cruisers and many support ships.</Description>
+  <Source Page="56-57">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Dreadnought</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -51,7 +21,7 @@ support ships.</Description>
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Inspiring Presense 3[b]: When this starship is engaged with the enemy, all allies gain [BO][BO][BO] to any Cool or Discipline checks to resist fear caused by combat.</MiscDesc>
+      <MiscDesc>[B]Inspiring Presence 3[b]: When this starship is engaged with the enemy, all allies gain [BO][BO][BO] to any Cool or Discipline checks to resist fear caused by combat.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>2</HyperdrivePrimary>
@@ -59,13 +29,13 @@ support ships.</Description>
   <StarFighters>120 starfighters, numerous shuttles, ground, air, and space combat vehicles, and AT-series walkers</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>20,000 troops and support staff</Crew>
+  <Crew>125,000 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>145000</EncumbranceCapacity>
   <Passengers>20000</Passengers>
   <Consumables>Three years</Consumables>
   <Silhouette>9</Silhouette>
   <Speed>2</Speed>
-  <Handling>-1</Handling>
+  <Handling>-4</Handling>
   <DefFore>4</DefFore>
   <DefAft>2</DefAft>
   <DefPort>3</DefPort>
@@ -219,7 +189,7 @@ support ships.</Description>
         <Aft>false</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -356,7 +326,7 @@ support ships.</Description>
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
       <Location>Ventral</Location>
@@ -389,7 +359,7 @@ support ships.</Description>
         <Aft>false</Aft>
         <Port>true</Port>
         <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -405,7 +375,7 @@ support ships.</Description>
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>false</Turret>
@@ -466,49 +436,25 @@ support ships.</Description>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>CML</Key>
+      <Key>ASSERTORCML</Key>
       <Count>30</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
         <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Port</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>CML</Key>
+      <Key>ASSERTORCML</Key>
       <Count>30</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
       <Location>Starboard</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>CML</Key>
+      <Key>ASSERTORCML</Key>
       <Count>30</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -529,4 +475,7 @@ support ships.</Description>
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
+  <Sources>
+    <Source Page="126">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

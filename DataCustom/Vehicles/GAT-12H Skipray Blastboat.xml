@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>GAT12HSKIPRAY</Key>
   <Name>GAT-12H Skipray Blastboat</Name>
-  <Description>
-      [H3]GAT-12H Skipray Blastboat[h3]
-
-Another pre-Clone Wars design, Sienar Fleet Systems'. Skipray Blastboat is a heavily armed and armored patrol craft and gunboat descended from the ancient Turbostorm-class gunships used by the Old Republic. Officially listed as a patrol boat in SFS advertising, the Skipray seems to defy classification. Slightly larger than a typical heavy starfighter, these ships consist of a narrow, heavily reinforced and armored forward hull section and an aft rotating wing and pylon section. The forward section houses the four crew in a reinforced command cabin. Two short canards angle down from the sides of the cockpit, each equipped with a Siep-Irol Omni-Vu sensor array that gives the Skipray exceptional battlespace awareness. The forward hull section also houses the majority of the ship's weapons systems, with an ion cannon, proton torpedo launcher, and concussion missile launcher clustered in the nose and a turret-mounted twin laser cannon aft of the cockpit on the ship's dorsal ridge. The rotating wing assembly that makes up the aft third of the ship consists of two swept-forward wings connected to an armored collar rotating around the ship's powerful single ion engine. The wings are deployed in a vertical configuration for flight and rotate horizontally for landing, and each is tipped with an ion cannon.
-
-[P]Although it was initially designed for use by the Imperial Navy as a heavy, hyperspace-capable starfighter, it was largely rejected by the Admiralty as it didn't fit into the Navy's rigid order of battle, which at the time eschewed heavy, multi-crewed fighters. In response, SFS began selling the Skipray on the open market. There it garnered a loyal following among both planetary defense forces and the various corporate, mercenary, and pirate fleets that operate in the Outer Rim. Skiprays make a deadly and competent patrol and anti-shipping vessels, and can easily threaten ships many times their size. </Description>
+  <Description>[H3]GAT-12H Skipray Blastboat[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Patrol craft and gunboat[BR][B]Operators:[b] Planetary defence forces, corporate, mercenary and pirate fleets
+[P]Sienar Fleet Systems' Skipray Blastboat also dates from before the Clone Wars; it is a heavily armed and armoured patrol craft and gunboat whose lineage goes back to the Old Republic's ancient [I]Turbostorm[i]-class gunships. SFS advertises it as a patrol boat, but it is hard to classify. It is a little larger than a typical heavy fighter, with a narrow, heavily reinforced and armoured forward hull and a rotating wing and pylon section at the rear.
+[P]The forward section holds the four crew in a reinforced command cabin. A short canard angles down from each side of the cockpit, and each holds a Siep-Irol Omni-Vu sensor array, so the Skipray has an excellent view of its surroundings. Most of the weapons are in the forward hull too: an ion cannon, a proton torpedo launcher and a concussion missile launcher in the nose, and a turret-mounted twin laser cannon on the dorsal ridge behind the cockpit.
+[P]The rear third of the ship is the rotating wing assembly: two forward-swept wings joined to an armoured collar that turns around the single powerful ion engine. The wings stand vertical in flight and rotate horizontal for landing, and each is tipped with an ion cannon.
+[P]SFS first designed it for the Imperial Navy as a heavy, hyperspace-capable fighter, but the Admiralty largely rejected it, since heavy multi-crew fighters had no place in the Navy's rigid order of battle at the time. SFS then sold it on the open market, where it gained a loyal following among planetary defence forces and the corporate, mercenary and pirate fleets of the Outer Rim. Skiprays make deadly, capable patrol and anti-shipping craft and can threaten ships many times their size.</Description>
   <Source Page="259">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
@@ -67,6 +67,7 @@ Another pre-Clone Wars design, Sienar Fleet Systems'. Skipray Blastboat is a hea
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
+      <Turret>true</Turret>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
@@ -85,6 +86,12 @@ Another pre-Clone Wars design, Sienar Fleet Systems'. Skipray Blastboat is a hea
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>5</Count>
+        </Quality>
+      </Qualities>
     </VehicleWeapon>
     <VehicleWeapon>
       <Key>CML</Key>
@@ -97,6 +104,12 @@ Another pre-Clone Wars design, Sienar Fleet Systems'. Skipray Blastboat is a hea
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
+        </Quality>
+      </Qualities>
     </VehicleWeapon>
   </VehicleWeapons>
 </Vehicle>

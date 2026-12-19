@@ -2,23 +2,24 @@
 <Vehicle>
   <Key>J15</Key>
   <Name>J-15 Rapid Service Speeder</Name>
-  <Description>[H3]SoroSuub J-15 Rapid Service Speeder[h3]
-The SoroSuub Rapid Service Speeder is a mobile emergency workshop designed to rush to a disabled vehicle in virutally any location and get it back up and running as quickly as possible. Larger repair services in urbanized areas often utilize a fleet of these craft for rapid response services, which they sell to companies and individuals looking for a bit of extra help in a pinch. Some small settlements rely on a J-15 as their general technical service station and for field repairs/
-[P]The J-15 is a large, bulky airspeeder with oversized engines. It carries basic repair gear, torches, welding equipment, cutting tools, and electronic repair stations. Some of the machinery is quite heavy, which means that even though the deisigners kept the speeder relatively fast for its type, the weight and bulk makes maneuverability  difficult, especially at high speed. Improving maneuverability is the first order of business for anyone who depends on the J-15 regularly, especially in urban and other congested settiings. Notably, the speeder has no built-in cables or standard towing ability, as it's designed for repair, rather than salvage.</Description>
+  <Description>[H3]J-15 Rapid Service Speeder[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile repair airspeeder[BR][B]Operators:[b] Repair services, small settlements
+[P]SoroSuub's Rapid Service Speeder is an emergency workshop on repulsors, built to reach a stranded vehicle almost anywhere and get it moving again fast. Larger repair firms in cities often run fleets of them for rapid-response services, which they sell to companies and individuals who need help in a hurry. In some small settlements a J-15 doubles as the local repair shop as well as the field-repair vehicle.
+[P]The J-15 is a big, heavy-set airspeeder with outsized engines. On board are general repair gear, torches, welders, cutting tools and electronics repair stations. Some of the machinery is quite heavy, so although the designers kept it fairly fast for its type, its weight and bulk make it hard to handle, especially at speed. Improving its handling is the first job for anyone who relies on a J-15, especially in cities and other crowded places. It has no built-in cables or standard towing ability, since it is meant for repair, not salvage.</Description>
   <Source Page="61">Special Modifications</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
   </Categories>
-  <HP>3</HP>
+  <HP>5</HP>
   <Price>25000</Price>
   <Rarity>5</Rarity>
   <MaxAltitude>3,000 meters</MaxAltitude>
   <SensorRangeValue>srShort</SensorRangeValue>
   <Crew>One pilot</Crew>
   <EncumbranceCapacity>230</EncumbranceCapacity>
-  <Passengers>24</Passengers>
+  <Passengers>3</Passengers>
   <Silhouette>3</Silhouette>
   <Speed>2</Speed>
   <Handling>-3</Handling>

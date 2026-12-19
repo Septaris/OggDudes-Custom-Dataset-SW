@@ -3,11 +3,12 @@
   <Key>ACTIONIV</Key>
   <Name>Action IV Bulk Freighter</Name>
   <Description>[H3]Action IV Bulk Freighter[h3]
-An ancient design, the Corellian Engineering Action IV has been a mainstay of the great hyperlanes for eons. Unlike its newest cousin, the Action VI, the Action IV is one of the largest star freighters in the Corellian fleet with the capacity for planetary landings, explaining in large part the allure of the old ship in the modern mark. Although there are larger bulk freighters capable of moving more cargo with greater economy, the need for orbital facilities and dedicated landers limits the usefulness of those ships for certain markets and purposes.
-[P]The Action IV's block, utilitarian design bears little resemblance to the more streamlined hull design of the latest Action variants. The cargo bays of the IV are more uniform, and the intervening bulkheads are capable of being removed to create a more versatile cargo space than the two hunched-looking bays of the Anchor VI. The crew is housed primarily in the forward environment pod, although there are variants that utilize some of the cargo space aft of that segment for passengers and expanded living space.
-[P]There are few options available if the goal is to deliver a great deal of cargo to a planet's surface quickly without extensive and advanced local infrastructure and the involvement of local authorities. With the Action IV, food, clothing, medical supplies, building materials, and more can be dropped exactly where needed and unloaded quickly and efficiently, allowing the freighter to be back up in orbit before the drop is recorded. Unfortunately, these hulking ships are quite unwieldy and, aside from their tractor beams, lack any sort of defensive equipment.</Description>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Bulk freighter[BR][B]Operators:[b] Freight haulers, relief organisations
+[P]The Corellian Engineering Action IV is a very old design that has worked the main hyperlanes for ages. Unlike its newer cousin the Action VI, it is one of the largest Corellian freighters able to land on planets, which is a big part of its continued appeal. Larger bulk freighters can move more cargo more cheaply, but needing orbital facilities and dedicated landers limits their usefulness in some markets and roles.
+[P]Its blocky, practical hull looks nothing like the streamlined newer Action models. Its cargo bays are more uniform, and the bulkheads between them can be removed to create more flexible cargo space than the Action VI's two hunched bays. The crew lives mostly in the forward environment pod, though some versions convert part of the cargo space behind it into passenger and living areas.
+[P]There are few ways to land large amounts of cargo quickly without advanced local infrastructure or involving the local authorities. An Action IV can set down food, clothing, medical supplies, building materials and more exactly where needed, unload quickly and be back in orbit before the drop is logged. On the other hand, these huge ships handle poorly and have no defences apart from their tractor beams.</Description>
   <Source Page="61">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Bulk Transport</Type>
   <Categories>
     <Category>Bulk Transport</Category>
@@ -41,6 +42,8 @@ An ancient design, the Corellian Engineering Action IV has been a mainstay of th
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Location>Hull</Location>
       <Key>TRACTMED</Key>

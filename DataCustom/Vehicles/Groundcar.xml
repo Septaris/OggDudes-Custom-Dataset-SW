@@ -2,10 +2,9 @@
 <Vehicle>
   <Key>GROUNDCAR</Key>
   <Name>Groundcar</Name>
-  <Description>
-    [H3]Groundcar[h3]
-
-The groundcar is as primitive as it is ubiquitous on poor or recently colonized worlds. Instead of using repulsorlifts or even tracks, it moves via four or more powered wheels. Groundcars typically have a slow top speed and are woefully hampered by terrain, tradeoffs that more than counterbalance their inexpensiveness and ease of maintenance.</Description>
+  <Description>[H3]Groundcar[h3]
+[B]Manufacturer:[b] Various manufacturers[BR][B]Role:[b] Wheeled ground vehicle[BR][B]Operators:[b] Residents of poor or newly colonised worlds
+[P]The groundcar is primitive but very common on poor or newly settled worlds. It uses four or more powered wheels instead of repulsorlifts or even tracks. Groundcars are usually slow and badly limited by terrain, but these drawbacks are outweighed by their low cost and easy maintenance.</Description>
   <Source Page="256">Force and Destiny Core Rulebook</Source>
   <Custom>DescOnly</Custom>
   <Type>Groundcar</Type>

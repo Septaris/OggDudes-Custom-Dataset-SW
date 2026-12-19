@@ -1,15 +1,15 @@
-<?xml version="1.0"?>
-<Vehicle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
   <Key>ETA2ACTIS</Key>
   <Name>ETA-2 Actis-Class Light Interceptor</Name>
-  <Description>[H3]ETA-2 [I]Actis[i] -Class Light Interceptor[h3]
-Kuat Systems Engineering's Eta-2 [I]Actis[i] is a small, fast, lightweight fighter descended from KSE's elderly [I]Delta[i]-series fighters. Part of the Republic Navy's late-war modernization program - along with the ARC-170 and the Alpha-3 [I]Nimbus[i] - the [I]Actis[i] was envisioned by its designers as a multi-role, medium-range fighter. 
-
-[P]Known colloquially as the Jedi starfighter due to its extensive use by the Jedi Order, the [I]Actis[i] is a fighter with an extremely minimalist design. A small, egg-shaped, single-position cockpit sits far aft between two long, variable-geometry, cranked-delta wings with extendable S-foils. Beneath the cockpit is a sub-fuselage that contains the fighter's powerful ion engines as well many of the ship's major systems. Like its [I]Delta[i]-series antecedents, the [I]Actis[i] is too small for a hyperdrive and therefore relies on carriers or hyperspace docking rings for long-range work. The ship does possess a full astromech socket, however; embarked droids can access the ship's maintenance systems and act as a navicomputer for hyperspace ring jumps. 
-
-[P]Despite its designation as a light fighter, the [I]Actis[i] almost comically overgunned. The fighter's primary armament consists of a pair of medium laser cannons that run the length of the wings' inner surfaces. These fire-linked cannons allow the [I]Actis[i] to punch well above its weight and give the fighter a longer reach than other ships of its class. In addition. the [I]Actis[i] mounts a pair of light ion cannons on the wings' leading edges. These weapons combined make the [I]Actis[i] a terror to other fightercraft and allow it to tangle with light gunboats and armed shuttlecraft as well.</Description>
+  <Description>[H3]ETA-2 Actis-Class Light Interceptor[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Light interceptor[BR][B]Operators:[b] Galactic Republic, Jedi Order
+[P]Kuat Systems Engineering's Eta-2 [I]Actis[i] is a small, fast, light fighter descended from KSE's older [I]Delta[i]-series. It was part of the Republic Navy's late-war modernisation programme, alongside the ARC-170 and the Alpha-3 [I]Nimbus[i], and its designers intended it as a multi-role, medium-range fighter.
+[P]It is often called the Jedi starfighter because the Jedi Order used it so widely. The design is stripped to the bone, with a small egg-shaped cockpit for one set well back between two long cranked-delta wings of variable geometry fitted with extendable S-foils. A sub-fuselage beneath the cockpit holds the powerful ion engines and many major systems.
+[P]Like the [I]Delta[i]-series, it is too small for a hyperdrive and depends on carriers or hyperspace docking rings for long trips. It does have a full astromech socket, and the droid can reach the maintenance systems and serve as a navicomputer for ring jumps.
+[P]Although classed as a light fighter, the [I]Actis[i] is heavily overgunned. Its main weapons are two linked medium laser cannons along the inner edges of the wings, which let it hit well above its weight and give it longer reach than others in its class. Two light ion cannons on the wings' leading edges complete its armament, making it a terror to other fighters and able to take on light gunboats and armed shuttles.</Description>
   <Source Page="71">Collapse of the Republic</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -55,8 +55,9 @@ Kuat Systems Engineering's Eta-2 [I]Actis[i] is a small, fast, lightweight fight
         </Quality>
       </Qualities>
       <Key>IONLT</Key>
-      <Count>2</Count>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

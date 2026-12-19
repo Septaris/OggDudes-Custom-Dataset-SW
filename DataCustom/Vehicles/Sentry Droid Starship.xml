@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SENTRYDROIDSHIP</Key>
+  <Name>Sentry Droid Starship</Name>
+  <Description>[H3]Sentry Droid Starship[h3]
+[B]Role:[b] Automated sentry ship[BR][B]Operators:[b] Bandin Dobah
+[P]Bandin Dobah uses this automated sentry to watch the approaches to his asteroid base. It completes an orbit every twenty minutes.
+[P][B]Sensor sweeps:[b] When something of interest comes within medium range, resolve one sensor sweep per turn with an [B]Average ([DI][DI]) Computers check[b]. If an approaching ship lacks clearance, the droid alerts Dobah and the Z-TIE pilot at the end of the round, then attacks. If it receives the proper response, it stands down and reports a friendly ship.
+[P][B]Droid brain:[b] The integrated droid brain has Agility 3, Cunning 3 and 1 in every other characteristic, plus Gunnery 2 and Piloting (Space) 2. It ignores wounds and takes system strain on the ship in place of personal strain.
+[P][B]Preventing the alarm[b]. Jamming the droid's comlink requires an [B]Average ([DI][DI]) Computers check[b] and one action. While jammed, it cannot send a warning but continues fighting. Destroying it within a single round also prevents its warning. If it survives longer, it sends an alert before fighting back.</Description>
+  <Source Page="431">Edge of the Empire Core Rulebook</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Armor>3</Armor>
+  <HullTrauma>10</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>Integrated droid brain</Crew>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

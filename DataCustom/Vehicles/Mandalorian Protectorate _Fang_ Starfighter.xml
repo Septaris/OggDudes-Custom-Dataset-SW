@@ -3,9 +3,15 @@
   <Key>MANDAFANGFIGHTER</Key>
   <Name>Mandalorian Protectorate "Fang" Starfighter</Name>
   <Description>[H3]Mandalorian Protectorate "Fang" Starfighter[h3]
-A starfighter used by the Mandalorian Protectors, an elite group of warriors sworn to defend the Concord Dawn system, the Fang fighter is a formidable ship designed specifically for close combat. Featuring wings which pivot around the central cockpit, providing vector thrust control, the Fang is able to perform maneuvers few other fighters are capable of matching. The intimidating ship is armed with wing-mounted laser cannons and a proton torpedo launcher beneath the cockpit.
-[P]The legendary Fenn Rau personally trains all Protectorate fighter pilots, making the combination of pilot and vessel hard for anyone to match in battle.</Description>
-  <Source Page="62">Unlimited Power</Source>
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Close-combat space superiority fighter[BR][B]Operators:[b] Mandalorian Protectors of Concord Dawn, security forces across the galaxy
+[P]Flown by the Mandalorian Protectors, an elite group of warriors sworn to defend the Concord Dawn system, the Fang is a dangerous fighter built specifically for close combat. Its wings pivot around the central cockpit to give vectored thrust control, so it can perform manoeuvres few other fighters can match. The intimidating ship carries wing-mounted laser cannons and a proton torpedo launcher under the cockpit.
+[P]Its designers consider it the peak of space superiority craft. It follows the tradition of the much larger [I]Kom'rk[i]-class "Gauntlet" fighter, but where that ship was a heavy fighter and transport, the Fang is a precision strike fighter. Some of the Mandalore sector's finest pilots fly it, and it is widespread in Mandalorian space and among security forces throughout the galaxy.
+[P]It has an angular silhouette and a cranked-delta planform. The fuselage is a small, elongated hexagon, with one huge high-output ion engine filling the stern and the cockpit amidships. Its impressive manoeuvrability comes at the cost of heavy armour, which makes it less durable.
+[P]MandalMotors has done so well with the design that Fangs now come from several factories, each operated by a different Mandalorian clan. The clans are rivals, though not hostile, and plant managers had their own design teams tweak the Fang to outdo each other. When the board of directors found out, it ended the competition and standardised the Fang's performance.
+[P]Fenn Rau himself trains every Protectorate fighter pilot, and few can match that combination of pilot and ship in battle.
+[P][I]See also the Fang Fighter, the Protector Fang Fighter and the Kom'rk-class Gauntlet Fighter.[i]
+[P][B]Narrow Attack Profile[b] — When an enemy ship within close range targets the Fang, treat the Fang as one silhouette smaller, to a minimum of 1, when determining the combat check difficulty.
+[P][B]Unlimited Power profile (p. 62)[b] — The earlier printing uses a class 1 hyperdrive, system strain threshold 10, one week of consumables, Linked 3 on the medium laser cannons, and Linked 1 on the proton torpedo launcher. The profile above follows [I]Starships and Speeders[i] (p. 46).</Description>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -14,12 +20,12 @@ A starfighter used by the Mandalorian Protectors, an elite group of warriors swo
   <HP>1</HP>
   <Price>175000</Price>
   <Rarity>8</Rarity>
-  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
   <Crew>One pilot</Crew>
   <EncumbranceCapacity>4</EncumbranceCapacity>
-  <Consumables>One week</Consumables>
+  <Consumables>Three days</Consumables>
   <Silhouette>3</Silhouette>
   <Speed>6</Speed>
   <Handling>3</Handling>
@@ -27,23 +33,10 @@ A starfighter used by the Mandalorian Protectors, an elite group of warriors swo
   <DefAft>1</DefAft>
   <Armor>2</Armor>
   <HullTrauma>10</HullTrauma>
-  <SystemStrain>10</SystemStrain>
+  <SystemStrain>8</SystemStrain>
   <Starship>true</Starship>
   <SinglePilot>true</SinglePilot>
   <VehicleWeapons>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-      </FiringArcs>
-      <Location>WingMounted</Location>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>3</Count>
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-    </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
@@ -55,8 +48,26 @@ A starfighter used by the Mandalorian Protectors, an elite group of warriors swo
           <Count>1</Count>
         </Quality>
       </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
       <Key>PTL</Key>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>
+  <Sources>
+    <Source Page="46">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

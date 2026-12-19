@@ -1,9 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>AKAJOR</Key>
-  <Name>Aka'jor-class Shuttle</Name>
-  <Description>[H3]Aka'jor-class Shuttle[h3]
-Kad Solus named his ship [I]Dikutruni[i] , which translates roughly as "soul of the fool". He has modified the [I]Aka'jor[i]-class shuttle by adding armament, shielding, and a faster hyperdrive. Kad uses the ship to track bounties across the region, and to make contacts for new bounty acquisition. It features a narrow, boxy fuselage with a pair of large S-foilds that rotate into a vertical position for landing. The rear of the ship has a small lift for boarding and cargo.</Description>
+  <Name>Aka'jor-Class Shuttle</Name>
+  <Description>[H3]Aka'jor-Class Shuttle[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Role:[b] Shuttle
+[P]The Aka'jor-class is a MandalMotors shuttle with a narrow, boxy fuselage and a pair of large S-foils that rotate to a vertical position for landing. A small lift at the rear handles boarding and cargo. The best-known example is Kad Solus's heavily modified Dikutruni.
+[P][B]Profile source[b]. The generic, unarmed shuttle uses OggDude’s stock estimates. Friends Like These profiles Kad Solus’s armed and shielded Dikutruni, listed separately.</Description>
   <Source Page="38">Friends Like These</Source>
   <Custom>DescOnly</Custom>
   <Type>Shuttle</Type>

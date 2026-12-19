@@ -2,14 +2,13 @@
 <Vehicle>
   <Key>DP20</Key>
   <Name>DP20 Gunship</Name>
-  <Description>
-    [H3]DP20 Gunship[h3]
-
-Known colloquially as the "Corellian Gunship," the DP20 is designed from the keel up as a pure, single-purpose military vessel. Built by CEC for the fleets of the Galactic Republic, DP2Os were deployed in response to increased threats from both droid starfighters and rogue bands of pirates fielding fleets of secondhand snubfighters. Composed of three hull sections strung along a single long reinforced multi-decked corridor, these ships are powered by an oversized ionization reactor giving it significant speed.
-
-[P]Bristling with turbolasers, quad laser turrets, and concussion missile launchers, these ships are dedicated starfighter killers. They are heavily armed and shielded to protect them from massed fighter attacks, and are equipped with powerful targeting computers that allow the weapons to track and traverse fast and agile starfighters. This means the Corellian Gunship is a consummate anti-starfighter and anti-capital ship vessel. However, despite their utility, few of these ships see active duty with the Imperial Navy of today.</Description>
-  <Source Page="266">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]DP20 Gunship[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Anti-starfighter gunship[BR][B]Operators:[b] Republic Navy (formerly), Imperial Navy (few), Rebel Alliance, independent organisations
+[P]Commonly called the "Corellian Gunship", the DP20 was designed from the keel up as a pure, single-purpose warship. CEC built it for the Galactic Republic's fleets in response to growing threats from droid starfighters and from pirate bands flying fleets of second-hand snubfighters. It is made up of three hull sections strung along one long, reinforced, multi-deck corridor, and an oversized ionisation reactor gives it considerable speed.
+[P]Bristling with turbolasers, quad laser turrets and concussion missile launchers, it is a dedicated starfighter killer. It is heavily armed and shielded against massed fighter attacks, and powerful targeting computers let its guns track fast, agile fighters, making it an excellent anti-starfighter and anti-capital ship vessel. Despite that, few serve with today's Imperial Navy, which prefers to meet fighter attacks by launching overwhelming numbers of TIE fighters. The Imperial Quartermaster Corps mothballed many of the DP20s left in service after the Clone Wars and sent the rest to distant or low-value sectors, which gave the Rebel Alliance and other independent groups the chance to steal several from the boneyards they had been sent to.
+[P][B]Published profiles[b]. This entry uses Starships and Speeders, p. 112. The Edge of the Empire Core Rulebook, pp. 266–267, gives Speed 4, Defense 2/2/2/1 (fore/port/starboard/aft), Hull Trauma Threshold 55, and System Strain Threshold 30.</Description>
+  <Source Page="112">Starships and Speeders</Source>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>16</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
@@ -19,15 +18,15 @@ Known colloquially as the "Corellian Gunship," the DP20 is designed from the kee
   <Passengers>0</Passengers>
   <Consumables>Eight Months</Consumables>
   <Silhouette>5</Silhouette>
-  <Speed>4</Speed>
+  <Speed>3</Speed>
   <Handling>-1</Handling>
   <DefFore>2</DefFore>
-  <DefAft>1</DefAft>
-  <DefPort>2</DefPort>
-  <DefStarboard>2</DefStarboard>
+  <DefAft>2</DefAft>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
   <Armor>5</Armor>
-  <HullTrauma>55</HullTrauma>
-  <SystemStrain>30</SystemStrain>
+  <HullTrauma>50</HullTrauma>
+  <SystemStrain>25</SystemStrain>
   <HP>1</HP>
   <Price>3200000</Price>
   <Rarity>6</Rarity>
@@ -72,31 +71,74 @@ Known colloquially as the "Corellian Gunship," the DP20 is designed from the kee
       <Turret>true</Turret>
       <Retractable>true</Retractable>
     </VehicleWeapon>
-    <VehicleWeapon>
-      <Key>CML</Key>
-      <Count>2</Count>
-      <Location>Port</Location>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <Key>CML</Key>
-      <Count>2</Count>
-      <Location>Starboard</Location>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-    </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="266-267">Edge of the Empire Core Rulebook</Source>
+  </Sources>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <FiringArcs>
+          <Port>true</Port>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <FiringArcs>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

@@ -3,9 +3,11 @@
   <Key>TIEADVANCEDV1</Key>
   <Name>TIE Advanced V1</Name>
   <Description>[H3]TIE Advanced V1[h3]
-Sienar Fleet Systems designed the TIE Advanced v1 to be a sturdy starfighter capable of operating independently of fleet support. To achieve this objective, it added shields, a hyperdrive, and armor plating. The ship's curved S-foils fold inwards when the vessel lands to minimize its storage footprint.
-[P]Factories on Lothal made the initial production run for the TIE Advanced v1, but local rebels destroyed the first model. Once the ships were back in production, they quickly became the primary transports for the Inquisitorious.</Description>
-  <Source Page="64">Dawn of Rebellion</Source>
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Advanced starfighter[BR][B]Operators:[b] Galactic Empire (Inquisitorius)
+[P]Sienar Fleet Systems designed the TIE Advanced v1 as a tougher starfighter that could operate without fleet support, adding shields, a hyperdrive and armour plating. Its curved S-foils fold in when the ship lands so it takes up less space.
+[P]The first production run was built in factories on Lothal, where local rebels destroyed the first model. Once production resumed, the v1 became the main transport of the Inquisitorius.
+[P][B]XX-23 S-Thread Tracer[b]. After a successful combat check with this tracer, the character may make an [B]Average ([DI][DI]) Astrogation check[b] to determine the target's location anywhere in the galaxy until the tracer is removed. Tracking continues through hyperspace.</Description>
+  <Source Page="59">Starships and Speeders</Source>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -13,11 +15,13 @@ Sienar Fleet Systems designed the TIE Advanced v1 to be a sturdy starfighter cap
   </Categories>
   <Price>150000</Price>
   <Rarity>6</Rarity>
+  <HP>0</HP>
   <Restricted>true</Restricted>
   <HyperdrivePrimary>1</HyperdrivePrimary>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
   <Crew>One pilot.</Crew>
+  <Passengers>0</Passengers>
   <EncumbranceCapacity>8</EncumbranceCapacity>
   <Consumables>Two days.</Consumables>
   <Silhouette>3</Silhouette>

@@ -3,11 +3,13 @@
   <Key>ALPHAXG1</Key>
   <Name>Alpha-Class XG-1 "Star Wing" Assault Gunboat</Name>
   <Description>[H3]Alpha-Class XG-1 "Star Wing" Assault Gunboat[h3]
-
-Designed by Cygnus Spaceworks, the Alpha-class Xg-1 assault gunboat is a multipurpose starfighter, excelling at space and planetary attack, interdiction, and long-range reconnaissance and patrol. Unlike the more common TIE series, the Alpha-class is equipped with heavy armor, deflector shields, and hyperdrives, though these come at the cost of speed and maneuverability, making it a less than stellar dogfighter. Heavily armed, the Star Wing is more than a match for most threats, disabling them with its ion cannons to allow for boarding actions or blasting them out of space with its lasers and concussion missiles. While used primarily by the Imperial Navy, Star Wings have begun to be employed by Imperial Customs and some planetary defense forces.</Description>
+[B]Manufacturer:[b] Cygnus Spaceworks[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Assault gunboat[BR][B]Operators:[b] Galactic Empire (Imperial Navy, Imperial Customs), planetary defence forces
+Cygnus Spaceworks designed the [I]Alpha[i]-class Xg-1 assault gunboat as a multi-role starfighter, and it does well at attacking targets in space and on planets, at interdiction, and at long-range reconnaissance and patrol. Unlike the more common TIEs, it has heavy armour, deflector shields and a hyperdrive, but these cost it speed and manoeuvrability, so it is only a mediocre dogfighter.
+[P]It is heavily armed and more than a match for most threats, disabling them with ion cannons for boarding or destroying them with lasers and concussion missiles. It is used mainly by the Imperial Navy, but Imperial Customs and some planetary defence forces have started to use it too.
+[P]A later profile also describes its sloping, [I]Lambda[i]-like fuselage and folding main wings. Imperial doctrine favours large numbers of cheaper TIE fighters, so this expensive, specialised gunboat is uncommon. Its ion weapons make it useful for disabling ships during interdiction and capture, and its missiles support strikes on larger targets. The concussion missiles can be swapped for proton torpedoes or proton bombs for a mission.</Description>
   <Source Page="54">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Starfighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Assault Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>
@@ -142,7 +144,7 @@ Designed by Cygnus Spaceworks, the Alpha-class Xg-1 assault gunboat is a multipu
         </Quality>
         <Quality>
           <Key>GUIDED</Key>
-          <Count>1</Count>
+          <Count>3</Count>
           <Index>0</Index>
           <MiscDesc />
           <DefZone />
@@ -197,4 +199,7 @@ Designed by Cygnus Spaceworks, the Alpha-class Xg-1 assault gunboat is a multipu
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="41">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

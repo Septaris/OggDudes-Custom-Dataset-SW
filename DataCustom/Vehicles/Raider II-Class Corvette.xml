@@ -2,12 +2,13 @@
 <Vehicle>
   <Key>RAIDERIICOR</Key>
   <Name>Raider II-Class Corvette</Name>
-  <Description>[H3][I]Raider II[i]-Class Corvette[h3]
-Designed six years before the Battle of Yavin by famed shipwright Lira Wessex to counter starfighters and other attack craft, the [I]Raider[i]-class corvette was panned by Imperial strategists as an ineffective frontline warship. However its role as an anti-starfighter platform proved invaluable in campaigns against pirates and the Rebel Alliance. Around the time of the Battle of Yavin, an updated model saw large-scale production. [I]Raiders[i] were used in backwater systems as patrol craft, often operating in pairs alongside escort frigates like the [I]Victory[i]- and [I]Gladiator-[i]class Star Destroyers.
-[P]
-At 150 meters long, the familiar wedge-shaped hull of the Imperial [I]Raider[i] features three massive solar panel wings instead of an on-board reactor. This design minimizes space for power generation and storage onboard, allowing room for additional systems. The [I]Raider[i]'s deadly accurate double laser cannons feature state-of-the-art tracking sensors. Most models also carry an experimental jammer that confounds enemy sensors and comms, making it difficult for nearby starfighters to coordinate their efforts. Earlier models designed with engaging Rebel Alliance starfighters in mind trade the ion cannon for cluster missiles.</Description>
+  <Description>[H3]Raider II-Class Corvette[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Anti-starfighter corvette[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The [I]Raider[i]-class corvette was designed six years before the Battle of Yavin by the famous shipwright Lira Wessex to counter starfighters and other attack craft. Imperial strategists dismissed it as an ineffective front-line warship, but as an anti-starfighter platform it proved invaluable against pirates and the Rebel Alliance. Large-scale production of an improved version began at about the time of the Battle of Yavin.
+[P][I]Raider[i]s served as patrol ships in backwater systems, often in pairs alongside escort ships such as [I]Victory[i]- and [I]Gladiator[i]-class Star Destroyers.
+[P]The familiar wedge-shaped hull is 150 meters long and carries three huge solar panel wings instead of an onboard reactor, which frees up space for other systems. Its very accurate double laser cannons have state-of-the-art tracking sensors, and most also carry an experimental jammer that scrambles enemy sensors and comms, making it hard for nearby starfighters to coordinate. Earlier models, designed specifically to fight Rebel starfighters, swap the ion cannon for cluster missiles.</Description>
   <Source Page="79">Friends Like These</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Corvette</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -64,6 +65,10 @@ At 150 meters long, the familiar wedge-shaped hull of the Imperial [I]Raider[i] 
           <Key>LINKED</Key>
           <Count>1</Count>
         </Quality>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>2</Count>
+        </Quality>
       </Qualities>
       <Key>LASERHVY</Key>
       <Count>3</Count>
@@ -80,6 +85,10 @@ At 150 meters long, the familiar wedge-shaped hull of the Imperial [I]Raider[i] 
         <Quality>
           <Key>LINKED</Key>
           <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>2</Count>
         </Quality>
       </Qualities>
       <Key>LASERHVY</Key>

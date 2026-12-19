@@ -2,17 +2,14 @@
 <Vehicle>
   <Key>YG4400FREIGHTER</Key>
   <Name>YG-4400 Light Freighter</Name>
-  <Description>
-    [H3]YG-4400 Light Freighter[h3]
-
-Although the design is almost 50 years old, the YG-4400 still holds a sentimental place in most Corellians' hearts. A purpose-built smuggling vessel, the YG-4400 is a small, stocky ship with a blocky body and three bulky engines aft. The powerful engines provide impressive straight-line speed, at the cost of maneuverability. However, this is part of the YG-4400's overall design.
-
-[P]Between the three engines, CEC's engineers nestled a "getaway" concussion missile launcher. When the YG-4400 makes a run for it, any ships in pursuit find themselves taking point-blank missile-fire. This tends to discourage even the most die-hard customs enforcers.
-
-[P]Law enforcement officials have long tried to gain injunctions to stop CEC from producing the YG-4400. Of course, megacorporations as powerful as CEC can usually laugh off these legal maneuverings, and CEC keeps full time staff in Coronet simply to deal with such attempts.</Description>
+  <Description>[H3]YG-4400 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Smuggling freighter[BR][B]Operators:[b] Corellian smugglers
+[P]The YG-4400 design is nearly fifty years old but still has a special place in most Corellians' hearts. It was built specifically for smuggling: a small, stocky, blocky ship with three bulky engines at the stern. The engines give it great straight-line speed at the expense of manoeuvrability, which is exactly what it was designed for.
+[P]CEC's engineers fitted a "getaway" concussion missile launcher between the three engines, so any ship chasing a fleeing YG-4400 takes missile fire at point-blank range. This tends to put off even the most determined customs officers.
+[P]Law enforcement has long sought court orders to stop CEC building the YG-4400. A megacorporation as powerful as CEC can mostly ignore these efforts, and it keeps full-time staff in Coronet just to deal with them.</Description>
   <Source Page="112">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Light Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
@@ -56,7 +53,12 @@ Although the design is almost 50 years old, the YG-4400 still holds a sentimenta
       <Turret>false</Turret>
       <Location>Aft</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>5</Count>
+        </Quality>
+      </Qualities>
       <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>

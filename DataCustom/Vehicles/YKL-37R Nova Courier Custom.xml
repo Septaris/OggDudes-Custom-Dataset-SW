@@ -1,30 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>NOVACOURIERYKL37R</Key>
-  <Name>YKL-37R Nova Courier</Name>
-  <Description>
-    [H3]YKL-37R Nova Courier (Customized)[h3]
-
-The last ship produced by Gallofree Yards before its
-bankruptcy, the YKL-37R Nova Courier was a last ditch
-effort to save the struggling starship manufacturer.
-Intended to compete with Corellian Engineering’s
-series of light freighters, few Nova Couriers were sold
-prior to Gallofree Yards’ closure. Bankers overseeing
-the company’s liquidation auctioned off its vast stock
-of YKL-37Rs for bargain prices, many ending up in the
-hands of free traders, smugglers, and pirates. Unlike
-several of Gallofree’s previous freighters, which were
-plagued by problems, the Nova Courier is a reliable
-and well-armed vessel, something appreciated too
-late to save the troubled shipmaker. Though lacking
-the cargo capacity of other light freighters, the Nova
-Courier’s speed, handling, excellent stock armaments,
-and ease of maintenance and modification more than
-make up for that shortcoming.</Description>
+  <Name>The Lucky Guess (Customized Nova Courier)</Name>
+  <Description>[H3]The Lucky Guess (Customized Nova Courier)[h3]
+[B]Manufacturer:[b] Gallofree Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Orpa and Wex Vio
+[P]Orpa and Wex Vio fly this customised Nova Courier. It is docked at a Geonosian landing platform when the party looks for passage off Geonosis.
+[P]The YKL-37R Nova Courier was the last ship Gallofree Yards built before going bankrupt, a last attempt to save the struggling company. It was meant to compete with Corellian Engineering's light freighters, but few were sold before Gallofree closed. The bankers handling the liquidation auctioned off the large stock of YKL-37Rs cheaply, and many ended up with free traders, smugglers and pirates. Unlike several earlier Gallofree freighters, which were plagued with problems, the Nova Courier is reliable and well armed, something that was appreciated too late to save the company. It cannot carry as much as other light freighters, but its speed, handling, good stock weapons and ease of maintenance and modification more than make up for that.
+[P][I]The adventure gives an abbreviated profile with two medium laser turrets, one dorsal and one ventral. The price, drive classes, sensors, cargo and other outfitting figures beyond that profile are carried over from OggDude's.[i]</Description>
   <Source Page="37">Long Arm of the Hutt</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
@@ -88,37 +73,6 @@ make up for that shortcoming.</Description>
       <Retractable>false</Retractable>
       <Qualities />
       <Key>LASERMED</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LIMITEDAMMO</Key>
-          <Count>18</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
-        </Quality>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>2</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
-        </Quality>
-      </Qualities>
-      <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>

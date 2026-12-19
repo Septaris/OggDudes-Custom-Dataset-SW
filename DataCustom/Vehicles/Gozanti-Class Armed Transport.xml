@@ -2,16 +2,16 @@
 <Vehicle>
   <Key>GOZANTI</Key>
   <Name>Gozanti-Class Armed Transport</Name>
-  <Description>
-    [H3]Gozanti-Class Armed Transport[h3]
-
-Built for durability and firepower over speed and cargo capacity, the Gozanti-class cruiser is a peculiar transport intended to escort unarmed bulk container ships and provide and-piracy capabilities to freighter convoys. Introduced by Corellian Engineering Corporation nearly half a century ago, the company generally subcontracted out the actual construction of the Gozanti to smaller shipbuilders, notably Gallofree Yards, Inc. Intentionally designed to be too slow for use by pirates, the Gozanti cruiser is typically used by corporations and traders transporting valuable goods or individuals.</Description>
+  <Description>[H3]Gozanti-Class Armed Transport[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation; built largely by Gallofree Yards, Inc.[BR][B]Era:[b] Pre-Clone Wars to Galactic Civil War[BR][B]Role:[b] Armed transport and convoy escort[BR][B]Operators:[b] Corporations and traders; Rebel Alliance
+[P]The Gozanti-class cruiser was built for durability and firepower rather than speed or cargo space. It was intended to escort unarmed bulk container ships and protect freighter convoys from pirates. Corellian Engineering Corporation introduced the design about fifty years ago and subcontracted most of the construction to smaller shipbuilders, chiefly Gallofree Yards.
+[P]The Gozanti was deliberately made too slow to be useful to pirates. Corporations and traders typically use it to move valuable cargo or passengers. Its quad laser turrets, laser cannons, and ordnance launchers make it far better armed than most civilian ships, and the Alliance refits captured or purchased Gozantis as escorts, small capital ships, and makeshift carriers.</Description>
   <Sources>
     <Source Page="277">Age of Rebellion Core Rulebook</Source>
     <Source Page="58">Fly Casual</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
-  <Type>Transport</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Armed Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
@@ -49,7 +49,7 @@ Built for durability and firepower over speed and cargo capacity, the Gozanti-cl
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
@@ -64,7 +64,7 @@ Built for durability and firepower over speed and cargo capacity, the Gozanti-cl
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
+        <Dorsal>false</Dorsal>
         <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -134,7 +134,12 @@ Built for durability and firepower over speed and cargo capacity, the Gozanti-cl
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
       <Key>PTL</Key>
       <Count>1</Count>
     </VehicleWeapon>

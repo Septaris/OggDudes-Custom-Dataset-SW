@@ -2,8 +2,10 @@
 <Vehicle>
   <Key>SHADOWCASTER</Key>
   <Name>Shadow Caster</Name>
-  <Description>[H3][I]Shadow Caster[i][h3]
-This highly modified pursuit craft was intentionally designed to provide planetary security for worlds that couldn't afford to maintain their own starfighter squadrons or to purchase extravagant capital ships with which to defend themselves. Based on some early SoroSuub light freighter designs, the [I]Lancer[i]-class pursuit craft gave up what would have been ample cargo space in favor of heavier armament. A standard install normally inclues a triple light laser cannon mounted on a rotating base to provide the ship a 360-degree firing arc. Ketsu Oryo has made extensive modifications to the [I]Shadow Caster[i], including mounting a highly illegal turbolaser on the ship and installing advanced internal dampers to improve the ship's maneuverability.</Description>
+  <Description>[H3]Shadow Caster[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified pursuit craft[BR][B]Operators:[b] Ketsu Onyo
+[P]The Lancer-class pursuit craft was designed to provide planetary security for worlds that could not afford their own starfighter squadrons or expensive capital ships. It is based on early SoroSuub light freighter designs, giving up what would have been generous cargo space for heavier weapons. The standard version has a triple light laser cannon on a rotating mount with a 360-degree field of fire.
+[P]Ketsu Onyo has heavily modified the Shadow Caster, adding a highly illegal turbolaser and advanced internal dampers that improve its handling.</Description>
   <Source Page="89">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Pursuit Craft</Type>
@@ -37,7 +39,7 @@ This highly modified pursuit craft was intentionally designed to provide planeta
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
@@ -61,11 +63,13 @@ This highly modified pursuit craft was intentionally designed to provide planeta
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Key>TRACTLT</Key>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
 </Vehicle>

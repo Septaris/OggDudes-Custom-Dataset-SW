@@ -1,12 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>REGULATOR</Key>
-  <Name>Regulator-class Patrol-Vessel</Name>
-  <Description>[H3]Regulator-class Patrol-Vessel[h3]
-
-Sienar Fleet Systems' Regulator-class patrol vessels have been a staple of intersystem law enforcement across the galaxy for decades. First introduced during the Clone Wars, the Regulator-class was designed as a high-performance pursuit craft and heavy interceptor with an eye toward policing and customs enforcement. Regulator-class ships are small for patrol boats, with an aggressively styled hull, oversized engines, and weapons systems slightly out of scale for such a small craft. Dedicated in-system craft, the short-legged Regulators have no hyperdrives and carry little in the way of provisions. Their interiors are incredibly cramped, with most of the space given over to the power, drive, flight, and weapon systems. Aside from the bare minimum facilities required to support their two man crew, Regulators also have a prisoner lockup that can hold up to six individuals in safety if not in comfort.</Description>
-  <Source Page="55">Far Horizons</Source>
-  <Custom>DescOnly</Custom>
+  <Name>Regulator-Class Patrol-Vessel</Name>
+  <Description>[H3]Regulator-Class Patrol-Vessel[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Pursuit craft and heavy interceptor for law enforcement[BR][B]Operators:[b] Law enforcement and customs agencies
+[P]Sienar Fleet Systems' Regulator-class patrol vessels have been a mainstay of law enforcement across the galaxy for decades. First introduced during the Clone Wars, the Regulator was designed as a high-performance pursuit craft and heavy interceptor for policing and customs enforcement. It is small for a patrol boat, with an aggressive-looking hull, oversized engines, and weapons that are slightly too large for a craft of its size.
+[P]Regulators are in-system craft with no hyperdrive and limited provisions. Their interiors are very cramped, with most of the space taken up by power, drive, flight, and weapon systems. Besides minimal facilities for the two crew, each has a lockup that can hold up to six prisoners, securely if not comfortably.</Description>
+  <Source Page="55-56">Far Horizons</Source>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -25,7 +26,7 @@ Sienar Fleet Systems' Regulator-class patrol vessels have been a staple of inter
   <NaviComputer>false</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
   <Crew>One pilot, one co-pilot/engineer</Crew>
-  <EncumbranceCapacity>0</EncumbranceCapacity>
+  <EncumbranceCapacity>18</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Consumables>Seven days</Consumables>
   <Silhouette>4</Silhouette>

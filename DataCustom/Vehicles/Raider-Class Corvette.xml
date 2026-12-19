@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>RAIDERCORV</Key>
+  <Name>Raider-Class Corvette</Name>
+  <Description>[H3]Raider-Class Corvette[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Anti-starfighter corvette[BR][B]Operators:[b] Imperial Navy
+[P]The Raider-class corvette dates from six years before the Battle of Yavin, when it was designed as a counter to starfighters and other attack craft. Imperial strategists dismissed it as a poor frontline warship, but it proved invaluable as an anti-starfighter platform against pirates and the Rebel Alliance. Large-scale production of an improved version, the Raider II, began at about the time of the Battle of Yavin.
+[P]The 150-metre wedge-shaped hull carries three large solar panel wings instead of an onboard reactor, which frees up space for other systems. Its very accurate double laser cannons use advanced tracking sensors, and most models carry an experimental jammer that disrupts enemy sensors and comms, making it hard for nearby starfighters to coordinate. Earlier models built to fight Rebel starfighters swap the ion cannon for cluster missiles. Many Raiders have small fighter bays holding two TIE fighters, a common modification for ships assigned to Imperial Special Forces.
+[P]Raiders serve throughout the galaxy. In backwater systems they patrol alone or in pairs, and in the fleets that oversee such regions they accompany smaller Star Destroyers such as the Victory and Gladiator classes.
+[P][I]The hangar configuration, listed separately, costs 3,025,100 credits, embarks two TIEs, and uses both hard points.[i]</Description>
+  <Source Page="123">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Corvette</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>5</Silhouette>
+  <Speed>4</Speed>
+  <Handling>-1</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>5</Armor>
+  <HullTrauma>45</HullTrauma>
+  <SystemStrain>25</SystemStrain>
+  <HP>2</HP>
+  <Price>3000000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>Three months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>15</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>15 officers and 77 enlisted crew</Crew>
+  <EncumbranceCapacity>300</EncumbranceCapacity>
+  <Passengers>30</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>3</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>IONBATT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>None</StarFighters>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

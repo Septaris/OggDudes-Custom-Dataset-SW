@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>Z95AF4WHEEL</Key>
+  <Name>Z-95-AF4 Headhunter (Wheel Security)</Name>
+  <Description>[H3]Z-95-AF4 Headhunter (Wheel Security)[h3]
+[B]Manufacturer:[b] Incom Corporation and Subpro[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol starfighter[BR][B]Operators:[b] Wheel Security
+[P]The Wheel's security force uses commonly available starfighters for patrols and police actions. The most common patrol is a pair of Z-95 Headhunters.
+[P][I]This profile differs from the standard Z-95-AF4 Headhunter in handling (+2) and price (85,000 credits, restricted).[i]</Description>
+  <Source Page="35">Beyond the Rim</Source>
+  <Custom>AddedItem</Custom>
+  <HyperdrivePrimary>0</HyperdrivePrimary>
+  <HyperdriveBackup>0</HyperdriveBackup>
+  <NaviComputer>false</NaviComputer>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One Pilot</Crew>
+  <EncumbranceCapacity>8</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <Consumables>One Day</Consumables>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>2</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>0</DefAft>
+  <DefPort>0</DefPort>
+  <DefStarboard>0</DefStarboard>
+  <Armor>3</Armor>
+  <HullTrauma>9</HullTrauma>
+  <SystemStrain>8</SystemStrain>
+  <HP>2</HP>
+  <Price>85000</Price>
+  <Rarity>4</Rarity>
+  <Restricted>true</Restricted>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Type>Starfighter</Type>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <Key>LASERLT</Key>
+      <Location>Wingtip</Location>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>false</Aft>
+        <Port>false</Port>
+        <Starboard>false</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <Key>CML</Key>
+      <Location>Forward</Location>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>false</Aft>
+        <Port>false</Port>
+        <Starboard>false</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

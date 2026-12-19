@@ -2,13 +2,14 @@
 <Vehicle>
   <Key>PATHSCOUTCIV</Key>
   <Name>Civilian Pathfinder Scout Ship</Name>
-  <Description>
-    [H3]Civilian Pathfinder Scout Ship[h3]
-
-When released during the final years of the Old Republic, Vangaard Industries' Pathfinder-dass scout ship was considered on the bleeding edge of starship techhology. A Iong, narrow vessel with a sharply pointed bow, steeply raked, aft-mounted stabilizers, and a planform like an arrow, the Pathfinder was designed as a long-range scout and courier vessel. The Pathfinder-class reputation as a high-tech ship comes from both its advanced, sensor suite and the fact that it was one of the first mass-produced vessels of its size to feature hyperspace capabilities. Essentially oversized starfighters, Pathfinder scout ships carry two sentients seated abreast in a small, cramped, but well-laid-out cockpit. Directly abaft the cockpit is a small area with a refresher, a bunk, and a small storage area for ship's provisions and emergency supplies. Everything abaft the cockpit and rest area is packed with sophisticated long-range sensors, shield generators, and the powerful twin drive engines.
-[P]Lightly armed and armored, Pathfinders have defensive armament comprising a single turret-mounted light laser cannon atop the hull just abaft of the cockpit. The shield generators are unique to the ship class, and the armor is typical for a light scout. vessel. At the time of their Introduction, Pathfinders were considered among the fastest scout vessels on the market, among other accolades. Their speed, handling, and powerful sensor suite, while relatively commonplace today, help maintain these tiny ships' popularity and drive their sales all these decades after their release.</Description>
+  <Description>[H3]Civilian Pathfinder Scout Ship[h3]
+[B]Manufacturer:[b] Vangaard Industries[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Scout and courier ship[BR][B]Operators:[b] Scouts, couriers
+[P]When it was released in the last years of the Old Republic, the [I]Pathfinder[i]-class scout ship was considered state of the art. It is a long, narrow ship with a sharp bow, steeply raked rear stabilisers and an arrow-shaped planform, designed as a long-range scout and courier. Its high-tech reputation comes from its advanced sensor suite and from being one of the first mass-produced ships of its size with a hyperdrive.
+[P]It is essentially an oversized starfighter. Two crew sit side by side in a small, cramped but well-designed cockpit. Directly behind it is a small area with a refresher, a bunk and a little storage for provisions and emergency supplies. Everything else is packed with advanced long-range sensors, shield generators and the powerful twin drive engines.
+[P]It is lightly armed and armoured, with a single turret-mounted light laser cannon on top of the hull just behind the cockpit. Its shield generators are unique to the class, and its armour is typical of a light scout. When introduced, Pathfinders were among the fastest scouts available. Their speed, handling and powerful sensors are fairly ordinary today, but they still keep these small ships popular and selling decades later.
+[P][I]The book's text calls the maker Vanguard Industries, but the stat block lists Vangaard Industries.[i]</Description>
   <Source Page="260">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Scout Ship</Type>
   <Categories>
     <Category>Starship</Category>

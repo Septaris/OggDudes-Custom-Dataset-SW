@@ -1,12 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>YV929F</Key>
-  <Name>YV-929 Light Freighter</Name>
-  <Description>
-    [H3]YV-929 Light Freighter[h3]
-
-The YV-929 freighter carries an outrageous arsenal for its small size, making it a popular ship in the wilds of the Outer Rim. It's less popular in Imperial space and the Core Worlds, as its armament draws a lot of attention from customs agents and military patrols. Mercenaries find it stout enough to customize its armament well beyond its original equipment. </Description>
-  <Source>Dangerous Covenants</Source>
+  <Name>YV-929 Light Freighter (Dangerous Covenants)</Name>
+  <Description>[H3]YV-929 Light Freighter (Dangerous Covenants)[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed light freighter[BR][B]Operators:[b] Outer Rim traders; mercenaries
+[P]The YV-929 carries a very large arsenal for its size, which makes it popular in the lawless Outer Rim. It is less welcome in Imperial space and the Core Worlds, where its weapons attract the attention of customs agents and military patrols. Mercenaries value it because it is sturdy enough to take far more weaponry than it was originally fitted with.</Description>
+  <Source Page="68">Dangerous Covenants</Source>
   <Custom>AddedItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -19,7 +18,7 @@ The YV-929 freighter carries an outrageous arsenal for its small size, making it
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
-  <Crew>One captain, one pilot, one co-pilot, two gunners</Crew>
+  <Crew>One pilot, one co-pilot, two gunners</Crew>
   <EncumbranceCapacity>80</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Consumables>Six months</Consumables>
@@ -37,8 +36,8 @@ The YV-929 freighter carries an outrageous arsenal for its small size, making it
       <FiringArcs>
         <Fore>true</Fore>
         <Port>true</Port>
-        <Starboard>true</Starboard>
       </FiringArcs>
+      <Location>Unspecified</Location>
       <Qualities>
         <Quality>
           <Key>LINKED</Key>
@@ -46,7 +45,22 @@ The YV-929 freighter carries an outrageous arsenal for its small size, making it
         </Quality>
       </Qualities>
       <Key>BLASTCANLT</Key>
-      <Count>2</Count>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Unspecified</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -55,53 +69,91 @@ The YV-929 freighter carries an outrageous arsenal for its small size, making it
         <Starboard>true</Starboard>
       </FiringArcs>
       <Turret>true</Turret>
+      <Location>Unspecified</Location>
       <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-        <Quality>
-          <Key>ION</Key>
-          <Count>1</Count>
-        </Quality>
-      </Qualities>
-      <Key>IONLT</Key>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-      </FiringArcs>
-      <Location>Forward</Location>
-      <Qualities>
-        <Quality>
-          <Key>LIMITEDAMMO</Key>
-          <Count>10</Count>
-        </Quality>
         <Quality>
           <Key>LINKED</Key>
           <Count>1</Count>
         </Quality>
       </Qualities>
-      <Key>CML</Key>
-      <Count>2</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Aft>true</Aft>
-      </FiringArcs>
-      <Location>Aft</Location>
-      <Qualities>
-        <Quality>
-          <Key>LIMITEDAMMO</Key>
-          <Count>10</Count>
-        </Quality>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-      </Qualities>
-      <Key>CML</Key>
+      <Key>IONLT</Key>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <SensorRange>Close</SensorRange>
+  <SensorRange>Short</SensorRange>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Aft</Location>
+        <FiringArcs>
+          <Aft>true</Aft>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

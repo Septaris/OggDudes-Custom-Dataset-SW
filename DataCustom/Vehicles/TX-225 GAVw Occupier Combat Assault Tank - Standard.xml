@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>OCCUPIERSTD</Key>
+  <Name>TX-225 GAVw "Occupier" Combat Assault Tank</Name>
+  <Description>[H3]TX-225 GAVw "Occupier" Combat Assault Tank[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Urban combat assault tank[BR][B]Operators:[b] Galactic Empire (Imperial Army, Stormtrooper Corps)
+[P]Rothana Heavy Engineering's TX-225 GAVw assault tank is the Imperial Army's main light urban combat vehicle. It serves with mechanised infantry divisions and the Stormtrooper Corps in a much-needed support and patrol role. Occupiers are usually deployed in occupied cities and at Imperial military sites rather than on the front line, and they are a familiar sight in restless urban areas. They are very versatile, able to fight, give fire support and carry troops or cargo with equal ease.
+[P]These small, simple tanks are about the size of a heavy speeder truck. An armoured, wedge-shaped crew compartment at the front holds the three crew in very cramped conditions, and behind it a long flat bed carries light cargo or a squad of troopers. Tracks and a responsive drivetrain let them stop, turn and manoeuvre in very tight spaces.
+[P]They are heavily armed for their class, with two light blaster cannons in the reinforced bow and twin medium lasers on port and starboard sponsons. A light repeating blaster can also be mounted on a pintle by the main hatch for close-quarters anti-infantry and light anti-vehicle work.
+[P][I]See also the version with the dorsal repeater fitted.[i]
+[P][B]Source discrepancy:[b] The sponsons can fire forward and to their respective sides in Starships and Speeders. Dawn of Rebellion gives both a forward arc only.</Description>
+  <Source Page="122">Dawn of Rebellion</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Tank</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Tracked Vehicle</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>45000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>true</Restricted>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>A dorsal pintle-mounted light repeating blaster can also be installed.</MiscDesc>
+    </Mod>
+  </BaseMods>
+  <Crew>One vehicle commander, one driver, one gunner.</Crew>
+  <EncumbranceCapacity>35</EncumbranceCapacity>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <Armor>3</Armor>
+  <HullTrauma>20</HullTrauma>
+  <SystemStrain>22</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Sponson</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Sponson</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <SensorRange>Close</SensorRange>
+  <Sources>
+    <Source Page="37">Starships and Speeders</Source>
+  </Sources>
+</Vehicle>

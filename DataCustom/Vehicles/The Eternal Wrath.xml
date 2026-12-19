@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ETERNALWRATH</Key>
+  <Name>The Eternal Wrath</Name>
+  <Description>[H3]The Eternal Wrath[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Interdictor Star Destroyer[BR][B]Operators:[b] Imperial Navy (Captain Wellam Adarios)
+[P]The Eternal Wrath is an Imperial Interdictor Star Destroyer commanded by Captain Wellam Adarios, patrolling the route to Ord Radama. Its gravity well projectors can pull passing ships out of hyperspace.
+[P][B]Interdiction:[b] In the encounter, ships can jump to hyperspace again once they move beyond extreme range of the Interdictor.</Description>
+  <Source Page="75">Onslaught at Arda I</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Star Destroyer</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>8</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-3</Handling>
+  <DefFore>3</DefFore>
+  <DefPort>3</DefPort>
+  <DefStarboard>3</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>10</Armor>
+  <HullTrauma>125</HullTrauma>
+  <SystemStrain>65</SystemStrain>
+  <HP>0</HP>
+  <Price>175000000</Price>
+  <Rarity>8</Rarity>
+  <Consumables>One year</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>8</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>37,085 officers, pilots, and enlisted crew</Crew>
+  <EncumbranceCapacity>12500</EncumbranceCapacity>
+  <Passengers>5000</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Key>IONBATT</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Key>IONBATT</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Key>IONBATT</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Unspecified</Location>
+      <Key>TRACTHVY</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <Massive>2</Massive>
+  <StarFighters>16 starfighters</StarFighters>
+</Vehicle>

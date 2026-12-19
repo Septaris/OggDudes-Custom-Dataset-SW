@@ -1,39 +1,42 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>LAATC</Key>
-  <Name>LAAT/c Carrier Transport</Name>
-  <Description>[H3]LAAT/I Carrier Transport[h3]
-The LAAT/c (carrier is a variant of the Low Altitude Assault Transport designed to carry large vehicles into battle, in particular the All Terrain Tactical Enforcer. Its profile is similar to the other LAAT models, with the central body hollowed out to make room for its vehicle component and four magnetic holding clamps. Additionally, the LAAT/c strips out most of the weapons systems, reducing the necessary crew to a single pilot.</Description>
+  <Name>LAAT/c Carrier Transport (Forged in Battle)</Name>
+  <Description>[H3]LAAT/c Carrier Transport (Forged in Battle)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Vehicle carrier[BR][B]Operators:[b] Grand Army of the Republic; Sector Forces; independent factions
+[P]The LAAT/c is the carrier variant of the Low Altitude Assault Transport, built to carry large vehicles into battle, especially the All Terrain Tactical Enforcer. It resembles the other LAAT models, but its central body is hollowed out to make room for the vehicle and four magnetic clamps. Most of the weapons are removed, so it needs only a pilot.
+[P]The Low Altitude Assault Transport, also called the Republic attack gunship, is a manoeuvrable, shielded gunship dating from the Clone Wars. It is outdated next to the Imperial fleet, but it is durable and adaptable, and updated models still serve across the galaxy with Sector Forces, within the Rebel Alliance, and with various independent groups. Most LAATs can only fly in atmosphere and must be carried to and from orbit by other craft. The design is recognisable by its rounded trapezoidal body, wings sloping down from the spine, and cylindrical pods where they meet, which are either laser cannons or extra engines depending on the model.
+[P]By the time the Republic became the Empire, cheaper dropships had replaced the infantry models, and when the AT-AT replaced the AT-TE, the carrier models were replaced by transports able to lift the larger walkers. Even so, these remain dangerous war machines, and underestimating them because of their age can be a fatal mistake.</Description>
   <Sources>
-    <Source Page="61">Forged in Battle</Source>
+    <Source Page="61-62">Forged in Battle</Source>
   </Sources>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Assault Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
   </Categories>
-  <HP>2</HP>
+  <HP>1</HP>
   <Price>75000</Price>
   <Rarity>4</Rarity>
   <Restricted>true</Restricted>
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B][U]Rapid Walker Deployment[u][b]: As an action, pilot may make a [B]Hard ([DI][DI][DI]) Piloting Planetary check[b] upgraded a number of times equal to the LAAT/c's current speed. If successsful, walker deploys safely.  If failed, walker deploys, but suffers a Critical Hit as if it had suffered a collision.</MiscDesc>
+      <MiscDesc>[B]Rapid Walker Deployment[b]. As an action, the pilot can make a [B]Hard ([DI][DI][DI]) Piloting (Planetary) check[b] upgraded a number of times equal to the LAAT/c’s current speed. On success, the walker deploys safely. On failure, it still deploys and suffers a Critical Hit as if it had collided.</MiscDesc>
     </Mod>
   </BaseMods>
   <MaxAltitude>100 kilometers</MaxAltitude>
-  <StarFighters>One AT-TE</StarFighters>
+  <StarFighters>One AT-TE or comparable ground vehicle</StarFighters>
   <SensorRangeValue>srMedium</SensorRangeValue>
   <Crew>One pilot</Crew>
   <EncumbranceCapacity>15</EncumbranceCapacity>
   <Passengers>2</Passengers>
   <Silhouette>3</Silhouette>
   <Speed>4</Speed>
-  <Handling>-1</Handling>
+  <Handling>-2</Handling>
   <DefFore>1</DefFore>
   <DefAft>1</DefAft>
-  <Armor>3</Armor>
+  <Armor>2</Armor>
   <HullTrauma>20</HullTrauma>
   <SystemStrain>15</SystemStrain>
   <SinglePilot>true</SinglePilot>
@@ -45,6 +48,7 @@ The LAAT/c (carrier is a variant of the Low Altitude Assault Transport designed 
       <Turret>true</Turret>
       <Key>LASERLT</Key>
       <Count>2</Count>
+      <Location>Forward</Location>
     </VehicleWeapon>
   </VehicleWeapons>
 </Vehicle>

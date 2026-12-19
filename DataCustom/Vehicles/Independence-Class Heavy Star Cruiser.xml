@@ -1,16 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>HOMEHVYSTCR</Key>
-  <Name>Home One-Class Heavy Star Cruiser</Name>
-  <Description>[H3][I]Home One[i]-Class Heavy Star Cruiser[h3]
-[P]The flagship of the Rebel Fleet, the Independence was home to Alliance High Command until shortly after the Battle of Hoth, when the flag was transferred to Home One.
-[P]Once a deep-space exploration vessel, the Independence was equipped with specialized sensors and comms equipment. During most of the Clone Wars, the ship was cruising Rimward of the far-flung Mon Calamari sector, taking readings and exploring worlds at the edge of the galaxy.
-[P]The crew of the Independence returned home to Mon Cal in the last months of the Clone Wars to many changes. Their king, Yos Kolina, had been murdered, and Prince Lee-Char had succeeded him. War had ravaged the planet, and many crew members saw their homecomings soured by news of lost loved ones. After the Clone Wars, the Independence was still docked in the shipyards above Mon Cala, having just finished the refitting of a new comms suite, when the Imperial invasion began. With only a skeleton crew of 1,230 aboard, Independence, alongside Liberty and Defiance, punched a hole through the blockade and jumped to hyperspace.
-[P]The ships hid deep within the Calamari sector for years, harassing Imperial forces when able, but primarily focused on their own survival. Prior to the Battle of Yavin, the cruisers fell in with the Rebel Alliance and assisted in liberating their homeworld. After the battle, Mon Calamari Commander Ackbar was elevated to Alliance Fleet Admiral, and given Independence as his flagship.
-[P]The Independence led the Rebel Fleet through hyperspace, always a step ahead of the Empire, while countless guerrilla operations and fighter strikes launched from her hangars. The cruiser also serves as home to Alliance High Command, including Mon Mothma. As such, the Independence participates in a number of diplomatic summits and recruiting efforts.
-</Description>
+  <Name>Independence (Home One-type Heavy Star Cruiser)</Name>
+  <Description>[H3]Independence (Home One-type Heavy Star Cruiser)[h3]
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy star cruiser and fleet flagship[BR][B]Operators:[b] Rebel Alliance (Alliance High Command)
+[P]The [I]Independence[i] led the Rebel fleet and carried Alliance High Command until a little after the Battle of Hoth, when [I]Home One[i] became flagship.
+[P]Once a deep-space exploration ship, she carried specialised sensors and comms equipment. She spent most of the Clone Wars beyond the remote Mon Calamari sector toward the Rim, taking readings and exploring worlds on the galaxy's edge.
+[P]Her crew came home to Mon Cala in the last months of the war to find much changed. King Yos Kolina had been assassinated, and Prince Lee-Char had taken the throne. War had ravaged the planet, and many crew members' homecomings were soured by news of lost loved ones. After the war, the [I]Independence[i] was still docked in the shipyards above Mon Cala, just finishing a refit of her new comms suite, when the Imperial invasion began. Crewed by a mere 1,230, a fraction of her full complement, she forced her way past the blockade alongside the [I]Liberty[i] and the [I]Defiance[i] and escaped into hyperspace.
+[P]The three ships hid deep in the Calamari sector for years, harassing Imperial forces when they could but mostly concerned with their own survival. Before the Battle of Yavin they joined the Rebel Alliance and helped free their homeworld. After the battle, the Mon Calamari Commander Ackbar was promoted to Fleet Admiral of the Alliance and given the [I]Independence[i] as his flagship.
+[P]She guided the Rebel fleet through hyperspace, keeping one step ahead of the Empire, and her hangars launched countless guerrilla operations and fighter strikes. She is also home to Alliance High Command, including Mon Mothma, and so takes part in many diplomatic summits and recruiting efforts.
+[P][I]See also the MC80A Home One Type Heavy Star Cruiser.[i]
+[P][B]Massive 2[b]: When making an attack against this starship, the Critical rating of the weapon used counts as 2 higher.</Description>
   <Source Page="60">Strongholds of Resistance</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Star Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>

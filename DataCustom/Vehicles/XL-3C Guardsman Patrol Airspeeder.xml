@@ -3,11 +3,12 @@
   <Key>XL3CSPEED</Key>
   <Name>XL-3C Guardsman Patrol Airspeeder</Name>
   <Description>[H3]XL-3C Guardsman Patrol Airspeeder[h3]
-The XL-3C Guardsman, produced by Tion Mil/Sci Industries, is the civilian version of TMSI's XL-5 Guardian force reconnaissance ship used by the Imperial Army and the ISB. A blocky, ungainlu ship, the Guardsman bears a striking resemblance to Mobquet's MB-C1 Medium Cargo hauler. A horizontal, cylindrical flight deck similar to that of the CR90 holds a crew of three in a tight but well laid-out cockpit, along with the ship's primary weapons and flight controls. The rectangular fuselage that holds the ship's drives and the bulk of its sensor suite. A secure, air locked passage allows the crew to move between the flight deck and the main fuselage.
-[P]Designed for police and search-and-rescue work, the Guardsman is a slow, lumbering vessel optimized for high altitude observation and patrol. Like its milspec cousin, the Guardsman is packed to the gunwales with a number of powerful automated sensor systems—life form detectors, chemical and radiation sniffers, motion sensors, multi-optic sensor suites, high-powered cameras, encrypted, long-range comms, and more—that allow it to assemble a high-resolution view of a broad swath of ground.
-[P]For patrol and law enforcement use, TMSI provides a prisoner-handling suite that can be equipped at the factory or by an aftermarket specialist. This provides the Guardsman with six secure, environmentally sealed holding cells, each capable of holding two human-sized beings—or one Wookiee-sized individual—for transport, along with various security and restraint systems to help keep prisoners in line. The cells and associated systems makes the Guardsman attractive to both planetary police forces and to bounty hunters, and the ships are in high demand among both groups.</Description>
+[B]Manufacturer:[b] Tion Mil/Sci Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol and search-and-rescue airspeeder[BR][B]Operators:[b] Planetary police forces, bounty hunters
+[P]Tion Mil/Sci Industries makes the XL-3C Guardsman as a civilian model of the XL-5 Guardian, the company's force reconnaissance ship flown by the Imperial Army and the ISB. It is a blocky, awkward-looking craft that looks a lot like Mobquet's MB-C1 medium cargo hauler. A horizontal cylindrical flight deck, like the CR90's, holds a crew of three in a tight but well-arranged cockpit, together with the main weapons and flight controls. A narrow spar links the flight deck to the long rectangular fuselage, which holds the drives and most of the sensors, and a sealed, airlocked passage lets the crew move between the two.
+[P]Designed for police and search-and-rescue work, the Guardsman is slow and lumbering, built for high-altitude observation and patrol. Like its military cousin it is crammed with powerful automated sensors, including life-form detectors, chemical and radiation sniffers, motion sensors, multi-optic suites, high-powered cameras and encrypted long-range comms, which let it build a detailed picture of a wide stretch of ground.
+[P]For patrol and law enforcement, TMSI offers a prisoner-handling suite that can be fitted at the factory or by an aftermarket specialist. It gives the Guardsman six secure, environmentally sealed cells, each holding two human-sized beings or one Wookiee-sized one, along with security and restraint systems to keep prisoners in line. The cells make the Guardsman attractive to planetary police and bounty hunters alike, and both are keen buyers.</Description>
   <Source Page="56">No Disintegrations</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -17,7 +18,7 @@ The XL-3C Guardsman, produced by Tion Mil/Sci Industries, is the civilian versio
   <Rarity>7</Rarity>
   <MaxAltitude>150 kilometers</MaxAltitude>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>One pilot, one co-pilot, one sensor/commms, one security tech</Crew>
+  <Crew>One pilot, one co-pilot, one sensor/comms operator, one security technician if fitted for prisoner handling</Crew>
   <EncumbranceCapacity>30</EncumbranceCapacity>
   <Passengers>12</Passengers>
   <Silhouette>3</Silhouette>

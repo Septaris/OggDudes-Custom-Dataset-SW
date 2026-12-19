@@ -1,14 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>V35COURIER</Key>
-  <Name>V-35 Courier Landspeeder</Name>
-  <Description>[H3]V-35 Courier Landspeeder[h3]
-
-The sleek and angular V-35 Courier is one of SoroSuub's more popular landspeeders. This small, coupe-styled speeder seats three in relative comfort in a sealed, well-appointed cockpit. The forward hull is a sharply tapering, wedge-shaped compartment dominated by a seven section, auto-tinting transparisteel canopy that offers outstanding visibility for both driver and passengers. The rear of the vehicle houses one of SoroSuub's SS80 Dynamo power generators driving a MagLift repulsorlift engine. Forward thrust is provided by three Mk.4 LoFlow cluster turbines mounted in dorsal nacelles at the very rear.
-
-[P]Despite its aggressive styling, which takes its cues both from starfighter design and the design of SoroSuub's racing landspeeders, the Courier is not a high-performance vehicle. In fact, underneath all of the knife-edge body panels and glossy paint is a staid, reliable vehicle with respectable but not outstanding performance that is perfect for a small family or business.</Description>
+  <Name>V-35 Courier Landspeeder (Far Horizons)</Name>
+  <Description>[H3]V-35 Courier Landspeeder (Far Horizons)[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Role:[b] Civilian landspeeder[BR][B]Operators:[b] Families and small businesses
+[P]The V-35 Courier is one of SoroSuub's more popular landspeeders, a sleek, angular coupe that seats three in reasonable comfort in a sealed, well-equipped cockpit. The front of the hull is a sharply tapered wedge, mostly taken up by a seven-section auto-tinting transparisteel canopy that gives the driver and passengers excellent visibility. At the rear, a SoroSuub SS80 Dynamo generator powers a MagLift repulsorlift engine, and three Mk.4 LoFlow cluster turbines in rear dorsal nacelles provide forward thrust.
+[P]Its aggressive styling borrows from starfighters and SoroSuub's racing speeders, but the Courier is not a high-performance vehicle. Under the sharp body panels and glossy paint it is a sensible, reliable speeder with respectable but unremarkable performance, well suited to a small family or business.</Description>
   <Source Page="52">Far Horizons</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -16,10 +15,10 @@ The sleek and angular V-35 Courier is one of SoroSuub's more popular landspeeder
   <Encumbrance>0</Encumbrance>
   <HP>3</HP>
   <Price>7500</Price>
-  <Rarity>3</Rarity>
+  <Rarity>2</Rarity>
   <Restricted>false</Restricted>
   <BaseMods />
-  <MaxAltitude>1 metter</MaxAltitude>
+  <MaxAltitude>1 meter</MaxAltitude>
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <StarFighters />

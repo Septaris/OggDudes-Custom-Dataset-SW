@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ETASUPPLYBARGE</Key>
+  <Name>Eta-Class Supply Barge</Name>
+  <Description>[H3]Eta-Class Supply Barge[h3]
+[B]Manufacturer:[b] Telgorn Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Supply barge[BR][B]Operators:[b] Galactic Empire
+[P]The Eta-class supply barge is part of the Empire's Eta and Zeta logistics network, hauling cargo along supply lines that included those of the Death Star. It carries no turrets.</Description>
+  <Source Page="81">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Supply Barge</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>6</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-3</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>2</Armor>
+  <HullTrauma>35</HullTrauma>
+  <SystemStrain>28</SystemStrain>
+  <HP>2</HP>
+  <Price>750000</Price>
+  <Rarity>7</Rarity>
+  <Consumables>Three weeks</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>3</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one loadmaster</Crew>
+  <EncumbranceCapacity>12000</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+</Vehicle>

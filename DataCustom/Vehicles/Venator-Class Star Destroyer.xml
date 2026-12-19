@@ -2,14 +2,16 @@
 <Vehicle>
   <Key>VENATOR</Key>
   <Name>Venator-Class Star Destroyer</Name>
-  <Description>[H3][I]Venator[i] - Class Star Destroyer[h3]
-The powerful Venator-class Star Destroyers are the backbone of the Republic Navy’s carrier force. Built from the keel up as dedicated starfighter carriers, the Venators have been in service with the Republic for almost twenty years. They have served with distinction since the beginning of the Clone Wars, and carrier battle groups formed around Venators are the scourge of the CIS Navy throughout the galaxy.
-[P]Related to the smaller Acclamator-class assault ships, and built in the same yard, Venators cut an imposing figure among the Republic Navy’s smaller vessels. Over a kilometre long, Venators have a broad, arrowhead-shaped hull thicker at the aft near the engines and thinner at the bow, where the hull comes to a truncated point. A towering superstructure that rises at the aft of the vessel houses two command centers, one the main bridge and the other the combat information center, where officers and crew oversee the vessel’s gunnery and fighter operations.
-[P]Venators have deeply recessed port and starboard docking bays, which give the ship an angular, hourglass planform, and a long, dorsal main hangar that runs from the base of the superstructure to the tip of the bow. The hangar, protected by extra shielding and heavily armored retractable doors, is where the majority of fighters launch and recovery takes place.
-[P]Heavily armed for a carrier, a Venator mounts eight twin heavy turbolaser batteries—four port and four starboard—in armored turrets that can traverse the entire length of the ship. Additionally, these vessels mount a medium turbolaser battery forward of each docking bay, heavy proton torpedo launchers, tractor beam emitters, and point defense systems.
-[P]In their primary role as carriers, Venator-class ships are without peer. In their cavernous hangars they hold nearly four full wings of starfighters—more than four hundred ships—along with various shuttles and utility craft. Unlike nearly any other ship of their size, Venators can, like their smaller Acclamator-class cousins, enter a planet’s atmosphere to conduct fighter operations and to soften up landing zones with their heavy weapons. This gives these vessels unparalleled tactical and strategic flexibility, a trait very much suited to the Republic Navy’s fighting style.</Description>
+  <Description>[H3]Venator-Class Star Destroyer[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Star Destroyer and starfighter carrier[BR][B]Operators:[b] Republic Navy
+[P]The Republic Navy's carrier force is built around the powerful [I]Venator[i]-class Star Destroyers. Built from the keel up as dedicated starfighter carriers, they have served the Republic for almost twenty years and with distinction since the start of the Clone Wars, and carrier battle groups built around them are the scourge of the CIS Navy across the galaxy.
+[P]Cousins of the smaller [I]Acclamator[i]-class assault ships and produced at the same yard, the [I]Venator[i]s dwarf the rest of the Republic Navy's lighter vessels. More than a kilometre long, they have a broad arrowhead-shaped hull, thicker at the stern near the engines and thinner toward the truncated point of the bow. A tall superstructure at the stern holds two command centres: the main bridge and the combat information centre, where officers oversee gunnery and fighter operations.
+[P]Deeply recessed docking bays port and starboard give the ship an angular, hourglass outline, and a long dorsal main hangar runs from the foot of the superstructure to the tip of the bow. Protected by extra shielding and heavily armoured retractable doors, it handles most fighter launches and recoveries.
+[P]It is heavily armed for a carrier, with eight twin heavy turbolaser batteries, four to port and four to starboard, in armoured turrets that can cover the whole length of the ship. Further armament includes a battery of medium turbolasers forward of each docking bay, heavy proton torpedo launchers, tractor beam projectors and point-defence weapons.
+[P]As a carrier the [I]Venator[i] has no equal. The vast hangars can take close to four complete starfighter wings, upwards of four hundred craft, plus assorted shuttles and utility vessels. Unlike almost any other ship its size, it can, like the smaller [I]Acclamator[i], enter a planet's atmosphere to run fighter operations and soften up landing zones with its heavy guns. This gives it unmatched tactical and strategic flexibility, which suits the Republic Navy's way of fighting well.
+[P][I]The listed complement is 228 starfighters, along with shuttles, landing craft, LAAT/i assault craft and walkers.[i]</Description>
   <Source Page="79">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Star Destroyer</Type>
   <Categories>
     <Category>Starship</Category>
@@ -144,13 +146,14 @@ The powerful Venator-class Star Destroyers are the backbone of the Republic Navy
       <Turret>true</Turret>
       <Location>Ventral</Location>
       <Key>LASERLT</Key>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
       </FiringArcs>
       <Location>Forward</Location>
-      <Key>PROTTORPHVY</Key>
+      <Key>VENATORHPTL</Key>
       <Count>4</Count>
     </VehicleWeapon>
     <VehicleWeapon>
@@ -160,6 +163,18 @@ The powerful Venator-class Star Destroyers are the backbone of the Republic Navy
       <Location>Forward</Location>
       <Key>TRACTHVY</Key>
       <Count>6</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Key>LASERLT</Key>
+      <Count>14</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Long</SensorRange>

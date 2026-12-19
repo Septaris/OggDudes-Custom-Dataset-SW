@@ -2,15 +2,18 @@
 <Vehicle>
   <Key>SYLIUREHYPERRING</Key>
   <Name>Syliure-31 Hyperdrive Docking Ring</Name>
-  <Description>
-    [H3]Syliure-31 Hyperdrive Ring[h3]
-
-Designed by TransGalMeg in association  with KSE. the Syliure-31 is a medium-range hyperspace sled made to provide hyperspace capabilities to the Delta-7, Delta-7B, and Delta-12 starfighters. The Syliure-31 is a simple affair consisting of two powerful ion engines and a medium-range Class 1 hyperdrive giving the Delta-series fighters respectable range and hyperspace capabilities. Docking with a hyperspace ring takes an [B]Easy ([DI]) Piloting (Space) check[b] as an action. </Description>
+  <Description>[H3]Syliure-31 Hyperdrive Docking Ring[h3]
+[B]Manufacturer:[b] TransGalMeg Industries with Kuat Systems Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Hyperspace docking ring[BR][B]Operators:[b] Delta-7, Delta-7B, and Delta-12 pilots
+[P]The Syliure-31 is a medium-range hyperspace ring designed by TransGalMeg together with KSE to give the Delta-7, Delta-7B, and Delta-12 starfighters hyperspace capability. It is a simple design consisting of two powerful ion engines and a class 1 hyperdrive, giving Delta-series fighters respectable range.
+[P][B]Docking:[b] Docking with a hyperspace ring is an action that requires an [B]Easy ([DI]) Piloting (Space) check[b].
+[P][B]Profile source[b]. The core rulebook gives the ring’s Class 1 hyperdrive, compatible starfighters and docking check. The standalone ring’s combat values, price and rarity come from OggDude’s.</Description>
   <Source Page="259">Force and Destiny Core Rulebook</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Hyperdrive Docking Ring</Type>
-  <Categories />
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>0</HP>
   <Price>12000</Price>

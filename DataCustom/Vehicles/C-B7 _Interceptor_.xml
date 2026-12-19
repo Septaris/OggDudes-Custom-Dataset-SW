@@ -1,10 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>CB7INTCEPTOR</Key>
-  <Name>C-B7 "Interceptor"</Name>
+  <Name>Arlen-Dempler C-B7 "Interceptor"</Name>
   <Description>[H3]Arlen-Dempler C-B7 "Interceptor"[h3]
-A boutique maker of luxury, high-performance landspeeders, Arlen-Dempler is based on the rainswept planet Iceni in the Corporate Sector. Its latest offering, the C-B7 Interceptor, is sleek, fast, and extremely well appointed. The Interceptor is a five-seat, two-door vehicle designed primarily for touring and long-range planetary trips. Each of these luxurious speeders comes standard with a high-end passenger entertainment system, high-performance handling package, environmental protection, and numerous other safety and comfort systems designed to protect and pamper the pilot and passengers. The C-B7 is highly modifiable, something rarely mentioned in selling points but a valued fact all intelligence agencies use to great advantage.
-[P]Despite all the luxury and performance, these landspeeders are remarkably simple machines under their attractive skins. They use numerous off-the-shelf parts from various vehicle manufacturers, particularly SoroSuub and Incom, and both their design and construction are clean and intelligently laid out. This makes for easily maintained and modified vehicles with readily available parts. C-B7s are often issued to intelligence agents operating in classier parts of the Core Worlds and Mid Rim, where a certain amount of wealth and style is a requirement for a successful cover identity.</Description>
+[B]Manufacturer:[b] Arlen-Dempler Luxury Speeders[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Luxury touring landspeeder[BR][B]Operators:[b] Wealthy owners, intelligence agencies
+[P]Arlen-Dempler is a small maker of luxury high-performance landspeeders based on the rainy Corporate Sector world of Iceni. Its latest model, the C-B7 Interceptor, is sleek, fast and very well equipped: a five-seat, two-door speeder built mainly for touring and long trips across a planet. Each comes with a high-end passenger entertainment system, a high-performance handling package, environmental protection and many other safety and comfort systems.
+[P]The C-B7 is also very easy to modify. The sales brochures rarely mention this, but intelligence agencies make good use of it.
+[P]For all their luxury and performance, these speeders are simple machines underneath. They use many off-the-shelf parts from other manufacturers, particularly SoroSuub and Incom, and their design and construction are clean and sensibly laid out, so they are easy to maintain and modify and parts are easy to find. C-B7s are often issued to agents working in the wealthier parts of the Core Worlds and Mid Rim, where a cover identity needs a certain amount of money and style.</Description>
   <Source Page="61">Cyphers and Masks</Source>
   <Custom>DescOnly</Custom>
   <Type>Landspeeder</Type>
@@ -25,5 +27,6 @@ A boutique maker of luxury, high-performance landspeeders, Arlen-Dempler is base
   <HullTrauma>4</HullTrauma>
   <SystemStrain>8</SystemStrain>
   <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

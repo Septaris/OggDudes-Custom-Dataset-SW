@@ -2,14 +2,13 @@
 <Vehicle>
   <Key>ATPT</Key>
   <Name>All-Terrain Personal Transport</Name>
-  <Description>
-      [H3]All-Terrain Personal Transport[h3]
-
-Developed by the Republic during the Clone Wars, the AT-PT is a small, one person infantry walker designed to carry a single trooper into battle in even the most hostile environments. Known for their sturdy and relatively simple construction, these vehicles are composed of a well armored central command pod suspended between two dextrous, reverse-articulated legs. The central pod houses a cramped, environmentally sealed cockpit with just enough room for the pilot, a sidearm, and an emergency kit. The AT-PT easily traverses a wide variety of terrains from thick forest to plains and cramped urban centers, fording shallow bodies of water and climbing inclines up to forty-five degrees.
-
-[P]AT-PTs are armed with a versatile array of anti-personnel weaponry, including a powerful twin blaster cannon and a repeating concussion grenade launcher in the walker's "chin," allowing it to destroy troops and light vehicles. While their sensors are, at best, rudimentary, they are equipped with a powerful, encrypted comlink that allows a squad of these small walkers to work extremely efficiently together.</Description>
+  <Description>[H3]All-Terrain Personal Transport[h3]
+[B]Manufacturer:[b] Rothana Heavy Industries[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] One-person infantry walker[BR][B]Operators:[b] Galactic Republic, Galactic Empire
+[P]The Republic developed the AT-PT during the Clone Wars as a small one-person walker to carry a single trooper into battle in even the harshest environments. It is known for sturdy, fairly simple construction: a well-armoured central pod between two nimble, reverse-jointed legs. Inside the pod is a cramped, sealed cockpit with barely enough space for the pilot, a sidearm and an emergency kit.
+[P]It moves easily across many kinds of terrain, from thick forest to open plains and crowded cities, and can ford shallow water and climb slopes of up to forty-five degrees.
+[P]Its armament is aimed at infantry: a powerful twin blaster cannon plus a repeating concussion grenade launcher mounted in the "chin", which together can deal with troops and light vehicles. Their sensors are basic at best, but a powerful encrypted comlink lets a squad of them work together very effectively.</Description>
   <Source Page="252">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <MaxAltitude>
   </MaxAltitude>
   <SensorRangeValue>srClose</SensorRangeValue>
@@ -31,6 +30,7 @@ Developed by the Republic during the Clone Wars, the AT-PT is a small, one perso
   <Rarity>7</Rarity>
   <Categories>
     <Category>Walker</Category>
+    <Category>Land Vehicle</Category>
   </Categories>
   <Type>Walker</Type>
   <SinglePilot>true</SinglePilot>

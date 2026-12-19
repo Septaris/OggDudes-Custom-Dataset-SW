@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SHEATHIPEDAUTO</Key>
+  <Name>Sheathipede-Class Shuttle (Automated Ferry)</Name>
+  <Description>[H3]Sheathipede-Class Shuttle (Automated Ferry)[h3]
+[B]Manufacturer:[b] Haor Chall Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Automated ferry shuttle[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]The Sheathipede-class, often called the Neimoidian shuttle, is the CIS navy's main light lifter and VIP transport. Built by Haor Chall Engineering, it is a small, fast, hyperspace-capable craft used mainly to carry officers and light, high-priority cargo between CIS bases. It also serves aboard CIS warships as a captain's barge. Shaped roughly like a Neimoidian soldier beetle, it has a sweeping, organic-looking hull with a tall tail fin and a long, projecting flight deck.
+[P]CIS bases also use droid-brain Sheathipedes on routine local ferry routes. In this version an integrated pilot droid brain replaces the crew and flight deck, which makes room for two more passengers and gives an encumbrance capacity of 100.
+[P][I]The printed sidebar supplies these conversion changes. The remaining fields use the standard shuttle profile.[i]</Description>
+  <Custom>AddedItem</Custom>
+  <Type>Shuttle</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>120000</Price>
+  <Rarity>6</Rarity>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>Integrated pilot droid brain</Crew>
+  <EncumbranceCapacity>100</EncumbranceCapacity>
+  <Passengers>10</Passengers>
+  <Consumables>Two months</Consumables>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>25</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <Starship>true</Starship>
+  <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="74">Rise of the Separatists</Source>
+  </Sources>
+</Vehicle>

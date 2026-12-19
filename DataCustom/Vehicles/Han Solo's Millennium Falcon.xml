@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>FALCONHAN</Key>
+  <Name>Han Solo's Millennium Falcon</Name>
+  <Description>[H3]Han Solo's Millennium Falcon[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified light freighter[BR][B]Operators:[b] Han Solo, Chewbacca
+[P]The Millennium Falcon was little more than a burnt-out wreck after the Kessel Run when Han Solo won it in a game of sabacc. Solo skipped any cosmetic repairs so the ship would pass as a battered junker.
+[P]With Chewbacca, he packed military-grade weapons, shields and sensors into the ship and added warship hull plating around key systems. The many high-performance modifications push the Falcon well past its design limits, so it needs constant maintenance, but it may well be the fastest ship in the galaxy.
+[P][I]The AX-108 "Ground Buzzer" uses personal scale and can be fired by the ship's computer with Gunnery 3 and Agility 0. The printed ship has 6 hard points, 1 available.[i]
+[P][B]Hunk of Junk[b] — Once per session, a character may remove a [DE] from a Piloting or Mechanics check made using the Falcon. The GM may then add a [DE] to a later check any character makes using the Falcon that session.</Description>
+  <Source Page="99">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Freighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>5</Speed>
+  <Handling>1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>2</DefAft>
+  <Armor>5</Armor>
+  <HullTrauma>30</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <HP>1</HP>
+  <Price>425000</Price>
+  <Rarity>10</Rarity>
+  <Consumables>Two months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>0.5</HyperdrivePrimary>
+  <HyperdriveBackup>10</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/engineer, two gunners</Crew>
+  <EncumbranceCapacity>165</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERQUAD</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>ACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERQUAD</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launchers</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>AX-108 Ground Buzzer Blaster Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>12</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+        </Quality>
+        <Quality>
+          <Key>PIERCE</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Ventral</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Ventral>true</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

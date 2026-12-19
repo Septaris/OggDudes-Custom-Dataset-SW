@@ -2,19 +2,18 @@
 <Vehicle>
   <Key>YT1300</Key>
   <Name>YT-1300 Light Freighter</Name>
-  <Description>
-    [H3]YT-1300 Light Freighter[h3]
-
-Perhaps the most common light freighter in service today, Corellian Engineering's YT-1300 is the very epitome of the freighter concept. Quick, rugged, and endlessly modifiable, the YT-1300 consists of a central main hull compartment around which are arranged a number of modular compartments within a saucer-shaped outer hull. Two cargo mandibles extend from the bow, and the CEC trademark offset cockpit is mounted on the starboard side of the vessel, with weapon points located in the center of the ventral and dorsal surface.
-
-[P]In their factory configuration, a rarity among such versatile and easily modifiable ships, the YT-1300 is relatively well armored and is equipped with a small but powerful shield generator. It mounts only one weapon, a medium laser cannon on the dorsal gun mount, but the ship features a number of built-in weapon hard points. Of the hundreds of thousands of these popular ships currently in service, perhaps no two are exactly alike, and none resemble the ships that left CEC's production facility. Due to the sheer number of vessels extant and the long decades for which they've been in service, the YT-1300 is a common sight among the freebooters, smugglers, and pirates of the Outer Rim. Indeed, many of these rugged men and women count these ships as either the first or the finest ship they've ever owned, and commonly both.</Description>
+  <Description>[H3]YT-1300 Light Freighter[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Freebooters, smugglers, pirates, independent captains
+[P]Corellian Engineering's YT-1300 is perhaps the most common light freighter in service and the very model of what a freighter should be: quick, rugged and endlessly modifiable. A central main hull is surrounded by modular compartments inside a saucer-shaped outer hull. Two cargo mandibles extend from the bow, CEC's trademark offset cockpit sits on the starboard side, and weapon mounts are placed at the centre of the dorsal and ventral surfaces.
+[P]Straight from the factory, which is rare for such adaptable ships, the YT-1300 is fairly well armoured and has a small but powerful shield generator. It carries only one weapon, a medium laser cannon on the dorsal mount, but has several built-in weapon hard points.
+[P]Of the hundreds of thousands in service, perhaps no two are exactly alike, and none still look as they did when they left the CEC plant. Huge production numbers and decades in service mean YT-1300s turn up everywhere among Outer Rim freebooters, smugglers and pirates, and many of them call one their first ship, their best ship, or both.</Description>
   <Source Page="264">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srShort</SensorRangeValue>
-  <Crew>One Pilot, One Co-Pilot, One Engineer</Crew>
+  <Crew>One pilot, one co-pilot/engineer</Crew>
   <EncumbranceCapacity>165</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Consumables>Two Months</Consumables>
@@ -69,4 +68,7 @@ Perhaps the most common light freighter in service today, Corellian Engineering'
       </Qualities>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="97">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

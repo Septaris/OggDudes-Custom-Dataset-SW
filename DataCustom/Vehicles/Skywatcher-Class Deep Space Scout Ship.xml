@@ -1,15 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>SKYSCOUT</Key>
-  <Name>Skywatcher-Class Deep Space Scout Ship</Name>
-  <Description>
-    [H3]Skywatcher-Class Deep Space Scout Ship[h3]
-
-The Deep Dark is a Sienar Fleet Systems Skywatcher-class deep space scout ship. It is designed for fast deployment to poorly scouted sections of Known Space, Wild Space, and the Unknown Regions. It is the size of a light freighter and carries a crew of three to twelve, depending on the mission. The ship carries a complement of six probe droids of various types. Two of the droids can be deployed in space with a hyperspace pod for a pre-programmed return trip. The pods can also be used for transporting messages, as the ship does not carry a HoloNet transceiver. Ten scout troopers are on board, along with their speeder bikes. The Deep Dark is shielded but lightly armed. It is more likely to run than fight when outnumbered or outgunned.
-
-[P]The Skywatcher class is fast and extraordinarily reliable. It has an austere interior that drives users to provide decoration of their own, or at least seek out better accommodations when returning from long trips. Despite the decor, the ship has proven to be a favorite among deep space scouts, at least for relatively short excursions.</Description>
+  <Name>The Deep Dark (Skywatcher-Class Deep Space Scout Ship)</Name>
+  <Description>[H3]The Deep Dark (Skywatcher-Class Deep Space Scout Ship)[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Deep space scout ship[BR][B]Operators:[b] Galactic Empire
+[P]The Deep Dark is a Skywatcher-class deep space scout ship from Sienar Fleet Systems, designed to get to the poorly mapped reaches of Known Space, Wild Space and the Unknown Regions in a hurry. About as big as a light freighter, it flies with anywhere from three to twelve crew, as the mission requires.
+[P]It carries six probe droids of various types. Two hyperspace pods can be launched in space for a pre-programmed trip home; with no HoloNet transceiver aboard, the pods also serve to carry messages. Ten scout troopers and their speeder bikes are also aboard. The ship is shielded but lightly armed and will usually run rather than fight when outnumbered or outgunned.
+[P]The Skywatcher class is fast and very reliable. Its bare interior drives crews to decorate it themselves, or at least to look for better quarters after long trips. Even so, it has become a favourite of deep space scouts, at least for fairly short missions.
+[P][I]The printed passenger capacity is six passengers plus twelve droids.[i]</Description>
   <Source Page="70">Beyond the Rim</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Scout Ship</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -47,7 +47,7 @@ The Deep Dark is a Sienar Fleet Systems Skywatcher-class deep space scout ship. 
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
@@ -72,7 +72,7 @@ The Deep Dark is a Sienar Fleet Systems Skywatcher-class deep space scout ship. 
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -90,4 +90,5 @@ The Deep Dark is a Sienar Fleet Systems Skywatcher-class deep space scout ship. 
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Restricted>true</Restricted>
 </Vehicle>

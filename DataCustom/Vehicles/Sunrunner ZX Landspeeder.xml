@@ -3,10 +3,10 @@
   <Key>SUNRUNZX</Key>
   <Name>Sunrunner ZX Landspeeder</Name>
   <Description>[H3]Sunrunner ZX Landspeeder[h3]
-
-An armored variant of the civilian Sunrunner landspeeder produced by Ikas-Adno, the Sunrunner zX has seen limited success among militias and planetary security forces in the Mid and Outer Rim Territories. Compact and maneuverable, the Sunrunner zX works well as an urban combat vehicle. However, it lacks the heavy armor and armament needed to fulfill any role on the battlefield besides reconnaissance, resulting in very few examples in military service. While shunned by the Imperial armed forces, the low price tag of the speeder makes it popular among small police forces, as well as smugglers and other criminals looking for extra firepower.</Description>
+[B]Manufacturer:[b] Ikas-Adno[BR][B]Role:[b] Armoured light landspeeder[BR][B]Operators:[b] Militias; small police forces; smugglers and criminals
+[P]The Sunrunner zX is an armoured version of Ikas-Adno's civilian Sunrunner landspeeder. It has had limited success with militias and planetary security forces in the Mid and Outer Rim. It is compact and manoeuvrable and works well in urban fighting, but it lacks the armour and weapons for any battlefield role other than reconnaissance, so few serve with militaries. The Imperial military avoids it, but its low price makes it popular with small police forces and with smugglers and other criminals who want extra firepower.</Description>
   <Source Page="53">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -17,7 +17,7 @@ An armored variant of the civilian Sunrunner landspeeder produced by Ikas-Adno, 
   <Rarity>5</Rarity>
   <Restricted>false</Restricted>
   <BaseMods />
-  <MaxAltitude />
+  <MaxAltitude>2 meters</MaxAltitude>
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <StarFighters />

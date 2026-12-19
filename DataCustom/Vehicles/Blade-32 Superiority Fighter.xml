@@ -3,9 +3,11 @@
   <Key>BLADE32</Key>
   <Name>Blade-32 Superiority Fighter</Name>
   <Description>[H3]Blade-32 Superiority Fighter[h3]
-[P]The latest version of the most common starfighter producted on the little-known planet of Adumar, the Blade-32 is known to a few pilots in the Outer Rim as one of the most demanding machines in production. Featuring an impressively large missile capacity for its size and an unusual configuration of two laser cannons fore and aft, this craft often carries a dedicated aft gunner to take full advantage of its armaments. While the local version lacks a hyperdrive and functions best in an atmosphere, models sold offworld always contain this feature. Some have suggested using the base model as a startin gpoint for a mass-production fighter-bomber, but no major corporations have made serious efforts in this regard.</Description>
+[B]Manufacturer:[b] Tarrvin-on-Kallik[BR][B]Role:[b] Superiority fighter[BR][B]Operators:[b] Adumari pilots; offworld buyers
+[P]The Blade-32 is the latest version of the most common starfighter built on the little-known planet Adumar, and the few Outer Rim pilots who know it regard it as one of the most demanding craft in production. It carries a very large number of missiles for its size and has an unusual layout of two laser cannons facing forward and two facing aft, so it often carries a dedicated rear gunner. The local version has no hyperdrive and works best in atmosphere, but models sold offworld always have one. Some have proposed using it as the basis for a mass-produced fighter-bomber, but no major corporation has seriously pursued the idea.
+[P][I]The aft position accommodates one passenger when the fighter carries no aft gunner.[i]</Description>
   <Source Page="60">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -138,6 +140,10 @@
           <ActiveQualityKey />
           <Failed>false</Failed>
           <DefZone />
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>10</Count>
         </Quality>
       </Qualities>
       <Key>CML</Key>

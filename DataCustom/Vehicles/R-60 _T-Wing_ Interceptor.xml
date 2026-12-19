@@ -3,13 +3,12 @@
   <Key>R60TWING</Key>
   <Name>R-60 "T-Wing" Interceptor</Name>
   <Description>[H3]R-60 "T-Wing" Interceptor[h3]
-
-The fast, lightweight R-60 T-wing is the latest starfighter offering from Hoersch-Kessel, Incorporated. Built to compete against the A-wing, the T-wing is a small, lightweight, short-range, fast response interceptor designed to operate close to its base of operation. With its sharp-edged, angular, wedge-shaped fuselage, the T-wing is an aggressive-looking little ship. Powered by a trio of H-K 5J Mk.11 afterburning ion engines, two mounted at the tips of the short s-foils and one mounted dorsally on a short pylon delivering thrust through an advanced vectoring system, on paper, the T-wing is a match for any Imperial fighter. In reality, however, the T-wing falls just short of the mark in a number of critical categories.
-
-[P]While the T-wing isn't actually dangerous to fly, it suffers from the use of cheap, poor quality components and is plagued with a variety of small but infuriating problems. The fighter's shields are too light for its intended role, and have a worrying tendency to fail under moderate enemy fire. While the T-wing is equipped with a hyperdrive, the T-60's navicomputer software is obsolete and full of coding errors that make navigation more an act of faith than anything else.
-[P]Despite these shortcomings, H-K hasn't slowed production and continues to search for a market for their bargain-basement interceptor. While the leadership of the Rebel Alliance refused to even consider the R-60 for service, a handful of third party operatives in the Outer Rim territories have shown interest in the T-wing, mostly due to its low cost and favorable parts and service packages offered by H-K salesmen.</Description>
+[B]Manufacturer:[b] Hoersch-Kessel, Inc.[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Short-range interceptor[BR][B]Operators:[b] Independent operators in the Outer Rim
+[P]The fast, light R-60 T-wing is Hoersch-Kessel's newest starfighter. Built to compete with the A-wing, it is a small, light, short-range quick-response interceptor meant to operate close to its base. Its sharp-edged, angular, wedge-shaped fuselage makes it an aggressive-looking little ship. It is powered by three H-K 5J Mk.11 afterburning ion engines, two at the tips of the short S-foils and one on a short dorsal pylon, which push it through an advanced vectoring system. On paper it is a match for any Imperial fighter; in practice it falls just short in several critical areas.
+[P]It is not actually dangerous to fly, but it is built from cheap, poor-quality parts and suffers from a range of small but maddening faults. Its shields are too weak for its role and tend to fail under moderate fire. It has a hyperdrive, but its navicomputer software is out of date and riddled with coding errors, making navigation more an act of faith than anything else.
+[P]Despite this, H-K has not slowed production and is still looking for a market for its bargain-basement interceptor. Rebel Alliance leadership refused even to consider it, but a few independent operators in the Outer Rim have shown interest, mostly because of its low price and the generous parts and service packages H-K's salespeople offer.</Description>
   <Source Page="56">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -74,35 +73,51 @@ The fast, lightweight R-60 T-wing is the latest starfighter offering from Hoersc
       <Key>LASERLT</Key>
       <Count>1</Count>
     </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Proton Torpedo Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
       <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
         <Quality>
           <Key>LIMITEDAMMO</Key>
           <Count>2</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
         </Quality>
       </Qualities>
-      <Key>PTL</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-  </VehicleWeapons>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Forward</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

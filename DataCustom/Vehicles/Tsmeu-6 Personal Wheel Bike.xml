@@ -3,9 +3,11 @@
   <Key>TSMEU6</Key>
   <Name>Tsmeu-6 Personal Wheel Bike</Name>
   <Description>[H3]Tsmeu-6 Personal Wheel Bike[h3]
-[P]This large, single-wheel bike allows for a lone rider to quickly scope out an area, with its four additionlal legs deploying for contuinued movement over rough terrain, albeit at a reduced speed, when needed. While not fast enough for true speed enthusiasts, the bike has seen widespread use as a military reconaissance vehicle. Though often armed with a light laser cannon, its deadliest weapon is the wheel itself, which can crush soldiers when moving at full velocity. Those who have seen a Tsmeu-6 bearing down on them at maximum velocity do not doubt its effectiveness.</Description>
+[B]Manufacturer:[b] Z-Gomot Ternbuell Guppat Corporation[BR][B]Role:[b] Reconnaissance wheel bike[BR][B]Operators:[b] Military scouts
+[P]The Tsmeu-6 is a large single-wheel bike that lets one rider quickly scout an area. When needed, four extra legs deploy so it can keep moving over rough terrain at reduced speed. It is not fast enough for real speed enthusiasts, but it is widely used as a military reconnaissance vehicle. Many carry a light laser cannon, but the real danger is the wheel, which can run down and crush soldiers at full speed.
+[P][B]All-Terrain Mode:[b] While moving at speed 2 or lower on its legs, the Tsmeu-6 removes [SE][SE] from Piloting (Planetary) checks caused by navigational hazards.</Description>
   <Source Page="59">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Wheel Bike</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -35,7 +37,53 @@
       <DefZone />
     </Mod>
   </BaseMods>
-  <WeaponModifiers />
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Nd-53 Double Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>2</Damage>
+      <Crit>4</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>INACCURATE</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Crushing Wheel</UnarmedName>
+      <SkillKey>PILOTPL</SkillKey>
+      <Damage>12</Damage>
+      <Crit>2</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>CONCUSSIVE</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrEngaged</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
   <MaxAltitude />
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
@@ -60,8 +108,5 @@
   <Massive>0</Massive>
   <SinglePilot>true</SinglePilot>
   <VehicleWeapons />
-  <BuiltInAttachments>
-    <Key>TSMEU6</Key>
-  </BuiltInAttachments>
   <SensorRange>No Sensors</SensorRange>
 </Vehicle>

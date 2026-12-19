@@ -2,12 +2,16 @@
 <Vehicle>
   <Key>SHEATHIPEDESPY</Key>
   <Name>Sheathipede-Class Spy Shuttle</Name>
-  <Description>[H3][I]Sheathipede[i] - Class Spy Shuttle[h3]
-Please see sidebar on page 74 of the Rise of the Separatists Sourcebook for details.</Description>
+  <Description>[H3]Sheathipede-Class Spy Shuttle[h3]
+[B]Manufacturer:[b] Haor Chall Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Reconnaissance and signals intelligence shuttle[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]The Sheathipede-class, often called the Neimoidian shuttle, is the CIS navy's main light lifter and VIP transport. Built by Haor Chall Engineering, it is a small, fast, hyperspace-capable craft used mainly to carry officers and light, high-priority cargo between CIS bases. It also serves aboard CIS warships as a captain's barge. Shaped roughly like a Neimoidian soldier beetle, it has a sweeping, organic-looking hull with a tall tail fin and a long, projecting flight deck.
+[P]The CIS has converted automated Sheathipedes into reconnaissance craft packed with sensors and electronic warfare and signals intelligence equipment, with an integrated pilot droid brain in place of the crew and flight deck. These spy shuttles slip into Republic territory to watch fleet movements. They carry cutting-edge equipment and a powerful self-destruct system for use if capture is imminent.
+[P][B]Spy Shuttle:[b] This variant has Long sensor range and carries no passengers. It gains Computers 3, Perception 3, and Stealth 3. Its sensor package grants automatic [AD] on checks to intercept communications.
+[P][I]The remaining profile values use the standard shuttle where the printed sidebar gives no replacement.[i]</Description>
   <Sources>
     <Source Page="74">Rise of the Separatists</Source>
   </Sources>
-  <Custom>AddedItem</Custom>
+  <Custom>CustomItem</Custom>
   <BuiltInAttachments>
     <Key>SPYBRAIN</Key>
   </BuiltInAttachments>
@@ -33,7 +37,7 @@ Please see sidebar on page 74 of the Rise of the Separatists Sourcebook for deta
   <HyperdriveBackup>10</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>One pilot, one co-pilot, one comms operator, one engineer</Crew>
+  <Crew>None (integrated pilot droid brain)</Crew>
   <EncumbranceCapacity>150</EncumbranceCapacity>
   <Consumables>Two months</Consumables>
   <Silhouette>4</Silhouette>
@@ -46,4 +50,7 @@ Please see sidebar on page 74 of the Rise of the Separatists Sourcebook for deta
   <SystemStrain>15</SystemStrain>
   <Starship>true</Starship>
   <SensorRange>Long</SensorRange>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="2" available="2" basis="Rise of the Separatists p74">
+    <hc:Installed attachment="SPYBRAIN" hp="0" removable="false" builtIn="true" basis="RotS p74: the spy-ship variant replaces the crew deck with a droid brain; it defines the variant, not a customization" />
+  </hc:HardPoints>
 </Vehicle>

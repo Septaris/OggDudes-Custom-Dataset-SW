@@ -3,12 +3,12 @@
   <Key>MAULER</Key>
   <Name>Mauler Tactical Responder</Name>
   <Description>[H3]Mauler Tactical Responder[h3]
-
-Sienar Fleet Systems' Mauler airspeeder is a fast, lightweight troop carrier and gunship marketed to law enforcement agencies and private security companies. Based on the design of the rugged Republic Police Gunship, itself a stripped down version of Rothana Heavy Engineering's LAAT/i Attack Gunship, the Mauler is designed to carry two squads of law enforcement officers or an equivalent amount of cargo into a conflict then retreat to altitude and provide air support to officers on the ground. Maulers are popular in the Outer Rim. In addition to law enforcement, they are also used as search and rescue vehicles, heavy pursuit, and even as cargo lifters if need be. Many colonies possess at least one of these vehicles, using them as all-purpose heavy-duty utility airspeeders.
-
-[P]Maulers are tall, long, narrow bodied airspeeders with blunt noses and tapered rear hulls that bear a passing resemblance to the Imperial Navy's TIE/In starfighter. A hexagonal viewport of reinforced transparisteel protects the pilot and gunner and affords them an expansive view of their surroundings. A large hatch is located on each side of the Mauler for loading and unloading of crew and passengers, and a drop-down ramp at the rear of the vehicle allows all passengers to disembark quickly in combat or emergency situations. Although Maulers are neither as heavily armored nor as heavily armed as their military forebears, they still have a respectable amount of armor and a pair of blaster cannons.</Description>
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Law enforcement troop carrier and gunship[BR][B]Operators:[b] Law enforcement agencies, private security companies, colonies
+[P]Sienar Fleet Systems' Mauler is a fast, light troop carrier and gunship sold to law enforcement agencies and private security companies. It is built on the rugged Republic Police Gunship, which is itself a pared-down Rothana Heavy Engineering LAAT/i. Its job is to fly two squads of officers, or an equal load of cargo, into a trouble spot, then gain height and support the officers on the ground from the air.
+[P]Maulers are popular in the Outer Rim, used not only by police but also for search and rescue, heavy pursuit and even cargo lifting. Many colonies have at least one as an all-purpose heavy utility airspeeder.
+[P]They are tall, long, narrow airspeeders with blunt noses and tapered rear hulls that look a little like a TIE/ln. The pilot and gunner sit behind a six-sided viewport of reinforced transparisteel that shields them and offers a broad field of view. Large hatches on each side let crew and passengers board, and a drop-down rear ramp lets everyone get out quickly in combat or emergencies. Maulers are not as heavily armoured or armed as their military predecessors, but they still have respectable armour and a pair of blaster cannons.</Description>
   <Source Page="51">Far Horizons</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -42,38 +42,40 @@ Sienar Fleet Systems' Mauler airspeeder is a fast, lightweight troop carrier and
   <Starship>false</Starship>
   <Massive>0</Massive>
   <SinglePilot>false</SinglePilot>
-  <VehicleWeapons>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>BLASTCANLT</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>BLASTCANLT</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Light Blaster Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Port>true</Port>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Light Blaster Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

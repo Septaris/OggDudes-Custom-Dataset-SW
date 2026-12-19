@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>HMPDROIDGUN</Key>
+  <Name>HMP Droid Gunship</Name>
+  <Description>[H3]HMP Droid Gunship[h3]
+[B]Manufacturer:[b] Baktoid Fleet Ordnance and Haor Chall Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Droid gunship[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]The Droid Heavy Missile Platform, also called the droid gunship or HMP Predator, is one of the deadliest autonomous vehicles used by the Confederacy of Independent Systems. Haor Chall Engineering designed it in response to the Republic's LAAT combat airspeeders, as a heavily armoured and shielded gunship able to carry heavy ordnance, provide close air support, and fight the LAAT/i directly.
+[P]The HMP has a large, armoured, saucer-shaped body with a central reactor and drive system, and is controlled by an integrated droid brain. It can carry up to twelve super battle droids or droid commandos. It has only recently entered service but has already earned a fearsome reputation.
+[P][B]Droid Vehicles[b] — Use 1 in every characteristic, with Astrogation 2, Computers 2, Gunnery 3, Perception 2, Piloting (Planetary) 3, Piloting (Space) 3, Ranged (Heavy) 3, and Vigilance 2. The GM can adjust the ratings. A minion only gains skill ranks in a group. A rival or nemesis can make a weapon attack and a pilot-only action or attack with two weapons in the same turn. Upgrade both checks once when doing so. See the droid vehicle rules in [I]Collapse of the Republic[i], p. 67.</Description>
+  <Type>Droid Gunship</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <HP>1</HP>
+  <Price>60000</Price>
+  <Rarity>8</Rarity>
+  <Restricted>true</Restricted>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>[B]Flex Ordnance Launcher[b] — Each launcher has seven mounting points, fourteen total. Each point can carry one round of ordnance, a sensor, an external fuel tank, or another piece of gear. The weapon profile shows proton torpedoes.</MiscDesc>
+    </Mod>
+  </BaseMods>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Flex Ordnance Launcher (Proton Torpedoes)</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>6</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>14</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Wingtip</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+      <Damage>8</Damage>
+      <Crit>2</Crit>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <MaxAltitude>100 kilometers</MaxAltitude>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>None (Integrated Droid Brain)</Crew>
+  <Passengers>12</Passengers>
+  <Silhouette>3</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>20</HullTrauma>
+  <SystemStrain>16</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Wingtip</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERLT</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="64">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

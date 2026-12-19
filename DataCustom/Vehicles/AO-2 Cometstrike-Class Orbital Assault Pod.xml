@@ -2,12 +2,14 @@
 <Vehicle>
   <Key>AO2ORBASPOD</Key>
   <Name>AO-2 Cometstrike-Class Orbital Assault Pod</Name>
-  <Description>[H3]AO-2 Cometstrike-class Orbital Assault Pod[h3]
-The AO-2 [I]Cometstrike[i]-class orbital assault pod fulfills a niche role among combat and landing craft, and its unique attributes are such that many individuals do not consider it a proper starship at all. The AO-2 serves a single purpose-to deliver combatants to a planet's surface as rapidly as possible. To this end, its design eschews nearly all other considerations to arrive at what amounts to little more than a heavily armored passenger compartment capable of achieving impressive velocity along a straight course.
-[P]The [I]Cometstrike[i] is intended to launch from high orbit-often directly from a ship's hangar bay-hurtling directly toward a planet's surface at high speed. Once a course is set and landing coordinates programmed, an on-board computer handles any necessary course corrections. The speed of the descent prevents enemy fighters from engaging the assault pod, and even the most sophisticated ground-defense weapons have great difficulty zeroing in on such a small, rapidly moving target. Proximity sensors activate powerful repulsor engines to slow the pod's descent for a safe, if impactful, landing. Upon arrival, a single pull of a switch by any occupant drops twin boarding ramps on opposite sides of the hull, allowing passengers to swiftly engage the enemy.
-[P]The AO-2 receives its primary propulsion from powerful trifold ion turbines protruding from its dorsal hull. Once a [I]Cometstrike[i]'s trajectory is set, no pilot is necessary for the initial descent, and in fact, a pilot can make only minor course adjustments with the ventral attitude thrusters. In addition, the AO-2 is equipped with a repulsorlift engine for purposes of retrieval, allowing a pilot to move the pod slowly and ponderously to rendezvous with a landing craft or even a ship in low orbit. Retractable pintle-mounted heavy repeating blasters located above each hatch allow passengers to lay down covering fire while their teammates debark.
-[P]Cygnus Spaceworks designed the original AO-1 orbital assault pod for use by the Grand Army of the Republic. After Republic Command deemed the vehicle too dangerous for use by clone troopers and Cygnus lost its contract, the company was able to salvage the program with a handful of improved safety features, marketing the resulting AO-2 to mercenary companies and several minor warlords on the periphery of the Unknown Regions.</Description>
-  <Source Page="56">Knights of Fate</Source>
+  <Description>[H3]AO-2 Cometstrike-Class Orbital Assault Pod[h3]
+[B]Manufacturer:[b] Cygnus Spaceworks[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Orbital assault pod[BR][B]Operators:[b] Mercenary companies, minor warlords near the Unknown Regions
+[P]The AO-2 [I]Cometstrike[i] fills a narrow niche among combat and landing craft, and many people do not count it as a real starship at all. It has one job: getting fighters down to a planet's surface as fast as possible. Almost everything else was given up to get there, leaving little more than a heavily armoured passenger compartment that can reach great speed along a straight line.
+[P]It is meant to be launched from high orbit, often straight out of a ship's hangar, and dives toward the surface at high speed. Once the course and landing point are set, an on-board computer makes any corrections. The speed of the drop keeps enemy fighters from engaging it, and even the best ground defences struggle to track such a small, fast target. Proximity sensors fire powerful repulsors to slow it for a safe, if hard, landing. One pull of a switch by any occupant drops boarding ramps on both sides of the hull so the passengers can get straight into the fight.
+[P]Its main thrust comes from trifold ion turbines on the dorsal hull. No pilot is needed for the first descent once the trajectory is set; in fact a pilot can only make small corrections with the ventral attitude thrusters. A repulsorlift engine lets a pilot move the pod slowly to meet a landing craft, or even a ship in low orbit, for recovery. Retractable pintle-mounted heavy repeating blasters above each hatch let passengers give covering fire while the rest get out.
+[P]Cygnus Spaceworks designed the original AO-1 for the Grand Army of the Republic. Republic Command judged it too dangerous for clone troopers and Cygnus lost the contract, but the company saved the programme by adding some safety features and selling the resulting AO-2 to mercenary companies and minor warlords on the edge of the Unknown Regions.
+[P][B]Orbital Assault[b]. The profile applies after the initial descent, when the pod flies on repulsorlifts. During descent its speed is 8, and it cannot significantly alter its trajectory.</Description>
+  <Source Page="56-57">Knights of Fate</Source>
   <Custom>CustomItem</Custom>
   <Type>Orbital Assault Pod</Type>
   <Categories>
@@ -20,11 +22,11 @@ The AO-2 [I]Cometstrike[i]-class orbital assault pod fulfills a niche role among
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Orbital Assault[b]: During initial descent, the pod is speed 8, but it cannot alter its trajectory.</MiscDesc>
+      <MiscDesc>[B]Orbital Assault[b]. The profile applies after the initial descent, when the pod flies on repulsorlifts. During descent its speed is 8, and it cannot significantly alter its trajectory.</MiscDesc>
     </Mod>
   </BaseMods>
   <SensorRangeValue>srShort</SensorRangeValue>
-  <Crew>One pilot</Crew>
+  <Crew>One pilot (optional)</Crew>
   <Passengers>14</Passengers>
   <Consumables>Two days</Consumables>
   <Silhouette>4</Silhouette>
@@ -54,4 +56,5 @@ The AO-2 [I]Cometstrike[i]-class orbital assault pod fulfills a niche role among
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
+  <EncumbranceCapacity>20</EncumbranceCapacity>
 </Vehicle>

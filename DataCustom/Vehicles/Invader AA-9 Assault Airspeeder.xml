@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>AA9ASSAULT</Key>
   <Name>Invader AA-9 Assault Airspeeder</Name>
-  <Description>
-    [H3]Invader AA-9 Assault Airspeeder[h3]
-
-The Invader is Mekuun's compact assault speeder, designed for battlefield close air supporr and squad insertion missions. The speeder's small size and low, wide profile make it more difficult to hit, but also limit the power of its weapons systems. The pilot and gunner sit one behind the other in the bow of the craft, while any troops aboard for deployment sit in a tight compartment behind them. Troops deploy out both sides, as the side hatches slide open. A variation of the Invader is the AA-9s, a stealth-enabled model with quieter repulsorlifts and custom camouflage. Both models are often used to deploy squads quickly behind enemy lines.</Description>
+  <Description>[H3]Invader AA-9 Assault Airspeeder[h3]
+[B]Manufacturer:[b] Mekuun[BR][B]Role:[b] Close air support and squad insertion airspeeder
+[P]The Invader is a compact assault speeder from Mekuun, designed for close air support and inserting squads on the battlefield. Its small size and low, wide profile make it hard to hit but limit how powerful its weapons can be. The pilot and gunner sit in tandem in the nose, with deploying troops packed into a tight compartment behind them. The side hatches slide open so troops can exit from both sides.
+[P]The AA-9s is a stealth variant with quieter repulsorlifts and custom camouflage. Both versions are often used to put squads behind enemy lines quickly.</Description>
   <Source Page="63">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -59,10 +59,10 @@ The Invader is Mekuun's compact assault speeder, designed for battlefield close 
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>

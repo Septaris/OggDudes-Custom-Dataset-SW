@@ -2,12 +2,14 @@
 <Vehicle>
   <Key>PUNWORCCA116</Key>
   <Name>Punworcca 116-Class Interstellar Sloop</Name>
-  <Description>[H3][I]Punworcca 116[i]-class Interstellar Sloop[h3]
-The [I]Punworcca 116[i]-class Interstellar Sloop is a solar sailer-a beautiful and ancient class of vessel that uses an immense sail to draw energy particles from surrounding space to power its hyperdrive.
-[P]The [I]Punworcca 116[i] was built by the Huppla Pasa Tisc Shipwrights Collective on Geonosis, and was primarily designed as a personal yacht for the wealthy and important. It is not a practical vessel-it barely has room for 2 passengers in addition to the pilot (most owners tended to use a droid to pilot the ship), and not much cargo space. In addition, the huge sail can be an impractical method of travel, especially in dangerous regions of space.
-[P]Characters may encounter similar solar sailers when traveling in the far reaches of the Outer Rim and beyond, where older vessels are still occasionally used.</Description>
-  <Source Page="62">Unlimited Power</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Punworcca 116-Class Interstellar Sloop[h3]
+[B]Manufacturer:[b] Huppla Pasa Tisc Shipwrights Collective[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Solar sailer yacht[BR][B]Operators:[b] Wealthy and important individuals
+[P]The [I]Punworcca 116[i]-class interstellar sloop is a solar sailer, a beautiful and ancient type of ship that uses a huge sail to gather energy particles from surrounding space to power its hyperdrive.
+[P]It was built by the Huppla Pasa Tisc Shipwrights Collective on Geonosis, mainly as a personal yacht for the rich and important. It is not a practical ship: it has barely enough room for two passengers besides the pilot, and most owners used a droid to fly it, as well as little cargo space. The huge sail can also be an impractical way to travel, especially in dangerous regions.
+[P]Similar solar sailers can still turn up in the remote Outer Rim and beyond, where older ships remain in occasional use.
+[P][B]Let Out the Sail[b]. With the sail unfurled, silhouette increases from 3 to 5 and side defenses become 0. The Class 1 hyperdrive requires the sail to be unfurled. If the sail is damaged, use the Class 15 backup. The printed sidebar describes a reduction from 2 in the side zones, while the stat block places its two ratings of 2 in the fore and aft zones.</Description>
+  <Source Page="62-63">Unlimited Power</Source>
+  <Custom>CustomItem</Custom>
   <Type>Sloop</Type>
   <Categories>
     <Category>Starship</Category>
@@ -19,7 +21,7 @@ The [I]Punworcca 116[i]-class Interstellar Sloop is a solar sailer-a beautiful a
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Let Out the Sail[b]: When sail is unfurled, silhouette increases to 5.  Port and starboard defenses are 0.  Without the sail, primary hyperdrive is inoperable.</MiscDesc>
+      <MiscDesc>[B]Let Out the Sail[b]. With the sail unfurled, silhouette increases from 3 to 5 and side defenses become 0. The Class 1 hyperdrive requires the sail to be unfurled. If the sail is damaged, use the Class 15 backup. The printed sidebar describes a reduction from 2 in the side zones, while the stat block places its two ratings of 2 in the fore and aft zones.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>1</HyperdrivePrimary>

@@ -1,15 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>CONQUEROR</Key>
-  <Name>Conqueror-class Assault Ship</Name>
-  <Description>
-    [H3]Conqueror-class Assault Ship[h3]
-
-The Surronian Conqueror-class assault ship is exceedingly rare in the galaxy. Manufactured for the Surronian's own defense forces, the ship is not typically sold to outsiders. Anyone flying the ship in the galaxy received a rare gift from the Surronians, was fortunate enough to repurchase such a ship, or managed to steal one. Among the few known ships is the Stinger, known to be associated with the Black Sun crime syndicate. In fact, it is piloted by Prince Xizor's assistant, Guri, carrying out Black Sun business.
-
-[P]For those who obtain such a ship, it is a powerful and versatile vessel that can be run by a single pilot, if needed. In its stock configuration, its amenities are scarce, even missing crew quarters. While this is in keeping with the short-duration planetary defense duties of the original design, most owners soon modify the ship to improve the living conditions. Hired Guns and Bounty Hunters find the ship well-suited to their roles. It has powerful weapons able to destroy or disable enemy craft, and excellent maneuverability for a ship of this size.</Description>
+  <Name>Conqueror-Class Assault Ship</Name>
+  <Description>[H3]Conqueror-Class Assault Ship[h3]
+[B]Manufacturer:[b] Surronian[BR][B]Role:[b] Assault ship[BR][B]Operators:[b] Surronian defence forces, Black Sun
+[P]The Surronian Conqueror-class assault ship is very rare. It was built for the Surronians' own defence forces and is not normally sold to outsiders. Anyone else flying one was given it as a rare gift by the Surronians, was lucky enough to buy one second-hand, or stole it.
+[P]One of the few known examples is the [I]Stinger[i], which is linked to the Black Sun crime syndicate and flown on Black Sun business by Guri, Prince Xizor's assistant.
+[P]For those who get hold of one, it is a powerful, versatile ship that a single pilot can fly if needed. In its stock form it has few comforts and not even crew quarters, which suited its original short planetary defence missions, and most owners soon modify it to improve living conditions. Hired Guns and Bounty Hunters find it well suited to their work, with strong weapons for destroying or disabling other ships and excellent manoeuvrability for its size.</Description>
   <Source Page="67">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Light Assault Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -46,7 +45,7 @@ The Surronian Conqueror-class assault ship is exceedingly rare in the galaxy. Ma
   <VehicleWeapons>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
+        <Fore>true</Fore>
         <Aft>false</Aft>
         <Port>false</Port>
         <Starboard>false</Starboard>

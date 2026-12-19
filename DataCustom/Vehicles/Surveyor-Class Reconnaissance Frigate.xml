@@ -2,40 +2,13 @@
 <Vehicle>
   <Key>SURVFRIG</Key>
   <Name>Surveyor-Class Reconnaissance Frigate</Name>
-  <Description>[H3][I]Surveyor[i]-Class Reconnaissance Frigate[h3]
-
-The Imperial Navy’s Surveyor class is a small, fast,
-frigate-sized vessel used for reconnaissance and long
-range exploration. Based on Kuat Drive Yards’ Activeclass
-fast attack frigate, these vessels are a relatively
-common sight in battle groups operating in the Core
-and Mid Rim regions of the galaxy. Lightly armed
-and armored, they have a thin, dagger-shaped hull
-similar to that of the larger Vindicator-class cruisers.
-Unlike those ships, however, the Surveyor class has
-no command tower. Instead, a broad, heavily shielded
-structure like a bunker rises at the aft of the ship and
-extends over the main drives; a similar structure can be seen on Bellator-class dreadnoughts. This structure
-houses not only the command deck, but also the powerful
-sensor suites with which the ship is equipped.
-[P]While the Surveyor class can fight — it possesses a
-respectable collection of turbolasers and ion cannons,
-along with one squadron of fightercraft — its primary
-purpose is reconnaissance and exploration. The reconnaissance
-and sensor suites these ships carry are
-among the most sophisticated in the Imperial Fleet. A
-collection of passive and active sensors, multispectrum
-detection arrays, signals and data intercept systems,
-and a powerful dedicated computer system that collates
-and analyzes incoming data makes these small
-ships frighteningly effective at scouting and information
-gathering. In addition to their sensors, these ships
-are also equipped with a number of stealth systems
-that allow them to hide in star systems, relatively safe
-from detection, as they gather their information and
-feed it back to their battle groups.</Description>
-  <Source Page="53">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Surveyor-Class Reconnaissance Frigate[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Reconnaissance and exploration frigate[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The Imperial Navy's [I]Surveyor[i]-class is a small, fast, frigate-sized ship used for reconnaissance and long-range exploration. Based on Kuat Drive Yards' [I]Active[i]-class fast attack frigate, it is a fairly common sight in battle groups in the Core and Mid Rim. It is lightly armed and armoured, with a thin, dagger-shaped hull like that of the larger [I]Vindicator[i]-class cruisers. Unlike those ships it has no command tower. Instead, a broad, heavily shielded bunker-like structure rises at the stern and extends over the main drives, much like the one on [I]Bellator[i]-class dreadnoughts. It holds both the command deck and the ship's powerful sensors.
+[P]It can fight, with a fair number of turbolasers and ion cannons and one squadron of fighters, but its main job is reconnaissance and exploration. Its reconnaissance and sensor suites are among the most sophisticated in the Imperial fleet. With active and passive sensors, multispectrum detection arrays, signals and data intercept gear, and a powerful dedicated computer to sort and analyse everything they collect, these small ships are superb scouts and intelligence gatherers. They also carry stealth systems that let them hide in a star system, fairly safe from detection, while they gather information and pass it back to their battle group.
+[P][I]Its encumbrance capacity of 3,700 depends on how the ship is configured.[i]</Description>
+  <Source Page="53-54">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -67,7 +40,7 @@ feed it back to their battle groups.</Description>
   <Crew>900 officers, pilots, and enlisted crew</Crew>
   <EncumbranceCapacity>3700</EncumbranceCapacity>
   <Passengers>80</Passengers>
-  <Consumables>Two Years</Consumables>
+  <Consumables>Two years</Consumables>
   <Silhouette>6</Silhouette>
   <Speed>3</Speed>
   <Handling>-1</Handling>
@@ -91,7 +64,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Dorsal</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -107,7 +80,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>true</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Ventral</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -123,7 +96,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Port</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -139,7 +112,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
       <Qualities />
@@ -155,7 +128,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Port</Location>
       <Retractable>false</Retractable>
       <Qualities>
@@ -176,7 +149,7 @@ feed it back to their battle groups.</Description>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
-      <Turret>false</Turret>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Retractable>false</Retractable>
       <Qualities>

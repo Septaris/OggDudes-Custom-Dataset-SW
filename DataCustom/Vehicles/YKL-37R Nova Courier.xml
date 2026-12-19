@@ -3,27 +3,12 @@
   <Key>YKL37RNOVA</Key>
   <Name>YKL-37R Nova Courier</Name>
   <Description>[H3]YKL-37R Nova Courier[h3]
-
-The last ship produced by Gallofree Yards before its
-bankruptcy, the YKL-37R Nova Courier was a last ditch
-effort to save the struggling starship manufacturer.
-Intended to compete with Corellian Engineering’s
-series of light freighters, few Nova Couriers were sold
-prior to Gallofree Yards’ closure. Bankers overseeing
-the company’s liquidation auctioned off its vast stock
-of YKL-37Rs for bargain prices, many ending up in the
-hands of free traders, smugglers, and pirates. Unlike
-several of Gallofree’s previous freighters, which were
-plagued by problems, the Nova Courier is a reliable
-and well-armed vessel, something appreciated too
-late to save the troubled shipmaker. Though lacking
-the cargo capacity of other light freighters, the Nova
-Courier’s speed, handling, excellent stock armaments,
-and ease of maintenance and modification more than
-make up for that shortcoming.</Description>
+[B]Manufacturer:[b] Gallofree Yards, Inc.[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Free traders; smugglers; pirates
+[P]The YKL-37R Nova Courier was the last ship Gallofree Yards built before going bankrupt, a final attempt to save the struggling company. It was meant to compete with Corellian Engineering's light freighters, but few were sold before Gallofree closed. The bankers handling the liquidation auctioned off the large remaining stock cheaply, and many ended up with free traders, smugglers, and pirates.
+[P]Unlike several earlier Gallofree freighters, which had many problems, the Nova Courier is reliable and well armed, qualities recognised too late to save its maker. It has less cargo space than other light freighters, but its speed, handling, strong standard weapons, and ease of maintenance and modification more than make up for it.</Description>
   <Source Page="56">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

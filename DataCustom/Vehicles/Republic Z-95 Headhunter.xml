@@ -3,10 +3,11 @@
   <Key>REPZ95</Key>
   <Name>Republic Z-95 Headhunter</Name>
   <Description>[H3]Republic Z-95 Headhunter[h3]
-[P]A joint venture between Incom and Subpro, the Z-95 is the Republic Navy’s primary multi-role starfighter. The Z-95 Headhunter was designed specifically for the Navy to take advantage of clone pilots’ physical and mental capabilities. It is fast and agile, while its proton torpedo launchers give the fighter a punch well out of proportion to its size. So successful has the Z-95 Headhunter been, that Incom engineers have already begun work on a mass-market variant, and plan to use the design as the basis for future projects.</Description>
-  <Source Page="74">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
-  <Type>Starfighter</Type>
+[B]Manufacturer:[b] Incom Corporation and Subpro[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Multi-role starfighter[BR][B]Operators:[b] Republic Navy
+[P]The Z-95, a joint venture between Incom and Subpro, is the Republic Navy's main multi-role starfighter. It was designed specifically for the Navy to make the most of clone pilots' physical and mental abilities. It is fast and agile, and its proton torpedo launchers give it a punch far beyond its size. Its success has Incom's engineers already working on a mass-market version and planning to build future designs on it.</Description>
+  <Source Page="74-75">Rise of the Separatists</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Multi-Role Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>
@@ -57,5 +58,7 @@
       <Key>PTL</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
+  <EncumbranceCapacity>9</EncumbranceCapacity>
 </Vehicle>

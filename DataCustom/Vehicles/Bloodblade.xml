@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>BLOODBLADE</Key>
+  <Name>Bloodblade</Name>
+  <Description>[H3]Bloodblade[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Pirate patrol craft[BR][B]Operators:[b] Captain Jostero's pirates
+[P]Bloodblade is a modified Firespray-class patrol craft flown by the pirate Captain Jostero, who uses it to capture ships in the Corellian Shuffle.
+[P][I]Its passenger capacity represents six prisoners.[i]
+[P][B]Predictive Targeting Array[b] — When making an Auto-fire attack with the ship's auto-blasters, do not increase the difficulty by one.</Description>
+  <Source Page="143">Suns of Fortune</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Patrol Boat</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>4</Speed>
+  <Handling>-1</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>18</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <Price>80000</Price>
+  <Rarity>4</Rarity>
+  <Consumables>One month</Consumables>
+  <HyperdrivePrimary>3</HyperdrivePrimary>
+  <HyperdriveBackup>15</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>Captain Jostero and two pirates</Crew>
+  <EncumbranceCapacity>40</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>AUTOBLAST</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>TRACTLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

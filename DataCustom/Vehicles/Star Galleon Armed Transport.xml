@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>STARGALLEON</Key>
   <Name>Star Galleon Armed Transport</Name>
-  <Description>
-    [H3]Star Galleon Armed Transport[h3]
-
-Used primarily by the Imperial Navy's Logistics Corps as a long-haul heavy cargo lifter, the Star Galleon is yet another sturdy and well founded ship from the shipwrights at Kuat Drive Yards. A massive, plodding, humpbacked vessel, this frigate-sized transport carries 100,000 tons of bulk cargo in its cavernous modular cargo holds. The ship itself is as utilitarian as a ship can be. The forward quarter of the vessel contains the bridge, crew quarters, and primary systems. The remainder of the ship is given over to cargo space. Abaft the command decks is a hulking, multi-decked cargo hold equipped with countless sliding bulkheads, retractable decks, sophisticated anti-boarding systems, and a state-of-the-art cargo handling system. The two hull sections are, in fact, detachable, in case the ship is ever in danger of losing its cargo. Both the command section and the cargo hold are hyperspace capable. The forward section has a traditional hyperdrive and navicomputer, while the cargo section uses an automated emergency escape system that transitions it into hyperspace as soon as it is jettisoned, to keep it out of the hands of pirates.
-
-[P]Due to their size, durability, and heavy armament, Star Galleons are used by the Empire to transport high-value cargoes without needing escort vessels.</Description>
+  <Description>[H3]Star Galleon Armed Transport[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed bulk transport[BR][B]Operators:[b] Galactic Empire (Imperial Navy Logistics Corps)
+[P]The Star Galleon is one more solid, well-made Kuat Drive Yards design, flown mostly by the Imperial Navy's Logistics Corps to haul heavy cargo over long distances. Big as a frigate, slow and humpbacked, it holds 100,000 tons of bulk cargo in enormous modular holds.
+[P]It is as practical as a ship can be. Only the forward quarter is given to the bridge, crew quarters and main systems; everything else is one huge multi-deck hold, fitted with numerous sliding bulkheads, retractable decks, advanced anti-boarding defences and a modern cargo-handling system.
+[P]The two sections can separate if the ship is in danger of losing its cargo, and both can enter hyperspace. The forward section has a normal hyperdrive and navicomputer, while the cargo section has an automated emergency system that jumps it to hyperspace as soon as it is released, keeping it out of pirates' hands.
+[P]Their size, toughness and heavy armament let the Empire use Star Galleons to move valuable cargo without escorts.</Description>
   <Source Page="265">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
@@ -38,46 +38,106 @@ Used primarily by the Imperial Navy's Logistics Corps as a long-haul heavy cargo
   </Categories>
   <Type>Transport</Type>
   <Starship>true</Starship>
-  <VehicleWeapons>
-    <VehicleWeapon>
-      <Key>TURBOMED</Key>
-      <Count>5</Count>
-      <Location>Port</Location>
-      <Retractable>true</Retractable>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <Key>TURBOMED</Key>
-      <Count>5</Count>
-      <Location>Starboard</Location>
-      <Retractable>true</Retractable>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <Key>CML</Key>
-      <Location>Forward</Location>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-    </VehicleWeapon>
-  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Medium Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>9</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <Retractable>true</Retractable>
+        <FiringArcs>
+          <Fore>false</Fore>
+          <Aft>false</Aft>
+          <Port>true</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Medium Turbolaser</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>9</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <Retractable>true</Retractable>
+        <FiringArcs>
+          <Fore>false</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

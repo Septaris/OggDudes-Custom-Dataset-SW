@@ -3,10 +3,12 @@
   <Key>ARX13</Key>
   <Name>ARX-T3 "Suncutter" Light Interceptor</Name>
   <Description>[H3]ARX-T3 "Suncutter" Light Interceptor[h3]
-The ARX-T3 presents a very different approach to the starfighter compared to Koensayr Manufacturing's better-known Y-wing, with a focus on speed and maneuverability over armor or payload. The first prototypes of the ARX-T3-dubbed "Suncutter" for its crescent-like profile-were emerging from the assembly line in the first days of the Galactic Empire. As the Empire had decided to pursue a very different naval doctrine, it had no need for the expensive, yet fragile, hyperdrive-equipped interceptors. After Koensayr lst its contract, the ARX-T3 was produced only in limited numbers during a short run. In the years since, the Suncutter has gained considerable popularity among certain pilots who appreciate the craft's unique balance of defense, agility, and armament. Consequently, these ships can fetch a high price in certain markets.
-[P]Although much lighter than the Y-wing, the Suncutter mounts considerable armament for an interceptor, featuring two medium laser cannons and a proton torpedo launcher at the vessel's bow. This respectable payload, in combination with the high speed and maneuverability offered by its powerful in-line ion turbine position, makes the ARX-T3 an ideal craft for dogfighting. The Suncutter also sports heavier armor than many starfighters in its class, giving it an edge in stand-up fights.</Description>
-  <Source Page="57">Knights of Fate</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Koensayr Manufacturing[BR][B]Era:[b] Early Empire to Galactic Civil War[BR][B]Role:[b] Light interceptor[BR][B]Operators:[b] Independent pilots
+[P]The ARX-T3 is a very different kind of starfighter from Koensayr's better-known Y-wing, favouring speed and manoeuvrability over armour and payload. The first prototypes, called "Suncutter" for their crescent-shaped profile, came off the line in the first days of the Galactic Empire. The Empire had chosen a different naval doctrine and had no use for costly, fragile interceptors with hyperdrives, so Koensayr lost the contract and the ARX-T3 was built only in small numbers over a short run. Since then it has become popular with pilots who like its balance of protection, agility and firepower, and it can fetch a high price in some markets.
+[P]It is much lighter than the Y-wing but well armed for an interceptor, with two medium laser cannons and a proton torpedo launcher in the bow. With the speed and handling of its powerful in-line ion turbine, that makes it a strong dogfighter. Its armour is also heavier than most fighters in its class, which helps it in a straight fight.
+[P][I]An astromech socket provides navigation in place of a navicomputer.[i]</Description>
+  <Source Page="57-58">Knights of Fate</Source>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

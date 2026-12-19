@@ -3,9 +3,10 @@
   <Key>MIYTIL</Key>
   <Name>Miy'Til Starfighter</Name>
   <Description>[H3]Miy'Til Starfighter[h3]
-The Miy'Til serves as the primary multi-role starfighter in the Hapes Consortium. Its relatively smaller size necessitates many miniaturized components but the the craft nonetheless boasts firepower and maneuverability comparable to its Rebel Alliance and Imperial counterparts. A more advanced "command" version of the fighter has been seen occasionally, but its increased firepower came at a proportionally steeper cost. Usually employed only in light border skirmishes, several more intense engagements have shown the ship can withstand longer deployments if possible.</Description>
+[B]Manufacturer:[b] Olanji/Charubah[BR][B]Role:[b] Multi-role starfighter[BR][B]Operators:[b] Hapes Consortium
+[P]The Miy'til is the main multi-role starfighter of the Hapes Consortium. Its small size requires many miniaturised components, but it still has firepower and manoeuvrability comparable to Rebel and Imperial fighters. A more advanced command version has occasionally been seen, with more firepower at a much higher price. The Miy'til is usually used only in light border skirmishes, but several heavier engagements have shown it can handle longer deployments when needed. It uses an astromech droid for navigation.</Description>
   <Source Page="61">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -87,7 +88,12 @@ The Miy'Til serves as the primary multi-role starfighter in the Hapes Consortium
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
       <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>

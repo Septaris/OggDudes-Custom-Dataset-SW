@@ -3,12 +3,14 @@
   <Key>IC4ADROID</Key>
   <Name>I-C4a Combat Construction Droid</Name>
   <Description>[H3]I-C4a Combat Construction Droid[h3]
-The I-C4a is a smaller, militarized version of the massive I-C2 Civil-Industrial Droid. Produced by Veril Line Systems for the Imperial Corps of Engineers, it is an autonomous construction and fabrication droid. The I-C4a is a long, slow-moving, slab-sided vehicle propelled by a versatile articulated track system similar to the one found on Corellia Mining Corporation digger crawlers. Like that of its larger civilian cousin, the heart of the I-C4a is a powerful and versatile fabrication system consisting of a fusion furnace capable of producing slabs of building materials such as ferrocrete, stresscrete, armorplas, and plasteel from raw or recycled materials. The I-C4a is also equipped with dozens of lifting, tool, and fabricating appendages that allow it to clear land and build structures at a surprising rate.
-[P]An on-board droid brain programmed for construction and civil engineering controls the fabrication and construction system. In addition, two combat engineers ride along in an open-air cockpit to monitor the power, propulsion, and control systems.
-[P]The Imperial Army owns the majority of I-C4a units, officially classifying them as restricted military-grade materiel. As such, they receive regular memory wipes. Those units that have fallen into civilian or Rebel hands develop fast-talking, obsessive, often distracted personalities and speak in a dense mix of engineering jargon and scientific technobabble.</Description>
+[B]Manufacturer:[b] Veril Line Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Droid-operated combat engineering vehicle[BR][B]Operators:[b] Galactic Empire (Imperial Corps of Engineers)
+[P]The I-C4a is a smaller, militarised version of the huge I-C2 Civil-Industrial Droid, built by Veril Line Systems for the Imperial Corps of Engineers as an autonomous construction and fabrication droid. It is a long, slow, slab-sided vehicle driven by a versatile articulated track system like that of Corellian Mining Corporation's digger crawlers.
+[P]Like its larger civilian cousin, it is built around a powerful fabrication system: a fusion furnace that turns raw or recycled materials into slabs of ferrocrete, stresscrete, armorplas, plasteel and other building materials. Dozens of lifting, tool and fabricating arms let it clear land and put up structures surprisingly quickly.
+[P]An onboard droid brain programmed for construction and civil engineering runs the fabrication and building systems, while two combat engineers ride in an open cockpit to watch the power, propulsion and control systems.
+[P]The Imperial Army owns most I-C4as and classes them as restricted military-grade equipment, so they get regular memory wipes. Units that pass into civilian or Rebel hands tend to become fast-talking, obsessive and easily distracted, speaking in a thick blend of engineering jargon and scientific babble.</Description>
   <Source Page="56">Fully Operational</Source>
   <Custom>CustomItem</Custom>
-  <Type>Droid-Operated Vehicle</Type>
+  <Type>Droid-Operated Combat Engineering Vehicle</Type>
   <Categories>
     <Category>Tracked Vehicle</Category>
     <Category>Land Vehicle</Category>
@@ -24,7 +26,7 @@ The I-C4a is a smaller, militarized version of the massive I-C2 Civil-Industrial
     </Mod>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Construction in the Field:[b] Can be used to fashion crude defense structures, fortifications, and other constructions.  Droid brain must make a [B]Hard([DI][DI][DI]) Mechanics check[b].  These structures provide cover for up to 20 characters and adds [SE][SE] to Ranged combat checks made against them.</MiscDesc>
+      <MiscDesc>[B]Construction in the Field:[b] At the GM’s discretion, the onboard droid can fashion crude defense structures, fortifications, and other constructions, even in battle, by making a [B]Hard ([DI][DI][DI]) Mechanics check[b]. Up to two characters aboard may assist. Everyone involved, including the droid, can do nothing else each round while the droid attempts this check until the structure is complete or the effort is called off. These structures provide cover for up to 20 characters, adding [SE][SE] to Ranged combat checks made against them.</MiscDesc>
     </Mod>
   </BaseMods>
   <Crew>None (Droid operated)</Crew>
@@ -43,10 +45,12 @@ The I-C4a is a smaller, militarized version of the massive I-C2 Civil-Industrial
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Location>Dorsal</Location>
       <Key>VEHBLASTHVYREP</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ZTIEUGLY</Key>
+  <Name>Z-TIE</Name>
+  <Description>[H3]Z-TIE[h3]
+[B]Manufacturer:[b] Scavenged[BR][B]Role:[b] Patrol starfighter[BR][B]Operators:[b] Bandin Dobah's pirates
+[P]The Z-TIE is a pirate-built starfighter made from a salvaged Z-95 Headhunter body fitted with TIE fighter wings. One of its concussion missile tubes was replaced with a laser cannon, leaving a single missile launcher. Alger Sodoth flies it on patrol through the asteroid's caverns for Bandin Dobah.</Description>
+  <Source Page="431">Edge of the Empire Core Rulebook</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Starfighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>-2</Handling>
+  <DefFore>1</DefFore>
+  <Armor>2</Armor>
+  <HullTrauma>9</HullTrauma>
+  <SystemStrain>7</SystemStrain>
+  <Consumables>One day</Consumables>
+  <Starship>true</Starship>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>8</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>CML</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

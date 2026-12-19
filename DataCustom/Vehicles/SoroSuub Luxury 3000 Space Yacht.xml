@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>LUXURY3000</Key>
   <Name>SoroSuub Luxury 3000 Space Yacht</Name>
-  <Description>
-      [H3]SoroSuub Luxury 3000 Space Yacht[h3]
-
-SoroSuub's popular space yacht is the final word in luxury VIP transportation. Each vessel is custom-built from the keel up to the specific needs of each owner. Every decision from the hyperdrive model to which rare hardwoods and precious metals to use as accents in The VIP suite are dictated by the owner and SoroSuub's expert ship system associates. This allows the ships to be outfitted for myriad uses from shuttling important government officials to mobile offices of powerful commercial concerns to extravagant party vessels.
-
-[P]While each yacht is unique, with features and amenities as varied as the tastes of their myriad owners, there is some commonality among them. The ship's hull is long and narrow, with the command deck forward, offering a commanding view of surrounding space through its wraparound viewports. The passengers are carried in luxurious quarters abaft the command deck that contain a grand dining cabin, a single VIP suite, a recreation center, an observation deck, and a number of small, but well-appointed passenger cabins. Both the sublight and hyperdrive engines are housed in outboard nacelles located at the aft of the vessel.</Description>
+  <Description>[H3]SoroSuub Luxury 3000 Space Yacht[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Role:[b] Luxury space yacht[BR][B]Operators:[b] Government officials, corporations, wealthy owners
+[P]SoroSuub's popular space yacht is the last word in luxury VIP transport. Each one is custom-built from the keel up to its owner's needs, and every choice, from the hyperdrive model to which rare woods and precious metals trim the VIP suite, is settled between the owner and SoroSuub's ship systems specialists. As a result they serve many purposes, from carrying senior government officials to serving as mobile offices for powerful companies or as extravagant party ships.
+[P]Every yacht is different, with features as varied as their owners' tastes, but they have some things in common. The hull is long and narrow, with the command deck at the front giving a wide view through wraparound viewports. Behind it are the luxurious passenger areas: a grand dining room, a single VIP suite, a recreation centre, an observation deck and several small but comfortable cabins. The sublight engines and hyperdrive are housed in outboard nacelles at the stern.</Description>
   <Source Page="262">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>14</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
@@ -17,7 +15,7 @@ SoroSuub's popular space yacht is the final word in luxury VIP transportation. E
   <Crew>One Pilot, One Co-Pilot/Engineer</Crew>
   <EncumbranceCapacity>100</EncumbranceCapacity>
   <Passengers>10</Passengers>
-  <Consumables>One Months</Consumables>
+  <Consumables>One month</Consumables>
   <Silhouette>4</Silhouette>
   <Speed>3</Speed>
   <Handling>0</Handling>

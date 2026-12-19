@@ -3,7 +3,9 @@
   <Key>DORFANGFIGHTER</Key>
   <Name>Protector Fang Fighter</Name>
   <Description>[H3]Protector Fang Fighter[h3]
-Built for the Protectors' exclusive use, this agile starfighter is based on the designs for the Death Watch Gauntlet fighter used in the Clone Wars. The Fang fighter, however, is more compact and agile. Combining blazing speeds rarely found in other snubfighters with a unique pivot wing design to allow for unmatched maneuverability, the Fang Fighter is almost unrivaled when it comes to dogfighting. With dual laser cannons mounted on its rotating wingtips and a hidden proton torpedo launcher in its underbelly, the Fang fighter is capable of quickly destroying more heavily armored starfighters. Unfortunately, its lack of heavy armor, which allows it to maintain precision maneuverability, means that the Fang fighter can be destroyed with a few well aimed laser blasts.</Description>
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Dogfighting starfighter[BR][B]Operators:[b] Protectors of Concord Dawn
+[P]The Fang fighter is built exclusively for the Protectors of Concord Dawn and is based on the Death Watch's Gauntlet fighter from the Clone Wars, but it is smaller and more agile. It combines a top speed rarely matched by other snubfighters with a pivoting wing design that gives it exceptional manoeuvrability, making it one of the best dogfighters around.
+[P]With twin laser cannons on its rotating wingtips and a concealed proton torpedo launcher underneath, it can make quick work of more heavily armoured fighters. However, it has little armour so that it can stay nimble, and a few accurate shots can destroy it.</Description>
   <Source Page="86">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
@@ -40,14 +42,21 @@ Built for the Protectors' exclusive use, this agile starfighter is based on the 
         </Quality>
       </Qualities>
       <Key>LASERMED</Key>
+      <Count>2</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
       </FiringArcs>
       <Location>Forward</Location>
-      <Retractable>true</Retractable>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
       <Key>PTL</Key>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>T47SANDSPEEDER</Key>
+  <Name>Alliance T-47 Sandspeeder</Name>
+  <Description>[H3]Alliance T-47 Sandspeeder[h3]
+[B]Manufacturer:[b] Incom Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Desert reconnaissance airspeeder[BR][B]Operators:[b] Rebel Alliance (Arda Base)
+[P]Arda Base's mechanics have reworked eight T-47 airspeeders to handle the surrounding canyons better and call them "sandspeeders." They stripped armour to improve handling and swapped the electromagnetic harpoon for an aft light repeating blaster cannon. The whole hull is painted reddish-orange for stealth on reconnaissance missions.
+[P][B]Desert Camouflage:[b] Add [BO] to Stealth checks made to blend into desert surroundings.</Description>
+  <Source Page="26">Onslaught at Arda I</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Airspeeder</Type>
+  <Categories>
+    <Category>Air Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>4</Speed>
+  <Handling>2</Handling>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>6</SystemStrain>
+  <HP>2</HP>
+  <Price>18000</Price>
+  <Rarity>5</Rarity>
+  <MaxAltitude>175 meters</MaxAltitude>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/rear gunner</Crew>
+  <EncumbranceCapacity>6</EncumbranceCapacity>
+  <Passengers>0</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Light Repeating Blaster</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>3</Damage>
+      <Crit>4</Crit>
+      <Qualities>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Aft</Location>
+        <FiringArcs>
+          <Aft>true</Aft>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

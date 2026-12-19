@@ -3,18 +3,26 @@
   <Key>ALPHA3VWING</Key>
   <Name>Alpha-3 Nimbus "V-Wing" Interceptor</Name>
   <Description>[H3]Alpha-3 Nimbus "V-Wing" Interceptor[h3]
-
-The antiquated A3-Nimbus short-range interceptor was once the premier interceptor of the Republic Navy. Built in great numbers by Kuat Systems Engineering, the Alpha-3 Nimbus, also known as the V-wing, entered service with the Republic Navy late in the Clone Wars to replace the aging Delta-series interceptors. Faster and lighter than the heavy ARC-170 fighters, Republic Navy V-wings were not only incredibly fast and agile but also remarkably sturdy for such small, lightweight fighters. Similar in appearance and performance to KSE's Delta-7 Aethersprite interceptor, the V-wing has a broad, wedge-shaped hull with a single-position cockpit located far aft on the ship's dorsal side. Blade-shaped, variable geometry wings are mounted on rotating port and starboard hubs just aft of the cockpit, and provides the fighter, along with its advanced vectored thrust system with its impressive maneuverability. While the V-wing has no native hyperspace capabilities, it does feature an astromech droid, the unique Q7 series, to monitor systems and perform light maintenance during flight.
-
-[P]Although very lightly armored, V-wing interceptors are remarkably sturdy fighters with strong hulls and well-designed power systems that can take inordinate amounts of abuse. Powered by a pair of early model KSE high-output ion engines in an over/under configuration, V-wings are nearly as fast and agile as a modern TIE-series fighter. V-wings served with the Republic Navy until the end of the Clone Wars, and then with the infant Imperial Navy at the beginning of the Empire's rise to power. Soon, however, the first TIE-series fighters were introduced and the entire fleet of V-wings was either scrapped or sold out of the service as surplus.</Description>
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Clone Wars to early Empire[BR][B]Role:[b] Short-range interceptor[BR][B]Operators:[b] Republic Navy and early Imperial Navy (formerly)
+[P]The outdated Alpha-3 Nimbus short-range interceptor was once the Republic Navy's best. Built in large numbers by Kuat Systems Engineering, the Nimbus, also called the V-wing, entered Republic service late in the Clone Wars to replace the ageing Delta-series interceptors. Faster and lighter than the heavy ARC-170, Republic V-wings were not only very fast and agile but also surprisingly tough for such small, light fighters. Similar in look and performance to KSE's Delta-7 [I]Aethersprite[i], it has a broad wedge-shaped hull with a single-seat cockpit far back on the top of the ship. Blade-shaped variable-geometry wings are mounted on rotating hubs port and starboard just behind the cockpit, and together with an advanced vectored thrust system they give the fighter its impressive manoeuvrability. It has no hyperdrive of its own, but carries a Q7-series astromech, unique to the type, to monitor systems and carry out light maintenance in flight.
+[P]Although very lightly armoured, V-wings are remarkably sturdy, with strong hulls and well-designed power systems that can take a great deal of abuse. Powered by two early KSE high-output ion engines mounted one above the other, they are almost as fast and agile as a modern TIE fighter. V-wings flew for the Republic Navy through the end of the Clone Wars and then for the newly formed Imperial Navy in the Empire's first years. Soon, though, the first TIE fighters arrived, and the whole V-wing fleet was either scrapped or sold off as surplus.
+[P][B]Published prices[b]. The base price is the 70,000 credits from Stay on Target, p. 57. Collapse of the Republic, p. 69, gives a Clone Wars price of 120,000 credits (R); it is stored as the Clone Wars era price. Both list rarity 7.</Description>
   <Source Page="57">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
+  <EraPricing>
+    <Era>
+      <Name>Clone Wars</Name>
+      <Rarity>7</Rarity>
+      <Price>120000</Price>
+      <Restricted>true</Restricted>
+    </Era>
+  </EraPricing>
   <Price>70000</Price>
   <Rarity>7</Rarity>
   <Restricted>false</Restricted>
@@ -104,4 +112,7 @@ The antiquated A3-Nimbus short-range interceptor was once the premier intercepto
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <Sources>
+    <Source Page="69">Collapse of the Republic</Source>
+  </Sources>
 </Vehicle>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>BARCSPEEDER</Key>
+  <Name>BARC Speeder</Name>
+  <Description>[H3]BARC Speeder[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Reconnaissance speeder bike[BR][B]Operators:[b] Grand Army of the Republic; military scouts; police
+[P]Aratech designed the Biker Advanced Recon Commando (BARC) speeder for military scouts and police forces. The Republic uses this lightly armoured single-seat speeder bike for reconnaissance and rapid movement.
+[P][B]Sidecar[b] — A Mk I Sidecar changes passenger capacity to 1, encumbrance capacity to 10, and handling to 0. It can carry a forward light repeating blaster, using personal scale (damage 11, critical 3, Long, Auto-fire, Pierce 1).</Description>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <HP>1</HP>
+  <Price>9500</Price>
+  <Rarity>7</Rarity>
+  <Restricted>true</Restricted>
+  <MaxAltitude>25 meters</MaxAltitude>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>5</EncumbranceCapacity>
+  <Silhouette>2</Silhouette>
+  <Speed>3</Speed>
+  <Handling>1</Handling>
+  <Armor>1</Armor>
+  <HullTrauma>6</HullTrauma>
+  <SystemStrain>4</SystemStrain>
+  <SinglePilot>true</SinglePilot>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>BLASTCANLT</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Close</SensorRange>
+  <Source Page="65">Collapse of the Republic</Source>
+  <Custom>DescOnly</Custom>
+  <SensorRangeValue>srClose</SensorRangeValue>
+</Vehicle>

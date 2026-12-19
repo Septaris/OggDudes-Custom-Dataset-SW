@@ -2,15 +2,14 @@
 <Vehicle>
   <Key>CSS1</Key>
   <Name>CSS-1 Corellian Star Shuttle</Name>
-  <Description>
-    [H3]CSS-1 Corellian Star Shuttle[h3]
-
-Designed to replace the old Consular-class star cruisers, the Corellian Star Shuttle was designed to transport senators, ambassadors, and other important dignitaries. Spacious and well-appointed, the CSS-1 can accommodate up to two hundred passengers in relative comfort, and can be fitted out for extended voyages for smaller numbers. These vessels saw extensive use by the Republic during the Clone Wars, and many more ended up in private hands following the establishment of the Galactic Empire.
-
-[P]Being essentially diplomatic ships, Corellian Star Shuttles were unarmed, though their armor and shields provided significant protection from attack. While never intended to fulfill a combat role, many of these vessels were armed and reconfigured to be pressed into service as military transports during the Clone Wars.</Description>
+  <Description>[H3]CSS-1 Corellian Star Shuttle[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Diplomatic transport[BR][B]Operators:[b] Galactic Republic, private owners
+[P]The Corellian Star Shuttle was built to replace the old Consular-class cruisers as a transport for senators, ambassadors and other dignitaries. It is roomy and well appointed, carrying up to two hundred passengers in reasonable comfort, or fewer on long voyages.
+[P]As diplomatic ships they were unarmed, though their armour and shields gave good protection. They were never meant for combat, but during the Clone Wars many were armed and refitted as military transports.
+[P]The Republic used them heavily in the Clone Wars, and many more passed into private hands after the Empire was founded.</Description>
   <Source Page="110">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Shuttle</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Transport</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

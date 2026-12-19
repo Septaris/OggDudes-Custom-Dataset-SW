@@ -1,12 +1,16 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>DELTASHUTTLE</Key>
-  <Name>Delta-class T-3c Shuttle</Name>
-  <Description>[H3][I]Delta[i]-class T-3c Shuttle[h3]
-The Sienar [I]Delta[i]-class T-3c is a heavily armed command shuttle used by high-ranking Imperial officers and other valued officials. Related to the lighter and more common [I]Lambda[i]-class shuttle, the T-3c is a big, lumbering shuttle designed to carry VIPs and sensitive cargo safely into combat zones. It has a stark and angular hull divided into two decks, a single vertical stabilizer, and two long folding wings similar to those on other Cygnus and Sienar shuttles to provide stability in atmosphere. The shuttle’s upper deck houses the cockpit, a small and well-appointed passenger compartment, and a pair of private staterooms. The lower deck is a secure modular cargo hold that can be configured to carry nearly any kind of cargo. While it not as common as other Imperial shuttle classes, the [I]Delta[i]-class it still an important part of the Imperial Navy’s order of battle.</Description>
+  <Name>Delta-Class T-3c Shuttle</Name>
+  <Description>[H3]Delta-Class T-3c Shuttle[h3]
+[B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed command shuttle[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
+[P]The Sienar [I]Delta[i]-class T-3c is a heavily armed command shuttle for senior Imperial officers and other important officials. It is related to the lighter, more common [I]Lambda[i]-class and is a large, slow shuttle built to carry VIPs and sensitive cargo safely into combat zones.
+[P]Its stark, angular hull has two decks, a single vertical stabiliser and two long folding wings, like other Cygnus and Sienar shuttles, for stability in atmosphere. The upper deck holds the cockpit, a small, comfortable passenger compartment and two private staterooms. The lower deck is a secure modular hold that can be set up for almost any cargo.
+[P]It is less common than other Imperial shuttles but remains an important part of the Imperial Navy.
+[P][I]The listed encumbrance capacity of 250 applies without passengers.[i]</Description>
   <Source Page="123">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
-  <Type>Shuttle</Type>
+  <Type>Shuttlecraft</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>

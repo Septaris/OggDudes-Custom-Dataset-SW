@@ -3,17 +3,12 @@
   <Key>HAVRA9</Key>
   <Name>HAVr A9 Floating Fortress</Name>
   <Description>[H3]HAVr A9 Floating Fortress[h3]
-Ubrikkian Industries’ HAVr A9 Floating Fortress bears a strong resemblance to their Imperial Troop Transport, and both vehicles were designed by the same division of the company. The Floating Fortress takes the concept of the ITT and extends it to the extreme. In addition to ferrying Imperial troops between points in the supply
-chain, the Floating Fortress is equipped to function in the outright hostile theater of war. Cone are the sidemounted racks; instead, every surface of the FIAVr A9 is covered with nigh-impenetrable armor. The Floating Fortress’s only overt weapon is a dorsal-mounted laser turret with two barrels that can aim and fire independently, but a quick glance indicates that the Floating
-Fortress's chassis is itself a weapon. The front and rear
-panels are rounded, with heavy impact plates angled
-away from the center of the vehicle, leaving no question
-as to its ability to plow through obstacles. The HAVr A9
-is a favorite of the Imperial Army, especially for urban
-environments, where the HAVr A 9’s advanced sensor
-array and smaller profile make it a more versatile counterpart to the devastating but unwieldy AT-AT walker.</Description>
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armoured transport[BR][B]Operators:[b] Galactic Empire (Imperial Army)
+[P]Ubrikkian Industries' HAVr A9 Floating Fortress looks a lot like the company's Imperial Troop Transport, and both were designed by the same division. The Floating Fortress takes the ITT concept to the extreme. As well as moving Imperial troops along the supply chain, it is built to operate in outright combat.
+[P]The side racks are gone, and every surface is covered in nearly impenetrable armour. Its only obvious weapon is a dorsal laser turret with two barrels that aim and fire independently, but its chassis is a weapon in itself: the rounded front and rear have heavy impact plates angled outward, leaving no doubt it can plough through obstacles.
+[P]The Imperial Army favours it, especially in cities, where its advanced sensors and smaller size make it a more versatile partner to the devastating but unwieldy AT-AT.</Description>
   <Source Page="59">Forged in Battle</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Armored Transport</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -34,22 +29,24 @@ array and smaller profile make it a more versatile counterpart to the devastatin
   <Armor>4</Armor>
   <HullTrauma>22</HullTrauma>
   <SystemStrain>20</SystemStrain>
-  <VehicleWeapons>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>true</Aft>
-        <Port>true</Port>
-        <Starboard>true</Starboard>
-      </FiringArcs>
-      <Turret>true</Turret>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-    </VehicleWeapon>
-  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Twin Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+        <Turret>true</Turret>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

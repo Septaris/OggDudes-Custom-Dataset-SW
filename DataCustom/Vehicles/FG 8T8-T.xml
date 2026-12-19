@@ -3,10 +3,13 @@
   <Key>FG8T8T</Key>
   <Name>FG 8T8-T</Name>
   <Description>[H3]FG 8T8-T[h3]
-Perhaps the most unique and visually striking Podracer currently on the market, the 8T8 is a technological wonder in the world of Podracing. It is produced by Farwan &amp; Glott, a small, boutique producer of Podracers and high performance Podracer parts. The 8T8, also known as the Twin Block2 Special, is a remarkably agile, maneuverabilite-focused Podracer powered by a pair of LGN-19 Magna-Pulse ion drives designed for use in starfighters and patrol boats. Instead of having the engines mounted in free-flouting nacelles connected to the cockpit by control cables, the Twin Block2's engines are hard-mounted directly to the Podracer cockpit via a pair of short, reinforced, fully faired spars. This places the engines aft of the pitlo, giving the vehilce a more tradtional airspeeder appearance. While a radical configuration for a Podracer, the hard-mounted nacelles give the 8T8 better control thanks to the stiffer hull offering a stable platform for the engines.
-[P]The Twin Block2's cockpit is another oddity in Podracer construction. It features a more aerodynamic shape and a fully enclosed pilot's compartment with advanced safety and control features. It even has a factory equipped ejection system,  an almost unheard of luxury in Prodracing circles. These features—and its advanced handling and braking system—increase pilot safety and comfort at the cost of speed and acceleration. Despite all of its technical advances, and the nearly unmatched power of tis ion engines, the 8T8 is among the slowers of the current crop of factory customs, due to its weight and its overbearing pilot assistance system.</Description>
+[B]Manufacturer:[b] Farwan &amp; Glott[BR][B]Era:[b] Old Republic[BR][B]Role:[b] Podracer[BR][B]Operators:[b] Podracer pilots
+[P]Perhaps the most unusual and striking Podracer on the market, the 8T8 is a technological marvel. It comes from Farwan &amp; Glott, a small boutique maker of Podracers and high-performance parts. Also known as the Twin Block2 Special, it is a very agile, handling-focused racer powered by two LGN-19 Magna-Pulse ion drives designed for starfighters and patrol boats.
+[P]Instead of free-floating engine nacelles linked to the cockpit by control cables, its engines are fixed directly to the cockpit by two short, reinforced, fully faired spars behind the pilot, giving it a look more like a conventional airspeeder. This is a radical layout for a Podracer, but the stiffer frame gives the engines a stable platform and improves control.
+[P]The cockpit is just as unusual, with a more aerodynamic shape and a fully enclosed compartment with advanced safety and control features, even a factory-fitted ejection system, which is almost unheard of in Podracing. These features, along with its advanced handling and braking systems, make it safer and more comfortable at the cost of speed and acceleration. Despite its technology and the great power of its ion engines, its weight and heavy-handed pilot assistance make it one of the slowest current factory customs.
+[P][B]Integrated Ejection System[b]. The ejection system is factory-equipped and included in the podracer’s price.</Description>
   <Source Page="56">Endless Vigil</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Podracer</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -20,10 +23,14 @@ Perhaps the most unique and visually striking Podracer currently on the market, 
   <Silhouette>3</Silhouette>
   <Speed>4</Speed>
   <HullTrauma>4</HullTrauma>
-  <SystemStrain>7</SystemStrain>
+  <SystemStrain>8</SystemStrain>
   <SinglePilot>true</SinglePilot>
   <BuiltInAttachments>
     <Key>PODEJECT</Key>
   </BuiltInAttachments>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="2" available="2" basis="Endless Vigil p56: ejection system included in the price">
+    <hc:Installed attachment="PODEJECT" hp="0" removable="false" builtIn="true" basis="EV p56: factory-equipped integrated ejection system, included in the price; the book does not count it against the 2 hard points (sold separately it needs 1) - GM call" />
+  </hc:HardPoints>
 </Vehicle>

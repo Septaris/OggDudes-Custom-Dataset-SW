@@ -1,10 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>OCCUPIER</Key>
-  <Name>TX-225 GAVw "Occupier" Combat Assault Tank</Name>
-  <Description>[H3]TX-225 GAVw “Occupier” Combat Assault Tank[h3]
-Rothana Heavy Engineering’s TX-225 GAVw assault tanks are the Imperial Army’s premier light urban combat vehicles. These rugged vehicles can be found in mechanized infantry divisions and the Imperial Stormtrooper Corps, where they fill a much-needed support and patrol role in the Empire’s order of battle. Typically deployed in occupied cities and in Imperial military facilities rather than on the front line, they are a common sight in urban centers with high amounts of unrest. Remarkably versatile, Occupiers are able to fight, provide supporting fire, and carry troops and cargo with equal ease.
-[P]Small and simple, these vehicles are roughly the size of a heavy speeder truck. They have an armored, wedge-shaped forward crew compartment that holds the three-person crew in extremely cramped conditions. Aft of the crew compartment is a long, flat truck bed that can carry light cargoes or a squad of troopers. Thanks to their tracks and responsive drivetrain, these tanks can stop, turn, and maneuver in incredibly tight quarters. Heavily armed for vehicles of their class, GAVw tanks carry a pair of light blaster cannons mounted forward in the reinforced bow and twinned medium lasers mounted on port and starboard sponsons. In addition, a light repeating blaster can be mounted on a pintle near the main access hatch for anti-infantry and light anti-vehicle use in tight quarters.</Description>
+  <Name>TX-225 GAVw "Occupier" Combat Assault Tank (Dorsal Repeater)</Name>
+  <Description>[H3]TX-225 GAVw "Occupier" Combat Assault Tank (Dorsal Repeater)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Urban combat assault tank[BR][B]Operators:[b] Galactic Empire (Imperial Army, Stormtrooper Corps)
+[P]Rothana Heavy Engineering's TX-225 GAVw assault tank is the Imperial Army's main light urban combat vehicle. It serves with mechanised infantry divisions and the Stormtrooper Corps in a much-needed support and patrol role. Occupiers are usually deployed in occupied cities and at Imperial military sites rather than on the front line, and they are a familiar sight in restless urban areas. They are very versatile, able to fight, give fire support and carry troops or cargo with equal ease.
+[P]These small, simple tanks are about the size of a heavy speeder truck. An armoured, wedge-shaped crew compartment at the front holds the three crew in very cramped conditions, and behind it a long flat bed carries light cargo or a squad of troopers. Tracks and a responsive drivetrain let them stop, turn and manoeuvre in very tight spaces.
+[P]They are heavily armed for their class, with two light blaster cannons in the reinforced bow and twin medium lasers on port and starboard sponsons. A light repeating blaster can also be mounted on a pintle by the main hatch for close-quarters anti-infantry and light anti-vehicle work.
+[P][I]This configuration has the optional dorsal light repeating blaster installed.[i]
+[P][B]Source discrepancy:[b] The sponsons can fire forward and to their respective sides in Starships and Speeders. Dawn of Rebellion gives both a forward arc only.</Description>
   <Source Page="122">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Tank</Type>
@@ -17,11 +21,7 @@ Rothana Heavy Engineering’s TX-225 GAVw assault tanks are the Imperial Army’
   <Rarity>6</Rarity>
   <Restricted>true</Restricted>
   <BaseMods>
-    <Mod>
-      <Count>1</Count>
-      <MiscDesc>A dorsal pintle-mounted light repeating blaster can also be installed.</MiscDesc>
-    </Mod>
-  </BaseMods>
+    </BaseMods>
   <Crew>One vehicle commander, one driver, one gunner.</Crew>
   <EncumbranceCapacity>35</EncumbranceCapacity>
   <Silhouette>3</Silhouette>
@@ -34,6 +34,7 @@ Rothana Heavy Engineering’s TX-225 GAVw assault tanks are the Imperial Army’
     <VehicleWeapon>
       <FiringArcs>
         <Fore>true</Fore>
+        <Port>true</Port>
       </FiringArcs>
       <Location>Sponson</Location>
       <Qualities>
@@ -43,7 +44,22 @@ Rothana Heavy Engineering’s TX-225 GAVw assault tanks are the Imperial Army’
         </Quality>
       </Qualities>
       <Key>LASERMED</Key>
-      <Count>2</Count>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Sponson</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
@@ -59,11 +75,22 @@ Rothana Heavy Engineering’s TX-225 GAVw assault tanks are the Imperial Army’
       <Key>BLASTCANLT</Key>
     </VehicleWeapon>
     <VehicleWeapon>
-      <FiringArcs />
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>
       <Key>LIGHTREPVEHICLE</Key>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
+  <Sources>
+    <Source Page="37">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

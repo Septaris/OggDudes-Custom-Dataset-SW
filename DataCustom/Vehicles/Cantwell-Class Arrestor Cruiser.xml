@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>CANTWELLARRESTOR</Key>
+  <Name>Cantwell-Class Arrestor Cruiser</Name>
+  <Description>[H3]Cantwell-Class Arrestor Cruiser[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Early Empire to Galactic Civil War[BR][B]Role:[b] Capture cruiser[BR][B]Operators:[b] Imperial Navy; Department of Imperial Justice
+[P]Early in the Empire's history, the Department of Imperial Justice and the Navy asked for funds to build a warship dedicated to capture operations, bringing in pirates, smugglers and dissidents to stand public trial. After three years of development and testing, the first Cantwell-class cruiser left the Kuat shipyards. Commonly called the Arrestor cruiser, it is designed to pin down and disable suspect freighters, frigates, and cruisers.
+[P]The ship has a narrow arrowhead shape, but unlike other Imperial designs the point of the arrow is at the stern. The tapered reverse-delta frame ends halfway along the hull, leaving the forward half long and narrow. Two large docking bays amidships each hold a squadron of fighters plus shuttles that carry its stormtroopers to board disabled ships. Three large RT-17 repulsor-tractor beam emitters, one at the bow and one at each end of the midship frame, can draw ships in or push them out to the best range for its heavy ion cannons. Wanted criminals and anyone carrying illegal cargo fear the sight of one.
+[P][B]RT-17 Repulsor-Tractor Beam Emitters[b] — On the tractor beam gunner's turn, they may move a captured target one range band nearer or farther, to a maximum of long range. Upgrade the difficulty of Piloting checks to escape once for each additional RT-17 locked onto the target after the first.</Description>
+  <Source Page="109">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Cruiser</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>7</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-2</Handling>
+  <DefFore>2</DefFore>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>66</HullTrauma>
+  <SystemStrain>40</SystemStrain>
+  <HP>1</HP>
+  <Price>2200000</Price>
+  <Rarity>8</Rarity>
+  <Consumables>One year</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>2,770 officers, pilots, and enlisted crew</Crew>
+  <EncumbranceCapacity>4050</EncumbranceCapacity>
+  <Passengers>144</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONHVY</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Aft</Location>
+      <Key>LASERLT</Key>
+      <Count>3</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <StarFighters>24 starfighters, plus shuttles, landing craft, and utility vehicles</StarFighters>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>RT-17 Repulsor-Tractor Beam</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>RT-17 Repulsor-Tractor Beam</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Port</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Port>true</Port>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>RT-17 Repulsor-Tractor Beam</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Starboard</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Starboard>true</Starboard>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrLong</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

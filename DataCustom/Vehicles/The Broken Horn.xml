@@ -2,11 +2,12 @@
 <Vehicle>
   <Key>BROKENHORN</Key>
   <Name>The Broken Horn</Name>
-  <Description>[H3]The [I]Broken Horn[i][h3]
-This C-ROC [I]Gozanti[i]-class cruiser serves as Vizago's personal transport. It is only lightly armored, relying on surprising speed and maneuverability to avoid trouble. The [I]Broken Horn[i] has several modifications, including smuggling compartments and power stations for up to a dozen droids, all of which are keyed to Vizago's droid remote for activation at a moment's notice. The ship's extensive reconfiguration allows the Devaronian to fly the ship without the aid of a co-pilot, if necessary.</Description>
+  <Description>[H3]The Broken Horn[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed transport; personal ship[BR][B]Operators:[b] Cikatro Vizago (Broken Horn Syndicate)
+[P]The Broken Horn is a C-ROC Gozanti-class cruiser that Cikatro Vizago uses as his personal transport. It is only lightly armed and relies on its unexpected speed and manoeuvrability to stay out of trouble. Its modifications include smuggling compartments and charging stations for up to twelve droids, all linked to Vizago's droid remote so they can be activated at a moment's notice. The ship has been reconfigured so extensively that Vizago can fly it without a co-pilot if he has to.</Description>
   <Source Page="83">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
-  <Type>Armored Transport</Type>
+  <Type>Armed Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
@@ -41,7 +42,7 @@ This C-ROC [I]Gozanti[i]-class cruiser serves as Vizago's personal transport. It
         <Port>true</Port>
         <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Dorsal</Location>

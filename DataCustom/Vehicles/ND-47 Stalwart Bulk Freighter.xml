@@ -2,14 +2,17 @@
 <Vehicle>
   <Key>ND47STAL</Key>
   <Name>ND-47 Stalwart Bulk Freighter</Name>
-  <Description>[H3]ND-47 [I]Stalwart[i] Bulk Freighter[h3]
-[P]Originally designed as an escort freighter for military naval groups, the ND-47 [I]Stalwart's[i] flat, thin design allows it to act as a makeshift shield for larger, more important vessels should their shields or armor become damaged. It's strong shields and tough armor plating also make it ideal for storing and transporting explosives and other military supplies, although this comes at the cost of offensive capabilities, of which the standard build has none. The freighter has also grown popular with captains who value toughness and durability over any other features in their ship. When not serving as an intentional shield, its design gives it a very narrow profile when either approaching or fleeing a target, making the vesem surprisingly hard to hit in such circumstances.</Description>
+  <Description>[H3]ND-47 Stalwart Bulk Freighter[h3]
+[B]Manufacturer:[b] Nova-Drive[BR][B]Role:[b] Escort bulk freighter[BR][B]Operators:[b] Military naval groups; independent captains
+[P]The ND-47 Stalwart was originally designed as an escort freighter for military fleets. Its flat, thin shape lets it act as an improvised shield for larger, more important ships whose shields or armour are damaged. Strong shields and tough armour also make it well suited to carrying explosives and other military supplies, at the cost of any offensive weapons; the standard model has none. It has become popular with captains who value toughness above everything else. Its shape also gives it a very narrow profile when heading straight towards or away from a target, which makes it surprisingly hard to hit.
+[P][I]The listed encumbrance capacity of 200 applies when the freighter carries no passengers.[i]</Description>
   <Source Page="62">Keeping the Peace</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Bulk Freighter</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
+    <Category>Bulk Transport</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>2</HP>
@@ -24,7 +27,7 @@
   <StarFighters />
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
-  <Crew>One pilot, one co-pilot, one engineer</Crew>
+  <Crew>One pilot, one co-pilot, one engineer, one loadmaster</Crew>
   <EncumbranceCapacity>200</EncumbranceCapacity>
   <Passengers>10</Passengers>
   <Consumables>Two months</Consumables>

@@ -2,14 +2,12 @@
 <Vehicle>
   <Key>ACTIONVI</Key>
   <Name>Action VI Bulk Transport</Name>
-  <Description>
-      [H3]Action VI Bulk Transport[h3]
-
-The latest in the popular Action series of bulk transports, Corellian Engineering Corporation's Action VI is a prime example of what makes a transport. Heavy, slow, and ponderous, the hundred-meter-long Action VI class has an angular, lightly armored hull with a tall, narrow cross-section. They have two main cargo holds, one forward and one aft, equipped with sophisticated cargo handling and security systems that can be configured to carry anything from massive sealed shipping containers and palletized cargo to livestock. The crew live and work in a heavily reinforced, cylindrical hull pylon that spans the ship's dorsal ridge between the fore and aft cargo holds.
-
-[P]Stock Action VI transports carry no weapons, little armor, and only rudimentary shields. However, like most of CEC's ships, these transports are highly customizable and can be easily fitted with weapons, armor, and more powerful shield generators. </Description>
+  <Description>[H3]Action VI Bulk Transport[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Bulk transport[BR][B]Operators:[b] Shipping companies and freight haulers
+[P]The Action VI is the latest model in Corellian Engineering Corporation's popular Action series of bulk transports and a typical example of the type. It is heavy, slow, and cumbersome, about a hundred metres long, with an angular, lightly armoured hull that is tall and narrow in cross-section. Its two main holds, one forward and one aft, have advanced cargo-handling and security systems that can be set up for anything from large sealed shipping containers and pallets to livestock. The crew live and work in a heavily reinforced cylindrical pylon along the dorsal ridge between the two holds.
+[P]Stock Action VI transports have no weapons, little armour, and only basic shields. Like most CEC ships, though, they are very customisable and can easily be fitted with weapons, armour, and stronger shield generators.</Description>
   <Source Page="260">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>3</HyperdrivePrimary>
   <HyperdriveBackup>20</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
@@ -34,6 +32,7 @@ The latest in the popular Action series of bulk transports, Corellian Engineerin
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Bulk Transport</Category>
+    <Category>Starship</Category>
   </Categories>
   <Type>Transport</Type>
   <Starship>true</Starship>

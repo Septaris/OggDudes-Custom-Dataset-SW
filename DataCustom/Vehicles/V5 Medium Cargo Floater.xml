@@ -2,10 +2,9 @@
 <Vehicle>
   <Key>V5CARGO</Key>
   <Name>V5 Medium Cargo Floater</Name>
-  <Description>
-    [H3]V5 Medium Cargo Floater[h3]
-
-These cheap but reliable graysleds are ubiquitous on space stations and in starports throughout the galaxy. They are used for transporting smaller cargoes (and sometimes droids) from one hangar to another. They can reach maximum speeds of up to 30km per hour but are ill-suited for sharp turns and are not designed to be able to stop quickly.</Description>
+  <Description>[H3]V5 Medium Cargo Floater[h3]
+[B]Manufacturer:[b] TaggeCo[BR][B]Role:[b] Cargo gravsled[BR][B]Operators:[b] Space stations and starports
+[P]The V5 is an inexpensive, reliable gravsled found on space stations and in starports across the galaxy. It moves small cargo loads, and sometimes droids, between hangars. It has a top speed of about 30 kilometres per hour, turns poorly, and cannot stop quickly. Without cargo it can carry six passengers.</Description>
   <Source Page="33">Beyond the Rim</Source>
   <Custom>DescOnly</Custom>
   <Type>Cargo Floater</Type>

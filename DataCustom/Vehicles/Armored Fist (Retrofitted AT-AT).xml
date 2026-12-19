@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ARMOREDFIST</Key>
+  <Name>Armored Fist (Retrofitted AT-AT)</Name>
+  <Description>[H3]Armored Fist (Retrofitted AT-AT)[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile command bunker[BR][B]Operators:[b] Moff Dardano
+[P]The Armored Fist is a decommissioned, damaged AT-AT that Moff Dardano uses as a mobile command bunker. Its usual armament has been replaced by linked anti-air cannons mounted on the roof.
+[P][B]Anti-Air Cannons:[b] The walker cannot use its roof-mounted cannons to fire directly at infantry.</Description>
+  <Source Page="45">Operation Shadowpoint</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Heavy Assault Walker</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Walker</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>1</Speed>
+  <Handling>-4</Handling>
+  <Armor>6</Armor>
+  <HullTrauma>37</HullTrauma>
+  <SystemStrain>32</SystemStrain>
+  <Price>100000</Price>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/gunner, one vehicle commander, one engineer, and one loadmaster</Crew>
+  <Passengers>40</Passengers>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Top-Mounted Anti-Air Laser Cannons</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <FiringArcs>
+          <Dorsal>true</Dorsal>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

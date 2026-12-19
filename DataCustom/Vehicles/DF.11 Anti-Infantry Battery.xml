@@ -3,39 +3,12 @@
   <Key>DF11</Key>
   <Name>DF.11 Anti-Infantry Battery</Name>
   <Description>[H3]DF.11 Anti-Infantry Battery[h3]
-
-Golan Arms’ DF.11 is one of the more popular antiinfantry
-artillery weapons on the galactic market
-today. Used by both the Imperial Army and Rebel
-Alliance ground forces, the DF.11 is a powerful, reliable
-weapon typically found guarding the approaches
-to permanent and semipermanent military garrisons.
-The weapon itself is a short range, turret-mounted,
-double-barrel, light laser cannon mounted atop a
-short, armored, and lightly shielded tower. It fires a
-powerful and accurate laser beam over long distances
-that creates a wide area effect burst of energy upon
-impact. This blast can destroy whole squads of unarmored
-or lightly armored infantry, and even lightly
-armored vehicles, with a single, well placed shot. The
-DF.11 comes equipped with its own power generators
-and requires a crew of three—a gunner, a technician,
-and a fire control operator—to operate at top
-efficiency.
-[P]While DF.11 s are popular and effective weapon
-emplacements, they do suffer from a handful of shortcomings.
-They are, by nature, static emplacements.
-Breaking down a DF.11 for transit is a long and arduous
-task that requires a team of at least six technicians; it
-is not something that can be undertaken in the heat of
-battle. In addition, while the DF.11 is a potent weapon, it’s also a slow-firing energy hog that requires constant
-technical attention to keep functioning properly It is best
-used in conjunction with lighter, more flexible weapons
-like E-Webs and other light and heavy repeating blasters.
-[P]The DF.11 emplacement is a small, immobile vehicle
-for game purposes.</Description>
-  <Source Page="48">Lead by Example</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Golan Arms[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Anti-infantry battery[BR][B]Operators:[b] Imperial Army, Rebel Alliance ground forces
+[P]Golan Arms' DF.11 is one of the most popular anti-infantry artillery pieces on the market today. Both the Imperial Army and Rebel ground forces use it, usually guarding the approaches to permanent and semi-permanent garrisons. It is a short-range, turret-mounted, twin-barrelled light laser cannon on top of a short, armoured and lightly shielded tower. It fires a powerful, accurate beam over long distances that bursts over a wide area on impact, and one well-placed shot can wipe out whole squads of unarmoured or lightly armoured infantry, or even light vehicles. Self-powered by onboard generators, it performs best when crewed by three: a technician, a gunner and a fire control operator.
+[P]It is popular and effective but has some weaknesses. It is a static emplacement: taking one down for transport is a long, hard job for a team of at least six technicians, not something to try in the middle of a battle. It is also slow-firing, uses a lot of power and needs constant technical attention to keep working. It is best used alongside lighter, more flexible weapons such as E-Webs and other light and heavy repeating blasters.
+[P][I]For game purposes the DF.11 emplacement is treated as a small, immobile vehicle.[i]</Description>
+  <Source Page="48-49">Lead by Example</Source>
+  <Custom>CustomItem</Custom>
   <Type>Field Equipment</Type>
   <Categories />
   <Encumbrance>0</Encumbrance>
@@ -80,7 +53,7 @@ for game purposes.</Description>
       <BaseMods />
       <VehicleWeaponProperties>
         <Location>Unspecified</Location>
-        <Turret>false</Turret>
+        <Turret>true</Turret>
         <Retractable>false</Retractable>
         <FiringArcs>
           <Fore>true</Fore>

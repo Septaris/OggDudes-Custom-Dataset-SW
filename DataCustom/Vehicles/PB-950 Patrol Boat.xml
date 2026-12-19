@@ -2,17 +2,16 @@
 <Vehicle>
   <Key>PB950</Key>
   <Name>PB-950 Patrol Boat</Name>
-  <Description>
-    [H3]PB-950 Patrol Boat[h3]
-
-An old model patrol boat in production for nearly three centuries, the PB-950 can still be found in service with Imperial Customs and local system defense forces throughout the galaxy, particularly beyond the Inner Rim. A rugged, reliable ship, the clunky PB-950 is known for its ability to withstand considerable punishment, as well as for possessing enough firepower to deal with starfighters and other small vessels it might encounter. While the venerable patrol boat is slowly being phased out in favor of newer models, PB-950 has become increasingly popular among smugglers and pirates, who still appreciate many of its qualities.
-
-[P]Mounted in turrets on either side of the ship's command deck are two medium ion cannons. Intended to immobilize smugglers' vessels before they could escape, pirates use stock ion cannons to disable their prey. The PB-950 also has a concussion missile launcher and an aft turret-mounted quad laser for dealing with starfighters.</Description>
+  <Description>[H3]PB-950 Patrol Boat[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol boat[BR][B]Operators:[b] Imperial Customs, local system defence forces, smugglers, pirates
+[P]An old design that has been in production for almost three centuries, the PB-950 still serves with Imperial Customs and local system defence forces across the galaxy, especially beyond the Inner Rim. It is rugged, reliable and clunky, known for taking a lot of punishment and having enough firepower to deal with starfighters and other small craft. It is slowly being replaced by newer models, but it has become more and more popular with smugglers and pirates, who still value many of its qualities.
+[P]Two medium ion cannons are mounted in turrets on either side of the command deck. They were meant to stop smugglers' ships before they could escape, and pirates use the stock ion cannons to disable their prey. It also has a concussion missile launcher and an aft quad laser turret for dealing with starfighters.</Description>
   <Source Page="110">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>3</HP>
@@ -101,7 +100,12 @@ An old model patrol boat in production for nearly three centuries, the PB-950 ca
       <Turret>false</Turret>
       <Location>Forward</Location>
       <Retractable>false</Retractable>
-      <Qualities />
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>8</Count>
+        </Quality>
+      </Qualities>
       <Key>CML</Key>
       <Count>1</Count>
     </VehicleWeapon>

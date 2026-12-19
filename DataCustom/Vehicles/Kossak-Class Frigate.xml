@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>KOSSAKFRIG</Key>
   <Name>Kossak-Class Frigate</Name>
-  <Description>[H3]Ubrikkian Industries Kossak-Class Frigate[h3]
-
-Designed and constructed by Ubrikkian Industries specifically for the Hutts, the Kossok-class frigate allows the kajidics to protect their investments from rivals and pirates, as well as to project raw power when needed. The hulking frigate is well-armored and shielded. Its turbolaser batteries and ion cannons provide significant firepower, while smaller laser cannons along its hull allow for point defense against starfighters. Though the Kossak-class frigate has a relatively small landing bay, it is able to accommodate a dozen starfighters and several shuttles and small transports.</Description>
+  <Description>[H3]Kossak-Class Frigate[h3]
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Role:[b] Frigate[BR][B]Operators:[b] Hutt kajidics
+[P]Ubrikkian Industries designed and built the Kossak-class frigate specifically for the Hutts, so the kajidics can protect their interests from rivals and pirates and show raw power when needed. The large frigate is well armoured and shielded. Turbolaser batteries and ion cannons give it heavy firepower, and smaller laser cannons along the hull defend against starfighters. Its landing bay is fairly small but can hold a dozen starfighters plus several shuttles and small transports.</Description>
   <Source Page="117">Lords of Nal Hutta</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Frigate</Type>
   <Categories>
     <Category>Capital Ship</Category>
@@ -20,7 +20,67 @@ Designed and constructed by Ubrikkian Industries specifically for the Hutts, the
   <Rarity>7</Rarity>
   <Restricted>false</Restricted>
   <BaseMods />
-  <WeaponModifiers />
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Twin Medium Ion Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>ION</Key>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Forward</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>4</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Heavy Tractor Beam Emitter</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>0</Damage>
+      <Crit>0</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>TRACTOR</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>false</Aft>
+          <Port>false</Port>
+          <Starboard>false</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Forward</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
   <MaxAltitude />
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
@@ -166,52 +226,6 @@ Designed and constructed by Ubrikkian Industries specifically for the Hutts, the
       </Qualities>
       <Key>LASERLT</Key>
       <Count>4</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities>
-        <Quality>
-          <Key>LINKED</Key>
-          <Count>1</Count>
-          <Index>0</Index>
-          <MiscDesc />
-          <DefZone />
-          <QualReplace>false</QualReplace>
-          <SkillIsCareer>false</SkillIsCareer>
-          <SkillIsRanked>false</SkillIsRanked>
-          <VehicleWeaponUpgrades />
-          <SelectedVehicleWeaponIndex>-1</SelectedVehicleWeaponIndex>
-          <DieModifiers />
-        </Quality>
-      </Qualities>
-      <Key>LASERMED</Key>
-      <Count>1</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>true</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Forward</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>TRACTHVY</Key>
-      <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
 </Vehicle>

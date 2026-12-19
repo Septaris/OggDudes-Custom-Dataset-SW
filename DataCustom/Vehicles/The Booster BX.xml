@@ -2,8 +2,9 @@
 <Vehicle>
   <Key>BOOSTER</Key>
   <Name>The Booster BX</Name>
-  <Description>[H3]The [I]Booster BX[i][h3]
-The Broken Horn has been using this highly modified vessel for smash and grab operations on weapon depots. Few, if any other ships could possibly intercept one of the Imperial messenger droids inbound to Lothal.</Description>
+  <Description>[H3]The Booster BX[h3]
+[B]Manufacturer:[b] Beysh Custom Craft[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Custom light freighter for raids[BR][B]Operators:[b] The Broken Horn
+[P]The Broken Horn uses this heavily modified ship for smash-and-grab raids on weapons depots. It is fast enough that few other ships could hope to catch one of the Imperial messenger droids inbound to Lothal.</Description>
   <Source Page="46">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Light Freighter</Type>
@@ -38,8 +39,8 @@ The Broken Horn has been using this highly modified vessel for smash and grab op
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Qualities>
@@ -56,8 +57,8 @@ The Broken Horn has been using this highly modified vessel for smash and grab op
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Key>IONLT</Key>
@@ -68,9 +69,10 @@ The Broken Horn has been using this highly modified vessel for smash and grab op
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
+      <Turret>true</Turret>
       <Key>TRACTLT</Key>
     </VehicleWeapon>
   </VehicleWeapons>

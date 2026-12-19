@@ -3,11 +3,12 @@
   <Key>IG227HAILFIRETANK</Key>
   <Name>IG-227 Hailfire Tank</Name>
   <Description>[H3]IG-227 Hailfire Tank[h3]
-One of the stranger droid-controlled vehicles fielded by the CIS, Haor Chall’s IG-227 is one of the Confederacy’s more common fighting vehicles. Also called the “wheel droid,” the IG-227 is a highly mobile, dedicated missile platform designed to provide standoff support fire for CIS ground forces. To that end, the IG-227 is lightweight, lightly armored, and equipped with massive tracked wheels nearly nine meters across. These wheels render the droid exceptionally fast and agile, able to accelerate nearly instantly, and capable of achieving speeds over broken terrain that rival those of many landspeeders.
-[P]The Hailfire’s primary weapon system is a pair of multirail long-range missile launchers. The droid also mounts a pair of auto-blasters to defend against approaching infantry and vehicles. Since it was designed for speed and agility, the IG-227 has very little armor, leaving it vulnerable even to heavy blaster rifles. Despite its relative fragility, the IG-227 is a terror on the battlefield; when platoons of these deadly droids roll on to the field, they are often targeted first.</Description>
+[B]Manufacturer:[b] Haor Chall Engineering[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Droid missile tank[BR][B]Operators:[b] Confederacy of Independent Systems
+[P]One of the odder droid-controlled vehicles the CIS fields, Haor Chall's IG-227 is also one of its more common ones. Also called the "wheel droid", it is a highly mobile, dedicated missile platform designed to give CIS ground forces stand-off fire support. It is light, lightly armoured and runs on huge tracked wheels almost nine metres across. The wheels make it very fast and agile: it can accelerate almost instantly and reach speeds over broken ground that match many landspeeders.
+[P]Its main weapons are a pair of multi-rail long-range missile launchers, and it also carries a pair of auto-blasters against approaching infantry and vehicles. Because it was built for speed and agility it has very little armour, leaving it vulnerable even to heavy blaster rifles. Despite that, the IG-227 is a terror on the battlefield, and when platoons of them roll in they are often the first targets.</Description>
   <Source Page="68">Rise of the Separatists</Source>
-  <Custom>AddedItem</Custom>
-  <Type>Droid-Operated Vehicle</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Droid Tank</Type>
   <Categories>
     <Category>Land Vehicle</Category>
   </Categories>

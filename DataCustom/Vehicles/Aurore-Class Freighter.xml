@@ -1,11 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>AUROREFREIGHT</Key>
-  <Name>Aurore-Class Freighter</Name>
-  <Description>[H3][I]Aurore[i]-Class Freighter[h3]
-The YV-865 is best known for its association with the Zygerrian Slave Empire, which uses the transport with regularity. The standard modification to the base model is called the [I]Aurore[i]-class and features a bank of grappling turrets that can fire from the back when the bay doors are opened. Ensnared victims are reeled into the cargo bay after four combat rounds.</Description>
-  <Source Page="88">Friends Like These</Source>
-  <Custom>DescOnly</Custom>
+  <Name>Aurore-Class Freighter (YV-865)</Name>
+  <Description>[H3]Aurore-Class Freighter (YV-865)[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Slaver and recovery freighter[BR][B]Operators:[b] Zygerrian Slave Empire, Mining Guild
+[P]The YV-865 is best known for its link with the Zygerrian Slave Empire, which uses it often. The standard modification of the base model is the [I]Aurore[i]-class, which has a bank of grappling turrets that fire out of the stern when the bay doors are open.
+[P]The grappling turrets were first built for search and rescue, and the Zygerrians adapted them for slaving. After the YV-865 sold poorly, the Mining Guild bought many of the remaining ships, and its crews use the turrets to secure prospectors and recover miners during zero-g work. The ship is sturdy and easy to maintain, but its light armament makes escorts worthwhile.
+[P][I]The ship carries 15 passengers and 100 prisoners. The aft grappling turrets fire at personal scale. Grappling shots can be difficult at long range, especially when both ship and target are moving, and an ensnared target is reeled into the cargo bay after four combat rounds.[i]</Description>
+  <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -35,17 +37,19 @@ The YV-865 is best known for its association with the Zygerrian Slave Empire, wh
         <FiringArcs>
           <Aft>true</Aft>
         </FiringArcs>
+        <Turret>true</Turret>
       </VehicleWeaponProperties>
       <VehicleWeaponCount>4</VehicleWeaponCount>
       <RangeValue>wrLong</RangeValue>
       <Range>Long</Range>
+      <Scale>wsPersonal</Scale>
     </WeaponModifier>
   </WeaponModifiers>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>12</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srMedium</SensorRangeValue>
-  <Crew>One pilot, co-pilot, engineer, coms/sensors, two loadmasters, four gunners</Crew>
+  <Crew>One pilot, optional co-pilot, one engineer, one comms/sensors operator, two loadmasters, four gunners</Crew>
   <EncumbranceCapacity>800</EncumbranceCapacity>
   <Passengers>115</Passengers>
   <Consumables>Two months</Consumables>
@@ -56,7 +60,7 @@ The YV-865 is best known for its association with the Zygerrian Slave Empire, wh
   <DefAft>1</DefAft>
   <DefPort>2</DefPort>
   <DefStarboard>2</DefStarboard>
-  <Armor>5</Armor>
+  <Armor>2</Armor>
   <HullTrauma>50</HullTrauma>
   <SystemStrain>36</SystemStrain>
   <Starship>true</Starship>
@@ -73,7 +77,11 @@ The YV-865 is best known for its association with the Zygerrian Slave Empire, wh
         </Quality>
       </Qualities>
       <Key>LASERMED</Key>
+      <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>
+  <Sources>
+    <Source Page="78">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

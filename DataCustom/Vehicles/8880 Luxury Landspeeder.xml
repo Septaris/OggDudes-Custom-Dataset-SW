@@ -3,14 +3,13 @@
   <Key>8880LAND</Key>
   <Name>8880 Luxury Landspeeder</Name>
   <Description>[H3]8880 Luxury Landspeeder[h3]
-
-Ubrikkian Industries' 8880-series luxury landspeeder delivers dignitaries in style and comfort. The craft's primary market is the Galactic Empire, with agencies such as the ISB or the staff of prominent Moffs making extensive use of the expensive craft. The popularity of the craft in these circles is such that the sleek profile and matte-black finish of the 8880 have become signs of power and authority on Imperial-controlled worlds.
-
-[P]Although Ubrikkian Industries values its Imperial contracts, they are under no exclusive obligation to deliver their top-of-the-line luxury to the Empire alone. The wealthy and powerful of many worlds also favor the craft, especially where it has gained an appropriate reputation from Imperial use. Outer Rim crime lords and Core World nobles alike have been known to use the 8880, and its prominence among the galaxy's elite has not escaped the notice of Rebel agents needing to impress those outside the Alliance. A small number of these landspeeders are believed to have been acquired by the Rebellion for use on such occasions.</Description>
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Luxury landspeeder[BR][B]Operators:[b] Imperial agencies and officials, wealthy elites, Rebel Alliance
+[P]Ubrikkian Industries' 8880-series luxury landspeeder carries dignitaries in style and comfort. Its main market is the Galactic Empire, and agencies such as the ISB and the staffs of prominent Moffs use it widely. It is so popular in these circles that its sleek shape and matte-black finish have become symbols of power and authority on Imperial worlds.
+[P]Ubrikkian values its Imperial contracts but has no exclusive deal, so it sells the 8880 to the wealthy and powerful on many worlds, especially where Imperial use has given it the right reputation. Outer Rim crime lords and Core World nobles both use it, and Rebel agents who need to impress people outside the Alliance have noticed its standing among the elite. The Rebellion is thought to have acquired a few for such occasions.</Description>
   <Source Page="59">Desperate Allies</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
-  <Type>Landspeeder</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Luxury Landspeeder</Type>
   <Categories>
     <Category>Land Vehicle</Category>
   </Categories>
@@ -19,7 +18,6 @@ Ubrikkian Industries' 8880-series luxury landspeeder delivers dignitaries in sty
   <Price>40000</Price>
   <Rarity>7</Rarity>
   <Restricted>false</Restricted>
-  <BaseMods />
   <WeaponModifiers />
   <MaxAltitude>2 meters</MaxAltitude>
   <HyperdrivePrimary>0</HyperdrivePrimary>
@@ -56,4 +54,7 @@ Ubrikkian Industries' 8880-series luxury landspeeder delivers dignitaries in sty
   <BuiltInAttachments>
     <Key>LUXPASSCOMP</Key>
   </BuiltInAttachments>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="2" available="2" basis="Desperate Allies p59">
+    <hc:Installed attachment="LUXPASSCOMP" hp="0" removable="false" builtIn="true" basis="DA p59: cannot be removed, does not count against hard points" />
+  </hc:HardPoints>
 </Vehicle>

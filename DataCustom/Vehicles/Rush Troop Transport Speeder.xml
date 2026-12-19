@@ -2,14 +2,14 @@
 <Vehicle>
   <Key>RUSHTRNSPORT</Key>
   <Name>Rush Troop Transport Speeder</Name>
-  <Description>
-    [H3]Rush Troop Transport Speeder[h3]
-
-Speed is the main focus of Mekuun's Rush Troop Transport speeder. The speeder darts around the battlefield at increased speed, thanks to a specialized turbine booster that produces a sudden burst of acceleration. The compact turbine runs for 30 seconds at a time before it powers down for a minute to recharge and cool down. While troops and commanders like the speeder's acceleration and speed, they are less happy with shrill whine that erupts when the booster kicks in. It is effective, but deprives the speeder of the advantage of surprise.
-
-[P]The pilot and gunners sit in a narrow, triangular three seat cockpit, while the passengers occupy a long, narrow compartment behind them. The passengers may deploy out the sides or the back of the speeder.</Description>
-  <Source Page="63">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Description>[H3]Rush Troop Transport Speeder[h3]
+[B]Manufacturer:[b] Mekuun[BR][B]Role:[b] Troop transport airspeeder[BR][B]Operators:[b] Mercenaries, military forces
+[P]Mekuun's Rush is built for speed. A special turbine booster gives it a sudden burst of acceleration, letting it dart around the battlefield. The compact turbine runs for 30 seconds at a time, then shuts down for a minute to recharge and cool.
+[P]Troops and commanders like the acceleration but not the shrill whine the booster makes when it kicks in. It works, but it gives away any chance of surprise.
+[P]Up front, the pilot and gunners share a narrow, triangular cockpit with three seats; the passengers ride behind them in a long, slim compartment. Troops can deploy from the sides or the rear.
+[P][B]Turbine Booster:[b] Once per session, activate the booster as an incidental. Increase speed by 1 and decrease handling by 1 for the rest of the encounter, or until the pilot deactivates it.</Description>
+  <Source Page="64">Dangerous Covenants</Source>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -81,10 +81,10 @@ Speed is the main focus of Mekuun's Rush Troop Transport speeder. The speeder da
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>false</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>

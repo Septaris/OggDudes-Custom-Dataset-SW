@@ -1,14 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>FIRESTARIISTATION</Key>
-  <Name>Firestar II-Class Orbital Defense Station</Name>
-  <Description>[H3][I]FireStar II[i]-Class Orbital Defense Station[h3]
-The [I]FireStar II[i]-class battle station was designed to provide concentrated firepower from a smaller, less expensive, and more easily produced station than the original FireStar.</Description>
+  <Name>FireStar II-Class Orbital Defense Station</Name>
+  <Description>[H3]FireStar II-Class Orbital Defense Station[h3]
+[B]Manufacturer:[b] Rendili StarDrive[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Orbital defence station
+[P]The FireStar II-class battle station was designed to deliver concentrated firepower from a station that is smaller, cheaper, and easier to build than the original FireStar.
+[P]Tracks in two weapon rings move turrets and missile pods to whichever side needs them. The central hangar deck has bays on four sides and extends to four thruster clusters. Three spires above the core and three below carry more weapons and surveillance equipment.
+[P][B]Sentinel Flare in the adventure[b]. The damaged station has defense 1 in every zone, Armor 7, Hull Trauma 80, System Strain 50, 100 crew, encumbrance capacity 3,000, space for 100 passengers, six months of consumables, and 4 customization hard points. About half its hangars and reactors are working, and no fighters are aboard. Half the turbolasers and half the upper-ring weapons are damaged. All lower-ring weapons are damaged and half the missile launchers outside the rings are destroyed.</Description>
   <Source Page="89">Fully Operational</Source>
   <Custom>CustomItem</Custom>
-  <Type>Space Station</Type>
+  <Type>Orbital Defense Platform</Type>
   <Categories>
     <Category>Station</Category>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <HP>5</HP>
   <Price>8500000</Price>

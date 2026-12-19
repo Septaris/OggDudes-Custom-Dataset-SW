@@ -2,12 +2,10 @@
 <Vehicle>
   <Key>MEV2</Key>
   <Name>MEV2 "Dug Digger"</Name>
-  <Description>
-    [H3]MEV2 "Dug Digger"[h3]
-
-The Mining Excavation Vehicle, nicknamed the "Dug Digger" for a perceived resemblance to the aliens known as Dugs, has seen extensive service by the Corellia Mining Corporation. Designed to excavate mine shafts and tunnels using its high-powered drills and diggers, this low-slung walker can be found on worlds throughout the Corellian Sector and beyond, extracting mineral riches from beneath the ground. This rugged, two-legged walker is crewed by a pilot and mining operator from within the safety of its command pod, sealed to protect the crew from the extreme temperatures and poisonous gases of deep mines. MEV2s can also operate in a vacuum, allowing them to mine moons and asteroids that lack any breathable atmo-sphere. A large cargo compartment at the rear collects the valuable ore mined by the walker.
-
-[P]While not armed or intended to be used in combat, the drills and powerful arms of the Dug Digger can be used as weapons in a crisis, and the thick armor of its hull is impervious to small arms fire and any subterranean dangers that it might encounter.</Description>
+  <Description>[H3]MEV2 "Dug Digger"[h3]
+[B]Manufacturer:[b] Corellia Mining Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mining walker[BR][B]Operators:[b] Corellia Mining Corporation
+[P]The Mining Excavation Vehicle, nicknamed the "Dug Digger" for its supposed likeness to the Dugs, has seen long service with the Corellia Mining Corporation. Built to dig mine shafts and tunnels with its high-powered drills and diggers, the low-slung walker can be found on worlds across the Corellian sector and beyond, extracting mineral wealth from underground. A pilot and a mining operator crew the rugged two-legged walker from its command pod, which is sealed against the extreme heat and poison gases of deep mines. It can also work in vacuum, so it can mine moons and asteroids with no breathable air. A large cargo compartment at the rear collects the ore it digs out.
+[P]It is unarmed and not meant for combat, but in a crisis its drills and powerful arms can serve as weapons, and its thick hull armour is proof against small arms and any underground hazards it is likely to meet.</Description>
   <Source Page="107">Suns of Fortune</Source>
   <Custom>DescOnly</Custom>
   <Type>Walker</Type>

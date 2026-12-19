@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>GOZANTIIMP</Key>
+  <Name>Gozanti-Class Armed Transport (Imperial)</Name>
+  <Description>[H3]Gozanti-Class Armed Transport (Imperial)[h3]
+[B]Manufacturer:[b] Gallofree Yards, Inc. and Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armed transport and vehicle carrier[BR][B]Operators:[b] Galactic Empire
+[P]Built by CEC and Gallofree Yards, the Gozanti-class armed transport is a cruiser-sized ship that many private and government groups use to carry bulk cargo and escort convoys. The Empire uses a modified version in various transport roles, often simply called the "Imperial Freighter." Gozantis are surprisingly well armed and armoured. Imperial models carry twin laser cannons in dorsal and ventral turrets; the extra weapons of some civilian versions are removed to make room for four heavy docking clamps under the hull.
+[P]The clamps let the Gozanti carry various vehicles into battle and double as boarding chutes between the transport and its cargo. That lets it haul heavy vehicles for ground assaults or act as a "pocket carrier" on attack missions in space and on the ground. A standard load is two AT-ATs, two AT-DPs, four AT-STs, or four TIE-series starfighters. Imperial Gozantis are seen most often in the Outer Rim, where bigger freighters would draw raiders; they serve as pickets and convoy escorts and launch their four TIE fighters when attackers show up. The Alliance has refitted many civilian Gozantis but has captured few Imperial ones.</Description>
+  <Custom>AddedItem</Custom>
+  <Type>Armed Transport</Type>
+  <Categories>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Starship</Category>
+  </Categories>
+  <Encumbrance>0</Encumbrance>
+  <HP>4</HP>
+  <Price>200000</Price>
+  <Rarity>6</Rarity>
+  <MaxAltitude />
+  <HyperdrivePrimary>3</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <StarFighters>Up to four TIE-series starfighters when configured to carry fighters</StarFighters>
+  <NaviComputer>true</NaviComputer>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one engineer, one comms/sensors operator, two loadmasters, six gunners</Crew>
+  <EncumbranceCapacity>1000</EncumbranceCapacity>
+  <Passengers>12</Passengers>
+  <Consumables>One month</Consumables>
+  <Silhouette>5</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-3</Handling>
+  <DefFore>2</DefFore>
+  <DefAft>1</DefAft>
+  <DefPort>2</DefPort>
+  <DefStarboard>2</DefStarboard>
+  <Armor>5</Armor>
+  <HullTrauma>50</HullTrauma>
+  <SystemStrain>36</SystemStrain>
+  <Starship>true</Starship>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>1</Count>
+      <Retractable>true</Retractable>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <Source Page="115">Starships and Speeders</Source>
+</Vehicle>

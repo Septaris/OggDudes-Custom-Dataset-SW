@@ -3,8 +3,10 @@
   <Key>KESTRELTRANSPORT</Key>
   <Name>KST-100 Kestrel Light Executive Transport</Name>
   <Description>[H3]KST-100 Kestrel Light Executive Transport[h3]
-Corellian Engineering Corporation’s KST-100 Kestrel light executive transport is yet another largely failed attempt by CEC to gain entrance into the competitive VIP transport market. Almost more starfighter than freighter, the KST-11 entered service towards the end of Clone Wards. A dashing-looking ship by anyone’s standards, the Kestrel has small, saucer-shaped hull reminiscent of CEC’s popular YT-series light freighters. Four powerful ion engines, two to a side, are mounted port and starboard, and a spacious side-by-side cockpit provides the pilot and co-pilot with an unparalleled field of vision through its numerous viewports. Two long forward-mounted booms house sensors, a pair of light laser cannons, and variable geometry winglets to provide stability and maneuverability when flying in atmosphere.
-[P]The main hull is given over almost entirely to passenger facilities. Four small but well-appointed staterooms surround a common galley and lounge. A small engineering station is located along the aft bulkhead, and a single small, cramped crew berth is located beneath the cockpit. Like the HWK-series ships from which they borrowed much inspiration, the Kestrels are fine ships but suffer from limited utility, high price, and a market already crowded with established, well-respected ship classes. The KST-100 was only produced for five years, and the total production was less than one thousand hulls. Most are still operating, mostly as military and governmental transports or as personal starships for wealthy individuals. A small handful have found their way into the hands of smugglers such as Janus Kasmir who trade in small, valuable, sensitive cargoes or who provide no-questions-asked transport services.</Description>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Light executive transport[BR][B]Operators:[b] Military and government transport services, wealthy owners, smugglers
+[P]The KST-100 Kestrel is another of CEC's largely unsuccessful attempts to break into the competitive VIP transport market. Almost more starfighter than freighter, it entered service near the end of the Clone Wars. It is a striking ship, with a small saucer-shaped hull like CEC's popular YT-series freighters. Four powerful ion engines are mounted two to a side, and the roomy side-by-side cockpit gives the pilot and co-pilot an excellent view through its many viewports. Two long forward booms hold sensors, a pair of light laser cannons and variable-geometry winglets for stability and handling in atmosphere.
+[P]Most of the main hull is given over to passengers, with four small but comfortable staterooms around a shared galley and lounge. A small engineering station sits against the aft bulkhead, and a single cramped crew berth lies beneath the cockpit.
+[P]Like the HWK-series ships that inspired it, the Kestrel is a good ship held back by limited usefulness, a high price and a market already full of established, respected designs. It was built for only five years, and fewer than a thousand were made. Most are still flying, usually as military or government transports or as private ships for the wealthy. A few have ended up with smugglers such as Janus Kasmir, who carry small, valuable, sensitive cargo or offer no-questions-asked passage.</Description>
   <Source Page="124">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Light Freighter</Type>
@@ -34,7 +36,9 @@ Corellian Engineering Corporation’s KST-100 Kestrel light executive transport 
   <Starship>true</Starship>
   <VehicleWeapons>
     <VehicleWeapon>
-      <FiringArcs />
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
       <Location>Forward</Location>
       <Qualities>
         <Quality>

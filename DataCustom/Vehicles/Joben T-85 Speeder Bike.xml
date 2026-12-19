@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>T85JOBEN</Key>
+  <Name>Joben T-85 Speeder Bike</Name>
+  <Description>[H3]Joben T-85 Speeder Bike[h3]
+[B]Manufacturer:[b] Zebulon Dak Speeder Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Cruiser speeder bike[BR][B]Operators:[b] Civilian riders
+[P]The T-85 Joben is a sport and enthusiast's speeder bike built by the Zebulon Dak Speeder Corporation, a small manufacturer in the Outer Rim. It is solid and reliable, easy to ride and simple to maintain. It has few advanced systems and no weapons, relying on speed, comfort and style to win buyers. As a cruiser-style bike it has high handlebars and forward foot controls, so the rider sits more relaxed than on an aggressive bike like a 74-Y or a swoop. Its ion engine, licensed from Aratech and tuned for endurance more than speed, has plenty of power but suits long open-country rides better than city travel.
+[P]Zebulon Dak may be small, but it offers a good range of performance and comfort parts for the T-85 and its other bikes. With these and aftermarket accessories from other companies, owners can set the bike up exactly as they want.</Description>
+  <Source Page="54-55">Savage Spirits</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Speeder Bike</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <HP>5</HP>
+  <Price>1500</Price>
+  <Rarity>4</Rarity>
+  <MaxAltitude>25 meters</MaxAltitude>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>5</EncumbranceCapacity>
+  <Passengers>1</Passengers>
+  <Silhouette>2</Silhouette>
+  <Speed>2</Speed>
+  <HullTrauma>4</HullTrauma>
+  <SystemStrain>6</SystemStrain>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
+  <SensorRange>Close</SensorRange>
+</Vehicle>

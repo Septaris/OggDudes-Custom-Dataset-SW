@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>DIKUTRUNI</Key>
+  <Name>Dikutruni</Name>
+  <Description>[H3]Dikutruni[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified shuttle for bounty hunting[BR][B]Operators:[b] Kad Solus
+[P]Kad Solus named his ship Dikutruni, which roughly means "soul of the fool." He modified this Aka'jor-class shuttle with weapons, shields, and a faster hyperdrive, and uses it to follow bounties across the region and to find new contacts for future work. It has a narrow, boxy fuselage and a pair of large S-foils that rotate to a vertical position for landing, with a small lift at the rear for boarding and cargo. It can hold two prisoners and uses an astromech socket for navigation.</Description>
+  <Source Page="38">Friends Like These</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Shuttle</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>25</HullTrauma>
+  <SystemStrain>15</SystemStrain>
+  <HP>1</HP>
+  <Price>135000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>Three months</Consumables>
+  <Restricted>true</Restricted>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <Starship>true</Starship>
+  <SensorRangeValue>srLong</SensorRangeValue>
+  <Crew>One pilot, one co-pilot</Crew>
+  <EncumbranceCapacity>75</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>PTL</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <BuiltInAttachments>
+    <Key>ASTROMECH</Key>
+  </BuiltInAttachments>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="1" available="1" basis="Friends Like These p38">
+    <hc:Installed attachment="ASTROMECH" hp="0" removable="false" builtIn="true" basis="navicomputer line reads &quot;astromech droid socket&quot;: built into the hull, not counted in the printed hard points" />
+  </hc:HardPoints>
+</Vehicle>

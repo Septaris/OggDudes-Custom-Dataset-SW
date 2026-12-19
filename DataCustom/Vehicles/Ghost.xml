@@ -2,8 +2,10 @@
 <Vehicle>
   <Key>GHOST</Key>
   <Name>Ghost</Name>
-  <Description>[H3][I]Ghost[i][h3]
-The Spectres commonly use the [I]Ghost[i] on their missions, which sadly means Imperial forces quickly recognize this VCX-100 freighter. Early on, it was modified to allow the docking of a shuttle (originally [I]Phantom[i], then [I]Phantom II[i]).</Description>
+  <Description>[H3]Ghost[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified light freighter[BR][B]Operators:[b] The Spectres (Phoenix Cell)
+[P]The Ghost is a VCX-100 light freighter that the Spectres use on most of their missions, so Imperial forces have learned to recognise it quickly. Early in its service it was modified so a shuttle could dock with it, first the Phantom and later the Phantom II.
+[P][I]The printed vehicle has five customization hard points, all occupied. This profile uses rarity 10 from Starships and Speeders; Dawn of Rebellion lists rarity 8.[i]</Description>
   <Source Page="77">Dawn of Rebellion</Source>
   <Custom>AddedItem</Custom>
   <Type>Light Freighter</Type>
@@ -11,13 +13,13 @@ The Spectres commonly use the [I]Ghost[i] on their missions, which sadly means I
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>
   </Categories>
-  <HP>5</HP>
+  <HP>0</HP>
   <Price>155000</Price>
-  <Rarity>8</Rarity>
+  <Rarity>10</Rarity>
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Sensor Jammer:[b] Upgrade the difficulty of checks from incoming scans to verify indentification of this ship as the Ghost once.</MiscDesc>
+      <MiscDesc>[B]Sensor Jammer:[b] Upgrade the difficulty of checks from incoming scans to verify identification of this ship as the Ghost once.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>1</HyperdrivePrimary>
@@ -47,8 +49,8 @@ The Spectres commonly use the [I]Ghost[i] on their missions, which sadly means I
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>true</Dorsal>
-        <Ventral>true</Ventral>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Qualities>
@@ -95,9 +97,17 @@ The Spectres commonly use the [I]Ghost[i] on their missions, which sadly means I
           <Key>LINKED</Key>
           <Count>1</Count>
         </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>5</Count>
+        </Quality>
       </Qualities>
       <Key>PTL</Key>
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
+  <Sources>
+    <Source Page="92">Starships and Speeders</Source>
+  </Sources>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="5" available="0" basis="Starships and Speeders p92: 5 (0 available); modifications not itemised" />
 </Vehicle>

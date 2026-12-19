@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>SHIPHANDSKIFF</Key>
+  <Name>Aratech Shiphand Cargo Skiff</Name>
+  <Description>[H3]Aratech Shiphand Cargo Skiff[h3]
+[B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Cargo skiff[BR][B]Operators:[b] Imperial Navy
+[P]Aratech builds the Shiphand exclusively for the Imperial Navy. It moves cargo around Imperial port facilities and carries personnel and supplies between the fore and aft holds of Temple-class freighters.</Description>
+  <Source Page="447">Age of Rebellion Core Rulebook</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Cargo Skiff</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <HullTrauma>12</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <HP>1</HP>
+  <Price>12000</Price>
+  <Rarity>3</Rarity>
+  <MaxAltitude>2 meters</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>250</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+</Vehicle>

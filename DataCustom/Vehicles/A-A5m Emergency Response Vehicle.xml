@@ -3,10 +3,11 @@
   <Key>AA5M</Key>
   <Name>A-A5m Emergency Response Vehicle</Name>
   <Description>[H3]A-A5m Emergency Response Vehicle[h3]
-Developed based on the highly successful A-A5 speeder truck, the A-A5m is a purpose-built emergency response vehicle specifically designed to operate in harsh, inhospitable scenarios, whether unforgiving inclement weather or terrible disasters. Equipped with all the latest medical technology and available with a fully compatible medical droid for a nominally increased price, the A-A5m is the most reliable vehicle when time is of the essence and lives are on the line.
-[P]Medical and rescue personnel, as well as relief workers around the galaxy, have made the A-A5m synonymous with salvation for years. Its expanded sensor suite means that the A-A5m is able to find those in need despite the chaos of a situation while delivering the lifesaving aid it requires. With a limited cargo capacity and the option for further external cargo modules, this workhorse of the Trast stable is fully capable of saving lives and salvaging entire settlements no matter the harrowing circumstances.</Description>
+[B]Manufacturer:[b] Trast Heavy Transports[BR][B]Role:[b] Emergency response vehicle[BR][B]Operators:[b] Medical, rescue and relief workers
+[P]The A-A5m is a purpose-built emergency response vehicle based on the very successful A-A5 speeder truck, designed for harsh conditions, from severe weather to major disasters. It carries the latest medical equipment and can be bought with a fully compatible medical droid for a small extra cost, making it a dependable choice when time is short and lives are at stake.
+[P]Medical and rescue teams and relief workers across the galaxy have made the A-A5m a byword for rescue. Its expanded sensor suite helps it find people in need amid chaos while it delivers life-saving aid. With modest cargo space and optional external cargo modules, this Trast workhorse can save lives and help whole settlements recover in the worst circumstances.</Description>
   <Source Page="58">Disciples of Harmony</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Speeder Truck</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -15,7 +16,7 @@ Developed based on the highly successful A-A5 speeder truck, the A-A5m is a purp
   <Price>10000</Price>
   <Rarity>5</Rarity>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>One pilot, one medic/medical droid, one liaison officer</Crew>
+  <Crew>One pilot, one medic and/or one medical droid, one liaison officer</Crew>
   <EncumbranceCapacity>100</EncumbranceCapacity>
   <Passengers>6</Passengers>
   <Silhouette>3</Silhouette>

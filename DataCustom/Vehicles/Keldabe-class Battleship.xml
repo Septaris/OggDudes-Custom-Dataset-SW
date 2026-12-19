@@ -1,17 +1,20 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>KELDABE</Key>
-  <Name>Keldabe-class Battleship</Name>
-  <Description>
-    [H3]Keldabe-class Battleship[h3]
-
-The Keldabe-class battleship became known for its construction and deployment by the criminal Zann Consortium, after they stole the design from Mandal-Motors. A modern and effective warship, the Keldabe is a handful for any contemporary capital ship, including an Imperial Star Destroyer. The Keldabe also carries an unusual device that allows it to drain and use the power from an enemy's shields. It reroutes the energy into the ship's own formidable weapons. Though effective, the technology is also very expensive, and the Consortium's reach is limited.</Description>
-  <Source Page="69">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Battleship</Type>
+  <Name>Keldabe-Class Battleship</Name>
+  <Description>[H3]Keldabe-Class Battleship[h3]
+[B]Manufacturer:[b] MandalMotors; Zann Consortium[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Battleship[BR][B]Operators:[b] Zann Consortium
+[P]The Keldabe-class battleship is best known as the warship built and used by the criminal Zann Consortium, which stole the design from MandalMotors. It is a modern, capable warship that can trouble any capital ship of its time, including an Imperial Star Destroyer.
+[P]The Keldabe also carries an unusual device that drains power from an enemy's shields and feeds it into the battleship's own heavy weapons. The technology works well but is very expensive, and the Consortium's reach is limited.
+[P][B]Shield Energy Absorbers:[b] A crew member may activate the absorbers as a maneuver. One ship within medium range reduces its defense rating on every facing to 0. The absorbers may remain active indefinitely; at the end of each round they operate, the Keldabe suffers 4 system strain.
+[P][B]Massive 1:[b] Increase the critical rating of attacks targeting the Keldabe by 1.</Description>
+  <Source Page="69-70">Dangerous Covenants</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Cruiser</Type>
   <Categories>
     <Category>Capital Ship</Category>
     <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>4</HP>
@@ -57,10 +60,10 @@ The Keldabe-class battleship became known for its construction and deployment by
   <VehicleWeapons>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
         <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
@@ -105,54 +108,6 @@ The Keldabe-class battleship became known for its construction and deployment by
     </VehicleWeapon>
     <VehicleWeapon>
       <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>true</Ventral>
-      </FiringArcs>
-      <Turret>true</Turret>
-      <Location>Ventral</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>IONHVY</Key>
-      <Count>5</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>true</Port>
-        <Starboard>false</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Port</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>IONHVY</Key>
-      <Count>5</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
-        <Fore>false</Fore>
-        <Aft>false</Aft>
-        <Port>false</Port>
-        <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
-        <Ventral>false</Ventral>
-      </FiringArcs>
-      <Turret>false</Turret>
-      <Location>Starboard</Location>
-      <Retractable>false</Retractable>
-      <Qualities />
-      <Key>IONHVY</Key>
-      <Count>5</Count>
-    </VehicleWeapon>
-    <VehicleWeapon>
-      <FiringArcs>
         <Fore>true</Fore>
         <Aft>false</Aft>
         <Port>false</Port>
@@ -184,4 +139,87 @@ The Keldabe-class battleship became known for its construction and deployment by
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Heavy Ion Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>ION</Key>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+        <Turret>true</Turret>
+        <Location>Ventral</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Heavy Ion Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>ION</Key>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Port</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Heavy Ion Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>ION</Key>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+        <Turret>false</Turret>
+        <Location>Starboard</Location>
+        <Retractable>false</Retractable>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>5</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
 </Vehicle>

@@ -2,20 +2,22 @@
 <Vehicle>
   <Key>M3ASCYK</Key>
   <Name>M3-A Scyk Interceptor</Name>
-  <Description>[H3]MandalMotors M3-A Scyk Interceptor[h3]
-
-A small, fleet interceptor manufactured by MandalMotors, the M3-A is named after a swift, vicious lizard native to Tatooine. Lightly armored and powered by a single Koensayr R303 Ion Jet Engine, the Scyk is fast and maneuverable. Its compact design allows for the fighter to be fitted with just a single modular weapon system, which can be swapped out relatively easily, though this may limit the Scyk's role depending on its load. While an excellent interceptor, the M3-A has limited weaponry and light armor, which make it a poor choice for assaults on more heavily armored targets.
-
-[P][I]Note: The M3-A has been given an extra hard point in order to add any one of the listed modular weapon systems.[i]</Description>
+  <Description>[H3]M3-A Scyk Interceptor[h3]
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Light interceptor
+[P]The M3-A is a small interceptor built by MandalMotors and named after a fast, vicious lizard native to Tatooine. It is lightly armoured and powered by a single Koensayr R303 ion jet engine, which makes it fast and manoeuvrable. Its compact design leaves room for only one modular weapon system. The weapon can be swapped fairly easily, but the choice may limit what the Scyk can do. It is an excellent interceptor, but its limited weapons and light armour make it a poor choice for attacking more heavily armoured targets.
+[P][B]Weapon options[b]: the Scyk mounts one of the following, chosen when bought: forward-mounted twin light laser cannon (Linked 1); twin light ion cannon (Ion, Linked 1); proton torpedo launcher (Blast 6, Breach 6, Guided 2, Limited Ammo 4, Slow-Firing 1); or concussion missile launcher (Blast 4, Breach 4, Guided 3, Limited Ammo 6, Slow-Firing 1). The twin light laser cannon is listed as the default.</Description>
   <Source Page="113">Lords of Nal Hutta</Source>
-  <Sources />
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="113">Lords of Nal Hutta</Source>
+    <Source Page="55">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
-  <HP>2</HP>
+  <HP>1</HP>
   <Price>55000</Price>
   <Rarity>4</Rarity>
   <Restricted>false</Restricted>
@@ -44,5 +46,24 @@ A small, fleet interceptor manufactured by MandalMotors, the M3-A is named after
   <Starship>true</Starship>
   <Massive>0</Massive>
   <SinglePilot>true</SinglePilot>
-  <VehicleWeapons />
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <Key>LASERLT</Key>
+      <Location>Forward</Location>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>false</Aft>
+        <Port>false</Port>
+        <Starboard>false</Starboard>
+        <Dorsal>false</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+    </VehicleWeapon>
+  </VehicleWeapons>
 </Vehicle>

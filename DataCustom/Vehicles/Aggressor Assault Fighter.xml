@@ -3,10 +3,13 @@
   <Key>AGGASSFIGHT</Key>
   <Name>Aggressor Assault Fighter</Name>
   <Description>[H3]Aggressor Assault Fighter[h3]
-Trilpm Incorporated's Aggressor Assault Fighter blurs the line between partrol boat and starfighter.  A relatively new entry into the market, and the first purpose-built combat vessel designed by TI, the Aggressor is a fast, potent ship optimized for patrol and medium combat duties. It has a narrow, lightly-armored, V-shaped hill with articulated S-foils mounted port and starboard that act as precision control surfaces. The two-position tendem cockpit is located between the forward-facing arms of the V, and a single, powerful, KDY Sol-Mk. VI ion engine is mounted at the point.
-[P]Because of the Aggressor's incredible acceleration, the craft's desingers found it necessary to add numerous limiters and safety features to the craft, stacking inertial dampeners and similar devices to keep the pilot conscious and alive while performing high-speed maneuvers. These features worsen the craft's handling, but also prevent pilots from incapacitating themselves while flying it.</Description>
-  <Source Page="57">No Disintegrations</Source>
-  <Custom>DescOnly</Custom>
+[B]Manufacturer:[b] Trilon Inc.[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Assault fighter and patrol craft
+[P]Trilon Incorporated's Aggressor blurs the line between patrol boat and starfighter. It is fairly new on the market and the first purpose-built combat ship TI has designed: a fast, powerful craft for patrol and medium combat work. It has a narrow, lightly armoured V-shaped hull, with articulated S-foils port and starboard that act as precise control surfaces. The two-seat tandem cockpit sits between the forward arms of the V, and a single powerful KDY Sol-Mk. VI ion engine is mounted at the point.
+[P]The Aggressor's brutal acceleration forced its designers to pile on limiters and safety systems, layering inertial dampeners and similar gear so the pilot stays alive and awake through high-speed manoeuvres. These make it handle worse, but they also stop pilots from knocking themselves out while flying it.
+[P][I]No Disintegrations lists a co-pilot. The later Starships and Speeders profile lists only the pilot.[i]
+[P][B]Safety Limiters[b]. As a maneuver, the pilot can switch off the safety limiters and inertial dampers, changing Handling to +3. Each Pilot Only maneuver then causes each character aboard to suffer 3 strain. Droids, and characters with four or more cybernetic enhancements at the GM's discretion, suffer 1 strain instead.</Description>
+  <Source Page="57-58">No Disintegrations</Source>
+  <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
     <Category>Starship</Category>
@@ -18,14 +21,14 @@ Trilpm Incorporated's Aggressor Assault Fighter blurs the line between partrol b
   <BaseMods>
     <Mod>
       <Count>1</Count>
-      <MiscDesc>[B]Safety Limiters[b]: As a maneuver, can change to Handling +3, but each character aboard suffers 4 strain when pilot maneuvers are performed (1 strain for droids and characters with 4+ cybernetics).</MiscDesc>
+      <MiscDesc>[B]Safety Limiters[b]. As a maneuver, the pilot can switch off the safety limiters and inertial dampers, changing Handling to +3. Each Pilot Only maneuver then causes each character aboard to suffer 3 strain. Droids, and characters with four or more cybernetic enhancements at the GM's discretion, suffer 1 strain instead.</MiscDesc>
     </Mod>
   </BaseMods>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>8</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
-  <SensorRangeValue>srNone</SensorRangeValue>
-  <Crew>One pilot, one co-pilot</Crew>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot</Crew>
   <Consumables>Three months</Consumables>
   <Silhouette>4</Silhouette>
   <Speed>5</Speed>
@@ -71,5 +74,10 @@ Trilpm Incorporated's Aggressor Assault Fighter blurs the line between partrol b
       <Key>TRACTLT</Key>
     </VehicleWeapon>
   </VehicleWeapons>
-  <SensorRange>No Sensors</SensorRange>
+  <SensorRange>Short</SensorRange>
+  <EncumbranceCapacity>20</EncumbranceCapacity>
+  <Passengers>8</Passengers>
+  <Sources>
+    <Source Page="39">Starships and Speeders</Source>
+  </Sources>
 </Vehicle>

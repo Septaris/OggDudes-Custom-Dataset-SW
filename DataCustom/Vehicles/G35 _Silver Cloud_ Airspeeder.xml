@@ -2,12 +2,12 @@
 <Vehicle>
   <Key>AIRSPEEDG35</Key>
   <Name>G35 "Silver Cloud" Airspeeder</Name>
-  <Description>
-    [H3]G35 "Silver Cloud" Airspeeder[h3]
-
-A midsized airspeeder designed for corporate and light military use, the G35 is popular among business executives and moneyed interests of the Corellian Sector. Often luxuriously appointed, these fast airspeeders have a reputation for safety and reliability, and even come equipped with light deflector shields to protect the craft from in-air impacts and collisions.</Description>
+  <Description>[H3]G35 "Silver Cloud" Airspeeder[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Executive airspeeder[BR][B]Operators:[b] Corporate executives and light military forces in the Corellian Sector
+[P]The G35 is a midsized airspeeder built for corporate and light military use, and it is popular with executives and the wealthy in the Corellian Sector. Many are fitted with luxurious interiors.
+[P]These fast airspeeders are known for safety and reliability, and they come with light deflector shields to protect against collisions and other in-flight impacts.</Description>
   <Source Page="104">Suns of Fortune</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Airspeeder</Type>
   <Categories>
     <Category>Air Vehicle</Category>
@@ -26,7 +26,7 @@ A midsized airspeeder designed for corporate and light military use, the G35 is 
   <EncumbranceCapacity>25</EncumbranceCapacity>
   <Passengers>10</Passengers>
   <Consumables />
-  <Silhouette>2</Silhouette>
+  <Silhouette>3</Silhouette>
   <Speed>4</Speed>
   <Handling>-1</Handling>
   <DefFore>1</DefFore>

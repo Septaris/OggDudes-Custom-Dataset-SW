@@ -3,8 +3,9 @@
   <Key>ODURANLAND</Key>
   <Name>Oduran Luxury Landspeeder</Name>
   <Description>[H3]Oduran Luxury Landspeeder[h3]
-Ubrikkan Industries is mostly known for its cargo skiffs and cloud cars, but its moderately successful line of luxury speeders has also been rising in popularity in recent years. Produced by a semi-independent subsidiary under the Ubrikkan name, these gorgeous craft are hand-built works of art, and priced accordingly.
-[P]The Oduran owes its name to a mythical spacer and explorer, but the vehicle is not at all designed for exploration. Instead, this six-seat speeder is as luxurious as it is ostentatious, with greel leather seats, crystaline vertex windscreens, and gold detailing inlaid into authentic onyx tratis wood. The steep price tag ensures that only the ludicrously rich can afford to own an Oduran. However, they a popular status symbol for planetary governments for that same reason. Many planets transport visiting dignitaries and heads of state in an Oduran as a not-so-subtle statement about the host's wealth and power.</Description>
+[B]Manufacturer:[b] Ubrikkian Industries[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Luxury landspeeder[BR][B]Operators:[b] The very wealthy; planetary governments
+[P]Ubrikkian Industries is best known for its cargo skiffs and cloud cars, but its line of luxury speeders has become increasingly popular in recent years. A semi-independent subsidiary builds them by hand under the Ubrikkian name, and they are priced as the works of art they are.
+[P]The Oduran takes its name from a famous spacer and explorer, but it is not built for exploring. It is a six-seat speeder as showy as it is luxurious, with greel leather seats, crystalline vertex windscreens, and gold detailing set into genuine onyx tratis wood. Its price means only the extremely rich can own one, which is exactly why planetary governments like it as a status symbol. Many worlds carry visiting dignitaries and heads of state in an Oduran as an obvious display of the host's wealth and power.</Description>
   <Source Page="59">Disciples of Harmony</Source>
   <Custom>DescOnly</Custom>
   <Type>Landspeeder</Type>
@@ -21,5 +22,6 @@ Ubrikkan Industries is mostly known for its cargo skiffs and cloud cars, but its
   <HullTrauma>4</HullTrauma>
   <SystemStrain>6</SystemStrain>
   <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

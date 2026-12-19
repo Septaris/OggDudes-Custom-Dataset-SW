@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ATAPWALKER</Key>
+  <Name>All-Terrain Attack Pod (Collapse of the Republic)</Name>
+  <Description>[H3]All-Terrain Attack Pod (Collapse of the Republic)[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Light armour support, reconnaissance, and artillery walker[BR][B]Operators:[b] Grand Army of the Republic
+[P]The All Terrain Attack Pod (AT-AP) fills several infantry support roles for the Republic, including light armour support, reconnaissance, and artillery. It has a low, wedge-shaped hull carried on two multi-jointed legs mounted far to the rear. A third leg in the centre can be lowered to brace the walker when firing or to steady it on broken ground. Its forward mass driver and ventral heavy repeating blaster use personal scale.</Description>
+  <Type>Walker</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Walker</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>90000</Price>
+  <Rarity>5</Rarity>
+  <Restricted>true</Restricted>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Heavy Mass Driver</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>8</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Forward</Location>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrExtreme</RangeValue>
+      <Range>Extreme</Range>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, two gunners</Crew>
+  <EncumbranceCapacity>12</EncumbranceCapacity>
+  <Silhouette>3</Silhouette>
+  <Speed>2</Speed>
+  <Armor>2</Armor>
+  <HullTrauma>15</HullTrauma>
+  <SystemStrain>10</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Key>LASERMED</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Ventral>true</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Ventral</Location>
+      <Key>VEHBLASTHVYREP</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Medium</SensorRange>
+  <Source Page="68">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

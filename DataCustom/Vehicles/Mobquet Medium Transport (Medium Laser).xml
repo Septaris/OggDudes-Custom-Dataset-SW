@@ -3,15 +3,16 @@
   <Key>MOBQUETTRANS</Key>
   <Name>Mobquet Medium Transport (Medium Laser)</Name>
   <Description>[H3]Mobquet Medium Transport (Medium Laser)[h3]
-
-Manufactured by Mobquet Swoops and Speeders, a company that, as its name suggests, is more known for personal repulsorlift vehicles like the Flare-S, their medium transport is a popular cargo hauler. TaggeCo. does significant business with the Galactic Empire, and so its subsidiary Mobquet managed to get this vessel designated as a medium transport rather than a bulk freighter or heavy cargo hauler, thereby avoiding many of the restrictions normally imposed on a vessel of its size.</Description>
+[B]Manufacturer:[b] Mobquet Swoops and Speeders[BR][B]Role:[b] Medium cargo transport[BR][B]Operators:[b] Cargo haulers
+[P]Mobquet Swoops and Speeders is better known for personal repulsorlift vehicles such as the Flare-S, but its medium transport is a popular cargo hauler. Because its parent company TaggeCo does a great deal of business with the Galactic Empire, Mobquet was able to have the ship classed as a medium transport instead of a bulk freighter or heavy cargo hauler, which spares it many of the restrictions that normally apply to a ship of its size.
+[P][I]This file is the medium laser armament option. See Mobquet Medium Transport (Light Turbolaser) for the other option.[i]</Description>
   <Source Page="57">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Transport</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
-    <Category>Bulk Transport</Category>
+    <Category>Medium Transport</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
   <HP>5</HP>

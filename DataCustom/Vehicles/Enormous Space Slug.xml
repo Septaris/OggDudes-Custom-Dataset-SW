@@ -3,8 +3,11 @@
   <Key>SPACESLUG</Key>
   <Name>Enormous Space Slug</Name>
   <Description>[H3]Enormous Space Slug[h3]
-[P]Space slugs, also known as exogorths, are one of the largest silicon-based life forms in the galaxy. Space slugs dwell in asteroid fields and radiation zones, living on a steady diet of rocks, stellar radiation, mynocks, and the occasional starship. These snakelike creatures are truly enormous. They hide in chewed-out burrows, waiting for unsuspecting prey to fly into their wide-open mouths before swallowing them whole.
-[P]The enormous space slug is presented as a starship profile, but is an independent creature. When rolling for initiative or attacking with its insatiable maw, it rolls a Coordination skill check, counting as having Coordination 3 and Agility 1.</Description>
+[B]Role:[b] Giant space-dwelling creature
+[P]Space slugs, or exogorths, are among the largest silicon-based life forms in the galaxy. They live in asteroid fields and radiation zones, feeding on rock, stellar radiation, mynocks and the occasional starship. These snake-like creatures are truly enormous. They hide in burrows they have chewed out and wait for unwary prey to fly into their wide-open mouths, then swallow it whole.
+[P][B]Independent Creature:[b] The enormous space slug uses a starship profile but acts as an independent creature. When rolling initiative or attacking with its insatiable maw, it makes a Coordination check, counting as having Coordination 3 and Agility 1.
+[P][I]Mynocks often live in the slug's stomach and will start attaching themselves to a swallowed ship.[i]
+[P][B]Consume Ship[b]. Whenever its insatiable maw attacks a starship of silhouette 5 or smaller, that ship's pilot must make a [B]Hard ([DI][DI][DI]) Piloting (Space) check[b] to avoid being swallowed. This check is required even if the attack misses. A swallowed ship suffers 10 hull trauma each day it remains in the stomach.</Description>
   <Source Page="51">Strongholds of Resistance</Source>
   <Custom>DescOnly</Custom>
   <Type>Space-dwelling Creature</Type>
@@ -44,4 +47,7 @@
     <Key>SPACESLUGRULES</Key>
   </BuiltInAttachments>
   <SensorRange>No Sensors</SensorRange>
+  <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="0" available="0" basis="Strongholds of Resistance p51">
+    <hc:Installed attachment="SPACESLUGRULES" hp="0" removable="false" builtIn="true" basis="rules feature, not a customization" />
+  </hc:HardPoints>
 </Vehicle>

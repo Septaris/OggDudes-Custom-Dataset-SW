@@ -2,15 +2,17 @@
 <Vehicle>
   <Key>RHO1LUMULUS</Key>
   <Name>Rho-1 Limulus-Class Courier</Name>
-  <Description>[H3]Kuat Systems Engineering Rho-1 [I]Limulus[i]-Class Courier[h3]
-Kuat Systems Engineering's [I]Limulus[i]-class was a common courier ship used by the Jedi during the final years of the Old Republic. Related to KSE's [I]Delta[i]- and [I]Eta[i]-class starfighters, and sharing many systems with those thips, the [I]Limulus[i]-class is a small, fast, one-position craft designed to move a pilot, and a small cargo through space in safety and comfort. Jedi ambassadors and couriers commonly used them to move between assignments. Sentinels have also made use of them in tracking down lawbreakers and patrolling the outer edges of the galaxy.
-[P]These small vessels cut a striking figure in the spacelanes. They have a broad, half moon-shaped hull reminiscent of a sea creature. They carry little in the way of armor and shields, and mount only a pair of light laser cannons for defense. The cockpit is straight from a [I]Delta[i]-class fighter and sits forward on top of the hull, giving the pilot an excellent view. The flat side of the hull faces aft and is dominated by a pair of powerful KSE L1011.a fusial thrust ion engines that provide immense amounts of thrust, moving the little ship through space at a respectable pace. A long, tapering spar extends aft between the engines, providing stabilization in atmosphere and carrying a sensor suite.
-[P]While these ships were once common, espectially in the Core region, [I]Limulus[i]-class couriers are a rare sight in today's spacelanes. Those few that have survived the decades since the collapse of the Republic and the purge of the Jedi are held together with scavenged parts and wishes, but they still soldier on.</Description>
+  <Description>[H3]Rho-1 Limulus-Class Courier[h3]
+[B]Manufacturer:[b] Kuat Systems Engineering[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Courier[BR][B]Operators:[b] Jedi Order (formerly)
+[P]Kuat Systems Engineering's [I]Limulus[i]-class was a common Jedi courier in the last years of the Old Republic. A cousin of KSE's [I]Delta[i]- and [I]Eta[i]-class starfighters with many systems in common, it is a small, quick one-seater meant to carry its pilot and a modest amount of cargo in safety and comfort. Jedi ambassadors and couriers often used them to travel between assignments, and Sentinels used them to track down lawbreakers and patrol the edges of the galaxy.
+[P]They are striking ships, with a broad half-moon-shaped hull that resembles a sea creature. They have little armour or shielding and only a pair of light laser cannons for defence. The cockpit, taken straight from a [I]Delta[i]-class fighter, sits forward on top of the hull with an excellent view. The flat rear face of the hull is dominated by two powerful KSE L1011.a fusial thrust ion engines that push the little ship along at a good pace, and a long, tapering spar extending aft between them stabilises it in atmosphere and carries a sensor suite.
+[P]Once common, especially in the Core, [I]Limulus[i]-class couriers are now rare. The few that have survived the decades since the fall of the Republic and the Jedi Purge are held together with scavenged parts and hope, but they keep flying.</Description>
   <Source Page="62">Endless Vigil</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Courier</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
+    <Category>Starship</Category>
   </Categories>
   <HP>2</HP>
   <Price>55000</Price>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>HCVWA9</Key>
+  <Name>HCVw A9 Turbo Tank</Name>
+  <Description>[H3]HCVw A9 Turbo Tank[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Armoured troop carrier and cargo hauler[BR][B]Operators:[b] Galactic Empire
+[P]The A9 turbo tank is part of Kuat Drive Yards' successful family of armoured wheeled vehicles. It is smaller and lighter than the A6 Juggernaut and was meant chiefly to carry troops and cargo in support of Juggernauts and other heavy armour, not to fight on the front line. It has fewer weapons and lighter armour than its larger sibling but is faster, and its hull is shaped to deflect fire rather than absorb it.
+[P]It is still huge: a ten-wheeled, slab-sided vehicle with a command deck and a cargo section joined by a flexible, reinforced coupling like that of KDY's AT-AT. The interior can be fitted with fast-deployment jump seats for troops or small cells and holding pens for prisoners. It carries two forward turret blasters against infantry and a rapid-fire dorsal laser cannon turret against aircraft, and it can hold its own against infantry and light vehicles. Its heavy repeating blasters use personal scale, and it can carry up to 125 fully equipped troops depending on configuration.</Description>
+  <Source Page="35">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Armored Fighting Vehicle</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-1</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>4</Armor>
+  <HullTrauma>45</HullTrauma>
+  <SystemStrain>28</SystemStrain>
+  <HP>2</HP>
+  <Price>180000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>true</Restricted>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one vehicle commander, one comms operator, four gunners, four technicians</Crew>
+  <EncumbranceCapacity>200</EncumbranceCapacity>
+  <Passengers>125</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>VEHBLASTHVYREP</Key>
+      <Count>2</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Rapid-Fire Rotary Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>5</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>true</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

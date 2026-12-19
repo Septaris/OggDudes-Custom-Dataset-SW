@@ -1,0 +1,142 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>DEATHSTAR2</Key>
+  <Name>DS-2 Death Star (Under Construction)</Name>
+  <Description>[H3]DS-2 Death Star (Under Construction)[h3]
+[B]Manufacturer:[b] Kuat Drive Yards/Sienar Fleet Systems/Imperial Military Department of Advanced Weapons Research[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Mobile battle station (under construction)[BR][B]Operators:[b] Galactic Empire
+[P]The unfinished second Death Star is protected by a planetary-scale shield projected from Endor, and in this state it cannot move under its own power. Its nominal cost runs into the trillions and its rarity is unique. The printed station is silhouette 21 and Massive 8.
+[P][B]Fire arcs and weapons[b] — Apart from the superlaser, the book gives the weapons no fire arcs and suggests the GM pick one or two banks to target an incoming ship. OggDude's uses representative counts for the weapon banks. The full complement is: 10,000 heavy turbolaser batteries; 10,000 turret-mounted twin light turbolaser batteries; 3,500 battleship ion cannon batteries; 7,500 turret-mounted twin medium ion cannon batteries; 7,000 turret-mounted light ion cannons; 13,000 turret-mounted point defence concussion missile launchers; 32,000 turret-mounted twin heavy laser cannons; 33,500 turret-mounted quad laser cannons; 440 heavy tractor beam emitters.
+[P][I]See also the DS-1 Death Star.[i]
+[P][B]Shield Generator[b] — The shield envelops the station and prevents ships, objects, and projectiles from reaching it. A ship hitting the barrier suffers a major collision with +50 on the result; the Death Star is unaffected. A character engaged with the controls on Endor can turn the shield on or off as a maneuver.
+[P][B]Superlaser[b] — Its damage is handled narratively; it can destroy planets.</Description>
+  <Source Page="129">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Mobile Battle Station</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>21</Silhouette>
+  <Armor>20</Armor>
+  <HullTrauma>800</HullTrauma>
+  <SystemStrain>450</SystemStrain>
+  <HP>0</HP>
+  <Consumables>One year</Consumables>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srExtreme</SensorRangeValue>
+  <Crew>1,200,000 officers, pilots, and enlisted crew</Crew>
+  <EncumbranceCapacity>100000</EncumbranceCapacity>
+  <Passengers>640000</Passengers>
+  <Massive>8</Massive>
+  <StarFighters>4,200 starfighters, 2,400 shuttles, 200 AT-series walkers, and 75 landing craft</StarFighters>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Key>SUPERLASER</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Key>TURBOHVY</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Key>IONBATT</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>IONMED</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Turret>true</Turret>
+      <Key>IONLT</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Turret>true</Turret>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Turret>true</Turret>
+      <Key>LASERQUAD</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs />
+      <Key>TRACTHVY</Key>
+      <Count>100</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Point Defense Concussion Missile Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs />
+        <Turret>true</Turret>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>100</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

@@ -3,13 +3,13 @@
   <Key>STARLIGHTLTFREIGHTER</Key>
   <Name>Starlight-Class Light Freighter</Name>
   <Description>[H3]Starlight-Class Light Freighter[h3]
-
-A joint venture of the venerable Rendili StarDrive and Surron StarTech, the Starlight-class light freighter is a hybrid of human and Surronian design and technology. Renowned for their innovative starship designs, the insectoid inhabitants of Surron lacked the business and marketing savvy to make much of an impact on galactic markets, and a partnership with Rendili seemed mutually beneficial. From early on, major differences in design philosophies marred the project, ensuring that the Starlight was the first and last vessel produced by the Rendili-Surron union.
-
-[P]Nonetheless, the final production version of the Starlight-class is a unique freighter that has seen some limited success. A large forward-swept wing with a Corellian-inspired cockpit and cylindrical hull on the starboard side, the Starlight-class light freighter is virtually impossible to mistake for any other ship traveling the space lanes. A sophisticated repulsorlift loading platform makes the freighter incredibly quick and efficient at loading and unloading cargo. While possessing a spacious cargo hold, the substandard Materials used by Rendili to cut costs resulted in a fairly weak frame, limiting the weight of goods the freighter can safely carry. In spite of its shortcomings, the Starlight-class has found a niche among free traders and smugglers.</Description>
+[B]Manufacturer:[b] Rendili StarDrive and Surron StarTech[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Free traders, smugglers
+[P]The Starlight-class light freighter was a joint venture between the long-established Rendili StarDrive and Surron StarTech, mixing human and Surronian design and technology. The insectoid Surronians are known for innovative ship designs but lacked the business and marketing skill to make much impact on galactic markets, so a partnership with Rendili seemed to benefit both. From the start, though, deep differences in design philosophy plagued the project, and the Starlight was the first and last ship the partnership produced.
+[P]Even so, the final production model is a distinctive freighter that has had some limited success. With a large forward-swept wing, a Corellian-style cockpit and a cylindrical hull on the starboard side, it is almost impossible to mistake for anything else. An advanced repulsorlift loading platform makes loading and unloading very quick and efficient.
+[P]Its hold is spacious, but the cheap materials Rendili used to cut costs gave it a fairly weak frame, which limits how much weight it can safely carry. Despite its shortcomings, the Starlight has found a niche among free traders and smugglers.</Description>
   <Source Page="56">Fly Casual</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Light Freighter</Type>
+  <Custom>CustomItem</Custom>
+  <Type>Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>

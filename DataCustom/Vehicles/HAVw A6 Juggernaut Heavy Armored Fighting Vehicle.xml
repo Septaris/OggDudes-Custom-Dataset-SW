@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>HAVWA6</Key>
+  <Name>HAVw A6 Juggernaut Heavy Armored Fighting Vehicle</Name>
+  <Description>[H3]HAVw A6 Juggernaut Heavy Armored Fighting Vehicle[h3]
+[B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Clone Wars[BR][B]Role:[b] Heavy troop carrier and main battle tank[BR][B]Operators:[b] Grand Army of the Republic
+[P]Kuat Drive Yards' HAVw A6 Juggernaut is a huge ten-wheeled heavy assault vehicle that the Grand Army of the Republic uses as both a troop carrier and a main battle tank. At twice the size of an AT-TE, it ranks among the largest land vehicles KDY has ever produced. Its boxy hull is covered in sloped thermal superconducting armour that spreads the heat and energy of incoming fire over a wide area. A high-output reactor drives an all-wheel-drive system that can send power to each wheel as needed, and each wheel is independently mounted and suspended.
+[P]The interior can carry up to a company of fully equipped troops in jump seats on two decks. The forward command deck has stations for the driver, co-driver, commander, navigator, engineer, comms operator, and two forward gunners. Behind it is a small trauma bay staffed by a medic or medical droid. An observation pod can be raised on a mast above the command deck, and a bunker at the rear holds a backup command deck and the remaining gunnery stations. The A6 carries a wide range of energy weapons and ordnance launchers.
+[P][B]Anti-Personnel Ordnance[b]. The flex ordnance launchers can fire any standard grenade. After each combat encounter or if the launchers run out of ammunition, replenish them from the onboard magazines with an [B]Easy ([DI]) Gunnery check[b].</Description>
+  <Type>Armored Fighting Vehicle</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+    <Category>Wheeled Vehicle</Category>
+  </Categories>
+  <HP>3</HP>
+  <Price>180000</Price>
+  <Rarity>7</Rarity>
+  <Restricted>true</Restricted>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>[B]Anti-Personnel Ordnance[b] — The two launchers can fire any standard grenade. When they run dry or after each encounter, replenish them from the vehicle's magazines with an [B]Easy ([DI]) Gunnery check[b].</MiscDesc>
+    </Mod>
+  </BaseMods>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Rapid-Fire Rotary Laser Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>7</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>AUTOFIRE</Key>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>true</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Anti-Personnel Flex Ordnance Launcher</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>6</Damage>
+      <Crit>3</Crit>
+      <Scale>wsPersonal</Scale>
+      <Qualities>
+        <Quality>
+          <Key>BLAST</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>4</Count>
+        </Quality>
+        <Quality>
+          <Key>GUIDED</Key>
+          <Count>2</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Hull</Location>
+        <Retractable>true</Retractable>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>false</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>2</VehicleWeaponCount>
+      <RangeValue>wrShort</RangeValue>
+      <Range>Short</Range>
+    </WeaponModifier>
+    <WeaponModifier>
+      <UnarmedName>Light Blaster Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>4</Damage>
+      <Crit>4</Crit>
+      <Scale>wsPlanetary</Scale>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <FiringArcs>
+          <Fore>true</Fore>
+        </FiringArcs>
+        <Location>Forward</Location>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrClose</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one engineer, one commander, one navigator, one comms operator, six technicians, eight gunners</Crew>
+  <EncumbranceCapacity>200</EncumbranceCapacity>
+  <Passengers>300</Passengers>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-1</Handling>
+  <Armor>5</Armor>
+  <HullTrauma>55</HullTrauma>
+  <SystemStrain>50</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
+        <Ventral>false</Ventral>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Dorsal</Location>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>LASERMED</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>LASERMED</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Short</SensorRange>
+  <Source Page="67">Collapse of the Republic</Source>
+  <Custom>CustomItem</Custom>
+</Vehicle>

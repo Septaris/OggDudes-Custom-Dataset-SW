@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TX130TANKBEAM</Key>
+  <Name>TX-130 Saber-Class Fighter Tank (KB-50A Beam Cannon)</Name>
+  <Description>[H3]TX-130 Saber-Class Fighter Tank (KB-50A Beam Cannon)[h3]
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Fighter tank[BR][B]Operators:[b] Grand Army of the Republic (formerly), Imperial Army, Rebel cells, mercenary companies
+[P]The TX-130 is a light, fast-striking repulsortank that the Grand Army of the Republic first fielded as an anti-infantry and escort tank. Rothana Heavy Engineering built it for the GAR to give fire support to infantry and to take on light enemy armour. It is very quick and nimble for an armoured vehicle, and was sometimes compared to the Delta-7 [I]Aethersprite[i] for the way it could get into a fight, hit hard and get out unharmed. GAR and Jedi commanders used these small tanks to great effect in the Clone Wars, and more than one clone unit was saved by a squadron arriving in time.
+[P]Its weapons are a flexible mix of energy weapons and ordnance launchers. The main armament is a pair of fire-linked heavy laser cannons fixed to the hull; they fire forward only, but the tank's agility makes it easy to bring them to bear. A smaller turret on top carries either a twin medium laser cannon or a Taim &amp; Bak beam cannon, and each sponson has a rapid-fire ordnance launcher for use against armour and fortifications. Light ablative armour shrugs off most lighter anti-vehicle weapons, and it has a quick-cycling shield generator.
+[P]Its speed and firepower made it very popular with tank crews and clone troopers during the war. Many are still in service with the Imperial Army, various Rebel cells and some mercenary companies. Rebel commanders prize TX-130s, as they do many old GAR fighting vehicles, and the Alliance never stops trying to acquire more working tanks and salvageable hulls.
+[P][B]Taim &amp; Bak KB-50A Beam Cannon:[b] Some [I]Sabers[i] carry a beam cannon turret instead of the standard twin medium laser cannon. A beam cannon is a laser tuned for high output and long dwell time: it fires a continuous beam for about three seconds, then needs a few seconds to recharge. It hits very hard, cuts through light and medium armour easily and tends to set its targets alight. [I]Sabers[i] with the KB-50A take heavy support roles, covering more lightly armed [I]Saber[i] platoons and infantry squads during advances and assaults. The turret-mounted KB-50A fires in all arcs at Medium range with Damage 7 and Critical 3. It has Breach 2, Burn 2, Slow-Firing 2 and Vicious 1.
+[P][I]This configuration mounts the KB-50A turret in place of the twin medium laser cannon. See also the standard TX-130 Saber-class Fighter Tank.[i]
+</Description>
+  <Source Page="54">Knights of Fate</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Repulsor Tank</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <HP>2</HP>
+  <Price>85000</Price>
+  <Rarity>6</Rarity>
+  <Restricted>true</Restricted>
+  <MaxAltitude>10 meters</MaxAltitude>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one gunner, one vehicle commander, one astromech droid (optional)</Crew>
+  <EncumbranceCapacity>20</EncumbranceCapacity>
+  <Passengers>2</Passengers>
+  <Silhouette>3</Silhouette>
+  <Speed>4</Speed>
+  <Handling>1</Handling>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>2</Armor>
+  <HullTrauma>20</HullTrauma>
+  <SystemStrain>17</SystemStrain>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Hull</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>LASERHVY</Key>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Sponson</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+        <Quality>
+          <Key>LIMITEDAMMO</Key>
+          <Count>6</Count>
+        </Quality>
+      </Qualities>
+      <Key>CML</Key>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <SensorRange>Medium</SensorRange>
+  <WeaponModifiers>
+    <WeaponModifier>
+      <UnarmedName>Taim &amp; Bak KB-50A Beam Cannon</UnarmedName>
+      <SkillKey>GUNN</SkillKey>
+      <Damage>7</Damage>
+      <Crit>3</Crit>
+      <Qualities>
+        <Quality>
+          <Key>BREACH</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>BURN</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>SLOWFIRING</Key>
+          <Count>2</Count>
+        </Quality>
+        <Quality>
+          <Key>VICIOUS</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <VehicleWeaponProperties>
+        <Location>Dorsal</Location>
+        <Turret>true</Turret>
+        <FiringArcs>
+          <Fore>true</Fore>
+          <Aft>true</Aft>
+          <Port>true</Port>
+          <Starboard>true</Starboard>
+          <Dorsal>true</Dorsal>
+          <Ventral>false</Ventral>
+        </FiringArcs>
+      </VehicleWeaponProperties>
+      <VehicleWeaponCount>1</VehicleWeaponCount>
+      <RangeValue>wrMedium</RangeValue>
+    </WeaponModifier>
+  </WeaponModifiers>
+</Vehicle>

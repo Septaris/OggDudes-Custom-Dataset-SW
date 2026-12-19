@@ -1,18 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>XIYTIAR</Key>
-  <Name>Xiytiar-class Heavy Transport</Name>
-  <Description>
-    [H3]Xiytiar-class Heavy Transport[h3]
-
-Known primarily as a manufacturer of military starships and fighters, their most famous being the titanic Bulwark I-class heavy warships, TransGalMeg also produces a line of well-made and well-respected unarmed transport vessels. Perhaps the most popular of this small line of transports is the massive, lumbering Xiytiar-class heavy transport. Relatively new and uncommon, the Xiytiar-class ships are sturdy, cavernous cargo haulers equipped with the very latest in navigation, hyperdrive, and load-management systems.
-
-[P]Roughly the same size as Mobquet's Mb-C1 class of heavy transports, these haulers are among the quickest ships of their type both in realspace and hyperspace. Due to their size, high crew requirements, and the cost of maintaining these mammoth vessels, the Xiytiar-class ships are not particularly well suited for small private commercial concerns or smuggling operations. They are, however, gaining acceptance among larger, more established transport and trade companies that can absorb their operating costs and use their speed and hauling capacity to their fullest extent.
-
-[P]The ship itself is shaped rather like a piece of sporting equipment, with a large, bulbous forward section connected to the aft engine and engineering section by a thin, cylindrical midships section. The forward section houses the command deck, the crew quarters, a
-few passenger berths, and the cargo holds. The holds are efficiently and intelligently laid out and are managed by a sophisticated lading system that tracks and inventories cargoes.
-
-[P]The midships section is largely machine spaces, sensor arrays, kilometers of cable, and a cramped walkway connecting the forward and aft sections. The engine and engineering section contains the majority of the power-generation and drive systems, along with the main computer bus and the shield generators. While these ships are highly mission focused with not much room for aftermarket modifications, particularly ingenious operators can squeeze a few weapons into the hull for defensive purposes or lay a little more armor over the midships section should they feel the need.</Description>
+  <Name>Xiytiar-Class Heavy Transport</Name>
+  <Description>[H3]Xiytiar-Class Heavy Transport[h3]
+[B]Manufacturer:[b] TransGalMeg Industries[BR][B]Role:[b] Heavy transport[BR][B]Operators:[b] Large transport and trade companies
+[P]TransGalMeg is best known for military starships and fighters, most famously the huge Bulwark I-class battleships, but it also builds a small line of well-made, well-regarded unarmed transports. The most popular is the massive, slow-looking Xiytiar-class heavy transport. These fairly new and uncommon ships are sturdy, cavernous haulers with the latest navigation, hyperdrive and load-management systems.
+[P]About the same size as Mobquet's Mb-C1 heavy transports, they are among the fastest ships of their type in both realspace and hyperspace. Their size, large crew requirements and running costs make them poorly suited to small private operators or smugglers, but larger, established transport and trade companies that can absorb the costs are increasingly using them to take full advantage of their speed and capacity.
+[P]The ship is shaped rather like a piece of sports equipment, with a large rounded forward section joined to the rear engine and engineering section by a thin cylindrical midsection. The forward section holds the command deck, crew quarters, a few passenger berths and the cargo holds, which are sensibly laid out and run by an advanced lading system that tracks and inventories the cargo.
+[P]The midsection is mostly machinery, sensor arrays, kilometres of cable and a cramped walkway linking the two ends. The engine section holds most of the power and drive systems, the main computer bus and the shield generators. These ships are built for one job and leave little room for aftermarket changes, but clever operators can squeeze a few defensive weapons into the hull or add armour over the midsection if they feel the need.</Description>
   <Source Page="63">Enter the Unknown</Source>
   <Custom>DescOnly</Custom>
   <Type>Transport</Type>

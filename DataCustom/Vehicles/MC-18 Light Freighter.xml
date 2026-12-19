@@ -3,20 +3,21 @@
   <Key>MC18FREIGHT</Key>
   <Name>MC-18 Light Freighter</Name>
   <Description>[H3]MC-18 Light Freighter[h3]
-
-Mon Calamari Shipyards is one of the few manufacturers in the galaxy openly supporting the Rebellion, and many of the most advanced Rebel ships are produced by the skilled artisans working there. Most such vessels are warships, including the devastating MC80 star cruisers—mainstays of the rare Rebel fleet engagement. However, the Mon Calamari take pride in producing a wide range of starships to fulfill needs beyond warfare. The MC-18 light freighter is one such ship. Earlier runs of the vessel were sold to the civilian market, but the ship has become so closely associated with the Rebel Alliance that flying one is, in the eyes of the Empire, essentially a declaration of Rebel allegiance.
-
-[P]Like all Mon Calamari ships, the MC-18 design is not uniform from ship to ship. However, the ships share common traits, such as a wedge-shaped hull dotted with bulbous emplacement pods, crucial systems, redundant shield generators for increased protection, and protective seals and shielding adaptations allowing the vessel to function underwater at depths of up to 1,000 meters.</Description>
-  <Source Page="62">Desperate Allies</Source>
+[B]Manufacturer:[b] Mon Calamari Shipyards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Rebel Alliance, civilian owners
+[P]Few shipbuilders openly back the Rebellion, but Mon Calamari Shipyards does, and its skilled craftspeople produce many of the Rebels' most advanced ships. Most are warships, including the MC80 star cruisers that anchor the Rebellion's rare fleet battles, but the Mon Calamari take pride in building a wide range of ships for more than war.
+[P]The MC-18 light freighter is one of these. Early production runs were sold on the civilian market, but the ship has become so closely tied to the Rebel Alliance that, in the Empire's eyes, flying one is practically a declaration of Rebel loyalty.
+[P]As with all Mon Calamari ships, no two MC-18s are quite alike, but they share common features: a wedge-shaped hull dotted with bulbous emplacement pods, redundant shield generators for extra protection, and seals and shielding that let it operate underwater at depths of up to 1,000 meters.
+[P][B]Custom Construction:[b] When you acquire an MC-18, choose one attachment that requires one hard point. It is installed at no extra cost, cannot be removed, and does not count against the ship's two hard points.</Description>
+  <Source Page="62-63">Desperate Allies</Source>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Light Freighter</Type>
   <Categories>
     <Category>Starship</Category>
     <Category>Non-Fighter Starship</Category>
   </Categories>
   <Encumbrance>0</Encumbrance>
-  <HP>3</HP>
+  <HP>2</HP>
   <Price>140000</Price>
   <Rarity>6</Rarity>
   <Restricted>false</Restricted>
@@ -52,7 +53,7 @@ Mon Calamari Shipyards is one of the few manufacturers in the galaxy openly supp
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
-        <Dorsal>false</Dorsal>
+        <Dorsal>true</Dorsal>
         <Ventral>false</Ventral>
       </FiringArcs>
       <Turret>true</Turret>

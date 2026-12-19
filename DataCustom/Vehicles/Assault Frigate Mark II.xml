@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ASSAULTFRIGATEII</Key>
+  <Name>Assault Frigate Mark II</Name>
+  <Description>[H3]Assault Frigate Mark II[h3]
+[B]Manufacturer:[b] Rendili StarDrive (Rebel conversion)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Assault frigate[BR][B]Operators:[b] Rebel Alliance
+[P]Early on, the Rebel Alliance strengthened its fleet by refitting old Republic-era warships such as Dreadnought-class cruisers. The changes greatly reduced the crew needed and improved speed and manoeuvrability while keeping the Dreadnought's heavy armament. The result is a series of capital ships that can outmanoeuvre Star Destroyers and even threaten them two or three to one.
+[P]The Mk II looks very little like the Dreadnought it came from. Much of the original structure was changed or removed to improve speed and handling, which made it less able to absorb damage, so a powerful shield system was added to compensate. Besides internal hangars for shuttles, boats, and speeders, it has a dorsal mount for an assault shuttle or freighter used by away teams and boarding parties. Its large turbolaser batteries let it fight capital ships well above its size, much like the Rebellion itself, and it is becoming a mainstay of Alliance operations.</Description>
+  <Source Page="107">Starships and Speeders</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Frigate</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+    <Category>Capital Ship</Category>
+  </Categories>
+  <Silhouette>7</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-1</Handling>
+  <DefFore>4</DefFore>
+  <DefPort>3</DefPort>
+  <DefStarboard>3</DefStarboard>
+  <DefAft>2</DefAft>
+  <Armor>5</Armor>
+  <HullTrauma>84</HullTrauma>
+  <SystemStrain>42</SystemStrain>
+  <HP>2</HP>
+  <Price>12250000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>One and a half years</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srMedium</SensorRangeValue>
+  <Crew>4,820 officers and enlisted crew</Crew>
+  <EncumbranceCapacity>5800</EncumbranceCapacity>
+  <Passengers>100</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOMED</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOMED</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>1</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOMED</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Port>true</Port>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Aft>true</Aft>
+      </FiringArcs>
+      <Location>Aft</Location>
+      <Qualities>
+        <Quality>
+          <Key>LINKED</Key>
+          <Count>3</Count>
+        </Quality>
+      </Qualities>
+      <Key>TURBOLT</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Port>true</Port>
+      </FiringArcs>
+      <Location>Port</Location>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Location>Starboard</Location>
+      <Key>LASERHVY</Key>
+      <Count>5</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <Massive>1</Massive>
+  <StarFighters>Three starfighters or one shuttle or landing craft, plus assorted landspeeders, small shuttles, and ship's boats</StarFighters>
+</Vehicle>

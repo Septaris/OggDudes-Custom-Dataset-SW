@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>ORDRADAMALANDSPEEDER</Key>
+  <Name>Ord Radama Landspeeder</Name>
+  <Description>[H3]Ord Radama Landspeeder[h3]
+[B]Manufacturer:[b] Various manufacturers[BR][B]Role:[b] Civilian landspeeder[BR][B]Operators:[b] Residents of Ord Radama
+[P]This unarmed civilian landspeeder represents the small vehicles used on Ord Radama for recreation and for carrying cargo and passengers.
+[P][I]Capacity varies by model from 10 to 30 encumbrance and one to six passengers. The listed capacities are the upper ends of those ranges.[i]</Description>
+  <Source Page="86-87">Onslaught at Arda I</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Landspeeder</Type>
+  <Categories>
+    <Category>Land Vehicle</Category>
+  </Categories>
+  <Silhouette>2</Silhouette>
+  <Speed>2</Speed>
+  <Handling>-1</Handling>
+  <HullTrauma>5</HullTrauma>
+  <SystemStrain>5</SystemStrain>
+  <HP>1</HP>
+  <Price>10000</Price>
+  <Rarity>2</Rarity>
+  <MaxAltitude>1 meter</MaxAltitude>
+  <SinglePilot>true</SinglePilot>
+  <SensorRangeValue>srNone</SensorRangeValue>
+  <Crew>One pilot</Crew>
+  <EncumbranceCapacity>30</EncumbranceCapacity>
+  <Passengers>6</Passengers>
+</Vehicle>

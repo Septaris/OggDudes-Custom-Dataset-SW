@@ -3,13 +3,13 @@
   <Key>YT1760</Key>
   <Name>YT-1760 Small Transport</Name>
   <Description>[H3]YT-1760 Small Transport[h3]
-
-Released roughly thirty years before the Battle of Yavin, the VT 1760 is a small, fast, and agile light freighter in the vein of the older HWK-series. CEC's designers packed the new vessel with more powerful engines, upgraded maneuvering thrusters, and a sophisticated avionics package. Unfortunately, in their zeal, the 1760's designers went a little too far with their upgrades and produced a ship that, while fast and agile, was also high-maintenance, difficult to fly, fragile, and had a vastly reduced cargo capacity.
-
-[P]Never a company to let a few niggling problems hold them back, CEC put the YT-1760 into production despite its obvious shortcomings and poor focus testing. Initially, sales were quite robust. Its speed and small size attracted many small time shipping concerns and budget-minded planetary governments who used it as a courier, VIP shuttle, or for transporting small, delicate cargoes. Eventually, however, many owners discovered that the amount of time and money needed to keep the fragile little ship in space was more than the ship itself was worth, and sales dropped off dramatically. The introduction of the YT-1300 sounded the death knell for the 1760, and within five years, production of the 1760 was shut down.</Description>
-  <Source Page="58">Age of Rebellion Beta Rulebook</Source>
-  <Custom>DescOnly</Custom>
-  <Type>Freighter</Type>
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Old Republic[BR][B]Role:[b] Small transport[BR][B]Operators:[b] Small shipping firms, planetary governments
+[P]The YT-1760 came out roughly thirty years before the Battle of Yavin: a compact, quick and nimble light freighter that follows the pattern of the older HWK line. CEC's designers packed it with stronger engines, upgraded manoeuvring thrusters and an advanced avionics package, but in their enthusiasm they went too far, producing a ship that was fast and agile but also high-maintenance, hard to fly, fragile and short on cargo space.
+[P]Never one to let a few problems stop it, CEC put the YT-1760 into production anyway, despite its obvious flaws and poor test results. Sales were strong at first. Small shipping companies and planetary governments on tight budgets liked its speed and size, and put it to work as a courier, a VIP shuttle or a carrier for small, fragile loads.
+[P]Eventually many owners found that keeping the fragile little ship flying cost more time and money than it was worth, and sales fell sharply. The arrival of the YT-1300 finished it off, and production ended within five years.</Description>
+  <Source Page="58">Far Horizons</Source>
+  <Custom>CustomItem</Custom>
+  <Type>Small Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
     <Category>Starship</Category>

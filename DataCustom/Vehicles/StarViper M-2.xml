@@ -3,23 +3,12 @@
   <Key>STARVIPERM2</Key>
   <Name>StarViper M-2</Name>
   <Description>[H3]StarViper M-2[h3]
-The StarViper M-2 is an aftermarket modification
-of the infamous MandalMotors space superiority
-starfighter. It possesses a distinctive profile, with
-four wings radiating from a central cockpit like the
-fins of a beautiful yet deadly ocean creature. Two
-“arms” extend from the cockpit, each holding a pair of
-weapons. The arms can swing forward and backward,
-enhancing targeting capability and even allowing the
-pilot to fire behind the ship.
-[P]The M-2 modification boasts improved versatility at
-the expense of raw killing power. The heavy laser cannons have been reduced in potency to save power for
-the StarViper’s boosted shields, while still leaving the
-craft with a potent punch. More importantly, the proton torpedo launchers have been replaced with a pair
-of ion cannons, making the fighter popular among
-pirates and criminal consortiums.</Description>
+[B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Space superiority starfighter (aftermarket variant)[BR][B]Operators:[b] Pirates, criminal consortiums
+[P]The StarViper M-2 is an aftermarket modification of MandalMotors' notorious space superiority fighter. It has a distinctive profile, with four wings spreading from a central cockpit like the fins of a beautiful but deadly sea creature. Two arms reach out from the cockpit, and each carries two weapons. The arms can swing forward and back, which helps with targeting and even lets the pilot fire behind the ship.
+[P]The M-2 gives up some raw killing power for versatility. The heavy laser cannons have been turned down to save power for stronger shields, though they still hit hard. The bigger change is that two ion cannons take the place of the proton torpedo launchers, a swap that has won the fighter many fans among pirates and criminal consortiums.
+[P][B]Maneuvering Mode[b]. As a maneuver, the pilot may switch into or out of maneuvering mode. While in this mode, increase Speed and Handling by 1. Its arm-mounted light laser cannons can fire only Forward.</Description>
   <Source Page="81">Mask of the Pirate Queen</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>
@@ -31,7 +20,7 @@ pirates and criminal consortiums.</Description>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <NaviComputer>true</NaviComputer>
-  <SensorRangeValue>srNone</SensorRangeValue>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <Crew>One pilot</Crew>
   <EncumbranceCapacity>12</EncumbranceCapacity>
   <Passengers>0</Passengers>
@@ -73,9 +62,9 @@ pirates and criminal consortiums.</Description>
       </FiringArcs>
       <Location>Forward</Location>
       <Key>IONLT</Key>
-      <Count>1</Count>
+      <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
-  <SensorRange>No Sensors</SensorRange>
+  <SensorRange>Close</SensorRange>
 </Vehicle>

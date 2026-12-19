@@ -2,12 +2,13 @@
 <Vehicle>
   <Key>ZEPHYRG</Key>
   <Name>Zephyr-G Swoop</Name>
-  <Description>
-    [H3]Zephyr-G Swoop[h3]
-
-First produced by Mobquet in the decades leading up to the Clone Wars, the Zephyr-G is a relative oddity among swoops. Unlike most other swoops, the Zephyr-G was built for endurance rather than raw speed. While it was initially designed for racing, it was specialized for endurance racing in harsh conditions, where survivability and maneuverability are more important than straight-line speed. The Zephyr-G was built to last, with a sturdy frame and an engine designed to work hard for long periods of time in harsh conditions. In their stock configurations, they are equipped with special filters to keep sand and debris out of the engine and control surfaces, protective scuff plates that cover important equipment that is closest to the ground, and a number of other features to increase durability and efficiency. A surprisingly positive side effect of the Zephyr-G's construction is that all of the equipment and design elements that go into making it a great endurance racer also make it a phenomenal and rugged personal transport among the wilder worlds of the Outer Rim.</Description>
+  <Description>[H3]Zephyr-G Swoop[h3]
+[B]Manufacturer:[b] Mobquet Swoops and Speeders[BR][B]Era:[b] Old Republic to Galactic Civil War[BR][B]Role:[b] Endurance swoop[BR][B]Operators:[b] Endurance racers, Outer Rim riders
+[P]First built by Mobquet in the decades before the Clone Wars, the Zephyr-G is something of an oddity among swoops because it was built for endurance rather than raw speed. It was designed for racing, but specifically for endurance races in harsh conditions, where staying alive and manoeuvring well matter more than straight-line speed.
+[P]It is made to endure, with a strong frame and an engine meant to run hard for long stretches in harsh conditions. Even stock models have dedicated filters that keep sand and grit out of the engine and control surfaces, scuff plates guarding the parts nearest the ground, and other touches that make it tougher and more efficient.
+[P]As a welcome side effect, everything that makes it a great endurance racer also makes it an excellent, rugged personal transport on the wilder worlds of the Outer Rim.</Description>
   <Source Page="59">Enter the Unknown</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Swoop</Type>
   <Categories>
     <Category>Land Vehicle</Category>
@@ -39,4 +40,7 @@ First produced by Mobquet in the decades leading up to the Clone Wars, the Zephy
   <Starship>false</Starship>
   <SinglePilot>true</SinglePilot>
   <VehicleWeapons />
+  <Sources>
+    <Source Page="90">Onslaught at Arda I</Source>
+  </Sources>
 </Vehicle>

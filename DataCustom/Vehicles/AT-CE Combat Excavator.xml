@@ -3,9 +3,10 @@
   <Key>ATCE</Key>
   <Name>AT-CE Combat Excavator</Name>
   <Description>[H3]AT-CE Combat Excavator[h3]
-The AT-CE combat excavator is another in Rothana Heavy Engineering's versatile walker series. Like its cousin the AT-EST exploration walker, the AT-CE is a low-slung, six-legged walker. Designed for use in construction and excavation, the AT-CE is a sturdy machine that performs exceedingly well in the rough-and-tumble conditions of a construction site. Its legs are heavily articulated and equipped with broad, four-toed feet for maximum stability. A forward, open-air tandem cockpit holds a pilot and a systems operator.
-[P]While the AT-CE is not designed to fight, as a combat engineering vehicle it has a number of defense systems. The sturdy frame is covered in remarkably heavy armor-ostensibly for deflecting falling debris, collisions. and explosions-that can easily turn a blaster bolt. It has only a single actual weapon system, a pintle-mounted heavy repeating blaster that can be fired by the systems operator to defend the walker from infantry and light vehicles.
-[P]The AT-CE has a wide variety of equipment. A pair of low-output light tractor beam emitters allows the crew to pick up and move equipment or lift items or building material into the air. A long, multi-jointed, hydraulic arm mounted to the back is equipped with a deep excavating bucket for digging holes and trenches. An articulated blade mounted to the front of the walker allows it to push soil and debris around, smooth out surfaces, and breach obstacles. The AT-CE also has a powerful beamdrill on a long, turret-mounted hydraulic arm in the center of its back that can drill through even the sturdiest, densest materials. In a pinch, a competent crew can use these tools as weapons to inflict shocking damage on troops, vehicles, and materiel.</Description>
+[B]Manufacturer:[b] Rothana Heavy Engineering[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Combat engineering walker[BR][B]Operators:[b] Combat engineering units
+[P]The AT-CE combat excavator is another of Rothana Heavy Engineering's versatile walkers. Like its cousin the AT-EST, it is a low-slung, six-legged walker. Built for construction and excavation, it is sturdy and copes very well with the rough conditions of a building site. Its legs are heavily jointed and have broad four-toed feet for stability. An open tandem cockpit at the front holds a pilot and a systems operator.
+[P]It is not designed to fight, but as a combat engineering vehicle it has some defences. Its strong frame is covered in very heavy armour, officially to deflect falling debris, collisions and explosions, that easily stops a blaster bolt. Its only real weapon is a pintle-mounted heavy repeating blaster the systems operator can use against infantry and light vehicles.
+[P]It carries a wide range of equipment. Two low-output light tractor beams let the crew pick up and move equipment or lift building materials. A long, multi-jointed hydraulic arm at the back carries a deep excavating bucket for digging holes and trenches, and an articulated blade at the front pushes soil and debris, levels ground and breaks through obstacles. A powerful beamdrill on a long turret-mounted arm in the middle of its back can bore through the toughest, densest materials. In an emergency, a capable crew can turn these tools on troops, vehicles and equipment with shocking effect.</Description>
   <Source Page="56">Fully Operational</Source>
   <Custom>CustomItem</Custom>
   <Type>Walker</Type>
@@ -84,6 +85,7 @@ The AT-CE combat excavator is another in Rothana Heavy Engineering's versatile w
           <Aft>true</Aft>
           <Port>true</Port>
           <Starboard>true</Starboard>
+          <Dorsal>true</Dorsal>
         </FiringArcs>
       </VehicleWeaponProperties>
       <VehicleWeaponCount>1</VehicleWeaponCount>
@@ -107,6 +109,7 @@ The AT-CE combat excavator is another in Rothana Heavy Engineering's versatile w
         <Aft>true</Aft>
         <Port>true</Port>
         <Starboard>true</Starboard>
+        <Dorsal>true</Dorsal>
       </FiringArcs>
       <Location>Dorsal</Location>
       <Key>VEHBLASTHVYREP</Key>
@@ -123,5 +126,6 @@ The AT-CE combat excavator is another in Rothana Heavy Engineering's versatile w
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
+  <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
 </Vehicle>

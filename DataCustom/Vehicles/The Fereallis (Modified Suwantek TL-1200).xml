@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>FEREALLIS</Key>
+  <Name>The Fereallis (Modified Suwantek TL-1200)</Name>
+  <Description>[H3]The Fereallis (Modified Suwantek TL-1200)[h3]
+[B]Manufacturer:[b] Suwantek Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Pirate transport[BR][B]Operators:[b] Captain Gideon's pirates
+[P]The Fereallis is a modified Suwantek TL-1200 transport that Captain Gideon and his pirates use to ambush ships in Hutt Space. Besides its eight regular passengers, its cargo holds can take up to 100 people.</Description>
+  <Source Page="125">Lords of Nal Hutta</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Freighter</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>5</Silhouette>
+  <Speed>3</Speed>
+  <Handling>-3</Handling>
+  <DefFore>1</DefFore>
+  <DefPort>1</DefPort>
+  <DefStarboard>1</DefStarboard>
+  <DefAft>1</DefAft>
+  <Armor>3</Armor>
+  <HullTrauma>23</HullTrauma>
+  <SystemStrain>16</SystemStrain>
+  <HP>2</HP>
+  <Price>120400</Price>
+  <Rarity>6</Rarity>
+  <Consumables>Three months</Consumables>
+  <HyperdrivePrimary>1</HyperdrivePrimary>
+  <HyperdriveBackup>12</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot, one engineer, three crew</Crew>
+  <EncumbranceCapacity>600</EncumbranceCapacity>
+  <Passengers>8</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Port>true</Port>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Port</Location>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+        <Aft>true</Aft>
+        <Starboard>true</Starboard>
+      </FiringArcs>
+      <Turret>true</Turret>
+      <Location>Starboard</Location>
+      <Key>LASERMED</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+  <BaseMods>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>[B]Advanced Targeting Array.[b] Upgrade the ability of Gunnery checks made with the ship’s weapons once.</MiscDesc>
+    </Mod>
+    <Mod>
+      <Count>1</Count>
+      <MiscDesc>[B]Hyperdrive Generator.[b] Reduces the primary hyperdrive class by 1, to a minimum of 1. This is included in the listed hyperdrive class.</MiscDesc>
+    </Mod>
+  </BaseMods>
+</Vehicle>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Vehicle>
+  <Key>TIRELESSWANDERER</Key>
+  <Name>Tireless Wanderer (Luxury 3000 Space Yacht)</Name>
+  <Description>[H3]Tireless Wanderer (Luxury 3000 Space Yacht)[h3]
+[B]Manufacturer:[b] SoroSuub Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Space yacht[BR][B]Operators:[b] Yeel Dresk
+[P]Yeel Dresk had not planned to spend the money from selling Tragic Hope on a ship, but when he saw this SoroSuub Luxury 3000 at the Riar Starport, he bought it on the spot. He particularly liked its custom laser cannon, though he never got to use it: the engines failed soon after launch and the Wanderer crashed on Toydaria.
+[P][B]Adventure condition[b]. The yacht normally carries a month of consumables. One week remains when the party finds it, and its hyperdrive has burned out after Dresk’s attempted repairs.</Description>
+  <Source Page="56">Ghosts of Dathomir</Source>
+  <Custom>AddedItem</Custom>
+  <Type>Yacht</Type>
+  <Categories>
+    <Category>Starship</Category>
+    <Category>Non-Fighter Starship</Category>
+  </Categories>
+  <Silhouette>4</Silhouette>
+  <Speed>3</Speed>
+  <DefFore>1</DefFore>
+  <DefAft>1</DefAft>
+  <Armor>1</Armor>
+  <HullTrauma>30</HullTrauma>
+  <SystemStrain>12</SystemStrain>
+  <HP>3</HP>
+  <Price>120000</Price>
+  <Rarity>6</Rarity>
+  <Consumables>One month</Consumables>
+  <HyperdrivePrimary>2</HyperdrivePrimary>
+  <HyperdriveBackup>14</HyperdriveBackup>
+  <NaviComputer>true</NaviComputer>
+  <Starship>true</Starship>
+  <SensorRangeValue>srShort</SensorRangeValue>
+  <Crew>One pilot, one co-pilot/engineer</Crew>
+  <EncumbranceCapacity>100</EncumbranceCapacity>
+  <Passengers>10</Passengers>
+  <VehicleWeapons>
+    <VehicleWeapon>
+      <FiringArcs>
+        <Fore>true</Fore>
+      </FiringArcs>
+      <Location>Forward</Location>
+      <Key>LASERLT</Key>
+      <Count>1</Count>
+    </VehicleWeapon>
+  </VehicleWeapons>
+</Vehicle>

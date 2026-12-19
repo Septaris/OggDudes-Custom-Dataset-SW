@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <Vehicle>
   <Key>BT900</Key>
-  <Name>BT-900 Bulk Transport</Name>
-  <Description>[H3]Corellian Engineering BT-900 Bulk Transport[h3]
-The [I]Icarii-7 [i] is a Corellian Engineering Corporation BT-900 bulk transport, a popular ship that major corporations use to move vast loads of cargo across the galaxy. The 500-meter-long angular hull has a vertical bridge fin on its starboard side, and the Ferrra Sector Shipyard is currently converting its main cargo hold into hanger space. Yard droids have been mounting additional banks of turbolasers, quad laser turrets, and ion cannons to Captain Skahvi Renlow's specifications. The Togruta leads a misfit crew of former slaves and convicts.
-[P]
-The [I]Icarii-7 [i] has made the newsnets for a number of flashy raids targeting Imperial prison barges headed for the Bundil system.</Description>
+  <Name>Icarii-7 (Modified BT-900 Bulk Transport)</Name>
+  <Description>[H3]Icarii-7 (Modified BT-900 Bulk Transport)[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Bulk transport converted into a pirate carrier[BR][B]Operators:[b] Captain Skahvi Renlow's pirates
+[P]The Icarii-7 is a BT-900 bulk transport from the Corellian Engineering Corporation, a type large corporations favour for hauling huge cargoes across the galaxy. Its 500-metre angular hull has a vertical bridge fin on the starboard side. At the Ferra Sector Shipyard, its main hold is being converted into hangar space, and yard droids are fitting extra turbolaser banks, quad laser turrets, and ion cannons to the specifications of its captain, Skahvi Renlow.
+[P]Renlow is a Togruta pirate who has harassed Imperial forces along the local hyperspace route for several years, leading a mismatched crew of former slaves and convicts. The Icarii-7 has made the news for several showy raids on Imperial prison barges bound for the Bundil system.</Description>
   <Source Page="16">Friends Like These</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Bulk Transport</Type>
   <Categories>
     <Category>Bulk Transport</Category>
@@ -23,7 +23,7 @@ The [I]Icarii-7 [i] has made the newsnets for a number of flashy raids targeting
   <StarFighters>Four shuttles of silhouette 4</StarFighters>
   <NaviComputer>true</NaviComputer>
   <SensorRangeValue>srLong</SensorRangeValue>
-  <Crew>129</Crew>
+  <Crew>129: one captain, one pilot, one co-pilot, one navigator, two sensor operators, three engineers, twenty gunners, and one hundred pirates</Crew>
   <EncumbranceCapacity>70000</EncumbranceCapacity>
   <Passengers>65</Passengers>
   <Consumables>Two years</Consumables>
@@ -82,6 +82,7 @@ The [I]Icarii-7 [i] has made the newsnets for a number of flashy raids targeting
         <Aft>true</Aft>
         <Port>true</Port>
       </FiringArcs>
+      <Turret>true</Turret>
       <Location>Port</Location>
       <Key>LASERQUAD</Key>
       <Count>10</Count>
@@ -92,6 +93,7 @@ The [I]Icarii-7 [i] has made the newsnets for a number of flashy raids targeting
         <Aft>true</Aft>
         <Starboard>true</Starboard>
       </FiringArcs>
+      <Turret>true</Turret>
       <Location>Starboard</Location>
       <Key>LASERQUAD</Key>
       <Count>10</Count>

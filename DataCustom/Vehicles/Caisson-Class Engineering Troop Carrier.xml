@@ -2,11 +2,14 @@
 <Vehicle>
   <Key>CAISSONCAR</Key>
   <Name>Caisson-Class Engineering Troop Carrier</Name>
-  <Description>[H3][I]Caisson[i]-Class Engineering Troop Carrier[h3]
-A survivor of the Clone Wars, the [I]Caisson[i]-class is a heavy dropship designed to carry combat engineers and their equipment into action. A derivative of Corellian engineering Corporation's CR-20 troop carrier, the [I]Caisson[i]-class is a tall, narrow, two-decked ship that strongly resembles CEC's [I]Consular[i]-class cruiser and YV-666 light freighter. Its aft is dominated by three massive ion engines that provide the blocky ship with surprising speed and agility. Directly below them is a reinforced boarding ramp for loading and unloading the ship. A blunt-faced flight deck rises from the forward section of the hull, and two small sponsons extend down the ship's sides, carrying its light weapons.
-[P]Like that of most troop carriers, the [I]Caisson[i]-class's interior is barren but cramped. The upper deck holds twenty combat engineers and their equipment, while the lower deck is designed to carry vehicles such as the UEV-M 1 Marauder Engineer Squad Carrier, or a handful of speeder bikes or small construction vehicles. Few of these dropships survived the Clone Wars, and nearly all of them are currently in service with the Alliance Army. The Alliance Corps of Engineers is constantly on the lookout for these ships and their parts, as their age and the hard usage they are put to are slowly whittling away the Rebels' small fleet of these useful vessels.</Description>
+  <Description>[H3]Caisson-Class Engineering Troop Carrier[h3]
+[B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Clone Wars to Galactic Civil War[BR][B]Role:[b] Engineering troop carrier[BR][B]Operators:[b] Rebel Alliance (Alliance Army)
+[P]A survivor of the Clone Wars, the [I]Caisson[i]-class is a heavy dropship built to carry combat engineers and their equipment into action. It is derived from Corellian Engineering Corporation's CR-20 troop carrier and is a tall, narrow, two-deck ship that looks a lot like CEC's [I]Consular[i]-class cruiser and YV-666 light freighter.
+[P]Three huge ion engines dominate the stern and give the blocky ship surprising speed and agility. A reinforced boarding ramp sits directly below them. A blunt-faced flight deck rises from the front of the hull, and two small sponsons along the sides carry its light weapons.
+[P]Like most troop carriers, it is bare and cramped inside. The upper deck holds twenty combat engineers and their gear, while the lower deck carries vehicles such as a UEV-M1 Marauder or a few speeder bikes or small construction vehicles.
+[P]Few survived the Clone Wars, and nearly all of those now serve the Alliance Army. The Alliance Corps of Engineers is always looking for these ships and their parts, as age and hard use are slowly wearing down the Rebels' small fleet of them.</Description>
   <Source Page="58">Fully Operational</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>
@@ -22,6 +25,7 @@ A survivor of the Clone Wars, the [I]Caisson[i]-class is a heavy dropship design
   <Crew>One pilot, one co-pilot, one comms operator</Crew>
   <EncumbranceCapacity>110</EncumbranceCapacity>
   <Passengers>40</Passengers>
+  <StarFighters>One UEV-1 Marauder Combat Engineering Vehicle</StarFighters>
   <Consumables>Two months</Consumables>
   <Silhouette>4</Silhouette>
   <Speed>3</Speed>
@@ -38,6 +42,7 @@ A survivor of the Clone Wars, the [I]Caisson[i]-class is a heavy dropship design
         <Fore>true</Fore>
         <Aft>true</Aft>
         <Port>true</Port>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
@@ -54,6 +59,7 @@ A survivor of the Clone Wars, the [I]Caisson[i]-class is a heavy dropship design
         <Fore>true</Fore>
         <Aft>true</Aft>
         <Starboard>true</Starboard>
+        <Ventral>true</Ventral>
       </FiringArcs>
       <Turret>true</Turret>
       <Location>Ventral</Location>
