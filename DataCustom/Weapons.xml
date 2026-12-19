@@ -5107,7 +5107,7 @@ Mounted in a remote-operated turret aft of the cockpit, the T-47's electromagnet
       <Source Page="249">Edge of the Empire Core Rulebook</Source>
       <Source Page="263">Age of Rebellion Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SkillKey>GUNN</SkillKey>
     <Damage>0</Damage>
     <DamageAdd>0</DamageAdd>
@@ -5125,12 +5125,12 @@ Mounted in a remote-operated turret aft of the cockpit, the T-47's electromagnet
         <Key>KNOCKDOWN</Key>
       </Quality>
       <Quality>
-        <Key>ENSNARE</Key>
-        <Count>5</Count>
+        <Key>TRACTOR</Key>
+        <Count>3</Count>
       </Quality>
       <Quality>
         <Key>LIMITEDAMMO</Key>
-        <Count>5</Count>
+        <Count>1</Count>
       </Quality>
     </Qualities>
   </Weapon>
@@ -20049,7 +20049,7 @@ The AT-ST’s starboard grenade launcher fires forward. Use personal scale for t
     <SkillKey>GUNN</SkillKey>
     <Damage>10</Damage>
     <Crit>4</Crit>
-    <RangeValue>wrClose</RangeValue>
+    <RangeValue>wrLong</RangeValue>
     <Scale>wsPersonal</Scale>
     <Qualities>
       <Quality>
@@ -20378,6 +20378,152 @@ Obi-Wan Kenobi’s lightsaber has a skeletal chromium hilt and emitter, black co
       <Quality>
         <Key>SUNDER</Key>
         <Count>1</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
+    <Key>ATTEBLASTLT</Key>
+    <Name>Light Blaster Cannon (AT-TE Mount)</Name>
+    <Description>[H3]Light Blaster Cannon (AT-TE Mount)[h3][P]Light blaster cannon fitted to the earlier AT-TE configuration.</Description>
+    <Source Page="57">Forged in Battle</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <VehicleNoReplace>true</VehicleNoReplace>
+    <SkillKey>GUNN</SkillKey>
+    <Damage>4</Damage>
+    <Crit>3</Crit>
+    <RangeValue>wrClose</RangeValue>
+    <Scale>wsPlanetary</Scale>
+  </Weapon>
+  <Weapon>
+    <Key>LAATMDMISSILE</Key>
+    <Name>Mass-Driver Missile Launcher (LAAT/i Mount)</Name>
+    <Description>[H3]Mass-Driver Missile Launcher (LAAT/i Mount)[h3][P]Twin forward missile launchers on the original LAAT/i. Use the Short range listed for the mass-driver missiles in Rise of the Separatists.</Description>
+    <Source Page="62">Forged in Battle</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <VehicleNoReplace>true</VehicleNoReplace>
+    <SkillKey>GUNN</SkillKey>
+    <Damage>6</Damage>
+    <Crit>4</Crit>
+    <RangeValue>wrShort</RangeValue>
+    <Scale>wsPlanetary</Scale>
+    <Qualities>
+      <Quality>
+        <Key>BLAST</Key>
+        <Count>4</Count>
+      </Quality>
+      <Quality>
+        <Key>GUIDED</Key>
+        <Count>3</Count>
+      </Quality>
+      <Quality>
+        <Key>LIMITEDAMMO</Key>
+        <Count>10</Count>
+      </Quality>
+      <Quality>
+        <Key>LINKED</Key>
+        <Count>1</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
+    <Key>ASSERTORCML</Key>
+    <Name>Concussion Missile Launcher (Assertor Mount)</Name>
+    <Description>[H3]Concussion Missile Launcher (Assertor Mount)[h3][P]Factory ordnance launcher for this capital ship.</Description>
+    <Source Page="57">Lead by Example</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <VehicleNoReplace>true</VehicleNoReplace>
+    <SkillKey>GUNN</SkillKey>
+    <Damage>6</Damage>
+    <Crit>3</Crit>
+    <RangeValue>wrShort</RangeValue>
+    <Scale>wsPlanetary</Scale>
+    <Qualities>
+      <Quality>
+        <Key>ACCURATE</Key>
+        <Count>1</Count>
+      </Quality>
+      <Quality>
+        <Key>BLAST</Key>
+        <Count>4</Count>
+      </Quality>
+      <Quality>
+        <Key>BREACH</Key>
+        <Count>4</Count>
+      </Quality>
+      <Quality>
+        <Key>GUIDED</Key>
+        <Count>3</Count>
+      </Quality>
+      <Quality>
+        <Key>SLOWFIRING</Key>
+        <Count>1</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
+    <Key>MAELSTROMPTL</Key>
+    <Name>Proton Torpedo Launcher (Maelstrom Mount)</Name>
+    <Description>[H3]Proton Torpedo Launcher (Maelstrom Mount)[h3][P]Factory ordnance launcher for this capital ship.</Description>
+    <Source Page="58">Lead by Example</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <VehicleNoReplace>true</VehicleNoReplace>
+    <SkillKey>GUNN</SkillKey>
+    <Damage>8</Damage>
+    <Crit>2</Crit>
+    <RangeValue>wrShort</RangeValue>
+    <Scale>wsPlanetary</Scale>
+    <Qualities>
+      <Quality>
+        <Key>BLAST</Key>
+        <Count>6</Count>
+      </Quality>
+      <Quality>
+        <Key>BREACH</Key>
+        <Count>6</Count>
+      </Quality>
+      <Quality>
+        <Key>GUIDED</Key>
+        <Count>2</Count>
+      </Quality>
+      <Quality>
+        <Key>SLOWFIRING</Key>
+        <Count>1</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
+    <Key>VENATORHPTL</Key>
+    <Name>Heavy Proton Torpedo Launcher (Venator Mount)</Name>
+    <Description>[H3]Heavy Proton Torpedo Launcher (Venator Mount)[h3][P]Factory ordnance launcher for this capital ship.</Description>
+    <Source Page="79">Rise of the Separatists</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <VehicleNoReplace>true</VehicleNoReplace>
+    <SkillKey>GUNN</SkillKey>
+    <Damage>12</Damage>
+    <Crit>2</Crit>
+    <RangeValue>wrShort</RangeValue>
+    <Scale>wsPlanetary</Scale>
+    <Qualities>
+      <Quality>
+        <Key>BLAST</Key>
+        <Count>8</Count>
+      </Quality>
+      <Quality>
+        <Key>BREACH</Key>
+        <Count>6</Count>
+      </Quality>
+      <Quality>
+        <Key>GUIDED</Key>
+        <Count>3</Count>
+      </Quality>
+      <Quality>
+        <Key>SLOWFIRING</Key>
+        <Count>2</Count>
       </Quality>
     </Qualities>
   </Weapon>
