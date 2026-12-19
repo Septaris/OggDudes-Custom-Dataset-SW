@@ -1946,7 +1946,7 @@ activate Rousing Oratory.</Description>
   <SigAbilityNode>
     <Key>UNMATCHEXPERT</Key>
     <Name>Unmatched Expertise Base Ability</Name>
-    <Description>Once per game session as an action, the character may spend two Destiny Points to reduce the difficulty of all career skill checks he makes by one to a minimum of Easy for the remainder of the encounter.</Description>
+    <Description>Once per game session as an incidental that may be triggered out of turn, the character may spend two Destiny Points to reduce the difficulty of all career skill checks he makes by one to a minimum of Easy for the remainder of the encounter.</Description>
     <Source Page="37">Far Horizons</Source>
     <Custom>DescOnly</Custom>
     <SigAbility>Unmatched Expertise</SigAbility>
