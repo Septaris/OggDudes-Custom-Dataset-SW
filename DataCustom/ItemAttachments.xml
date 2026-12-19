@@ -13088,4 +13088,26 @@ This factory-built pod fits beneath the hull. Its modular fittings accommodate d
       <Key>NUPODFITTED</Key>
     </ExcludedMods>
   </ItemAttachment>
+  <ItemAttachment>
+    <Key>ATAMODRB</Key>
+    <Name>Modified Advanced Targeting Array</Name>
+    <Description>[H3]Modified Advanced Targeting Array[h3]
+The Renegade's Blood's modified advanced targeting array. When a character fires one of the ship's weapons, that character upgrades the ability of the Gunnery check twice. All mounted weapons have the innate talent Sniper Shot. This occupies one of the ship's hard points.[P][I]Price and rarity are those of the standard Advanced Targeting Array; the book gives none for this modified version.[i]</Description>
+    <Source Page="82">Mask of the Pirate Queen</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Vehicle</Type>
+    <Price>4000</Price>
+    <Rarity>4</Rarity>
+    <HP>1</HP>
+    <BaseMods>
+      <Mod>
+        <Key>UPGUNN</Key>
+        <Count>2</Count>
+      </Mod>
+      <Mod>
+        <Key>SNIPSHOT</Key>
+        <Count>1</Count>
+      </Mod>
+    </BaseMods>
+  </ItemAttachment>
 </ItemAttachments>
