@@ -762,7 +762,6 @@
     <AffectsCost>false</AffectsCost>
     <CostAdvThr>-1</CostAdvThr>
     <CostTriDes>-1</CostTriDes>
-    <SelectCount>1</SelectCount>
   </CraftImprovement>
   <CraftImprovement>
     <TempType>ctArmor</TempType>
@@ -4148,7 +4147,7 @@
   <CraftImprovement>
     <TempType>ctVehicleHull</TempType>
     <Key>IMPVEHHULLPLATE</Key>
-    <Source Page="83">Fully Operational</Source>
+    <Source Page="84">Fully Operational</Source>
     <Name>Loose Plating</Name>
     <Description>
       The GM may spend [DE][DE] that a character generates on a Piloting check with this craft to have it suffer the "Destabilized" Critical Hit result.
