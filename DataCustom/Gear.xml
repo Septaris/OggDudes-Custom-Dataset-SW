@@ -5507,7 +5507,7 @@ In the vast police state of the Galactic Empire, a lack of proper identification
       <Source Page="50">Fly Casual</Source>
       <Source Page="51">Desperate Allies</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Security/Espionage</Type>
     <Categories />
     <Encumbrance>0</Encumbrance>
@@ -7904,6 +7904,14 @@ Designed and manufactured by and for the Jedi Order, the lightsaber maintenance 
     <Price>700</Price>
     <Rarity>9</Rarity>
     <Restricted>true</Restricted>
+    <EraPricing>
+      <Era>
+        <Name>Clone Wars</Name>
+        <Rarity>7</Rarity>
+        <Price>400</Price>
+        <Restricted>false</Restricted>
+      </Era>
+    </EraPricing>
     <BaseMods>
       <Mod>
         <MiscDesc>Counts as having the right tool for the job for most Mechanics checks.</MiscDesc>
@@ -7933,6 +7941,14 @@ Skilled artisans in the employ of the Jedi Order designed a utility belt for the
     <Price>1000</Price>
     <Rarity>8</Rarity>
     <Restricted>true</Restricted>
+    <EraPricing>
+      <Era>
+        <Name>Clone Wars</Name>
+        <Rarity>7</Rarity>
+        <Price>800</Price>
+        <Restricted>false</Restricted>
+      </Era>
+    </EraPricing>
     <BaseMods>
       <Mod>
         <Count>1</Count>
@@ -9582,7 +9598,7 @@ The ChandrilTech PX-7 heat sensor is used to detect anomalous variations in temp
 Interrogation serums are a favored product of the Empire. Used by Imperial authorities from local police forces to the ISB, and even the Inquisitorius, these serums come in a wide variety of forms. Such serums are also available on the black market, where they are purchased by powerful crime lords and ruthless vigilantes. The drug known as Questioner-9 is a typical example, noteworthy primarily for the flexible means of application and for the low synthesis cost that makes it available to Imperial authorities and criminals alike. Interrogators typically inject the serum into a restrained or helpless target, but Questioner-9 can also operate through ingestion by an unsuspecting diner.
 [P]The serum takes effect in the victim's system after a delay of about five minutes. At this point, the victim upgrades the difficulty of all checks to withhold information or resist manipulation (including resisting Force powers such as Influence) once for the next 24 hours.</Description>
     <Source Page="48">Endless Vigil</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Drugs and Consumables</Type>
     <Categories />
     <Price>300</Price>
@@ -12365,7 +12381,7 @@ Life on Sembla owes a great deal to the planet's many active volcanoes. The inte
 [P]One of the oldest tokens of this reverence is the Vurk Meditation Orb. The orbs are perfect obsidian spheres, roughly 15 centimeters across. Part of the consecration process involves polishing the surface to a mirror sheen. Even though the Vurk invest a lot of time into crafting them, they do not consider them manufactured. From the traditional standpoint, they are not made so much as found. Any spherical chunk of obsidian can serve the orb's function. While the most sacred orbs are perfectly black, sages tolerate-even prefer-the presence of impurities within the glass.
 [P]Studying the opaque sphere allows a Mystic to focus inwards, leaving the world behind. In this state, they see only the connections between beings, hear only the whispers of the Force. This meditation lasts for at least an hour, and for the 24 hours following this meditation, they may suffer 2 strain to add [FP] to the results of the next check to use the Alter or Battle Meditation Force power.</Description>
     <Source Page="54">Unlimited Power</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Focuses, Fetishes, and Figurines</Type>
     <Price>1000</Price>
     <Restricted>false</Restricted>
@@ -12769,7 +12785,7 @@ When clone troopers need to quickly deploy in the field, they are often equipped
 [P]A JT-12C jetpack allows a person to function as a silhouette 1, speed 2, handling 0, system strain 4 vehicle that can only operate in atmosphere and requires Piloting (Planetary) to operate.
 [P][I]Note:  For the vehicle version of this item, see the vehicle of the same name.[i]</Description>
     <Source Page="58">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Tools/Electronics</Type>
     <Categories />
     <Encumbrance>2</Encumbrance>

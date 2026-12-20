@@ -4096,7 +4096,7 @@ By modifying his armor to mount one or more weapons, a spacer can keep his hands
 
 [P]A weapon must also be modified in order to be armor-mounted, requiring one hard point. This attachment can mount any Ranged (Light) or Ranged (Heavy) weapon with an Encumbrance of 4 or less, subject to the GM's discretion.</Description>
     <Source Page="53">Dangerous Covenants</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Armor</Type>
     <Price>1000</Price>
     <Rarity>6</Rarity>
@@ -4690,6 +4690,14 @@ The kyber crystals found deep within the caves of the icy planet Ilum were prize
     <Price>9000</Price>
     <Rarity>10</Rarity>
     <Restricted>true</Restricted>
+    <EraPricing>
+      <Era>
+        <Name>Clone Wars</Name>
+        <Rarity>9</Rarity>
+        <Price>9000</Price>
+        <Restricted>false</Restricted>
+      </Era>
+    </EraPricing>
     <HP>2</HP>
     <BaseMods>
       <Mod>
@@ -7541,7 +7549,7 @@ Like electronic countermeasures, physical counter-measures are designed to fool 
 
 [P][B]Models Include:[b] Loronar Defense Industries A4M "Pepperbox" anti-warhead micro-missile pack, Oriolanis Defense Systems XM-130 chaff dispenser, Conner Ship Systems MJU-9G "Phoenix" Flare Dispenser.</Description>
     <Source Page="64">Stay on Target</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <Price>2200</Price>
     <Rarity>4</Rarity>
@@ -8141,7 +8149,7 @@ Some mines include proximity detonators as standard. This attachment gives a gre
 While true cloaking devices are all but unheard of and limited to capital ships, so-called "pseudo-cloaks" incorporate an array of electronic masking devices and countermeasures to render a ship almost invisible to sensors. However, such devices have no visual effect, limiting their usefulness in close-range engagements. This attachment can be applied to any vehicle or starship.
 [P][B]Models Include:[b] Fabritech Gx-3 Sensor Screen, Sienar Intelligence Systems Electronic Masking System</Description>
     <Source Page="66">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <Price>12000</Price>
     <Rarity>8</Rarity>
@@ -8349,6 +8357,9 @@ Specially modified gas conversion enablers can allow a blaster pistol or rifle t
         <Count>2</Count>
       </Mod>
     </AddedMods>
+    <ExcludeMods>
+      <Key>AUTOFIRE</Key>
+    </ExcludeMods>
   </ItemAttachment>
   <ItemAttachment>
     <Key>REACPLAT</Key>
@@ -8699,7 +8710,7 @@ A repulsorlift enhancement increases the output of a standard airspeeder's repul
       [H3]Repulsorlift Boost[h3]
 Some obstacles are insurmountable for even the most versatile and powerful of factory-standard repulsor field generators. For tinkerers willing to ignore a whole host of safety warnings-and likely a few laws-most repulsor field generators can be pushed past factory limits, allowing for a drastic, if brief, increase in lift. Such an increase can allow the vehicle to "jump" over objects, gaps, or enemy vehicles or to higher ground. Some field mechanics have even been known to add specially overcharged repulsor fields to vehicles that rely on a different method of propulsion, just in case. More than one team of Rebel soldiers has escaped certain death in the face of overwhelming Imperial opposition, thanks to just such modifications.[P][B]Models Include:[b] Numerous custom variants.</Description>
     <Source Page="62">Fully Operational</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <Price>1000</Price>
     <Rarity>4</Rarity>
@@ -8726,7 +8737,7 @@ Some obstacles are insurmountable for even the most versatile and powerful of fa
       [H3]Repulsor Pack[h3]
 While lacking the range and power of a true jetpack, a repulsor pack provides a reliable-and less terrifying-alternative for those new to the realm of personal flight devices. A repulsor pack allows for controlled descents from nearly any height, as well as hovering speeds of up to thirty-five kilometers per hour, its name being something of a misnomer, a repulsor pack actually consists of a number of small, relatively low-powered repulsor lifts mounted to the user's torso and limbs. Although the sight of an experienced user gliding through the air is quite impressive, the learning curve is steep. Perhaps due to the importance of leg movement in most packs for controlling movement and speed, the devices are sometimes disparagingly called "jet pants."[P][B]Models Include:[b] Mitrinomon Transports T-8 Repulsor Pack, Astralor Corp. Mk I Personal Repulsorlift System.</Description>
     <Source Page="53">Fully Operational</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Armor</Type>
     <Price>2500</Price>
     <Rarity>4</Rarity>
@@ -9299,7 +9310,7 @@ Some sentients on the fringes of galactic civilization live a life of near-const
       [H3]Sensor Baffler[h3]
 Using a combination of broad-spectrum transmissions and low-power targeted ion pulses, a sensor baffler confuses enemy sensors, preventing them from determining a ship's precise location. A sensor baffler is not a passive system, but actively confuses enemy sensors, providing contradictory and nonsensical readings. As a result, the system does not truly conceal the ship's presence from enemies. Even inexperienced sensor operators can easily see that something is interfering with their system, but they are frustratingly unable to pinpoint the source. A sensor baffler does not include optical camouflage, and it has no effect on visible detection. Despite its shortcomings, a sensor baffler has lower power requirements and requires a less-sophisticated manufacturing process than a true cloaking device. This makes it an attractive alternative to those nearly unheard-of devices, and one available to a wider variety of ship types.[P][B]Models Include:[b] Fabritech “Screamer” Omniband Broadcast Array, Sienar Intelligence Systems L4 Sensor Baffler.</Description>
     <Source Page="62">Fully Operational</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <Price>8000</Price>
     <Rarity>6</Rarity>
@@ -10216,6 +10227,7 @@ A stun pulse attachment deals an electric shock to the target, in addition to it
       <Mod>
         <Key>STUN</Key>
         <Count>2</Count>
+        <QualSet>true</QualSet>
       </Mod>
     </BaseMods>
     <AddedMods>
@@ -11520,7 +11532,7 @@ dangerous to the minds of sentient beings. Attaching
 the harness to a sentient being can result in permanent
 brain damage and even death.</Description>
     <Source Page="44">Stay on Target</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Mount</Type>
     <TypeLimit>
       <Type>Riding Mount</Type>
@@ -12148,7 +12160,7 @@ One of the more common modifications made to the Sheathipede-class is the replac
     <Sources>
       <Source Page="74">Rise of the Separatists</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <ItemLimit>
       <Key>SHEATHIPEDESPY</Key>

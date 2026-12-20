@@ -3039,7 +3039,7 @@ Constant enemies of the Jedi Order, the Sith have always sought to dominate and 
     <Description>[H3]Skakoan Pressure Suit[h3]
 Skakoans require methane to live, and wear special pressure suits to emulate the conditions on Skako. They start the game with a specialized pressure suit with methane respirator, which counts as armor with indefinite supplies of methane. The suit provides +2 soak, has encumbrance 3 and 3 hard points, and can only be obtained on Skako. It costs the same as laminate armor and can only be worn by Skakoans.</Description>
     <Source Page="23">Fully Operational</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Sealed</Category>
