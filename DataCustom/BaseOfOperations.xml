@@ -37,6 +37,7 @@ Not all campaigns work thematically with the isolated and insular nature of a ho
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
   </BaseOfOperation>
   <BaseOfOperation>
@@ -77,6 +78,7 @@ To start a homestead, the party chooses the location where they would like to bu
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
   </BaseOfOperation>
   <BaseOfOperation>
@@ -124,6 +126,7 @@ Ideally, the players should decide what type of base they wish to establish when
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
       <Key>COMC-52</Key>
       <Key>HNGF-304</Key>
       <Key>MILBARF-221</Key>
@@ -266,6 +269,7 @@ The form and capacity of a workshop is decided in large part by its location. A 
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
   </BaseOfOperation>
   <BaseOfOperation>
@@ -303,6 +307,7 @@ The form and capacity of a workshop is decided in large part by its location. A 
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
     <BuiltInUpgrades>
       <Key>WORKHOME</Key>
@@ -338,6 +343,7 @@ The form and capacity of a workshop is decided in large part by its location. A 
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
     <BuiltInUpgrades>
       <Key>WORKSPACE</Key>
@@ -377,6 +383,7 @@ For Technicians without a stable home a workshop on board a starship or vehicle 
       <Key>CIVREFITINFIRM</Key>
       <Key>CIVREFITREPAIR</Key>
       <Key>CIVREFITSEC</Key>
+      <Key>CIVREFITCONCEAL</Key>
     </AvailableUpgrades>
   </BaseOfOperation>
 </BaseOfOperations>

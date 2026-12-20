@@ -364,6 +364,24 @@ The once-civilian facility's security improves somewhat, better protecting the R
     </Options>
   </BaseUpgrade>
   <BaseUpgrade>
+    <Key>CIVREFITCONCEAL</Key>
+    <Name>Civilian Refit: Concealed Upgrade</Name>
+    <Description>[H4]Civilian Refit: Concealed Upgrade[h4]
+Buy alongside another refit or upgrade so that it does not raise the risk of the facility being discovered.
+[P]Can be applied to at most three upgrades or repurchases.</Description>
+    <Source Page="75">Fully Operational</Source>
+    <Custom>AddedItem</Custom>
+    <PurchaseCount>3</PurchaseCount>
+    <MonthlyProfit>0</MonthlyProfit>
+    <ProfitPerPC>false</ProfitPerPC>
+    <CivilianRefit>true</CivilianRefit>
+    <Cost>
+      <Credits>1000</Credits>
+      <Obligation>0</Obligation>
+    </Cost>
+    <Options />
+  </BaseUpgrade>
+  <BaseUpgrade>
     <Key>COMC-52</Key>
     <Name>COM C-52 Modular Command Center</Name>
     <Description>[H4]Delvin Constructs COM C-52 Modular Command Center[h4]
