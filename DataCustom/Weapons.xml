@@ -11095,15 +11095,15 @@ Seeker mines couple a powerful explosive charge with a simple guidance and drive
     <Description>[H3]MM-XT Mini-Missile Tube[h3]
 The mini-missile tube is a single-shot compact missile launcher designed for use on smaller vehicles, such as speeder bikes, landspeeders and smaller airspeeders. It may carry a variety of missile types (see [B]Table 2-8: Specialized Missiles and Rockets for Vehicles[b]), which are typically about a half-meter or less in length. The tube faces a single firing arc, though a turret mount is also available. It may be installed on any non-starship vehicle of silhouette size 2 or greater.</Description>
     <Source Page="60">Dangerous Covenants</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Vehicle</Type>
     <Categories>
       <Category>Missile</Category>
     </Categories>
     <Encumbrance>0</Encumbrance>
     <HP>0</HP>
-    <Price>7000</Price>
-    <Rarity>5</Rarity>
+    <Price>700</Price>
+    <Rarity>4</Rarity>
     <Restricted>false</Restricted>
     <SkillKey>GUNN</SkillKey>
     <Damage>0</Damage>
@@ -15560,13 +15560,13 @@ The shields used by Sith warriors in ages past can still be found, though they a
 [P]Whenever a Force-sensitive wielder of a Sith shield sufers a hit in combat, he may commit [FO] to channel his fury into the shield as an out of turn incidental. Over multiple attacks, he may commit multiple [FO] this way, up to a total number [FO] no greater than his force rating.
 [P]AS an action, the wielder may uncommit all [FO] committed to the Sith shield to unleash the stored power in a torrent of hate. When he does so, he gains Conflict equal to the number of [FO] he had committed to the shield and then he makes a Force power check with that many [FO]. He may spend [FP] to inflict 1 wound and 1 strain (these ignore soak) on each other character within short range of him; he may activate this multiple times, inflicting 1 additional wound and 1 additional strain each time.</Description>
     <Source Page="45">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type>Melee</Type>
     <Categories>
       <Category>Shield</Category>
       <Category>Bludgeoning Melee</Category>
     </Categories>
-    <Encumbrance>3</Encumbrance>
+    <Encumbrance>5</Encumbrance>
     <HP>2</HP>
     <Price>10000</Price>
     <Rarity>10</Rarity>
