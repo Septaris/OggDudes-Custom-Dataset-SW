@@ -21,8 +21,8 @@ To most inhabitants of the galaxy, members of the enigmatic Ubese, or Ubesian, s
 [P][B]Language:[b] Ubese is the native language of the Ubese, a species of Near-Humans that hail from Ubertica, Uba III and Uba IV. It is a metallic language, well-adapted to the rarefied atmosphere of the home planet from which the nomadic Ubese came.
 
 [P]Ubese vocal cords cannot produce sound above raspy whispers, making them difficult to understand when their voices weren't amplified. The Ubese also developed a sign language, Ubeninal, as an alternative to communicate with other Ubese. Ubeninal has no written form. Most Ubese are fluent in Ubese language, Ubeninal and Basic, the common language of the galaxy, although they are only literate in their own language. Ubese rarely choose to speak Basic.</Description>
-  <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="28">Unofficial Species Menagerie</Source>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -64,6 +64,17 @@ To most inhabitants of the galaxy, members of the enigmatic Ubese, or Ubesian, s
             </SkillModifier>
           </SkillModifiers>
           <TalentModifiers />
+        </Option>
+      </Options>
+    </OptionChoice>
+    <OptionChoice>
+      <Key>UBESECH2</Key>
+      <Name>Equipment</Name>
+      <Options>
+        <Option>
+          <Key>UBESECH2OP1</Key>
+          <Name>Specialized Armor</Name>
+          <Description>Ubese start with a suit of specialized armor. Treat it as adverse environment gear with one additional hard point. The wearer ignores [SETBACK] imposed by any environmental effect, and the suit has a built-in breath mask and voice modulator.</Description>
         </Option>
       </Options>
     </OptionChoice>

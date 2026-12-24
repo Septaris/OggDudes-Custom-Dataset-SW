@@ -51,7 +51,7 @@ Many Sentinels start off as activists in some form or another. Even unawakened t
     <Name>Antiquarian</Name>
     <Description>
       [H4]Antiquarian[h4]
-Technology often seems an inherently progressive idea, and to many people it represents only efforts to build and improve upon the things of the past. However, some Technicians are actually deeply engaged in the past. The galaxy is unfathomably ancient, and over countless millennia, thousands of species have lived and discovered new ways to transform their environments to their needs. At first glance, manufacturing techniques used only in a single community on a backwater world might seem less advanced than those used in a vast starship construction facility. However, these unique methods may produce results that are not directly comparable, or may even perform certain tasks better than their "modern" counterparts. The metallurgy of some societies whose members have never left their homeworlds have been found to surpass the industrial standards used to fabricate starship hulls due to the specialized techniques used by these enclaves. Other cultures have found inventive solutions to problems the wider galaxy never even thought to address, from creative energy solusions in absence of traditional fuels, to esoteric weapons that function on principles that still evade even the sharpest researchers and academics.</Description>
+Technology often seems an inherently progressive idea, and to many people it represents only efforts to build and improve upon the things of the past. However, some Technicians are actually deeply engaged in the past. The galaxy is unfathomably ancient, and over countless millennia, thousands of species have lived and discovered new ways to transform their environments to their needs. At first glance, manufacturing techniques used only in a single community on a backwater world might seem less advanced than those used in a vast starship construction facility. However, these unique methods may produce results that are not directly comparable, or may even perform certain tasks better than their "modern" counterparts. The metallurgy of some societies whose members have never left their homeworlds have been found to surpass the industrial standards used to fabricate starship hulls due to the specialized techniques used by these enclaves. Other cultures have found inventive solutions to problems the wider galaxy never even thought to address, from creative energy solutions in absence of traditional fuels, to esoteric weapons that function on principles that still evade even the sharpest researchers and academics.</Description>
     <Source Page="13">Special Modifications</Source>
     <Custom>DescOnly</Custom>
   </Hook>
@@ -161,8 +161,8 @@ The reasons for pursuing a life of crime are as varied as the types of crime one
     <Name>Crusader</Name>
     <Description>[H4]Crusader[h4]
 These Warriors may have encountered someone who chose them to champion a cause. Initially, such Warriors might have been reluctant and needed persuading, or perhaps they have always felt compelled to stand up for a just cause. Whatever hardships these characters have witnessed, they have only hardened their resolve to fight for change and make the galaxy a better place. These Warriors like to take personal responsibility and to incite others to do the same. They are natural leaders, activists, and moralists who rouse the masses and encourage them to take a stand against tyranny. Depending on these characters' morals, their crusade might be anything from forcing corrupt merchants to offer fair prices to struggling locals, to overthrowing an unjust regime, to reclaiming some stolen relic of Jedi heritage. Crusaders do not accept defeat, and they take up arms against those who refuse to settle issues peacefully.</Description>
-    <Source Page="12">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="13">Knights of Fate</Source>
+    <Custom>CustomItem</Custom>
   </Hook>
   <Hook>
     <Key>CYNIC</Key>
@@ -466,7 +466,7 @@ Laborers start off in menial occupations that require essential but less-valued 
     <Name>Lawbringer</Name>
     <Description>
       [H4]Lawbringer[h4]
-Law and order is not typically the first thing that comes to mind when considering the bounty hunting trade. Most galactic citzens, when they consider bounty hunters at all, imagine freewheeling loose cannons who skirt the edge of the law, useful only in desperate situations to capture difficult fugitives. While this is largely the case, there are some among the profession for whom  the rule of law is sacrosanct. These hunters consider themselves extensions of legitimate law enforcement or, in some cases. agents of justice in an unjust galaxy.</Description>
+Law and order is not typically the first thing that comes to mind when considering the bounty hunting trade. Most galactic citizens, when they consider bounty hunters at all, imagine freewheeling loose cannons who skirt the edge of the law, useful only in desperate situations to capture difficult fugitives. While this is largely the case, there are some among the profession for whom  the rule of law is sacrosanct. These hunters consider themselves extensions of legitimate law enforcement or, in some cases. agents of justice in an unjust galaxy.</Description>
     <Source Page="16">No Disintegrations</Source>
     <Custom>DescOnly</Custom>
   </Hook>
@@ -825,7 +825,7 @@ Some Technicians believe that no matter what problem a being faces, the answer a
     <Name>Thrill of the Hunt</Name>
     <Description>
       [H4]Thrill of the Hunt[h4]
-The hunting of sentient beings is said by some to be the most thrilling and treacherous challenge in the galaxy. Though some beasts are more powerful, faster, or more savage than any sentient creature, few kinds of prey are more cunning. For most bounty hunters, the pursuit of targets from world to world and sector to secotr is simply a means to an end. For some, however the hunt is an end unto intself, and the payout for collecting the bounty is simply an added bonus.</Description>
+The hunting of sentient beings is said by some to be the most thrilling and treacherous challenge in the galaxy. Though some beasts are more powerful, faster, or more savage than any sentient creature, few kinds of prey are more cunning. For most bounty hunters, the pursuit of targets from world to world and sector to sector is simply a means to an end. For some, however the hunt is an end unto itself, and the payout for collecting the bounty is simply an added bonus.</Description>
     <Source Page="16">No Disintegrations</Source>
     <Custom>DescOnly</Custom>
   </Hook>

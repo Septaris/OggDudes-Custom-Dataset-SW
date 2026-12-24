@@ -260,7 +260,7 @@
     <Name>Add Setback</Name>
     <Description>Add [SE] to skill checks targeting the character while Deadly Reputation is in effect per Add Setback upgrade.</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -268,7 +268,7 @@
     <Name>Deadly By Association</Name>
     <Description>All effects of Deadly Reputation also apply to skill checks that target the character's allies while the ability is in effect. This applies only to allies involved in the same encounter as the character, as determined by the Game Master.</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -276,7 +276,7 @@
     <Name>Deadly Reputation Base Ability</Name>
     <Description>Once per session as an incidental, the character may spend 2 Destiny Points to activate Deadly Reputation. Until the end of the character's next turn, increase the difficulty of all skill checks targeting the character by one.</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -284,7 +284,7 @@
     <Name>Destiny</Name>
     <Description>Deadly Reputation costs 1 fewer Destiny Point to activate.</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -292,7 +292,7 @@
     <Name>Increase Duration</Name>
     <Description>The effects of Deadly Reputation last for one additional turn per Increase Duration upgrade.</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -300,7 +300,7 @@
     <Name>Increase Effect</Name>
     <Description>Upgrade the difficulty of skill checks targeting the character once while Deadly Reputation is in effect. (This is in addition to increasing the difficulty per the effect of the base ability.)</Description>
     <Source Page="34">Knights of Fate</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Deadly Reputation</SigAbility>
   </SigAbilityNode>
   <SigAbilityNode>
@@ -555,7 +555,7 @@
     <Name>Insightful Revelation Base Ability</Name>
     <Description>Once per game session, the character may spend two Destiny Points to perform the Insightful Revelation action. If he does so, he makes a [B]Hard ([DI][DI][DI]) Knowledge (Education) check[b]. If he succeeds, he learns some valuable information that he did not previously possess pertaining to his current situation. What he learns is up to the GM, but it must be valuable to the player in overcoming his immediate encounter or situation, and the information cannot be obtainable by any other immediately available means.[P]When making the skill check to activate Insightful Revelation, the GM can add [BO] or [SE] for any situational effects that might cause the test to be more easy or difficult.</Description>
     <Source Page="36">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <SigAbility>Insightful Revelation</SigAbility>
     <DieModifiers />
   </SigAbilityNode>

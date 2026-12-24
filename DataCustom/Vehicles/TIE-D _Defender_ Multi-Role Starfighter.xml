@@ -7,8 +7,11 @@
 [P]The TIE defender is the newest development of SFS's Twin Ion Engine series and its biggest departure from it. The familiar features are still there, including the spherical cockpit, solar collectors on the wings and twin SFS ion engines, but underneath is a completely new fighter.
 [P]It was built from scratch as a tough, capable multi-role fighter to counter the Alliance's newer fighters, such as the X-wing and the B-wing. Unlike the cheaper, expendable TIEs, the TIE/d is heavily armoured and shielded and has a hyperdrive. Its pilots are the elite: senior aces drawn from interceptor squadrons who have survived many sorties against the Alliance and proven their loyalty to the Emperor beyond doubt.
 [P]As a multi-role fighter, the defender carries a wide range of weapons, from long-range laser cannons to blasters and ordnance launchers, so it does well both in dogfights and on attack missions. In its short service it has proven very effective but very expensive in unit cost, training and maintenance. Its pilots and crews call it the "X-wing Killer".</Description>
-  <Source Page="271">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="271">Age of Rebellion Core Rulebook</Source>
+    <Source Page="63">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

@@ -7,7 +7,10 @@
 [P]Among the largest, most exclusive and most flamboyant luxury liners in production, Leonore Luxury Liners Incorporated's [I]Indulgent[i]-class ships are flying monuments to wealth and excess. These huge, slow ships are the size of a heavy cruiser and set the standard for luxury accommodation.
 [P]They were designed to offer the ultimate space travel experience, and no expense was spared in building and fitting them out. Each is full of rare and exotic materials, all meant to exceed every passenger's expectations.
 [P]They are built in a limited run and sold only to large cruise lines. They are a common sight on the busier Outer Rim spacelanes, cruising scenic regions and stopping at the more civilised ports to resupply and give passengers and crew some shore leave. They are vulnerable to attack but not helpless, carrying advanced electronic countermeasures and enough weapons to deal with all but the most persistent pirates.</Description>
-  <Source Page="59">Far Horizons</Source>
+  <Sources>
+    <Source Page="59">Far Horizons</Source>
+    <Source Page="117">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starliner</Type>
   <Categories>
@@ -99,7 +102,4 @@
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="117">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

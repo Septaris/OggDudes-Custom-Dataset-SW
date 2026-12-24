@@ -8,7 +8,10 @@
 [P]AT-DPs are deployed on occupied worlds across the Empire, mostly to guard important Imperial assets such as military bases, shipyards, distribution centres and vital infrastructure. On worlds with unrest or heavy rebel activity, they are used for patrol and policing, where their speed, agility and firepower are put to good use.
 [P]Like the AT-ST, it is a tall, awkward-looking walker with an armoured hull on two bird-like legs. Unlike the boxy AT-ST, its hull is long, rounded and narrow, so it moves easily through dense cities, and broad round feet keep it steady on broken, hilly or mountainous ground. The tandem cockpit is tight but well laid out for its two crew.
 [P]Light armour and the angled hull give decent protection against small arms and even light anti-vehicle weapons without costing speed or manoeuvrability. Its only weapon is a heavy laser cannon in a forward ball turret, which hits surprisingly hard for such a light vehicle.</Description>
-  <Source Page="121">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="121">Dawn of Rebellion</Source>
+    <Source Page="29">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Patrol Walker</Type>
   <Categories>

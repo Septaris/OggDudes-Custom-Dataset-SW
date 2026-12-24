@@ -22,8 +22,8 @@ The Defel (colloquially known as Wraiths) are barely visible beings native to th
 [P]Due to the tremendous velocity necessary for a starship to escape Af'El's gravity well, the planet was rarely visited. It was the only known source of naturally occurring meleenium, and as a result, Vulca Minerals made annual trips to the world. A number of private metallurgists and scientists also visited the world to conduct research.
 
 [P][B]Language:[b] Defel is the official language of Af'El, used by the native Defel species. Defels are not fond of languages other than their own, so most of them do not learn  Galactic Basic Standard unless they have need for it, mainly because they need to leave  Af'El. Ironically, more often than not, it is easy to find a Basic-speaking Defel (other than  the difficult task of finding a Defel at all).</Description>
-  <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="11">Unofficial Species Menagerie</Source>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -43,12 +43,6 @@ The Defel (colloquially known as Wraiths) are barely visible beings native to th
       <RankStart>1</RankStart>
     </SkillModifier>
   </SkillModifiers>
-  <TalentModifiers>
-    <TalentModifier>
-      <Key>INDIS</Key>
-      <RankAdd>1</RankAdd>
-    </TalentModifier>
-  </TalentModifiers>
   <OptionChoices>
     <OptionChoice>
       <Key>DEFAB1</Key>

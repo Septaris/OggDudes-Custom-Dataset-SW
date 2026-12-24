@@ -8,7 +8,10 @@
 [P]Its unusual hull has a central spine holding the reactor core, linked to a large network of automated cargo racks that can easily be adapted to hold containers of any size. The containers, or even passenger pods, are held in place by heavy magnetic shields that secure them and protect them from deep space. The whole frame is covered by a heavy armoured durasteel clamshell that also houses the engines.
 [P]With most of the space given over to cargo, the seven crew are squeezed into a cramped command pod on the spine.
 [P][I]With passenger pods installed, the ship can carry 100 or more passengers.[i]</Description>
-  <Source Page="261">Edge of the Empire Core Rulebook</Source>
+  <Sources>
+    <Source Page="261">Edge of the Empire Core Rulebook</Source>
+    <Source Page="83">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <HyperdrivePrimary>4</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
@@ -40,7 +43,4 @@
   <Starship>true</Starship>
   <VehicleWeapons>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="83">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

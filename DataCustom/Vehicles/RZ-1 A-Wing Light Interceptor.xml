@@ -8,8 +8,11 @@
 [P]It is a light, lightly armed fighter with tremendous straight-line speed and excellent manoeuvrability, and it can match fast Imperial fighters like the TIE/in and TIE/d. A-wings are used to engage Imperial interceptors with their lasers and harass small capital ships with concussion missiles, leaving heavier fighters such as X-wings and B-wings to take on larger Imperial craft. With data recorders and a strong ECM suite, they also make good scouts.
 [P]Test pilots call it "the missile with a man in it". Its twin Novaldex J-77 sublight engines produce enough thrust for a ship many times its mass, and its deliberately unstable hull, combined with a powerful flight control system, lets it outrun and outturn even the fastest enemy fighters.
 [P]That performance has a price. The A-wing is very unforgiving to fly and demands intense concentration and great skill from its pilots. It is also the most fragile fighter in the Alliance fleet, relying on speed and agility for protection instead of armour or a heavy hull.</Description>
-  <Source Page="266">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="266">Age of Rebellion Core Rulebook</Source>
+    <Source Page="43">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

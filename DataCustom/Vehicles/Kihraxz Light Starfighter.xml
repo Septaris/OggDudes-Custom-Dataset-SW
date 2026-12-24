@@ -8,7 +8,10 @@
 [P]The base model looks a lot like Incom's X-wing and Z-95. It has a short, narrow fuselage with a single-seat cockpit amidships. Two powerful ion engines hang in nacelles under a pair of sharply angled wings mounted on top behind the cockpit, and two smaller canards on the nose add stability. The main weapons, a pair of high-output blaster cannons, are at the wingtips, with an ordnance launcher in the starboard wing root and an ion cannon in the port wing root. It is lightly armoured and fragile, but its weapons, speed and agility make it a dangerous opponent, especially in large numbers.
 [P]Its real strength is how easily it can be modified. Its main structures and systems, including the fuselage, wingbox, weapons and drives, are built as units that can be fitted and removed with basic shipyard facilities, so each fighter can be built to its owner's exact needs. TransGalMeg sells aftermarket kits that greatly upgrade the base model.
 [P][I]The No Disintegrations profile lists the wing-mounted blaster pair as Linked 1. The later Starships and Speeders stat block omits Linked.[i]</Description>
-  <Source Page="60">No Disintegrations</Source>
+  <Sources>
+    <Source Page="60">No Disintegrations</Source>
+    <Source Page="51">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -67,7 +70,4 @@
   </VehicleWeapons>
   <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
-  <Sources>
-    <Source Page="51">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

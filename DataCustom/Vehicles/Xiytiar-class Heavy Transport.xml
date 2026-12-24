@@ -8,8 +8,11 @@
 [P]About the same size as Mobquet's Mb-C1 heavy transports, they are among the fastest ships of their type in both realspace and hyperspace. Their size, large crew requirements and running costs make them poorly suited to small private operators or smugglers, but larger, established transport and trade companies that can absorb the costs are increasingly using them to take full advantage of their speed and capacity.
 [P]The ship is shaped rather like a piece of sports equipment, with a large rounded forward section joined to the rear engine and engineering section by a thin cylindrical midsection. The forward section holds the command deck, crew quarters, a few passenger berths and the cargo holds, which are sensibly laid out and run by an advanced lading system that tracks and inventories the cargo.
 [P]The midsection is mostly machinery, sensor arrays, kilometres of cable and a cramped walkway linking the two ends. The engine section holds most of the power and drive systems, the main computer bus and the shield generators. These ships are built for one job and leave little room for aftermarket changes, but clever operators can squeeze a few defensive weapons into the hull or add armour over the midsection if they feel the need.</Description>
-  <Source Page="63">Enter the Unknown</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="63">Enter the Unknown</Source>
+    <Source Page="94">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Transport</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>

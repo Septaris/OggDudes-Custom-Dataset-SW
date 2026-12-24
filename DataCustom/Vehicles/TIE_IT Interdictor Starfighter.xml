@@ -7,7 +7,10 @@
 [P]The TIE/it interdictor is one of the advanced TIE variants created after the Rebellion's shock victory at Yavin: a heavy bomber for delivering huge payloads to places a Star Destroyer cannot reach. Based on the TIE/sa bomber's spaceframe, it carries almost four times the ordnance of its predecessor. Able to unload huge payloads while taking enemy fire, it has become indispensable to the Imperial Navy as it hunts down and crushes the Rebel bases springing up around the galaxy.
 [P]Because of the cost of its weapons and its loss of manoeuvrability, it is better protected than other TIE craft. It has no hyperdrive, but it does have shields to make sure its payload reaches the target. Its armament is the standard forward light laser cannons and two linked sets of launchers that fire either concussion missiles or proton torpedoes, depending on the mission. It also has two linked copies of the TIE bomber's signature proton bomb chute, which can release bombs together for maximum devastation.
 [P][I]The forward launchers use one payload at a time. The listed concussion missiles can be exchanged for proton torpedoes (Short, damage 8, critical 2, Blast 6, Breach 6, Guided 2, Limited Ammo 12, Linked 3, Slow-Firing 1). The ventral proton bombs can only be used against surface targets.[i]</Description>
-  <Source Page="59">Stay on Target</Source>
+  <Sources>
+    <Source Page="59">Stay on Target</Source>
+    <Source Page="67">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -119,7 +122,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="67">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

@@ -9,7 +9,11 @@
 [P]Production ended more than twenty years ago, but many are still in use across the galaxy. The Imperial Army and Imperial Navy use small numbers in their reconnaissance units, and many planetary militaries and police forces use them, especially in the Outer Rim. A few, mostly old demilitarised Clone Wars surplus, are in civilian hands, where they have a name for being reliable, quick, sure-footed and easy to drive and maintain.
 [P][I]The earlier Savage Spirits profile lists Cumbersome 5 for its mounted blaster. The Starships and Speeders reprint omits that quality.[i]
 [P][B]Published prices[b]. This entry uses the 8,000-credit Restricted price and rarity 8 from Starships and Speeders, p. 31. Collapse of the Republic, p. 69, lists 20,000 credits Restricted and rarity 4; that is stored as the Clone Wars era price.</Description>
-  <Source Page="56">Savage Spirits</Source>
+  <Sources>
+    <Source Page="56">Savage Spirits</Source>
+    <Source Page="31">Starships and Speeders</Source>
+    <Source Page="69">Collapse of the Republic</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
@@ -50,8 +54,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>
-  <Sources>
-    <Source Page="31">Starships and Speeders</Source>
-    <Source Page="69">Collapse of the Republic</Source>
-  </Sources>
 </Vehicle>

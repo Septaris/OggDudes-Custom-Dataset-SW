@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Scout walker[BR][B]Operators:[b] Galactic Empire (Whisper Base, Onderon)
 [P]The Empire often deploys AT-ST light walkers in rough terrain. The AT-STs at Whisper Base are in poor condition because of the humidity of the Onderon jungle, which is reflected in this profile.
 [P][B]Beginner Game:[b] Up to three characters can ride the walker: a pilot, a gunner, and an engineer squeezed into the back. If the walker is locked, a freed droid can start it, or a character can open and hot-wire it with an [B]Easy ([DI])[b] Mechanics check. The adventure profile omits Critical ratings; its weapons have Critical 3 (AoR Beginner Game Adventure Book p43).</Description>
-  <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+  <Sources>
+    <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Scout Walker</Type>
   <Categories>
@@ -42,7 +45,4 @@
       <RangeValue>wrClose</RangeValue>
     </WeaponModifier>
   </WeaponModifiers>
-  <Sources>
-    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
-  </Sources>
 </Vehicle>

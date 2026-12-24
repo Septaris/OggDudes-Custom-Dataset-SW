@@ -20,8 +20,8 @@ The Givin are the indigenous sentient species of the planet Yag'Dhul. They are b
 [P][B]Language:[b] Givin language is the native language of the Givin species from planet Yag'Dhul.
 
 [P]Written Givin incorporates hundreds of mathematical symbols, requiring a great deal of calculus to be read.</Description>
-  <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="15">Unofficial Species Menagerie</Source>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>
@@ -56,7 +56,7 @@ The Givin are the indigenous sentient species of the planet Yag'Dhul. They are b
           <Key>GIVAB1OP1</Key>
           <Name>Sealed Exoskeleton</Name>
           <Description>
-            Given are immune to the effects of vacuum or suffocation.
+            Givin are immune to the effects of vacuum or suffocation.
           </Description>
         </Option>
       </Options>

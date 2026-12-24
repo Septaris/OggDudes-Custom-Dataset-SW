@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Modified light freighter[BR][B]Operators:[b] The Spectres (Phoenix Cell)
 [P]The Ghost is a VCX-100 light freighter that the Spectres use on most of their missions, so Imperial forces have learned to recognise it quickly. Early in its service it was modified so a shuttle could dock with it, first the Phantom and later the Phantom II.
 [P][I]The printed vehicle has five customization hard points, all occupied. This profile uses rarity 10 from Starships and Speeders; Dawn of Rebellion lists rarity 8.[i]</Description>
-  <Source Page="77">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="77">Dawn of Rebellion</Source>
+    <Source Page="91">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Light Freighter</Type>
   <Categories>
@@ -106,8 +109,5 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="92">Starships and Speeders</Source>
-  </Sources>
   <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="5" available="0" basis="Starships and Speeders p92: 5 (0 available); modifications not itemised" />
 </Vehicle>

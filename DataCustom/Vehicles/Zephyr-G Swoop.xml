@@ -7,7 +7,10 @@
 [P]First built by Mobquet in the decades before the Clone Wars, the Zephyr-G is something of an oddity among swoops because it was built for endurance rather than raw speed. It was designed for racing, but specifically for endurance races in harsh conditions, where staying alive and manoeuvring well matter more than straight-line speed.
 [P]It is made to endure, with a strong frame and an engine meant to run hard for long stretches in harsh conditions. Even stock models have dedicated filters that keep sand and grit out of the engine and control surfaces, scuff plates guarding the parts nearest the ground, and other touches that make it tougher and more efficient.
 [P]As a welcome side effect, everything that makes it a great endurance racer also makes it an excellent, rugged personal transport on the wilder worlds of the Outer Rim.</Description>
-  <Source Page="59">Enter the Unknown</Source>
+  <Sources>
+    <Source Page="59">Enter the Unknown</Source>
+    <Source Page="90">Onslaught at Arda I</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Swoop</Type>
   <Categories>
@@ -40,7 +43,4 @@
   <Starship>false</Starship>
   <SinglePilot>true</SinglePilot>
   <VehicleWeapons />
-  <Sources>
-    <Source Page="90">Onslaught at Arda I</Source>
-  </Sources>
 </Vehicle>

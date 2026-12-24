@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Sienar Fleet Systems (modified by the Mining Guild)[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Security starfighter[BR][B]Operators:[b] Mining Guild
 [P]The Mining Guild's close relationship with the Empire makes it one of the few groups outside the Imperial military permitted to fly TIE fighters. Known unofficially as TIE/MGs, they are surplus TIE/ln fighters bought in bulk from the Imperial Navy and modified by Guild shipwrights. They are stationed at Guild sites across the galaxy to protect against thieves, pirates and resistance saboteurs.
 [P]Painted in the Guild's yellow and black, they are a common sight around mining facilities. The most obvious change is the removal of the two forward panels of each solar array, which greatly improves the pilot's view but noticeably cuts speed and power. They also have upgraded life support, so Guild pilots can fly without bulky TIE flight suits. Guild pilots are not as well trained or skilled as Imperial Navy pilots, but they make very good use of their second-hand fighters.</Description>
-  <Source Page="125">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="125">Dawn of Rebellion</Source>
+    <Source Page="65">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
   <Categories>

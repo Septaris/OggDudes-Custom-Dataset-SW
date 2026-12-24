@@ -7,7 +7,10 @@
 [P]Commonly called the "Corellian Gunship", the DP20 was designed from the keel up as a pure, single-purpose warship. CEC built it for the Galactic Republic's fleets in response to growing threats from droid starfighters and from pirate bands flying fleets of second-hand snubfighters. It is made up of three hull sections strung along one long, reinforced, multi-deck corridor, and an oversized ionisation reactor gives it considerable speed.
 [P]Bristling with turbolasers, quad laser turrets and concussion missile launchers, it is a dedicated starfighter killer. It is heavily armed and shielded against massed fighter attacks, and powerful targeting computers let its guns track fast, agile fighters, making it an excellent anti-starfighter and anti-capital ship vessel. Despite that, few serve with today's Imperial Navy, which prefers to meet fighter attacks by launching overwhelming numbers of TIE fighters. The Imperial Quartermaster Corps mothballed many of the DP20s left in service after the Clone Wars and sent the rest to distant or low-value sectors, which gave the Rebel Alliance and other independent groups the chance to steal several from the boneyards they had been sent to.
 [P][B]Published profiles[b]. This entry uses Starships and Speeders, p. 112. The Edge of the Empire Core Rulebook, pp. 266–267, gives Speed 4, Defense 2/2/2/1 (fore/port/starboard/aft), Hull Trauma Threshold 55, and System Strain Threshold 30.</Description>
-  <Source Page="112">Starships and Speeders</Source>
+  <Sources>
+    <Source Page="112">Starships and Speeders</Source>
+    <Source Page="266-267">Edge of the Empire Core Rulebook</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <HyperdrivePrimary>2</HyperdrivePrimary>
   <HyperdriveBackup>16</HyperdriveBackup>
@@ -72,9 +75,6 @@
       <Retractable>true</Retractable>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="266-267">Edge of the Empire Core Rulebook</Source>
-  </Sources>
   <WeaponModifiers>
     <WeaponModifier>
       <UnarmedName>Concussion Missile Launcher</UnarmedName>

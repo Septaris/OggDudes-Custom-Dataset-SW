@@ -7,7 +7,10 @@
 [P]The outdated Alpha-3 Nimbus short-range interceptor was once the Republic Navy's best. Built in large numbers by Kuat Systems Engineering, the Nimbus, also called the V-wing, entered Republic service late in the Clone Wars to replace the ageing Delta-series interceptors. Faster and lighter than the heavy ARC-170, Republic V-wings were not only very fast and agile but also surprisingly tough for such small, light fighters. Similar in look and performance to KSE's Delta-7 [I]Aethersprite[i], it has a broad wedge-shaped hull with a single-seat cockpit far back on the top of the ship. Blade-shaped variable-geometry wings are mounted on rotating hubs port and starboard just behind the cockpit, and together with an advanced vectored thrust system they give the fighter its impressive manoeuvrability. It has no hyperdrive of its own, but carries a Q7-series astromech, unique to the type, to monitor systems and carry out light maintenance in flight.
 [P]Although very lightly armoured, V-wings are remarkably sturdy, with strong hulls and well-designed power systems that can take a great deal of abuse. Powered by two early KSE high-output ion engines mounted one above the other, they are almost as fast and agile as a modern TIE fighter. V-wings flew for the Republic Navy through the end of the Clone Wars and then for the newly formed Imperial Navy in the Empire's first years. Soon, though, the first TIE fighters arrived, and the whole V-wing fleet was either scrapped or sold off as surplus.
 [P][B]Published prices[b]. The base price is the 70,000 credits from Stay on Target, p. 57. Collapse of the Republic, p. 69, gives a Clone Wars price of 120,000 credits (R); it is stored as the Clone Wars era price. Both list rarity 7.</Description>
-  <Source Page="57">Stay on Target</Source>
+  <Sources>
+    <Source Page="57">Stay on Target</Source>
+    <Source Page="69">Collapse of the Republic</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -112,7 +115,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="69">Collapse of the Republic</Source>
-  </Sources>
 </Vehicle>

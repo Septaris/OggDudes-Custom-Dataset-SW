@@ -9,7 +9,10 @@
 [P][B]Flight:[b] Rocket boots let a person act as a vehicle with Silhouette 1, Speed 1, Handling -3 and System Strain Threshold 4 that can only operate in atmosphere and uses Piloting (Planetary). At the end of each round they are active, the boots suffer 1 system strain as their fuel runs down.
 [P][I]Note:  This is the vehicle profile of the rocket boots gear item.[i]
 [P][B]Published thresholds[b]. This entry uses System Strain Threshold 4 from Collapse of the Republic. No Disintegrations lists 3.</Description>
-  <Source Page="53">No Disintegrations</Source>
+  <Sources>
+    <Source Page="53">No Disintegrations</Source>
+    <Source Page="58-59">Collapse of the Republic</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Rocket Boots</Type>
   <Categories>
@@ -30,7 +33,4 @@
   <Handling>-3</Handling>
   <SystemStrain>4</SystemStrain>
   <SensorRange>No Sensors</SensorRange>
-  <Sources>
-    <Source Page="58-59">Collapse of the Republic</Source>
-  </Sources>
 </Vehicle>

@@ -22,7 +22,7 @@ The gruff, wrinkle-faced Dressellians are best known as gritty, tough outdoorsme
 
 [P][B]Language:[b] The Dressellians speak a native language of the same name. Scholars have described the language as flowing and organic, filled with soft sounds. However, over the past two centuries, the Dressellians have adopted a number of Bothan words, particularly to describe technology. Many art critics have blamed Bothan interference for tainting one of the great romantic languages, but it is widely agreed that the Dressellian adoption of the Bothan alphabet over their own primitive hieroglyphs was a positive influence.</Description>
   <Source Page="22">Stay on Target</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>2</Agility>
@@ -62,7 +62,7 @@ The gruff, wrinkle-faced Dressellians are best known as gritty, tough outdoorsme
         <Option>
           <Key>DRESSELLIANCH1OP2</Key>
           <Name>Non-Primitive</Name>
-          <Description>Tech-saavy Dressellians do not need to upgrade the difficulty of checks involving non-Dressellian technology.</Description>
+          <Description>Tech-savvy Dressellians do not need to upgrade the difficulty of checks involving non-Dressellian technology.</Description>
           <StartingAttributes>
             <Experience>-10</Experience>
           </StartingAttributes>

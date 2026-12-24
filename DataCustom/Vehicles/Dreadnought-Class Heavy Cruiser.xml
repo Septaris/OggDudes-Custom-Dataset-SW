@@ -7,8 +7,11 @@
 [P]Rendili StarDrive's Dreadnought-class heavy cruiser was already considered old when the Clone Wars began, yet it is still one of the more capable ships of its size and class in use today. Designed for heavy space combat and planetary occupation, these ships serve as workhorse cruisers in both the Imperial and Rebel fleets, taking on many roles and often handling missions that larger ships cannot or will not take.
 [P]Dreadnoughts carry a strong mix of weapons and a dedicated hangar for one starfighter squadron, which appeals greatly to Alliance commanders who rely so heavily on fighters.
 [P]Once common, Dreadnoughts are becoming rare as they are lost to wear, accidents, combat and a lack of spare parts. They need large crews and have outdated systems, so when one breaks down the Empire often leaves it to decay in a shipyard or in orbit, judging it not worth repairing. The Alliance salvages and refits them anyway, and many former Imperial Dreadnoughts have found a new home in the Rebel fleet.</Description>
-  <Source Page="279">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="279">Age of Rebellion Core Rulebook</Source>
+    <Source Page="113">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Heavy Cruiser</Type>
   <Categories>
     <Category>Non-Fighter Starship</Category>

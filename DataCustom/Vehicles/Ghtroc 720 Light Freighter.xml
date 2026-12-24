@@ -7,7 +7,10 @@
 [P]The 720 was an ambitious but ultimately failed attempt by the now-defunct Ghtroc Industries to compete with CEC's YT series. Ghtroc was well respected for its high-quality freighters, and its designers saw the 720 as a way to dominate the Outer Rim light freighter market and unseat more successful competitors.
 [P]It carries two crew and up to ten passengers. Two secure cargo holds fill most of the port and starboard midsection, with crew and passenger berths forward behind the extended bridge and command deck. The reactor and engineering spaces are amidships under a panoramic observation dome, an odd luxury for a freighter. Matched banks of GI/80.b Overthruster ion engines sit in heavily armoured nacelles at the bow, flanking the bridge instead of at the stern, and together with the angled rear escape pod launchers they give the ship a rather turtle-like look.
 [P]It is heavily armoured but lightly armed, with just a single turret-mounted twin light laser cannon, which is considered the main weakness of an otherwise well-built ship. Like most light freighters it was designed to be modified, and most still flying look little like they did when they left the Ghtroc yards. It never sold as well as Ghtroc hoped, but it has a small, devoted following among free traders and smugglers in the Outer Rim.</Description>
-  <Source Page="62">Enter the Unknown</Source>
+  <Sources>
+    <Source Page="62">Enter the Unknown</Source>
+    <Source Page="82">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -65,7 +68,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="82">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

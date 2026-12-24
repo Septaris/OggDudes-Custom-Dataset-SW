@@ -9,7 +9,10 @@
 [P]They are heavily armed for their class, with two light blaster cannons in the reinforced bow and twin medium lasers on port and starboard sponsons. A light repeating blaster can also be mounted on a pintle by the main hatch for close-quarters anti-infantry and light anti-vehicle work.
 [P][I]This configuration has the optional dorsal light repeating blaster installed.[i]
 [P][B]Source discrepancy:[b] The sponsons can fire forward and to their respective sides in Starships and Speeders. Dawn of Rebellion gives both a forward arc only.</Description>
-  <Source Page="122">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="122">Dawn of Rebellion</Source>
+    <Source Page="37">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Tank</Type>
   <Categories>
@@ -90,7 +93,4 @@
   </VehicleWeapons>
   <SensorRangeValue>srClose</SensorRangeValue>
   <SensorRange>Close</SensorRange>
-  <Sources>
-    <Source Page="37">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

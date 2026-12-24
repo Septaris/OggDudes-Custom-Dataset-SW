@@ -5,7 +5,10 @@
   <Description>[H3]X-34 Landspeeder[h3]
 [B]Manufacturer:[b] SoroSuub Corporation[BR][B]Role:[b] Civilian landspeeder[BR][B]Operators:[b] Civilians
 [P]SoroSuub's X-34 is a two-seat, coupe-style civilian landspeeder with a solid reputation for reliability. A SoroSuub Twinstar repulsorlift engine and three low-output turbofans give it practical, respectable performance in a sturdy, affordable package, though it has little style. It is plainer than most SoroSuub models, with few comforts: a snug cockpit with two form-fitting seats in hard-wearing rubberised fabric. The controls are simple and it is easy to drive, which makes it a useful utility speeder.</Description>
-  <Source Page="251">Edge of the Empire Core Rulebook</Source>
+  <Sources>
+    <Source Page="251">Edge of the Empire Core Rulebook</Source>
+    <Source Page="22">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <MaxAltitude>1 meter</MaxAltitude>
   <SensorRangeValue>srClose</SensorRangeValue>

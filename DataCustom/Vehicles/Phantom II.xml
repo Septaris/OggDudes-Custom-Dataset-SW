@@ -5,7 +5,10 @@
   <Description>[H3]Phantom II[h3]
 [B]Manufacturer:[b] Haor Chall Engineering[BR][B]Era:[b] Clone Wars design; in Rebel service during the Galactic Civil War[BR][B]Role:[b] Escort shuttle[BR][B]Operators:[b] The Spectres (Phoenix Cell)
 [P]After the original Phantom was lost, the Spectres acquired this old Neimoidian escort shuttle during a fight with leftover Separatist droids from the Clone Wars. After some modifications, it can dock with the Ghost and support Phoenix Squadron operations. It uses an astromech socket for navigation.</Description>
-  <Source Page="77">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="77">Dawn of Rebellion</Source>
+    <Source Page="92">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
@@ -64,9 +67,6 @@
   <BuiltInAttachments>
     <Key>ASTROMECH</Key>
   </BuiltInAttachments>
-  <Sources>
-    <Source Page="92">Starships and Speeders</Source>
-  </Sources>
   <hc:HardPoints xmlns:hc="urn:holochronicles:vehicle:1" total="1" available="1" basis="Starships and Speeders p92">
     <hc:Installed attachment="ASTROMECH" hp="0" removable="false" builtIn="true" basis="navicomputer line reads &quot;astromech droid socket&quot;: built into the hull, not counted in the printed hard points" />
   </hc:HardPoints>

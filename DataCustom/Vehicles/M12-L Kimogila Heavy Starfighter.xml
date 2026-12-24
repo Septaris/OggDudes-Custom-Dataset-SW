@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] MandalMotors[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavy starfighter[BR][B]Operators:[b] Hutt kajidics; mercenaries; privateers
 [P]MandalMotors built the M12-L Kimogila under contract to the Hutts, to meet the needs of the kajidics. It is a long-range, multi-purpose starfighter, tougher than most cartel craft, heavily armed and armoured, and able to serve as a patrol ship, space superiority fighter, or attack craft. It is less compact and nimble than earlier MandalMotors designs for the Hutts, but its toughness, flexibility, and firepower let it match almost any other starfighter, and it is a favourite of freelance mercenaries, privateers, and other blades for hire.
 [P][I]The printed armament offers either a proton torpedo launcher or a concussion missile launcher. This configuration uses proton torpedoes; see M12-L Kimogila Heavy Starfighter (Concussion Missiles) for the other version.[i]</Description>
-  <Source Page="60">Keeping the Peace</Source>
+  <Sources>
+    <Source Page="60">Keeping the Peace</Source>
+    <Source Page="52">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -101,7 +104,4 @@
   </VehicleWeapons>
   <BuiltInAttachments />
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="52">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

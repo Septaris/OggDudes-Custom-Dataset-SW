@@ -90,8 +90,9 @@
     <Sources>
       <Source Page="142">Age of Rebellion Core Rulebook</Source>
       <Source Page="34">No Disintegrations</Source>
+      <Source Page="30">Enter the Unknown</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -178,8 +179,10 @@
       <Source Page="132">Edge of the Empire Core Rulebook</Source>
       <Source Page="142">Age of Rebellion Core Rulebook</Source>
       <Source Page="37">Rise of the Separatists</Source>
+      <Source Page="30">Keeping the Peace</Source>
+      <Source Page="37">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <Attributes>
       <SoakValue>1</SoakValue>
@@ -196,8 +199,10 @@
       <Source Page="132">Edge of the Empire Core Rulebook</Source>
       <Source Page="143">Age of Rebellion Core Rulebook</Source>
       <Source Page="37">Rise of the Separatists</Source>
+      <Source Page="30">Keeping the Peace</Source>
+      <Source Page="37">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <Attributes>
       <DefenseRanged>1</DefenseRanged>
@@ -296,8 +301,9 @@
     <Sources>
       <Source Page="32">Far Horizons</Source>
       <Source Page="30">Cyphers and Masks</Source>
+      <Source Page="30">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -315,7 +321,7 @@
   <Talent>
     <Key>BADPRESS</Key>
     <Name>Bad Press</Name>
-    <Description>Once per session, the character may take the Bad Press action by choosing a specific organization and making a [B]Hard ([DI][DI][DI]) Deception check[b]. If he succeeds, members of this organization have their wound thresholds reduced by 1, plus 1 per additional [SU][SU][SU] (to a minimum of 1), until the end of the session. When he does this, the player must explain how the PC disseminated the propaganda such that it has affected his targets. The chosen organization must be narrow and cohesive enough to be affected by bad publicity—for example, the Imperial Navy or the Corensla Kajidic. The Bad Press action cannot affect all members of single group as broad as the entire Empire or one as fractious as the Hutts. The PC must have time and means to spread misinformation, and cannot use this action during a combat encounter.</Description>
+    <Description>Once per session, the character may take the Bad Press action by choosing a specific organization and making a [B]Hard ([DI][DI][DI]) Deception check[b]. If he succeeds, members of this organization have their wound thresholds reduced by 1, plus 1 per additional [SU][SU][SU] (to a minimum of 1), until the end of the session. When he does this, the player must explain how the PC disseminated the propaganda such that it has affected his targets. The chosen organization must be narrow and cohesive enough to be affected by bad publicity—for example, the Imperial Navy or the Gorensla Kajidic. The Bad Press action cannot affect all members of single group as broad as the entire Empire or one as fractious as the Hutts. The PC must have time and means to spread misinformation, and cannot use this action during a combat encounter.</Description>
     <Source Page="32">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
     <ActivationValue>taAction</ActivationValue>
@@ -355,8 +361,9 @@
     <Sources>
       <Source Page="132">Edge of the Empire Core Rulebook</Source>
       <Source Page="34">Forged in Battle</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -443,8 +450,11 @@
     <Key>BLA</Key>
     <Name>Black Market Contacts</Name>
     <Description>When looking to purchase illegal, exotic, or black market goods, the character may decrease an item’s rarity by one level per rank in Black Market Contacts. For each level an item’s rarity is decreased, its cost increases by 50% of its base cost.</Description>
-    <Source Page="132">Edge of the Empire Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="132">Edge of the Empire Core Rulebook</Source>
+      <Source Page="111">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -484,8 +494,9 @@
       <Source Page="132">Edge of the Empire Core Rulebook</Source>
       <Source Page="143">Age of Rebellion Core Rulebook</Source>
       <Source Page="32">Unlimited Power</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -519,8 +530,9 @@
     <Sources>
       <Source Page="140">Force and Destiny Core Rulebook</Source>
       <Source Page="34">Forged in Battle</Source>
+      <Source Page="34">Lead by Example</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -557,8 +569,9 @@
     <Sources>
       <Source Page="143">Age of Rebellion Core Rulebook</Source>
       <Source Page="34">No Disintegrations</Source>
+      <Source Page="32">Far Horizons</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -578,8 +591,9 @@
       <Source Page="132">Edge of the Empire Core Rulebook</Source>
       <Source Page="143">Age of Rebellion Core Rulebook</Source>
       <Source Page="37">Rise of the Separatists</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
@@ -697,8 +711,8 @@
     <Key>CALMCOMM</Key>
     <Name>Calm Commander</Name>
     <Description>When upgrading the ability of a Mass Combat check in a mass combat in which the character is the commander of the acting force (or when upgrading the difficulty pool, if the character is the commander of the enemy force), the character may use ranks in Cool instead of in Leadership.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="34">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -708,16 +722,20 @@
     <Sources>
       <Source Page="144">Age of Rebellion Core Rulebook</Source>
       <Source Page="38">Rise of the Separatists</Source>
+      <Source Page="30">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
     <Key>CENTBEING</Key>
     <Name>Center of Being</Name>
     <Description>Force talent. Once per round, when wielding a lightsaber, the character can make a Center of Being maneuver. Until the beginning of his next turn, whenever an enemy makes a melee attack targeting the character, the critical rating of the enemy’s weapon counts as one higher per rank of Center of Being.</Description>
-    <Source Page="140">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="140">Force and Destiny Core Rulebook</Source>
+      <Source Page="37">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
     <ForceTalent>true</ForceTalent>
@@ -726,8 +744,11 @@
     <Key>CENTBEINGIMP</Key>
     <Name>Center of Being (Improved)</Name>
     <Description>Force talent. The character may voluntarily suffer 1 strain to perform Center of Being as an incidental instead of a maneuver.</Description>
-    <Source Page="140">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="140">Force and Destiny Core Rulebook</Source>
+      <Source Page="37">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -771,8 +792,9 @@
     <Description>Before rolling a combat check that targets a droid (including a droid vehicle or a vehicle piloted by a droid), the character may remove [BO] up to their ranks in Clanker Killer from the pool, and add an equal number of [SU] or [AD] (in any combination) to the results.</Description>
     <Sources>
       <Source Page="38">Rise of the Separatists</Source>
+      <Source Page="37">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -788,8 +810,11 @@
     <Key>CLEVCOMM</Key>
     <Name>Clever Commander</Name>
     <Description>When upgrading the ability of a Mass Combat check in a mass combat in which the character is the commander of the acting force (or when upgrading the difficulty pool, if the character is the commander of the enemy force), the character may use ranks of Knowledge (Warfare) instead of ranks in the Leadership.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="34">Lead by Example</Source>
+      <Source Page="38">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -800,8 +825,9 @@
       <Source Page="144">Age of Rebellion Core Rulebook</Source>
       <Source Page="32">Fly Casual</Source>
       <Source Page="30">Endless Vigil</Source>
+      <Source Page="30">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -859,7 +885,10 @@
     <Key>COMBATVET</Key>
     <Name>Combat Veteran</Name>
     <Description>The character adds [BO] to his Brawl and Discipline checks equal to his ranks in Combat Veteran.</Description>
-    <Source Page="111">Dawn of Rebellion</Source>
+    <Sources>
+      <Source Page="111">Dawn of Rebellion</Source>
+      <Source Page="38">Collapse of the Republic</Source>
+    </Sources>
     <Custom>AddedItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
@@ -882,8 +911,10 @@
       <Source Page="144">Age of Rebellion Core Rulebook</Source>
       <Source Page="140">Force and Destiny Core Rulebook</Source>
       <Source Page="38">Rise of the Separatists</Source>
+      <Source Page="38">Collapse of the Republic</Source>
+      <Source Page="111">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <DieModifiers>
@@ -901,8 +932,8 @@
     <Key>COMMPRESIMP</Key>
     <Name>Commanding Presence (Improved)</Name>
     <Description>Once per session, the character can take the Commanding Presence action to choose a target minion, minion group, or rival and make a Cool check opposed by the target’s Discipline. If the check is successful, the target adversary or group removes itself from the encounter for the duration of the encounter. The target will not attack or otherwise engage the PCs, nor perform any hostile or overt action. However, it will defend itself if attacked. Attacking the target ends the effect. The Commanding Presence action can be used in narrative encounters. The specific details of its effect are at the GM’s discretion, but could include commanding a guard to let the PCs pass or causing political opponents to remove themselves from a debate.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="34">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -941,8 +972,11 @@
     <Sources>
       <Source Page="141">Force and Destiny Core Rulebook</Source>
       <Source Page="34">Forged in Battle</Source>
+      <Source Page="38">Collapse of the Republic</Source>
+      <Source Page="34">Lead by Example</Source>
+      <Source Page="111">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <DieModifiers>
@@ -964,8 +998,9 @@
       <Source Page="133">Edge of the Empire Core Rulebook</Source>
       <Source Page="144">Age of Rebellion Core Rulebook</Source>
       <Source Page="141">Force and Destiny Core Rulebook</Source>
+      <Source Page="111">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -973,8 +1008,11 @@
     <Key>CONFIMP</Key>
     <Name>Confidence (Improved)</Name>
     <Description>May spend [TR] on a fear check to steady the nerves of other allies making the same fear check. If the character does so, each ally within short range who makes the fear check adds automatic [SU] equal to the character’s ranks in Confidence to the results of the check.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="34">Lead by Example</Source>
+      <Source Page="38">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -1008,8 +1046,11 @@
     <Key>CONSTVIGIL</Key>
     <Name>Constant Vigilance</Name>
     <Description>The character may always choose to use the Vigilance skill when making checks to determine Initiative.</Description>
-    <Source Page="30">Endless Vigil</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="30">Endless Vigil</Source>
+      <Source Page="111">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -1064,8 +1105,9 @@
     <Sources>
       <Source Page="145">Age of Rebellion Core Rulebook</Source>
       <Source Page="38">Rise of the Separatists</Source>
+      <Source Page="30">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
@@ -1330,8 +1372,9 @@
     <Sources>
       <Source Page="134">Edge of the Empire Core Rulebook</Source>
       <Source Page="145">Age of Rebellion Core Rulebook</Source>
+      <Source Page="112">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <RosterMods>
@@ -1447,8 +1490,8 @@
     <Key>GETDROP</Key>
     <Name>Get The Drop</Name>
     <Description>Once per session, the character and any number of allies in the current encounter may add [SU] equal to the character’s ranks in Stealth to a check to determine Initiative order. The player must explain how their character’s stealthy approach helps the PCs to get the drop on their opponents.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="40">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -1652,7 +1695,7 @@
     <Key>DROIDCOMMIMP</Key>
     <Name>Droid Commander (Improved)</Name>
     <Description>As an action, may make an [B]Average ([DI][DI]) Leadership check[b]; 6 allies may immediately suffer 1 strain to perform a free maneuver; may spend [TR] to allow one ally to instead perform an action; once per encounter, perform as a maneuver but affect only droid allies.</Description>
-    <Source Page="144">Collapse of the Republic</Source>
+    <Source Page="38">Collapse of the Republic</Source>
     <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
@@ -1663,6 +1706,7 @@
     <Source Page="38">Collapse of the Republic</Source>
     <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
+    <Ranked>true</Ranked>
   </Talent>
   <Talent>
     <Key>DUELTRAIN</Key>
@@ -1719,7 +1763,7 @@
   </Talent>
   <Talent>
     <Key>ENCCOMM</Key>
-    <Name>Encoded Communique</Name>
+    <Name>Encoded Communiqué</Name>
     <Description>Upgrade the difficulty of checks to decrypt the character’s coded messages without the proper cipher a number of times equal to the character’s ranks in Computers.</Description>
     <Source Page="33">Desperate Allies</Source>
     <Custom>DescOnly</Custom>
@@ -1735,8 +1779,10 @@
     <Sources>
       <Source Page="33">Desperate Allies</Source>
       <Source Page="28">Disciples of Harmony</Source>
+      <Source Page="112">Dawn of Rebellion</Source>
+      <Source Page="34">Lead by Example</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -1754,9 +1800,9 @@
     <Sources>
       <Source Page="135">Edge of the Empire Core Rulebook</Source>
       <Source Page="146">Age of Rebellion Core Rulebook</Source>
-      <Source Page="100">Force and Destiny Core Rulebook</Source>
+      <Source Page="142">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <Attributes>
@@ -1783,8 +1829,11 @@
     <Key>ENHLEAD</Key>
     <Name>Enhanced Leader</Name>
     <Description>Force talent. When making a Leadership check, the character may add [FO] no greater than Force rating to the check. The character may spend [FP] to add [SU] or [AD] (character’s choice) to the result.</Description>
-    <Source Page="142">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="142">Force and Destiny Core Rulebook</Source>
+      <Source Page="39">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ForceTalent>true</ForceTalent>
     <DieModifiers>
@@ -1933,8 +1982,9 @@
     <Sources>
       <Source Page="135">Edge of the Empire Core Rulebook</Source>
       <Source Page="146">Age of Rebellion Core Rulebook</Source>
+      <Source Page="112">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
@@ -1990,8 +2040,9 @@
     <Description>When an adversary becomes engaged with the character, the character may force the adversary to make a fear check (see page 326), with the difficulty equal to the character’s ranks in Fearsome. At the GM’s discretion, some adversaries may be immune to this talent based on the type of adversary or the ongoing circumstances.</Description>
     <Sources>
       <Source Page="142">Force and Destiny Core Rulebook</Source>
+      <Source Page="32">Dangerous Covenants</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -2093,8 +2144,9 @@
     <Description>When the character makes a check that does not result in any uncanceled [TH], add [AD] equal to the character’s ranks in First Among Brothers to the check results. The character may only spend these additional [AD] to affect allied clones.</Description>
     <Sources>
       <Source Page="39">Rise of the Separatists</Source>
+      <Source Page="39">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -2105,9 +2157,9 @@
     <Sources>
       <Source Page="135">Edge of the Empire Core Rulebook</Source>
       <Source Page="146">Age of Rebellion Core Rulebook</Source>
-      <Source Page="101">Force and Destiny Core Rulebook</Source>
+      <Source Page="143">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -2158,8 +2210,11 @@
     <Key>FORCEALLY</Key>
     <Name>The Force Is My Ally</Name>
     <Description>Force talent. Once per session, the character may suffer 2 strain to perform a Force power action as a maneuver.</Description>
-    <Source Page="153">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="153">Force and Destiny Core Rulebook</Source>
+      <Source Page="44">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -2222,8 +2277,12 @@
     <Key>FORCEWILL</Key>
     <Name>Force of Will</Name>
     <Description>Once per game session, the character can choose to make one skill check using Willpower, rather than the characteristic linked to that skill. When he does this, he must explain how, in this particular instance, his willpower is helping him overcome this challenge.</Description>
-    <Source Page="147">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="147">Age of Rebellion Core Rulebook</Source>
+      <Source Page="39">Collapse of the Republic</Source>
+      <Source Page="112">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -2253,8 +2312,10 @@
 [P]The character may take the Formation Tactics action by making a [B]Hard ([DI][DI][DI]) Leadership check[b]. If successful, he may choose a number of allies within short range equal to [SU] generated. The difficulty of attacks against these allies is upgraded once until the end of his next round. The effects of this action do not stack.
 [P][B]Collapse of the Republic (p. 39)[b]
 [P]The character may take the Formation Tactics action by making a [B]Hard ([DI][DI][DI]) Leadership check[b]. If successful, they may choose a number of allies within short range equal to [SU] generated. The difficulty of attacks against these allies is upgraded once until the end of the character’s next turn. The effects of this action do not stack.</Description>
-    <Source Page="112">Dawn of Rebellion</Source>
-    <Source Page="39">Collapse of the Republic</Source>
+    <Sources>
+      <Source Page="112">Dawn of Rebellion</Source>
+      <Source Page="39">Collapse of the Republic</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
@@ -2398,8 +2459,9 @@
     <Sources>
       <Source Page="136">Edge of the Empire Core Rulebook</Source>
       <Source Page="148">Age of Rebellion Core Rulebook</Source>
+      <Source Page="30">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <ModPercentDiscount>50</ModPercentDiscount>
@@ -2448,8 +2510,12 @@
     <Key>GREASE</Key>
     <Name>Greased Palms</Name>
     <Description>Before making a social interaction check, the character may perform a Greased Palms maneuver and spend up to 50 credits per rank of Greased palms. For every 50 credits spent, the character upgrades the ability of the skill check once. How the money accomplishes this can be up to the player and GM, but could take the form of bribes, buying gifts, or even purchasing information that gives the character an advantage in the ensuing interaction.</Description>
-    <Source Page="148">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="148">Age of Rebellion Core Rulebook</Source>
+      <Source Page="113">Dawn of Rebellion</Source>
+      <Source Page="33">Far Horizons</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
@@ -2484,8 +2550,11 @@
     <Key>GUNSBLAZING</Key>
     <Name>Guns Blazing</Name>
     <Description>When making a combined combat check with two Ranged (Light) weapons, the character may suffer two strain in order to refrain from increasing the difficulty of the check for attacking with two weapons.</Description>
-    <Source Page="33">Fly Casual</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="33">Fly Casual</Source>
+      <Source Page="40">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -2514,8 +2583,9 @@
       <Source Page="136">Edge of the Empire Core Rulebook</Source>
       <Source Page="148">Age of Rebellion Core Rulebook</Source>
       <Source Page="30">Knights of Fate</Source>
+      <Source Page="113">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
@@ -2743,7 +2813,38 @@
     <Name>Ichor Blade</Name>
     <Description>When the character purchases this talent, choose one Melee or Brawl weapon they possess that does not feature electronic or other high-tech parts. (For example, they could choose a sword or staff, but not a vibroknife or electrostaff.) The weapon gains the Cortosis and Pierce 2 item qualities and reduces its critical rating by one to a minimum of 1. In addition, any other character adds [SE] to checks they make to use this weapon. If the weapon is ever lost or destroyed, the character can apply Ichor Blade to a new weapon. If the weapon leaves the character’s possession for longer than a single scene or encounter, it loses all effects of this talent until the character reacquires it.</Description>
     <Source Page="40">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
+    <SelectedItem>
+      <SelectedItemID>ICHORBLADE</SelectedItemID>
+      <ItemType>Weapon</ItemType>
+      <SkillKeys>
+        <Key>MELEE</Key>
+        <Key>BRAWL</Key>
+      </SkillKeys>
+      <ExcludeCategories>
+        <Category>Powered Brawl</Category>
+        <Category>Powered Melee</Category>
+      </ExcludeCategories>
+      <ChangeModdable>
+        <AddBaseMods>
+          <Mod>
+            <MiscDesc>Any character, other than owner, adds [SE] to checks made using this weapon.</MiscDesc>
+          </Mod>
+        </AddBaseMods>
+      </ChangeModdable>
+      <ChangeWeapon>
+        <SubCrit>1</SubCrit>
+        <AddQualities>
+          <Quality>
+            <Key>CORTOSIS</Key>
+          </Quality>
+          <Quality>
+            <Key>PIERCE</Key>
+            <Count>2</Count>
+          </Quality>
+        </AddQualities>
+      </ChangeWeapon>
+    </SelectedItem>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -2752,6 +2853,21 @@
     <Description>The weapon affected by the character’s Ichor Blade talent also gains the Sunder and Defensive 1 item qualities, and increases its damage by 2.</Description>
     <Source Page="40">Collapse of the Republic</Source>
     <Custom>DescOnly</Custom>
+    <SelectedItem>
+      <ItemFromSelectedID>ICHORBLADE</ItemFromSelectedID>
+      <ChangeWeapon>
+        <AddDamage>2</AddDamage>
+        <AddQualities>
+          <Quality>
+            <Key>SUNDER</Key>
+          </Quality>
+          <Quality>
+            <Key>DEFENSIVE</Key>
+            <Count>1</Count>
+          </Quality>
+        </AddQualities>
+      </ChangeWeapon>
+    </SelectedItem>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -2970,8 +3086,8 @@
     <Key>INGRAINLOY</Key>
     <Name>Ingrained Loyalty</Name>
     <Description>When the character makes a Leadership check targeting one or more clones and no other characters, they may change the result of one [CH] to any nonblank face.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="40">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -3046,6 +3162,7 @@
     <Description>Force talent. The character may spend one Destiny point to perform an Inspiring Kill maneuver immediately after conducting a successful attack in which the target is incapacitated or suffers a Critical Injury. The character rolls [FO] no greater than their Force rating, and may spend [FP] to heal 2 strain from allies within medium range (and may do so multiple times). If the rules for Morality in Force and Destiny are in use, a character who has purchased this talent gains 1 Conflict at the beginning of each game session.</Description>
     <Source Page="40">Collapse of the Republic</Source>
     <Custom>DescOnly</Custom>
+    <Conflict>1</Conflict>
     <ActivationValue>taManeuver</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -3068,8 +3185,10 @@
       <Source Page="137">Edge of the Empire Core Rulebook</Source>
       <Source Page="149">Age of Rebellion Core Rulebook</Source>
       <Source Page="32">Unlimited Power</Source>
+      <Source Page="113">Dawn of Rebellion</Source>
+      <Source Page="40">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -3080,8 +3199,9 @@
       <Source Page="137">Edge of the Empire Core Rulebook</Source>
       <Source Page="149">Age of Rebellion Core Rulebook</Source>
       <Source Page="32">Unlimited Power</Source>
+      <Source Page="40">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -3305,8 +3425,9 @@
       <Source Page="138">Edge of the Empire Core Rulebook</Source>
       <Source Page="150">Age of Rebellion Core Rulebook</Source>
       <Source Page="40">Rise of the Separatists</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <JuryRigged>true</JuryRigged>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
@@ -3380,8 +3501,9 @@
     <Sources>
       <Source Page="138">Edge of the Empire Core Rulebook</Source>
       <Source Page="150">Age of Rebellion Core Rulebook</Source>
+      <Source Page="41">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -3412,7 +3534,7 @@
     <Key>KNOWNPROG</Key>
     <Name>Known Programming</Name>
     <Description>Once per session, the character may choose a single model of droid that they have encountered before and make a [B]Hard ([DI][DI][DI]) Vigilance check[b]. If the check is successful, minion and rival droids of that type upgrade the difficulty of their checks targeting the character, plus one ally per [SU] after the first, once for the rest of the encounter.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
+    <Source Page="41">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
@@ -3420,7 +3542,7 @@
     <Key>KNOWNPROGIMP</Key>
     <Name>Known Programming (Improved)</Name>
     <Description>Allies affected by Known Programming also upgrade the ability of their checks targeting the chosen droid model once.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
+    <Source Page="41">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -3428,8 +3550,8 @@
     <Key>KNOWPOW</Key>
     <Name>Knowledge is Power</Name>
     <Description>Once per session, when making a single check, the character may treat his Force rating as being equal to his ranks in Knowledge (Lore).</Description>
-    <Source Page="103">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="146">Force and Destiny Core Rulebook</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -3437,7 +3559,7 @@
     <Key>KNOWROPES</Key>
     <Name>Knows the Ropes</Name>
     <Description>Whenever the character is in binders or other personal restraints, he adds [BO] to checks made to free himself equal to his ranks in Knowledge (Underworld). [TR] on the check can be spent to free all other bound characters within short range.</Description>
-    <Source Page="113">Dawn of Rebellion</Source>
+    <Source Page="114">Dawn of Rebellion</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -3449,8 +3571,9 @@
       <Source Page="138">Edge of the Empire Core Rulebook</Source>
       <Source Page="151">Age of Rebellion Core Rulebook</Source>
       <Source Page="40">Rise of the Separatists</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
@@ -3554,6 +3677,7 @@
     <Source Page="41">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
+    <Ranked>true</Ranked>
   </Talent>
   <Talent>
     <Key>LEADFRONT</Key>
@@ -3562,6 +3686,7 @@
     <Source Page="41">Collapse of the Republic</Source>
     <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
+    <Ranked>true</Ranked>
   </Talent>
   <Talent>
     <Key>LEARNOPP</Key>
@@ -3582,8 +3707,9 @@
       <Source Page="151">Age of Rebellion Core Rulebook</Source>
       <Source Page="30">Savage Spirits</Source>
       <Source Page="31">Knights of Fate</Source>
+      <Source Page="41">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -3729,8 +3855,11 @@
     <Key>MASDRIV</Key>
     <Name>Master Driver</Name>
     <Description>Once per round when piloting a vehicle using the Piloting (Planetary) skill, the character may voluntarily suffer two strain to perform any action as a maneuver instead.</Description>
-    <Source Page="151">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="151">Age of Rebellion Core Rulebook</Source>
+      <Source Page="30">Enter the Unknown</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -3749,10 +3878,10 @@
     <Name>Master Instructor</Name>
     <Description>Once per round as an out of turn incidental, the character may suffer 2 strain to allow an ally within short range to count as having the same number of ranks in the Discipline skill as the character for the next Discipline check the ally makes.</Description>
     <Sources>
-      <Source Page="33">Lead by Example</Source>
+      <Source Page="34">Lead by Example</Source>
       <Source Page="29">Disciples of Harmony</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -3794,8 +3923,9 @@
       <Source Page="138">Edge of the Empire Core Rulebook</Source>
       <Source Page="151">Age of Rebellion Core Rulebook</Source>
       <Source Page="146">Force and Destiny Core Rulebook</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -3825,8 +3955,8 @@
     <Key>MASSTRAT</Key>
     <Name>Master Strategist</Name>
     <Description>Once per phase during a mass combat, the character may suffer 2 strain to decrease the difficulty of the next Mass Combat check once.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="34">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -3950,6 +4080,7 @@
     <Source Page="41">Collapse of the Republic</Source>
     <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
+    <Ranked>true</Ranked>
   </Talent>
   <Talent>
     <Key>MOREMACH</Key>
@@ -3965,7 +4096,7 @@
     <Key>MOSTIMP</Key>
     <Name>Most Impressive</Name>
     <Description>The character may spend [TR] from any skill check to allow a number of allies not exceeding his rating in Presence within short range to add automatic [AD] to their next skill check.</Description>
-    <Source Page="113">Dawn of Rebellion</Source>
+    <Source Page="114">Dawn of Rebellion</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -3999,8 +4130,8 @@
     <Key>MOUNTFLY</Key>
     <Name>Flyer</Name>
     <Description>Most creatures that can fly can reach astonishing speeds in the air, and yet are physiologically ill-adapted for walking on the ground. To reflect this, any mount with the Flying ability has a maximum flight speed equal to their Agility, but a speed of 1 when on the ground. In addition, unless stated otherwise, flying mounts are not able to hover, and therefore must land if their speed is reduced to 0.</Description>
-    <Source Page="85">Stay on Target</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="80">Stay on Target</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -4034,8 +4165,11 @@
     <Key>MULTOPP</Key>
     <Name>Multiple Opponents</Name>
     <Description>The character adds [BO] to their Brawl, Melee, and Lightsaber combat checks when engaged with multiple opponents. This includes single groups of multiple minions.</Description>
-    <Source Page="147">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="147">Force and Destiny Core Rulebook</Source>
+      <Source Page="41">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -4100,8 +4234,8 @@
     <Key>NATCOMM</Key>
     <Name>Natural Commando</Name>
     <Description>Once per session, the character may reroll one Ranged (Light) or Stealth check.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="42">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4120,8 +4254,11 @@
     <Key>NATDRIV</Key>
     <Name>Natural Driver</Name>
     <Description>Once per game session, the character may reroll any one Piloting (Planetary) or Gunnery check.</Description>
-    <Source Page="153">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="153">Age of Rebellion Core Rulebook</Source>
+      <Source Page="30">Enter the Unknown</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4142,17 +4279,17 @@
     <Sources>
       <Source Page="139">Edge of the Empire Core Rulebook</Source>
       <Source Page="153">Age of Rebellion Core Rulebook</Source>
-      <Source Page="105">Force and Destiny Core Rulebook</Source>
+      <Source Page="148">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
     <Key>NATINST</Key>
     <Name>Natural Instructor</Name>
     <Description>Once per game session, the character may reroll any one Discipline or Leadership check.</Description>
-    <Source Page="33">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="34">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4174,8 +4311,9 @@
     <Sources>
       <Source Page="139">Edge of the Empire Core Rulebook</Source>
       <Source Page="153">Age of Rebellion Core Rulebook</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4258,8 +4396,9 @@
     <Sources>
       <Source Page="139">Edge of the Empire Core Rulebook</Source>
       <Source Page="153">Age of Rebellion Core Rulebook</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4269,8 +4408,9 @@
     <Sources>
       <Source Page="139">Edge of the Empire Core Rulebook</Source>
       <Source Page="153">Age of Rebellion Core Rulebook</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -4458,8 +4598,9 @@
     <Description>The character may take the Outmaneuver action, making a [B]Hard ([DI][DI][DI]) Knowledge (Warfare) check[b]. If the check succeeds, the character chooses one enemy ship or vehicle in the current encounter for each [SU]. Until the end of the character’s next turn, the chosen ships must perform one extra maneuver in order to move or change range bands relative to the character’s ship or allies.</Description>
     <Sources>
       <Source Page="41">Rise of the Separatists</Source>
+      <Source Page="42">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -4582,8 +4723,11 @@
       <Source Page="149">Force and Destiny Core Rulebook</Source>
       <Source Page="35">No Disintegrations</Source>
       <Source Page="41">Rise of the Separatists</Source>
+      <Source Page="6">Gadgets and Gear</Source>
+      <Source Page="42">Collapse of the Republic</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
@@ -4640,8 +4784,9 @@
       <Source Page="154">Age of Rebellion Core Rulebook</Source>
       <Source Page="30">Disciples of Harmony</Source>
       <Source Page="41">Rise of the Separatists</Source>
+      <Source Page="42">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <DieModifiers>
@@ -4686,8 +4831,9 @@
     <Sources>
       <Source Page="31">Savage Spirits</Source>
       <Source Page="35">No Disintegrations</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -4729,8 +4875,10 @@
     <Sources>
       <Source Page="141">Edge of the Empire Core Rulebook</Source>
       <Source Page="154">Age of Rebellion Core Rulebook</Source>
+      <Source Page="6">Gadgets and Gear</Source>
+      <Source Page="42">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -4738,8 +4886,11 @@
     <Key>POSSPIN</Key>
     <Name>Positive Spin</Name>
     <Description>When any character’s Duty would increase by 1 or more, it increases by that amount plus 1 per rank of Positive Spin instead.</Description>
-    <Source Page="34">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="34">Desperate Allies</Source>
+      <Source Page="35">Lead by Example</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -4788,8 +4939,8 @@
     <Key>PRACSTRAT</Key>
     <Name>Practiced Strategist</Name>
     <Description>Once per session during a mass combat or combat encounter, the character may take the Practiced Strategist action, making an [B]opposed Knowledge (Warfare) versus Knowledge (Warfare) check[b] targeting the leader of the enemy forces. If the check succeeds, the character (or player) reveals a narrative advantage provided by their strategic planning, such as the timely arrival of reinforcements, sabotage of the enemy’s equipment, or a spy planted within the enemy ranks. The exact nature of the revelation is ultimately at the GM’s discretion, but it should provide the character and their allies with a significant advantage in the encounter or session.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="42">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -4799,8 +4950,9 @@
     <Sources>
       <Source Page="141">Edge of the Empire Core Rulebook</Source>
       <Source Page="31">Savage Spirits</Source>
+      <Source Page="6">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
@@ -4812,8 +4964,9 @@
       <Source Page="31">Keeping the Peace</Source>
       <Source Page="35">No Disintegrations</Source>
       <Source Page="31">Knights of Fate</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -4932,7 +5085,7 @@
     <Description>After making a successful Melee, Brawl, or Lightsaber combat check against an engaged foe, the character may force the opponent to move to short range as an out-of-turn incidental in a direction of the opponent’s choosing. The character may spend [TR] to cause the opponent to fall prone after moving.</Description>
     <Source Page="115">Dawn of Rebellion</Source>
     <Custom>AddedItem</Custom>
-    <ActivationValue>taIncidentalOOT</ActivationValue>
+    <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
     <Key>PUSHSPEC</Key>
@@ -4948,8 +5101,12 @@
     <Key>PWRBLST</Key>
     <Name>Powerful Blast</Name>
     <Description>The character increases the Blast quality damage dealt by explosives, explosive weapons, and grenades he uses by 1 per rank of Powerful Blast.</Description>
-    <Source Page="154">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="154">Age of Rebellion Core Rulebook</Source>
+      <Source Page="32">Dangerous Covenants</Source>
+      <Source Page="114">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <ItemChanges>
@@ -5040,7 +5197,7 @@
     <Key>RAPIDFIRE</Key>
     <Name>Rapid Fire</Name>
     <Description>Before making a Ranged (Light) combat check using a weapon that does not have the Limited Ammo item quality, the character may perform the Rapid Fire incidental to add the Auto-fire item quality to the attack. After resolving the attack, the weapon runs out of ammo.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
+    <Source Page="42">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -5086,8 +5243,8 @@
     <Key>READANY</Key>
     <Name>Ready for Anything</Name>
     <Description>Remove [SE] per rank of Ready for Anything from mass combat made while the character is acting on the side of the acting force and the character’s Cool or Vigilance checks to determine Initiative order.</Description>
-    <Source Page="34">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="35">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -5095,8 +5252,8 @@
     <Key>READANYIMP</Key>
     <Name>Ready for Anything (Improved)</Name>
     <Description>When making Cool or Vigilance checks to determine Initiative order, the character may spend [TR] to add additional [SU] equal to ranks in Ready for Anything.</Description>
-    <Source Page="34">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="35">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -5131,8 +5288,11 @@
     <Sources>
       <Source Page="150">Force and Destiny Core Rulebook</Source>
       <Source Page="42">Rise of the Separatists</Source>
+      <Source Page="42">Collapse of the Republic</Source>
+      <Source Page="115">Dawn of Rebellion</Source>
+      <Source Page="7">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidentalOOT</ActivationValue>
     <ForceTalent>true</ForceTalent>
@@ -5262,8 +5422,12 @@
     <Key>RESEARCHIMP</Key>
     <Name>Researcher (Improved)</Name>
     <Description>When the character makes a successful Knowledge check to gain information, they and their allies gain automatic [AD] per rank of Researcher to checks they make to act on that knowledge until the end of their next turn.</Description>
-    <Source Page="34">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="34">Desperate Allies</Source>
+      <Source Page="35">Lead by Example</Source>
+      <Source Page="43">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -5272,8 +5436,9 @@
     <Description>When targeted by an opposed social skill check, the character may suffer 2 strain to perform the Resist Questioning out-of-turn incidental, adding [SE] to the check. If the check fails, he may spend [DE] to indicate he has provided false or misleading information that the target believes to be truthful.</Description>
     <Sources>
       <Source Page="31">Cyphers and Masks</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -5294,8 +5459,10 @@
       <Source Page="142">Edge of the Empire Core Rulebook</Source>
       <Source Page="155">Age of Rebellion Core Rulebook</Source>
       <Source Page="33">Unlimited Power</Source>
+      <Source Page="115">Dawn of Rebellion</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <LessStrain>1</LessStrain>
@@ -5314,8 +5481,9 @@
     <Description>The character downgrades the difficulty of social skill checks made to interact with government institutions outside of their homeworld a number of times equal to their ranks in Respected Delegate.</Description>
     <Sources>
       <Source Page="42">Rise of the Separatists</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -5347,8 +5515,9 @@
     <Sources>
       <Source Page="151">Force and Destiny Core Rulebook</Source>
       <Source Page="42">Rise of the Separatists</Source>
+      <Source Page="7">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -5440,8 +5609,10 @@
       <Source Page="142">Edge of the Empire Core Rulebook</Source>
       <Source Page="155">Age of Rebellion Core Rulebook</Source>
       <Source Page="33">Unlimited Power</Source>
+      <Source Page="43">Collapse of the Republic</Source>
+      <Source Page="31">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -5451,8 +5622,9 @@
     <Sources>
       <Source Page="142">Edge of the Empire Core Rulebook</Source>
       <Source Page="155">Age of Rebellion Core Rulebook</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -5470,8 +5642,9 @@
     <Sources>
       <Source Page="142">Edge of the Empire Core Rulebook</Source>
       <Source Page="155">Age of Rebellion Core Rulebook</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>
@@ -5590,8 +5763,11 @@
     <Key>SELDETON</Key>
     <Name>Selective Detonation</Name>
     <Description>When using weapons with the Blast quality or explosive devices, the character may spend [AD] to exclude one target that would normally be affected by the explosion. Multiple targets may be excluded in this manner, but the total number may not exceed his ranks in Selective Detonation. The character may also spend [TR] to exclude multiple targets, as long as the total number of targets excluded does not exceed his ranks in Selective Detonation.</Description>
-    <Source Page="155">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="155">Age of Rebellion Core Rulebook</Source>
+      <Source Page="32">Dangerous Covenants</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -5639,8 +5815,11 @@
     <Key>SENSEADV</Key>
     <Name>Sense Advantage</Name>
     <Description>Force talent. Once per game session, the character may add [SE][SE] to the skill check of one NPC within extreme range.</Description>
-    <Source Page="151">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="151">Force and Destiny Core Rulebook</Source>
+      <Source Page="43">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -5859,8 +6038,9 @@
     <Sources>
       <Source Page="156">Age of Rebellion Core Rulebook</Source>
       <Source Page="152">Force and Destiny Core Rulebook</Source>
+      <Source Page="115">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <ForceTalent>true</ForceTalent>
@@ -5919,8 +6099,9 @@
     <Sources>
       <Source Page="142">Edge of the Empire Core Rulebook</Source>
       <Source Page="156">Age of Rebellion Core Rulebook</Source>
+      <Source Page="7">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
@@ -6000,8 +6181,11 @@
     <Key>SOUNDINV</Key>
     <Name>Sound Investments</Name>
     <Description>At the beginning of each game session, the character gains credits equal to his ranks in Sound Investments times 100. How this money is earned is up to the player and GM, and could be actual investments, business dealings, or even a small legal or illegal side business. The GM can also decide that the current events of the adventure may make these funds temporarily unavailable.</Description>
-    <Source Page="156">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="156">Age of Rebellion Core Rulebook</Source>
+      <Source Page="33">Far Horizons</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -6012,8 +6196,9 @@
     <Sources>
       <Source Page="143">Edge of the Empire Core Rulebook</Source>
       <Source Page="157">Age of Rebellion Core Rulebook</Source>
+      <Source Page="115">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -6032,8 +6217,9 @@
       <Source Page="143">Edge of the Empire Core Rulebook</Source>
       <Source Page="157">Age of Rebellion Core Rulebook</Source>
       <Source Page="35">Special Modifications</Source>
+      <Source Page="43">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -6041,16 +6227,22 @@
     <Key>SPKBINIMP</Key>
     <Name>Speaks Binary (Improved)</Name>
     <Description>When the character directs a Non-Player Character droid to assist any character with a check, that droid provides an additional [BO] to the check for which it is assisting (beyond the usual benefits of assistance).</Description>
-    <Source Page="35">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="35">Special Modifications</Source>
+      <Source Page="43">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
     <Key>SPKBINSUP</Key>
     <Name>Speaks Binary (Supreme)</Name>
     <Description>Once per encounter, the character may perform the Speaks Binary maneuver, choosing one skill. Until the beginning of his next turn, a number of NonPlayer Character, non-minion droids up to his ranks in Speaks Binary may use the character's ranks in the chosen skill (rather than their own ranks in that skill).</Description>
-    <Source Page="35">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="35">Special Modifications</Source>
+      <Source Page="44">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
@@ -6084,8 +6276,9 @@
     <Sources>
       <Source Page="143">Edge of the Empire Core Rulebook</Source>
       <Source Page="157">Age of Rebellion Core Rulebook</Source>
+      <Source Page="7">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <DieModifiers>
@@ -6113,7 +6306,7 @@
     <Description>Allies affected by Stand Firm! also increase their strain threshold by an amount equal to the character’s Presence rating. (Multiple uses of this talent are not cumulative.)</Description>
     <Source Page="44">Collapse of the Republic</Source>
     <Custom>CustomItem</Custom>
-    <ActivationValue>taPassive</ActivationValue>
+    <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
     <Key>STEADYAIM</Key>
@@ -6184,8 +6377,9 @@
     <Sources>
       <Source Page="157">Age of Rebellion Core Rulebook</Source>
       <Source Page="152">Force and Destiny Core Rulebook</Source>
+      <Source Page="116">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -6301,8 +6495,11 @@
     <Key>SUMDJEM</Key>
     <Name>Sum Djem</Name>
     <Description>Force talent. When the character makes a successful Lightsaber combat check, he may spend [TR] or [AD][AD] to disarm his opponent (with GM's approval). The disarmed weapon lands anywhere within short range of the engagement (character’s choice).</Description>
-    <Source Page="152">Force and Destiny Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="152">Force and Destiny Core Rulebook</Source>
+      <Source Page="44">Collapse of the Republic</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ForceTalent>true</ForceTalent>
   </Talent>
@@ -6312,6 +6509,16 @@
     <Description>When the character purchases this talent, choose one item they own of encumbrance 4 or less. As a maneuver, the character can summon this item to their hand or dismiss it from their hand back to the depths of Dathomir, regardless of the character’s location. Once per session, the character can spend one hour to ceremonially prepare a different item to be summoned. The character can have only one item prepared in this way at a time.</Description>
     <Source Page="44">Collapse of the Republic</Source>
     <Custom>DescOnly</Custom>
+    <SelectedItem>
+      <SelectedItemID>SUMMONITEM</SelectedItemID>
+      <ChangeModdable>
+        <AddBaseMods>
+          <Mod>
+            <MiscDesc>As a maneuver, may summon this item from, or dismiss this item to, the depths of Dathomir, regardless of location.</MiscDesc>
+          </Mod>
+        </AddBaseMods>
+      </ChangeModdable>
+    </SelectedItem>
     <ActivationValue>taManeuver</ActivationValue>
   </Talent>
   <Talent>
@@ -6370,8 +6577,9 @@
     <Sources>
       <Source Page="144">Edge of the Empire Core Rulebook</Source>
       <Source Page="157">Age of Rebellion Core Rulebook</Source>
+      <Source Page="116">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <Attributes>
       <DefenseMelee>1</DefenseMelee>
@@ -6403,8 +6611,8 @@
     <Key>SURVINST</Key>
     <Name>Survivor's Instincts</Name>
     <Description>Once per session after the character suffers a Critical Injury but before the result is rolled, they may spend 1 Destiny Point. Then, the attacker must roll two results for the Critical Injury and the player chooses which will apply to their character.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="44">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
   <Talent>
@@ -6415,8 +6623,9 @@
       <Source Page="144">Edge of the Empire Core Rulebook</Source>
       <Source Page="158">Age of Rebellion Core Rulebook</Source>
       <Source Page="153">Force and Destiny Core Rulebook</Source>
+      <Source Page="31">Knights of Fate</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
@@ -6443,15 +6652,15 @@
     <Key>TACTEVA</Key>
     <Name>Tactical Evasion</Name>
     <Description>Upgrade the difficulty of ranged combat checks targeting the character a number of times equal to the number of maneuvers the character has performed to move during the current round.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="44">Collapse of the Republic</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
   <Talent>
     <Key>TACTPLAN</Key>
     <Name>Tactical Planning</Name>
     <Description>Once per game session when performing an activity that requires a skill check, the character may choose to substitute a Knowledge (Warfare) check for the skill check that would normally apply. When they do this, they must explain how their tactical foresight is helping them overcome the challenge.</Description>
-    <Source Page="21">Collapse of the Republic</Source>
+    <Source Page="44">Collapse of the Republic</Source>
     <Custom>AddedItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -6459,8 +6668,11 @@
     <Key>TACTTRAIN</Key>
     <Name>Tactical Combat Training</Name>
     <Description>Melee and Ranged (Heavy) become career skills.</Description>
-    <Source Page="158">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="158">Age of Rebellion Core Rulebook</Source>
+      <Source Page="116">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ChooseCareerSkills>
       <NewSkills>
@@ -6565,8 +6777,8 @@
     <Key>THATHOWDONE</Key>
     <Name>That's How It's Done</Name>
     <Description>Upon a successful skill check, the character may suffer 1 strain. If so, a number of allies within short range equal to the character’s Willpower add automatic [AD] when making the same skill check until the start of the character’s next turn. The range at which That’s How It’s Done can affect allies increases by one band per rank of That’s How It’s Done beyond the first.</Description>
-    <Source Page="34">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="35">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
@@ -6583,8 +6795,11 @@
     <Key>THORASS</Key>
     <Name>Thorough Assessment</Name>
     <Description>Once per session, the character may make a [B]Hard ([DI][DI][DI]) Knowledge check[b] (the GM and player should determine which Knowledge skill is most applicable in the given situation) to perform the Thorough Assessment action. If he succeeds, the character may add [BO] to one check that another character who could reasonably benefit from this information makes before the end of the encounter. For every [SU] beyond the first, he may add [BO] to one additional check this way. He cannot allocate more than [BO] to any single check this way. At the end of the encounter, any unused [BO] are lost.</Description>
-    <Source Page="34">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="34">Desperate Allies</Source>
+      <Source Page="35">Lead by Example</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taAction</ActivationValue>
   </Talent>
   <Talent>
@@ -6599,7 +6814,10 @@
     <Key>TIME2GO</Key>
     <Name>Time to Go</Name>
     <Description>The character may spend one Destiny Point to perform a Move maneuver as an incidental. This maneuver may only be used to move into cover or out of the blast radius of an explosion. This may be performed out of turn. This incidental occurs after the character determines he would be hit by the blast, but before damage is applied. (The GM may allow the character to use this talent in other situations to get out of harm’s way, but only at his discretion.)</Description>
-    <Source Page="158">Age of Rebellion Core Rulebook</Source>
+    <Sources>
+      <Source Page="158">Age of Rebellion Core Rulebook</Source>
+      <Source Page="33">Dangerous Covenants</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
@@ -6607,7 +6825,10 @@
     <Key>TIME2GOIMP</Key>
     <Name>Time to Go (Improved)</Name>
     <Description>When activating Time to Go, the character may allow one ally he is engaged with to perform an out of turn Move maneuver as an incidental. This maneuver may only be used to move into cover or out of the blast radius of an explosion. This incidental occurs after the ally determines he would be hit by the blast, but before damage is applied.</Description>
-    <Source Page="158">Age of Rebellion Core Rulebook</Source>
+    <Sources>
+      <Source Page="158">Age of Rebellion Core Rulebook</Source>
+      <Source Page="33">Dangerous Covenants</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <ActivationValue>taIncidentalOOT</ActivationValue>
   </Talent>
@@ -6619,8 +6840,9 @@
       <Source Page="145">Edge of the Empire Core Rulebook</Source>
       <Source Page="158">Age of Rebellion Core Rulebook</Source>
       <Source Page="43">Rise of the Separatists</Source>
+      <Source Page="31">Keeping the Peace</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
     <AddlHP>1</AddlHP>
@@ -6933,8 +7155,11 @@
     <Key>VEHTRAIN</Key>
     <Name>Vehicle Combat Training</Name>
     <Description>Gunnery and Piloting (Planetary) become career skills.</Description>
-    <Source Page="159">Age of Rebellion Core Rulebook</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="159">Age of Rebellion Core Rulebook</Source>
+      <Source Page="116">Dawn of Rebellion</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ChooseCareerSkills>
       <NewSkills>
@@ -6965,9 +7190,10 @@
     <Key>WELLREAD</Key>
     <Name>Well Read</Name>
     <Description>The character chooses any three Knowledge skills. They permanently become career skills.</Description>
-    <Source Page="34">Lead by Example</Source>
-    <Custom>DescOnly</Custom>
+    <Source Page="35">Lead by Example</Source>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
+    <Ranked>true</Ranked>
     <ChooseCareerSkills>
       <SkillCount>3</SkillCount>
       <NewSkills />
@@ -6998,8 +7224,9 @@
     <Sources>
       <Source Page="159">Age of Rebellion Core Rulebook</Source>
       <Source Page="30">Disciples of Harmony</Source>
+      <Source Page="44">Collapse of the Republic</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taPassive</ActivationValue>
     <ChooseCareerSkills>
       <NewSkills>
@@ -7015,8 +7242,9 @@
     <Sources>
       <Source Page="145">Edge of the Empire Core Rulebook</Source>
       <Source Page="159">Age of Rebellion Core Rulebook</Source>
+      <Source Page="116">Dawn of Rebellion</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Ranked>true</Ranked>
     <ActivationValue>taPassive</ActivationValue>
   </Talent>
@@ -7070,7 +7298,7 @@
       <Source Page="159">Age of Rebellion Core Rulebook</Source>
       <Source Page="33">Fly Casual</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <ActivationValue>taIncidental</ActivationValue>
   </Talent>
   <Talent>

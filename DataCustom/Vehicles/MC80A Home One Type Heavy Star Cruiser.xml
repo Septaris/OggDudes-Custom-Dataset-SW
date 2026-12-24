@@ -8,7 +8,10 @@
 [P]Comparable in size, strength and role to the Imperial Navy's [I]Imperial II[i]-class Star Destroyer, the [I]Home One[i] type is an imposing ship. The individual ships still differ a little in size and shape, but they share many design features and the same organic look as other Mon Calamari ships. Each has a long, cylindrical hull that tapers to a point at the bow and flares into a flat fantail at the stern. Weapon batteries and sensor arrays sit at key points around the hull under long armoured blisters. Two huge hangar bays are amidships, and four large m8.0-StarDrive and six M4.5-StarDrive ion drives are mounted aft below the fantail. The heavier hull plates and extra armour do not entirely spoil the ships' graceful lines, but they do give them a bulky, almost hunchbacked look.
 [P]Very few of these ships are in Alliance service, and High Command guards them closely. They rarely deploy without a heavy escort of smaller cruisers and carriers, and their orders are usually to stay at the rear of an engagement, out of enemy fire. That does not stop bold commanders like Ackbar from driving straight into Imperial formations. Their heavy weapons and large fighter wings can quickly turn a battle, and the courage of their Mon Calamari crews makes their mere presence an inspiration to Alliance personnel.
 [P][B]Source discrepancy:[b] This profile follows Starships and Speeders, which lists 5,402 crew and no aft heavy turbolaser batteries. Lead by Example lists 5,480 crew and seven additional aft quad heavy turbolaser batteries.</Description>
-  <Source Page="54-55">Lead by Example</Source>
+  <Sources>
+    <Source Page="54-55">Lead by Example</Source>
+    <Source Page="140">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Heavy Star Cruiser</Type>
   <Categories>
@@ -245,7 +248,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
-  <Sources>
-    <Source Page="140">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

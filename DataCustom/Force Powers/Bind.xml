@@ -179,13 +179,13 @@ Of course, once a foe is in the Force user's grip, it can be extremely tempting 
           <Left>false</Left>
           <Right>false</Right>
           <Up>false</Up>
-          <Down>true</Down>
+          <Down>false</Down>
         </Direction>
         <Direction>
           <Left>false</Left>
           <Right>false</Right>
           <Up>true</Up>
-          <Down>false</Down>
+          <Down>true</Down>
         </Direction>
       </Directions>
       <AbilitySpan>
@@ -225,13 +225,13 @@ Of course, once a foe is in the Force user's grip, it can be extremely tempting 
         <Direction>
           <Left>false</Left>
           <Right>false</Right>
-          <Up>true</Up>
+          <Up>false</Up>
           <Down>false</Down>
         </Direction>
         <Direction>
           <Left>false</Left>
           <Right>false</Right>
-          <Up>false</Up>
+          <Up>true</Up>
           <Down>false</Down>
         </Direction>
       </Directions>

@@ -7,7 +7,10 @@
 [P]CEC ships are almost always cargo ships first, which makes the YV-929 unusual: it was designed from the start as an armed transport. It is classed as a light freighter like the YT-1300 and YT-2400, but it is bulky, heavily armed and heavily armoured, built to operate in dangerous space without an escort.
 [P]Unlike CEC's familiar saucer-shaped freighters, the 929 is a hard-edged, slab-sided ship that those who know it call a "flying brick". It carries a wide range of laser and ion weapons and a powerful concussion missile launcher, and its shields are very strong for its size. Its large engines push it to surprising speeds for so bulky a ship, and despite all the military systems its holds are fairly roomy.
 [P]A number of these ships have ended up with the Alliance, which uses them as blockade runners and fast transports. Imperial officials are angry about this and have hit CEC with many sanctions and fines, but CEC still sells the YV-929 to anyone who can pay.</Description>
-  <Source Page="275">Age of Rebellion Core Rulebook</Source>
+  <Sources>
+    <Source Page="275">Age of Rebellion Core Rulebook</Source>
+    <Source Page="104">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -88,9 +91,6 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="104">Starships and Speeders</Source>
-  </Sources>
   <WeaponModifiers>
     <WeaponModifier>
       <UnarmedName>Concussion Missile Launcher</UnarmedName>

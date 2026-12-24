@@ -17,7 +17,7 @@ Trandoshans are belligerent, lizard-like humanoids who have an avowed hatred of 
 
 [P][B]Language:[b] The Trandoshan language, Dosh, sounds to the human ear like hisses and snarls. Trandoshans can learn and converse in Basic, though most of the words they speak carry a heavy sibilance. </Description>
   <Source Page="50">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>3</Brawn>
     <Agility>1</Agility>
@@ -54,7 +54,7 @@ Trandoshans are belligerent, lizard-like humanoids who have an avowed hatred of 
         <Option>
           <Key>TRANDREGEN</Key>
           <Name>Wound Regeneration</Name>
-          <Description>Whenever a trandoshan would recover one or more wounds from natural rest or recuperation in a Bacta tank, he recovers one additional wound.  Trandoshans can regrow lost limbs as well, though it usully takes at least a month before the limb is usable.</Description>
+          <Description>Whenever a trandoshan would recover one or more wounds from natural rest or recuperation in a Bacta tank, he recovers one additional wound.  Trandoshans can regrow lost limbs as well, though it usually takes at least a month before the limb is usable.</Description>
         </Option>
       </Options>
     </OptionChoice>

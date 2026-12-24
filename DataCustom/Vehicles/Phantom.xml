@@ -5,7 +5,10 @@
   <Description>[H3]Phantom[h3]
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Auxiliary shuttle[BR][B]Operators:[b] The Spectres (Phoenix Cell)
 [P]The Phantom is the Ghost's original auxiliary shuttle. Its hyperdrive was especially useful because it let the Spectres split up or run small missions where the larger Ghost would be impractical or too conspicuous. It was lost during a mission to recover mothballed Y-wings that were scheduled for destruction.</Description>
-  <Source Page="77">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="77">Dawn of Rebellion</Source>
+    <Source Page="92">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
@@ -60,7 +63,4 @@
   <EncumbranceCapacity>5</EncumbranceCapacity>
   <Passengers>8</Passengers>
   <SensorRangeValue>srClose</SensorRangeValue>
-  <Sources>
-    <Source Page="91">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

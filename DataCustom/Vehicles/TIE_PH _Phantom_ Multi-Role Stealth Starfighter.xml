@@ -9,7 +9,11 @@
 [P]The Galactic Republic banned the making or use of cloaking devices based on rare stygium crystals from Aeten II decades before the Empire, and prosecuted offenders hard. After the Republic fell, both the ban on stygium and interest in cloaking technology faded. After Yavin, however, the Empire began digging up old ship designs and studying them for anything useful. During this mostly fruitless search, SFS engineers found plans for a miniaturised stygium cloaking device that could fit in a starfighter or shuttle, and set to work perfecting it at once. Only a handful of phantoms are in service, and no one is sure where they are based or who flies them. The Rebellion has decided that, dangerous as they are, they are less of a risk than many other, more pressing Imperial threats.
 [P][B]Stygium Cloaking Device[b]. The pilot can activate the cloak as an action. Spotting a cloaked Phantom requires a [B]Daunting ([DI][DI][DI][DI]) Perception or Vigilance check[b]. Attacks against the detected fighter treat it as silhouette 0 while it is cloaked. The cloak reduces its speed by 3 and prevents it from using active scanners, communications, or weapons. The pilot can switch the cloak off as a maneuver.
 [P][I]The Polis Massa encounter in Strongholds of Resistance also rules out hyperdrive use while cloaked and mentions a pair of missile launchers in the fiction. Its stat block and the later Starships and Speeders entry list only the laser armament.[i]</Description>
-  <Source Page="60">Stay on Target</Source>
+  <Sources>
+    <Source Page="60">Stay on Target</Source>
+    <Source Page="66">Starships and Speeders</Source>
+    <Source Page="127-128">Strongholds of Resistance</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -76,8 +80,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="66">Starships and Speeders</Source>
-    <Source Page="127-128">Strongholds of Resistance</Source>
-  </Sources>
 </Vehicle>

@@ -7,7 +7,10 @@
 [P]Sienar Fleet Systems designed the TIE Advanced v1 as a tougher starfighter that could operate without fleet support, adding shields, a hyperdrive and armour plating. Its curved S-foils fold in when the ship lands so it takes up less space.
 [P]The first production run was built in factories on Lothal, where local rebels destroyed the first model. Once production resumed, the v1 became the main transport of the Inquisitorius.
 [P][B]XX-23 S-Thread Tracer[b]. After a successful combat check with this tracer, the character may make an [B]Average ([DI][DI]) Astrogation check[b] to determine the target's location anywhere in the galaxy until the tracer is removed. Tracking continues through hyperspace.</Description>
-  <Source Page="59">Starships and Speeders</Source>
+  <Sources>
+    <Source Page="59">Starships and Speeders</Source>
+    <Source Page="64">Dawn of Rebellion</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Starfighter</Type>
   <Categories>

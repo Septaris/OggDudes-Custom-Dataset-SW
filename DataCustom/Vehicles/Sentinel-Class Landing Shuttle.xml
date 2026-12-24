@@ -8,7 +8,10 @@
 [P]It can carry nearly four times as many stormtroopers as a Lambda: up to six squads with all their equipment, or the same weight in cargo. Its standard hold is enough for routine cargo runs, and special ferrying containers let it carry ground vehicles such as speeder bikes and even AT-ST walkers.
 [P]The Sentinel is a tough shuttle, heavily armoured, well shielded and strongly armed. Its powerful engines make it surprisingly fast and agile for its size.
 [P][B]Modular Cargo Module[b]. With the detachable module fitted, Handling becomes −2 and encumbrance capacity becomes 1,500. The extra space can carry ground vehicles.</Description>
-  <Source Page="273">Age of Rebellion Core Rulebook</Source>
+  <Sources>
+    <Source Page="273">Age of Rebellion Core Rulebook</Source>
+    <Source Page="56">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Shuttle</Type>
   <Categories>
@@ -138,7 +141,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="56">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

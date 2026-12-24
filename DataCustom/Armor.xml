@@ -11,8 +11,9 @@ This category of armor covers light vests, jackets, or pants plated with plastoi
       <Source Page="169">Edge of the Empire Core Rulebook</Source>
       <Source Page="184">Age of Rebellion Core Rulebook</Source>
       <Source Page="178">Force and Destiny Core Rulebook</Source>
+      <Source Page="67">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Defense>1</Defense>
     <Soak>1</Soak>
     <Price>1000</Price>
@@ -40,8 +41,9 @@ Anyone traveling outside the civilized planets of the galaxy should make a point
       <Source Page="169">Edge of the Empire Core Rulebook</Source>
       <Source Page="184">Age of Rebellion Core Rulebook</Source>
       <Source Page="178">Force and Destiny Core Rulebook</Source>
+      <Source Page="67">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Defense>0</Defense>
     <Soak>1</Soak>
     <Price>500</Price>
@@ -88,8 +90,11 @@ Similar to helmets worn by civilian engineers and construction workers, an Allia
     <Description>[H3]Alliance Light Stealth Armor[h3]
 The inferior numbers and resources of the Alliance military force rebel soldiers to rely on stealth and subterfuge to accomplish most of their missions. Unfortunately, cutting-edge Imperial sensors can often detect life forms and energy signatures from conventional blaster weaponry, making some infiltration missions impossible. Rebel soldiers have sometimes acquired functioning storm commando armor, but stealing from the enemy is not an especially reliable means of resupplying. That is why Alliance R&amp;D reverse-engineered the technology behind storm commando armor and developed their own, albeit lower-grade, stealth armor. Most Alliance stealth armor is retrofitted Mk II Clone Trooper armor left over from the final days of the Republic sprayed in various camouflage patterns or matte black. A coating of specialized material absorbs some light and sound waves, making it easier for marines and special forces troops to move about unnoticed by sensors and sentries.
 [P]This armor adds [BO] to the wearer’s Stealth checks.</Description>
-    <Source Page="49">Forged in Battle</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Forged in Battle</Source>
+      <Source Page="67">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Sealable</Category>
       <Category>Full Body</Category>
@@ -213,11 +218,14 @@ The elite ARC troopers within the Grand Army of the Republic receive special gea
     <Name>Armored Drop Suit</Name>
     <Description>[H3]Armored Drop Suit[h3]
 Mobility is often a decisive element in any engagement. Combatants from common killers-for-hire to Imperial stormtroopers know that taking a good position and controlling the flow of combat can be better protection than a durasteel blast door. Most armor designs factor this in to some degree, foregoing absolutely maximized plating or coverage to allow normal mobility, but a few suits go above and beyond the concept of allowing “normal mobility.”
-[P]Armored drop suits are a type of light laminate body armor constructed around a powerful repulsorift unit, allowing the wearer to fly between firing positions or spots of cover, or to rain down attacks from above. The arrangement of fabric and composite plating of the armor in such suits minimizes air resistance and improves maneuverability, while still offering respectable protection against incoming fire.
-[P]As a maneuver, the wearer of an armored drop suit can engage his flight systems to function as a Silhouette 0, Speed 2, Handling + 2, System Strain Threshold 5 vehicle that; requires Piloting [Planetary] to operate. Further, while the flight systems are engaged and the wearer is conscious to guide himself down, he does not suffer damage from falling.
+[P]Armored drop suits are a type of light laminate body armor constructed around a powerful repulsorlift unit, allowing the wearer to fly between firing positions or spots of cover, or to rain down attacks from above. The arrangement of fabric and composite plating of the armor in such suits minimizes air resistance and improves maneuverability, while still offering respectable protection against incoming fire.
+[P]As a maneuver, the wearer of an armored drop suit can engage his flight systems to function as a Silhouette 0, Speed 2, Handling +2, System Strain Threshold 3 vehicle that requires Piloting (Planetary) to operate. Further, while the flight systems are engaged and the wearer is conscious to guide himself down, he does not suffer damage from falling.
 [P][I]Note:  A vehicle version of this armor exists with the same name.[i]</Description>
-    <Source Page="49">No Disintegrations</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">No Disintegrations</Source>
+      <Source Page="67">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Hard</Category>
@@ -267,8 +275,11 @@ Often worn by Jedi engaging in dangerous activity during the Clone Wars, armored
     <Description>[H3]Banal Apparel[h3]
 Stealth equipment can render a person literally invisible to the naked eye, but sometimes simply fading into the crowd offers a more elegant and effective solution. Banal apparel is specifically chosen to encourage a wandering eye to continue to wander, allowing the wearer to hide in plain sight simply by avoiding attention.
 [P]Opposing characters upgrade the difficulty of any checks made to identify the wearer once.</Description>
-    <Source Page="47">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="47">Desperate Allies</Source>
+      <Source Page="68">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Light</Category>
@@ -293,12 +304,14 @@ Stealth equipment can render a person literally invisible to the naked eye, but 
     <Description>[H3]Beast-Hide Armor[h3]
 Blasters and other advanced weapons can make a mockery of even the most sophisticated armor. Perhaps it is because of this that some warriors use the same primitive armors that have been used across the galaxy for countless millennia. For some individuals, their choice of armor is made to send a message rather than for practical purposes. Armor made from the tanned hides or heavy furs of wild beasts and covered in claws and teeth is a common sight on many backwater worlds, but is also worn by some spacers who wish to demonstrate their own ferocity. Whether worn as a reminder of home or crafted from the skin of a ferocious animal slain during their travels, such a suit of armor marks the wearer as a predator among predators.
 [P]Beast-hide armor is popular with hunters, hermits, survivalists, and some communities. The hide generally comes from a tough-skinned animal such as a nerf or dewback. It is cured and often boiled to harden it, then fitted to the wearer and reinforced at the elbows, knees, and shoulders with extra hide, plasteel, bone, or similar protective materials. Some wearers decorate it with fur, bones, teeth, or claws and use bright dyes.
-[P]When wearing beast-hide armor, the character gains automatic [AD] on Coercion checks and automatic [TH] on Charm checks. The GM may determine that this armor provides different benefits or detriments depending on the situation. The wearer of the armor may be barred from high society events on Coruscant, but automatically invited to similar events on a Rim world, for example.</Description>
+[P]When wearing beast-hide armor, the character gains automatic [AD] on Coercion checks and automatic [TH] on Charm checks. The GM may determine that this armor provides different benefits or detriments depending on the situation. The wearer of the armor may be barred from high society events on Coruscant, but automatically invited to similar events on a Rim world, for example.
+[P][I]This profile is from Dangerous Covenants p. 49 and Savage Spirits p. 45, which match. Armor made from heavy hides and common on backwater worlds fits the higher encumbrance and lower rarity. Gadgets and Gear p. 68 lists encumbrance 2 and rarity 3.[i]</Description>
     <Sources>
       <Source Page="49">Dangerous Covenants</Source>
       <Source Page="44">Savage Spirits</Source>
+      <Source Page="68">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Light</Category>
@@ -488,8 +501,11 @@ Having the right tools for the job can be crucial to performing any task. And so
     <Description>[H3]Catch Vest[h3]
 Worn by many Corellians who live on the fringe, the innocuous catch vest has saved the lives of many free traders. Made of tightly woven energy-absorbing fibers, the catch vest is able to partially diffuse blaster shots. Indistinguishable from regular clothing, the catch vest is an excellent choice for those wishing to add some extra protection without advertising the fact.
 [P]Catch vests have a soak value of 2 against damage from energy-based weapons only; they provide only 1 point of soak against all other forms of damage.</Description>
-    <Source Page="99">Suns of Fortune</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="99">Suns of Fortune</Source>
+      <Source Page="69">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Defense>0</Defense>
     <Soak>1</Soak>
     <Price>300</Price>
@@ -511,8 +527,12 @@ Worn by many Corellians who live on the fringe, the innocuous catch vest has sav
     <Name>"Storm" Charge Suit</Name>
     <Description>[H3]"Storm" Charge Suit[h3]
 The "Storm" Charge Suit offers protection similar to other makes of padded armor, but offers several unique features. The padding that makes up most of the armor is highly resistant to electrical energy. While this doesn't offer any additional protection against blasters, it ensures that the wearer suffers no ill effects from the electro-conductive wiring that girds the entire suit. When switched on, the entire suit hums with energy. Any enemy who comes into direct contact with the suit suffers a jolt comparable to a lower-end stun blaster. When struck, the electrical discharge is likely to force an assailant with a plasteel or similarly conductive weapon to drop it, and may even incapacitate him. This armor is a mainstay of riot police within the Corporate Sector, but finds its way into the hands of mercenaries and bounty hunters as well.
-[P]If the wearer of the charge suit is hit by a melee attack and the attack generates [DE], the attacker is automatically hit by an attack dealing 8 damage. This damage is applied to the target's strain threshold. If the attack generates [TH][TH], the attacker is disoriented for one round. Wearing a charge suit counts as being equipped with shock gloves (Brawl; Damage +0; Critical 5; Range [Engaged]; Stun 3).</Description>
-    <Source Page="50">Dangerous Covenants</Source>
+[P]If the wearer of the charge suit is hit by a melee attack and the attack generates [DE], the attacker is automatically hit by an attack dealing 8 damage. This damage is applied to the target's strain threshold. If the attack generates [TH][TH], the attacker is disoriented for one round. Wearing a charge suit counts as being equipped with shock gloves (Brawl; Damage +0; Critical 5; Range [Engaged]; Stun 3).
+[P][I]This profile is from Dangerous Covenants p. 49. The higher rarity fits armor used mainly by Corporate Sector riot police. Gadgets and Gear p. 78 lists rarity 2.[i]</Description>
+    <Sources>
+      <Source Page="50">Dangerous Covenants</Source>
+      <Source Page="78">Gadgets and Gear</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <Type />
     <Categories>
@@ -600,7 +620,10 @@ Chitin armor is usually made by hand from the husks of various giant insect spec
 Ayelixe/Krongbing's Climbsuit is a popular set of lightweight armor designed specifically for climbing and rappelling. Built from light, flexible fabrics with impact-absorbing reinforcements at important points around the body, the Climbsuit is a full-body suit that includes gloves, boots, and a helmet with a built-in polarized visor. To assist the wearer in scaling or descending surfaces, the armor is equipped with two climb-assist systems: a built-in climbing harness and a patented FrictionGrip coating.
 [P]The integrated harness includes load-bearing straps that wrap around the wearer's waist and legs, equipment buckles, and a 300-meter retractable spool of high-tensile climbing line. The FrictionGrip system is a special coating on the suit's gloves, boots, knees, elbows, and forearms that uses thousands of microscopic filaments to grip surfaces in a manner similar to that of an insect or arachnid. These systems combine to keep wearers firmly planted on a surface or to help them survive in case of a fall.
 [P]Wearing a Climbsuit upgrades the ability of the wearer's checks to climb or rappel down a surface once. The Climbsuit also reduces damage and strain suffered from falling by 5 and reduces any related Critical Injury results from falling by 10.</Description>
-    <Source Page="41">Cyphers and Masks</Source>
+    <Sources>
+      <Source Page="41">Cyphers and Masks</Source>
+      <Source Page="69">Gadgets and Gear</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
@@ -631,8 +654,11 @@ Ayelixe/Krongbing's Climbsuit is a popular set of lightweight armor designed spe
     <Description>[H3]Cloaking Coat[h3]
 While spies, thieves and saboteurs favor more expensive personal stealth fields and similar devices, a skilled Slicer typically considers staying unnoticed by sensors and probes to be the most important part of breaking through security. After all, if the slicer runs into organic guards in person, something has already gone dramatically wrong elsewhere in the planned operation or heist. To avoid automated detection measures, many Slicers invest in or construct cloaking coats. These heavy, full-body suits are outfitted with jamming suites designed to mask the wearer's presence from detection. A cloaking coat's sensors and automated systems keep the wearer hidden by constantly broadcasting an obscuring cloud of junk data. This specialized array does nothing to stop visual recognition but it can baffle almost any scanner. A skilled Slicer can even modify the clouding signal it broadcasts on the fly to confuse droid brains into disregarding the wearer as background data rather than as a being of any note.
 [P]Upgrade the difficulty of all checks to detect an individual wearing a cloaking coat using sensors or electronic forms of detection twice. Droids with an Intellect characteristic lower than the character's ranks in the Computers skill are also affected in the same way when trying to detect the character.</Description>
-    <Source Page="47">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="47">Special Modifications</Source>
+      <Source Page="69">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Full Body</Category>
@@ -749,8 +775,11 @@ Specially designed for those who make their living behind the wheel, the Shockri
 Creshaldyne riot armor is a popular choice among police and paramilitary units across the galaxy. It consists of an armored chest piece and accompanying helmet with a flip down face shield. With the addition of a short-range infrared sensor system, it can also warn of nearby threats within thirty meters, allowing the wearer an additional split second to respond to them. It is this feature that gives Cresh "luck" armor its name.
 [P]When active, the infrared sensor array detects any mass greater than ten kilograms that is moving faster than one meter per second, as well as other hazards defined by its programming.
 [P]The wearer of Cresh luck armor adds automatic [AD] to Vigilance checks.</Description>
-    <Source Page="47">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="47">Keeping the Peace</Source>
+      <Source Page="69">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Encumbrance>4</Encumbrance>
     <HP>1</HP>
@@ -852,8 +881,11 @@ A diplomat's robes—whether Senatorial attire, Ambassadorial dress, or similar 
     <Description>[H3]SeaScape Diving Suit[h3]
 A surprising number of sentients dwell in aquatic environments, far from an oxygen-enriched atmosphere. When air breathers must work closely with aquatic species-or travel beneath an ocean's surface for any other reason-a self-contained diving suit is required. A good suit must be flexible and comfortable, but it must also provide for the user's needs over multiple hours of use.
 [P]The SeaScape diving suit can provide six hours of atmosphere to an air breather. During this time, the wearer also has access to fresh water, nutrition supplements, and other biological necessities. While wearing a SeaScape diving suit, a character does not suffer movement penalties for traveling through water.</Description>
-    <Source Page="46">Disciples of Harmony</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="46">Disciples of Harmony</Source>
+      <Source Page="77">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Sealed</Category>
@@ -882,8 +914,11 @@ The number of different types of environments found in the galaxy is staggering.
       <Category>Full Body</Category>
       <Category>Resistant</Category>
     </Categories>
-    <Source Page="44">Enter the Unknown</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="44">Enter the Unknown</Source>
+      <Source Page="70">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Defense>0</Defense>
     <Soak>2</Soak>
     <Price>750</Price>
@@ -956,8 +991,11 @@ Worn by welders, machinists, tinkerers, and mechanics throughout the galaxy, fab
     <Description>[H3]Mk. III Flak Vest[h3]
 The Mk. III flak vest from Pacnorval Defense Systems is a basic jacket consisting of light durasteel plates under layered ballistic fabric. Flak vests are designed to protect against shrapnel and heat such as that created by frag grenades, and offer only limited protection against direct hits. Flak vests are almost useless against blasters, and as such are seldom seen outside of security forces expecting little resistance and backwater worlds.
 [P]This armor gains +1 soak when the wearer suffers damage from the Blast quality.</Description>
-    <Source Page="49">Dangerous Covenants</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="50">Dangerous Covenants</Source>
+      <Source Page="74">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Light</Category>
@@ -983,7 +1021,10 @@ The Mk. III flak vest from Pacnorval Defense Systems is a basic jacket consistin
 Originally designed by a high-end clothes manufacturer for making literally flashy entrances, some organizations saw potential military use and contracted Ayelixe/Krongbing Textiles to produce a more intense version of their Personal Defense coat. Concealing several small charges in seams throughout the design, the jacket can release a blinding and stunning flash of light, allowing the wearer a few seconds to make an escape. The internal power source is small, and thus can take several minutes to recharge after each use.
 [P]Once per encounter, a character wearing a flare jacket can trigger the charges as a maneuver. Each character within short range (besides the wearer) must make a [B]Hard ([DI][DI][DI]) Vigilance check[b]. Each character who fails is staggered for 1 round, plus 1 additional round per [TH][TH][TH].
 [P][B]Models include:[b] Ayelixe/Krongbing Personal Defense Coat, Brennkeyes Syndicate flare jacket.</Description>
-    <Source Page="48">Desperate Allies</Source>
+    <Sources>
+      <Source Page="48">Desperate Allies</Source>
+      <Source Page="70">Gadgets and Gear</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <Type />
     <Categories>
@@ -1037,8 +1078,11 @@ Clones assigned to operate starfighters, combat airspeeders, and similar vehicle
     <Name>TX-3 Combat Flight Suit</Name>
     <Description>[H3]TX-3 Combat Flight Suit[h3]
 An armored flight suit manufactured by Corellian Technologies primarily for starfighter pilots, the TX-3 is used by the CDF and several other system defense forces, and is also popular with pirates, mercenaries, and bounty hunters. Similar to the combat flight suits worn by Imperial pilots, the TX-3 provides slightly better protection from the vacuum of space, as well as moderate defense from concussive and energy attacks. The fibers in the suit provide decent protection from the extreme cold and radiation a pilot is likely to experience in deep space. Without an external oxygen source, a person wearing a TX-3 flight suit can survive for up to 24 hours in hard vacuum.</Description>
-    <Source Page="99">Suns of Fortune</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="99">Suns of Fortune</Source>
+      <Source Page="79">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Sealed</Category>
       <Category>Full Body</Category>
@@ -1224,8 +1268,9 @@ A good leather jacket, technician's jumpsuit, or thick woolen cloak won't stop m
       <Source Page="169">Edge of the Empire Core Rulebook</Source>
       <Source Page="185">Age of Rebellion Core Rulebook</Source>
       <Source Page="180">Force and Destiny Core Rulebook</Source>
+      <Source Page="71">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Defense>0</Defense>
     <Soak>1</Soak>
     <Price>50</Price>
@@ -1244,7 +1289,10 @@ A good leather jacket, technician's jumpsuit, or thick woolen cloak won't stop m
 When unpowered, the holographic suit is a slightly glossy, unremarkable, form-fitting suit. A small control panel on the inside left sleeve activates numerous miniaturized holoprojectors, sheathing the wearer in a convincing facsimile of one of several preselected outfits. The holographic costume does not hide or alter the appearance of the wearer, but it does enable the wearer to switch between any of ten preloaded outfits with a simple flick of the controls. The recorder built into the suit enables a user to overwrite preloaded outfits with new designs, a process that takes roughly ten minutes.
 [P]To record a new outfit, a character must make an [B]Easy ([DI]) Computers check[b] while in possession of a garment to be recorded, or a [B]Daunting ([DI][DI][DI][DI]) Computers check[b] to create a facsimile of a garment that is not on hand.
 [P][B]Models include:[b] A/KT "Versatility" Outfit, Plescinia Micro Holo Suit.</Description>
-    <Source Page="48">Desperate Allies</Source>
+    <Sources>
+      <Source Page="48">Desperate Allies</Source>
+      <Source Page="71">Gadgets and Gear</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <Type />
     <Categories>
@@ -1307,7 +1355,7 @@ The HT-77 pattern of clone armor is a specialized suit designed for operation in
     <Description>[H3]Hunter's Trophy Armor[h3]
 Bounty hunters who specialize in wild mammals and dangerous beasts sometimes make a habit of collecting trophies to show off their accomplishments. These trophies, from horns and teeth to hides and pelts, may end up on display in the bounty hunter's homes or ships, or these hunters might put them to more practical use. These hunters sometimes commission gear made from the trophies they have collected, gathering the toughened hides of whatever nigh-unstoppable creatures they have defeated so that their prey's resilience passes on to them.
 [P]A character wearing trophy armor suffers [SE] to Charm checks, but gains [BO][BO] to Coercion checks due to the armor's intimidating appearance. At the GM's discretion, Charm checks made to impress or persuade other characters of the wearer's prowess may receive [BO][BO] instead of [SE].
-[P]Trophy armor has two Prices and Availabilities on [B]Table 2-4: Armor[b]. Use the first price listed ([R] 2,000/9) if a character is attempting to purchase an existing suit of trophy armor outright, and the second price listed ([R] 1,000/6) if a character has already procured a suitable hide and wishes to have it fashioned into trophy armor by an artisan.</Description>
+[P]Trophy armor has two Prices and Availabilities on [B]Table 2-4: Armor[b]. Use the first price listed ([RE] 2,000/9) if a character is attempting to purchase an existing suit of trophy armor outright, and the second price listed ([RE] 1,000/6) if a character has already procured a suitable hide and wishes to have it fashioned into trophy armor by an artisan.</Description>
     <Source Page="49">No Disintegrations</Source>
     <Custom>CustomItem</Custom>
     <Categories>
@@ -1349,7 +1397,7 @@ Bounty hunters who specialize in wild mammals and dangerous beasts sometimes mak
 Crafted especially for the Shell Hutts of Circumtore, these massive exoskeletons are fashioned from segmented cylinders of durasteel. Freed from the need for any sort of physical exertion by the repulsorlifts and powerful servomechanisms built into their armored suits, the gluttonous Shell Hutts grow to be tremendously corpulent, even by Hutt standards, necessitating ever-larger suits of armor. Shell armor allows its wearer to hover up to five meters above the ground.
 [P]Hutt Shell Armor allows a Hutt to ignore the effects of the Awkward and Ponderous abilities (if he possesses either or both of these). Further, the wearer does not have to spend additional maneuvers when navigating difficult terrain.</Description>
     <Source Page="104">Lords of Nal Hutta</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Sealable</Category>
@@ -1378,7 +1426,7 @@ Crafted especially for the Shell Hutts of Circumtore, these massive exoskeletons
       </Mod>
       <Mod>
         <Count>1</Count>
-        <MiscDesc>Allows wearer to ignore the affects of Awkward and Ponderous abilities.</MiscDesc>
+        <MiscDesc>Allows wearer to ignore the effects of Awkward and Ponderous abilities.</MiscDesc>
       </Mod>
       <Mod>
         <Count>1</Count>
@@ -1413,8 +1461,11 @@ Many Jedi wear thick robes, sometimes with ceremonial significance, and sometime
 Imperial stormtroopers have specialized armor for nearly every situation, and the Imperial hazardous environment protective armor, or "hazard trooper armor,” is one of the most rugged armor suits in the corps. Using a powered armor frame similar to that of space troopers, hazard trooper armor augments the strength of the wearer and provides protection against radiation, acids and toxic chemicals, and extreme pressures or vacuums. Movement in the armor is sluggish due to its bulk, but a neural interface with the wearer's cybernetics reduces response time to a minimum, ensuring marksmanship is unimpeded by the armor. While manufactured by the Empire for its exclusive use, hazard trooper armor often finds its way into the hands of the Rebel Alliance.
 [P]Hazard troopers are known for their incredible strength, but this actually stems from the troopers standard cybernetic enhancements rather than any quality of the armor. More than a few rebel operatives have been disappointed to discover this fact after claiming a set of hazard trooper armor in battle.
 [P]Once active, the armor’s internal life support and power systems allow the wearer to survive in radiation zones, toxic environments, and total vacuums for up to twenty-four hours. The armor also incorporates a high-powered comlink able to communicate from the ground to low orbit. The helmet is equipped with a multi-frequency targeting and acquisition system which removes [SE][SE] due to darkness, smoke, or similar environmental factors that obscure vision from the wearer’s Perception, Vigilance, and combat checks.</Description>
-    <Source Page="49">Forged in Battle</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Forged in Battle</Source>
+      <Source Page="71">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Hard Full Body</Category>
@@ -1444,8 +1495,11 @@ Imperial stormtroopers have specialized armor for nearly every situation, and th
 Storm commandos are among the Empire's most elite, with the most advanced equipment available. Their armor allows the same flexibility as scout trooper armor, but is reinforced to provide maximum protection against blaster fire and explosions. Both the bodysuit and laminate plates are coated in “reflec” polymer, which distorts light and absorbs sound, making the wearer incredibly difficult to detect.
 [P]The armor’s helmet is equipped with macrobinoculars and scanner goggles (see page 191 of the [B]Age of Rebellion[b] Core Rulebook) as well as a comlink.
 [P]While wearing storm commando armor, a character removes [SE] due to darkness, smoke, or similar environmental factors that obscure vision from all of her Perception, Vigilance, and combat checks. Additionally, storm commando armor adds [SE] to other characters’ Perception checks to detect the wearer.</Description>
-    <Source Page="49">Forged in Battle</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Forged in Battle</Source>
+      <Source Page="72">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Sealable</Category>
       <Category>Full Body</Category>
@@ -1482,8 +1536,11 @@ Storm commandos are among the Empire's most elite, with the most advanced equipm
 A field disruptor is normally used to disable the shields and potentially the electronic systems on a vehicle or starship. An individual field disruptor takes this functionality and brings it to a much smaller scale, enabling it to be used against a foe wearing a personal energy field, as well as offering some protection to the wearer. Because of its small size-the device is less than ten centimeters in diameter and is typically clipped to a belt-the individual field disruptor is relatively discreet. When not activated, a casual observer might mistake it for a sensor or even a simple piece of ornamentation.
 [P]In  use, the field disruptor creates a shimmering field around the wearer, forming a two-meter in diameter sphere around the device and individual while obscuring visibility of the wearer. Whenever this field comes in contact with an energy shield, it immediately deactivates it.
 [P]If the field of a disruptor contacts another energy field, the other field ceases to offer any defense as long as the two fields intersect. If a character wearing an active field enters engaged range with a droid, the droid suffers 5 Stun damage. If the field enters engaged range with any other electronic device, the device shorts out and becomes inactive for the remainder of the encounter. If the wearer makes a melee attack while the field is active, the wearer counts as being armed with a Melee weapon with +2 damage and the Stun Damage item quality.</Description>
-    <Source Page="45">Disciples of Harmony</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="45">Disciples of Harmony</Source>
+      <Source Page="72">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories />
     <Price>9500</Price>
     <Rarity>7</Rarity>
@@ -1521,10 +1578,13 @@ A field disruptor is normally used to disable the shields and potentially the el
     <Key>JEDIBA</Key>
     <Name>Jedi Battle Armor</Name>
     <Description>[H3]Jedi Battle Armor[h3]
-When the Jedi battled Sith warriors in ancient days, many wore suits of armor to protect themselves from the weapons of their enemies.  Crafted by some of the best armorsmiths in the galaxy, these suits of battle armor were extremely resistant to cutting edges and baster fire alike. They were also quite cumbersome, and each one was custom forged for its wearer. Though hundreds of such suits were made, only a handful have survived to the present day in anything resembling usable condition, and all specimens are still fitted to their wearers of old.
+When the Jedi battled Sith warriors in ancient days, many wore suits of armor to protect themselves from the weapons of their enemies.  Crafted by some of the best armorsmiths in the galaxy, these suits of battle armor were extremely resistant to cutting edges and blaster fire alike. They were also quite cumbersome, and each one was custom forged for its wearer. Though hundreds of such suits were made, only a handful have survived to the present day in anything resembling usable condition, and all specimens are still fitted to their wearers of old.
 [P]A character wearing Jedi battle armor fitted for somebody else adds [SE][SE] to all Combat checks. A suit of Jedi battle armor can be fitted to a new wearer with a Hard ([DI][DI][DI]) Mechanics check that takes an hour to complete. Jedi battle armor is eligible to be sealed against the vacuum and other hazardous environments.</Description>
-    <Source Page="47">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="47">Keeping the Peace</Source>
+      <Source Page="72">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Sealable</Category>
@@ -1582,8 +1642,11 @@ The traditional robes of the Jedi are appropriate for their work as mediators an
     <Description>[H3]Jedi Temple Guard Armor[h3]
 The Jedi Temple Guard were some of the best fighters the Jedi Order had to offer, sworn to protect the temple to the end. The armor they wore was as imposing as it was effective. Temple Guard armor consists of brown armored robes a helmet and an impassive, emotionless mask. Anonymity was as important to a Jedi Temple Guard as combat skill, and they were sworn to be completely impartial in the execution of their duty. Though the records state that all members of the Jedi Temple Guard were slain by Darth Vader and the 501st Legion troops he lead, some of their battlegear survives in private collections and lost corners of the galaxy.
 [P]The armored mask contains a helmet comlink and an in-helmet scanner.</Description>
-    <Source Page="48">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="48">Keeping the Peace</Source>
+      <Source Page="72">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Encumbrance>4</Encumbrance>
     <HP>3</HP>
@@ -1709,10 +1772,10 @@ Developed by the various interests and groups in secret on Nubia following the E
   </Armor>
   <Armor>
     <Key>KOROHALFVEST</Key>
-    <Name>Koromondian Half-Vest</Name>
-    <Description>[H3]Koromondian Half-Vest[h3]
-Referred to snidely as "bounty hunter insurance" by cynics across the galaxy, the Koromondian half-vest is a common variation of the Mk 45 protective vest produced by the Koromondian PDS, Inc. The vest is designed to protect the wearer from ambushes and sudden attacks from unexpected directions. However, its durability is sch that it quickly loses its  protective qualities as it absorbs damage. Despite this drawback, its low cost endears it to bounty hunters, paramilitary forces, security firms and anyone else short on credits.
-[P]Whenever a character wearing a Koromondian half-vest suffers a Critical Injury, the armor suffers minor damage (or becomes damaged by one additional step if it is already damaged, as described on page 166 of the Force and Destiny core rulebook.)</Description>
+    <Name>Koromondain Half-Vest</Name>
+    <Description>[H3]Koromondain Half-Vest[h3]
+Referred to snidely as "bounty hunter insurance" by cynics across the galaxy, the Koromondain half-vest is a common variation of the Mk 45 protective vest produced by the Koromondain PDS, Inc. The vest is designed to protect the wearer from ambushes and sudden attacks from unexpected directions. However, its durability is such that it quickly loses its  protective qualities as it absorbs damage. Despite this drawback, its low cost endears it to bounty hunters, paramilitary forces, security firms and anyone else short on credits.
+[P]Whenever a character wearing a Koromondain half-vest suffers a Critical Injury, the armor suffers minor damage (or becomes damaged by one additional step if it is already damaged, as described on page 166 of the Force and Destiny core rulebook.)</Description>
     <Source Page="49">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Type />
@@ -1800,7 +1863,7 @@ Designed by the Mon Calamari for use in subaquatic military operations, Leviatha
 [P]Any character wearing a Leviathan suit that was not built for him upgrades the difficulty of Agility and Brawn-based checks once.
 [P]A Leviathan suit is fully sealed and has an integrated respirator (see page 195 of the Age of Rebellion Core Rulebook). It automatically possesses the following attachments: a heating system, an enhanced optics suite, and a strength enhancement system (see page 187 of the Age of Rebellion Core Rulebook). These attachments are already installed, and cannot be removed. Each suit is also equipped with one Mon Cal Defenses mini torpedo launcher and one Salus DF-D1 duo-flechette rifle.</Description>
     <Source Page="109">Strongholds of Resistance</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Sealed</Category>
@@ -1840,7 +1903,7 @@ Designed by the Mon Calamari for use in subaquatic military operations, Leviatha
       <Mod>
         <MiscDesc>
           Reduces the difficulty of Resilience checks made
-          to resist the effects extreme cold by one.
+          to resist the effects of extreme cold by one.
           Removes up to [SETBACK][SETBACK] added to checks
           due to extreme cold.
         </MiscDesc>
@@ -2198,8 +2261,11 @@ The Mk I NightStalker is a lightweight, surprisingly durable suit of armor that 
     <Description>[H3]Cyricept Mk IX Mimetic Concealment Suit[h3]
 Cyricept's Mk IX Personal Mimetic Concealment Suits use active stealth technologies combined with advanced textiles to provide one of the best personal stealth suits available. When active, a mimetic suit uses an optical camouflage (OC) system that bends light around the wearer and reflects back images of the surrounding area. This OC system is combined with electromagnetic and heat shielding, sound bafflers, and other systems to render a wearer essentially invisible to both the naked eye and most common security sensors. To run these systems, mimetic suits require a small, high-output energy cell built into a belt or wristband. Mimetic suits consume energy at an extremely high rate, and a power pack is good for about an hour of constant use. Like all mimetic suits, the Mk IX is illegal to own and to sell to civilians. While they are primarily used by governmental intelligence and law enforcement agencies, many suits have found their way into the hands of dangerous criminals throughout the galaxy.
 [P]Wearing a Mk IX Personal Mimetic Concealment Suit upgrades the ability of all Stealth checks made by the wearer twice. In addition, the Game Master may spend [TH][TH][TH] or [DE] on any Stealth check made by the wearer while the suit is active to have the suit's power pack run dry. The suit cannot be used again until the power pack is replaced; replacing a power pack requires a maneuver.</Description>
-    <Source Page="42">Cyphers and Masks</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="42">Cyphers and Masks</Source>
+      <Source Page="74">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
     </Categories>
@@ -2230,8 +2296,11 @@ Cyricept's Mk IX Personal Mimetic Concealment Suits use active stealth technolog
     <Name>Type III "Berethron" Personal Modular Armor</Name>
     <Description>[H3]Type III "Berethron" Personal Modular Armor[h3]
 Manufactured for the Corellian military and CorSec forces, the Type III "Berethron" Personal Modular Armor system is a relatively lightweight form of armored clothing that allows for significant mission-specific customization. Made of an energy-dispersing mesh fiber, with strategically placed plastoid plates woven into the fabric, Berethron PMA provides a good degree of protection without severely impeding the wearer. The ability to significantly customize and upgrade the armor distinguishes Berethron PMA from other armored clothing, allowing the wearer to be prepared for many situations without donning cumbersome, restrictive laminate or heavy battle armor.</Description>
-    <Source Page="99">Suns of Fortune</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="99">Suns of Fortune</Source>
+      <Source Page="79">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Defense>1</Defense>
     <Soak>1</Soak>
     <Price>1250</Price>
@@ -2362,8 +2431,11 @@ Long associated with the inhabitants of the Nomad Mountains, this distinctive gr
     <Description>[H3]SoroSuub P-14 Hazardous Industry Suit[h3]
 Hazardous industry suits, common from manufacturers across the galaxy, allow technical experts and laborers alike to deal with workshop or factory conditions dangerous to most living species. Some models, like the Soro-Suub P-14, are heavily reinforced enough to even provide limited protection against a blaster bolt, and they all feature extraordinary protection against heat, radiation, fumes and other perils of working with damaged or poorly maintained machinery. A hazardous industry suit creates an environmental seal when the helmet is worn and is good for up to eight hours of protection from hostile atmospheres, deadly radiation or even direct exposure to the void. Finally, the suit's special chemical coating insulates the wearer from burns and shocks. However, their extraordinary protection comes at the cost of mobility, as hazardous industry suits are extremely bulky, with barely more than the range of motion needed to wield a hydrospanner effectively.
 [P]The hazardous industry suit counts as a breath mask (see page 179 of the [B]Edge of The Empire Core Rulebook[b]). Further, the wearer adds [BO][BO] to Resilience checks to resist heat, cold, radiation and other hostile environmental conditions. The wearer does not suffer the effects of the Burn or Disorient item qualities. When the wearer suffers strain in order to take an extra maneuver, he suffers 1 additional strain.</Description>
-    <Source Page="48">Special Modifications</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="48">Special Modifications</Source>
+      <Source Page="74">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Full Body</Category>
@@ -2407,8 +2479,9 @@ Local forces and soldiers of the Rebel Alliance often  wear padded armor, woven 
       <Source Page="169">Edge of the Empire Core Rulebook</Source>
       <Source Page="185">Age of Rebellion Core Rulebook</Source>
       <Source Page="180">Force and Destiny Core Rulebook</Source>
+      <Source Page="75">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Defense>0</Defense>
     <Soak>2</Soak>
     <Price>500</Price>
@@ -2429,8 +2502,9 @@ Though rare, bulky, and difficult to use, personal deflector shields are one of 
     <Sources>
       <Source Page="170">Edge of the Empire Core Rulebook</Source>
       <Source Page="185">Age of Rebellion Core Rulebook</Source>
+      <Source Page="75">Gadgets and Gear</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Defense>2</Defense>
     <Soak>0</Soak>
     <Price>10000</Price>
@@ -2478,7 +2552,7 @@ Many diplomats perform not only on the political stage, but on actual stages as 
     <Description>[H3]Phase I ARC Trooper Armor[h3]
 Worn by the Grand Army of the Republic's elite Advanced Recon Commandos, Phase I ARC armor filled a gap between standard clone trooper armor and the heavy, highly advanced Katarn-class armor. Like the clone trooper armor from which it is derived, Phase I ARC armor is a full suit of plastoid armor worn over a formfitting bodysuit. It has heavier armor on the forearms, thighs, and chest, and an advanced helmet that features a hardened long-range comlink. A skirtlike kama made from advanced armored textiles is worn around the waist, providing extra protection to the legs and groin, and each suit is equipped with a built-in load-bearing harness and a survival pack.
 [P]The various systems built into Phase I ARC trooper armor remove [SE] from all Perception checks made by the wearer and provide all the benefits of a hardened comlink. In addition, the integrated load-bearing harness increases the wearer's encumbrance threshold by 3.
-[P][I]Rise of the Separatists[i] (pages 57–58) lists a restricted price of 6,000 credits, rarity 7, encumbrance 5, and 4 hard points. Its entry specifies a standard comlink. The catalog profile uses [I]Knights of Fate[i], which specifies a hardened comlink.</Description>
+[P][I]This profile is from Knights of Fate p. 47, whose description specifies the hardened comlink. For the Clone Wars, Rise of the Separatists p. 57 lists a restricted price of 6,000 credits, rarity 7, encumbrance 5, and 4 hard points, with a standard comlink.[i]</Description>
     <Sources>
       <Source Page="48">Knights of Fate</Source>
       <Source Page="47">Knights of Fate</Source>
@@ -2557,7 +2631,7 @@ Mass-produced alongside the first batches of clones by the Kaminoans, the first 
     <Description>[H3]Pioneer Armor[h3]
 Designed with the combat engineer in mind, pioneer armor consists of a rugged, reinforced jacket and trousers; sturdy boots with plasteel toe caps; gloves; and a modified engineer's helmet. The suit is reinforced with thick layers of ballistic polymer to provide extra protection to sensitive areas. What sets pioneer armor apart from normal padded armor is the suit's integrated load-bearing system. Composed of numerous adjustable loops, straps, hooks, and sealable pockets and an integrated tool belt, the armor distributes weight and provides easy access to tools and supplies in the field.
 [P]Pioneer armor increases a wearer's encumbrance threshold by three.
-[P]This profile uses the [B]Fully Operational[b] values. The [B]Gadgets and Gear[b] reprint gives the same armor encumbrance 1 and 2 hard points.</Description>
+[P][I]This profile is from Fully Operational p. 42. A full suit with thick reinforcement fits the encumbrance of normal padded armor. Gadgets and Gear p. 75 lists encumbrance 1 and 2 hard points.[i]</Description>
     <Sources>
       <Source Page="43">Fully Operational</Source>
       <Source Page="75">Gadgets and Gear</Source>
@@ -2656,8 +2730,11 @@ The PX-11 "Battlement" from Arakyd Industries exemplifies powered armor suits. T
 Another variant on the popular, lightweight line of protection, capacitive armor offers moderate protection against most forms of attack at all times. However, an expensive, miniaturized power source in the armor can be activated to make the flexible panels within stiffen, offering increased protection at the expense of mobility.
 [P]As a maneuver, the wearer may power up or power down the armor. While the armor is powered and the plates are locked in place, the wearer gains + 1 soak and + 1 defense but loses his free maneuver during each of his turns.
 [P][B]Models include:[b] A/KT Tuff-Powered Armor.</Description>
-    <Source Page="49">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Desperate Allies</Source>
+      <Source Page="76">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Defense>1</Defense>
     <Soak>1</Soak>
@@ -2710,8 +2787,11 @@ The Protector 1 from the Tagge Company is representative of an entire class of h
 Most Alliance field tactics focus on hit-and-fade strikes, sabotage and denial operations, but sometimes the Rebellion has no choice but to stand and fight against Imperial forces. Unfortunately, the Rebellion lacks the manpower and weapons to dominate the Empire in field warfare. Rebel infantry uses heavy battle armor to help ensure their survival when outmanned and outgunned by superior Imperial numbers.
 [P]Rebel heavy battle armor is a combination of composites, laminate and armored clothing that provides significant overall protection. The base layer is made of armorweave cloth to dissipate blaster bolts and plastoid segments over top to protect from fragmentation and blunt force. The combination of materials provides heavy protection while allowing freedom of movement, unlike most full laminate battle suits.
 [P]Rebel heavy battle armor is equipped with helmet-fitted breath mask and respirator (see page 195 of the [B]Age of Rebellion [b] Core Rulebook).</Description>
-    <Source Page="50">Forged in Battle</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="50">Forged in Battle</Source>
+      <Source Page="76">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Hard Full Body</Category>
@@ -2739,8 +2819,11 @@ Most Alliance field tactics focus on hit-and-fade strikes, sabotage and denial o
 Effective body armor is conspicuous. Good armor certainly provides an intimidation factor in addition to security, but it risks setting the wrong tone for a tenuous negotiation. For those times when appearances are as important as security, armor that is much less noticeable-even if it is less protective-is a necessary compromise.
 [P]A reflect body glove is a skintight suit that can be worn underneath traditional garments. It incorporates a reflective weave that is capable of dispersing the blasts from an energy weapon. The thin layer of tight weave is fragile, however, particularly for suit of armor.
 [P]Add [SE][SE] to Vigilance and Perception checks to notice that the wearer is wearing a reflect body glove. After a successful combat check has been resolved against the wearer, the reflect body glove's soak is reduced by one, to a minimum of zero. The reflect body glove's soak may be restored to its original value by making a successful [B]Average ([DI][DI]) Mechanics check[b].</Description>
-    <Source Page="46">Disciples of Harmony</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="46">Disciples of Harmony</Source>
+      <Source Page="76">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
     </Categories>
@@ -2769,8 +2852,11 @@ Effective body armor is conspicuous. Good armor certainly provides an intimidati
     <Description>[H3]Reinforced Environment Gear[h3]
 Produced by a number of companies, such as Pretormin Environmental and Gandorthral Atmospherics. reinforced environment gear is essentially improved adverse environment gear. These suits are especially popular among colonists, who not only must brave strange and hazardous planetary conditions, but who are also more prone to injury from falls or unstable environmental formations.
 [P]The reinforced environment suits allows a wearer to ignore [SE] imposed by environmental conditions, and also reduces Critical Injuries suffered from falling by 20. The suit also includes a filter, granting [BO] to Resilience checks to resist toxic atmospheres or airborne toxins.</Description>
-    <Source Page="44">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="44">Far Horizons</Source>
+      <Source Page="76">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Light</Category>
@@ -2855,8 +2941,11 @@ No matter how tame and biddable a creature is, and how much a rider believes he 
     <Name>Riot Armor</Name>
     <Description>[H3]Riot Armor[h3]
 Produced by countless manufacturers throughout the galaxy, riot armor is a general term for light combat armor designed for personal protection in high-intensity conflicts. Though designs vary, riot armor often includes a helmet with an integrated face shield and padded vest and greaves interwoven with ballistic cloth. Given its ubiquity and customizability, riot armor remains a popular choice for anyone interested in self-defense on a budget.</Description>
-    <Source Page="49">Keeping the Peace</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Keeping the Peace</Source>
+      <Source Page="77">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Half Body</Category>
@@ -2879,8 +2968,11 @@ Produced by countless manufacturers throughout the galaxy, riot armor is a gener
     <Description>[H3]Mk.IV Riot Armor[h3]
 The Mk.IV Riot Armor is one of Creshaldyne Industries' most popular offerings. Sold almost exclusively to governmental and law enforcement agencies, this sophisticated riot armor is advertised as the final word in protection for law enforcement officers. Worn over a smartmesh body glove woven with foil-fiber reinforcement, the armor is composed of a lightweight clamshell to protect the torso and a number of flexible contoured plates to protect the legs, groin, arms, and shoulders. A blast helmet with a removable, polarized face shield and integrated breath mask completes the ensemble.
 [P]This armor includes a breath mask that allows the user to filter out and ignore airborne toxins and gases (but not breathe in atmospheres without the character's required atmosphere mix). In addition, when staggered or disoriented, the wearer reduces the duration of the effect by one round, to a minimum of one round.</Description>
-    <Source Page="44">Far Horizons</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="44">Far Horizons</Source>
+      <Source Page="74">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Categories>
       <Category>Full Body</Category>
       <Category>Hard</Category>
@@ -2911,8 +3003,11 @@ The Mk.IV Riot Armor is one of Creshaldyne Industries' most popular offerings. S
     <Description>[H3]Sakiyan Shadowsuit[h3]
 Woven from the silk of the umbraspider, Sakiyan shadowsuits are used by assassins who wish to remain unseen. The silk has unusual properties, refracting and absorbing light in a way that makes the umbraspiders webs virtually invisible. The Sakiyans have put this extraordinary material to use in crafting body gloves that make the wearer almost impossible to see except in bright light. Chemists working for Ayelixe/Krongbing Textiles were able to synthesize shadowsilk by studying the properties of Defel fur, but Sakiyans contend that the silk of the umbraspider is superior.
 [P]A Sakiyan shadowsuit grants [BO][BO] to Stealth checks.</Description>
-    <Source Page="105">Lords of Nal Hutta</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="105">Lords of Nal Hutta</Source>
+      <Source Page="77">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
     </Categories>
@@ -2988,8 +3083,11 @@ Bounty hunters, pirates, and other misfits often seek out the heavy protection o
 Like most types of armored clothing, second skin armor offers moderate protection while still enabling easy movement and flexibility. Unlike most forms, though, this variant remains remarkably thin and can often even be hidden under a layer of looser, non-protective clothes, making it almost undetectable. The lightweight nature of second skin armor, however, carries a correspondingly higher cost without offering a measurable increase in protection.
 [P]Add [SE][SE] to a character's Perception checks to notice second skin armor on the wearer.
 [P][B]Models include:[b] Preparix Second Skin, Aylixe/Krongbing Undershield.</Description>
-    <Source Page="49">Desperate Allies</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="49">Desperate Allies</Source>
+      <Source Page="77">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Defense>1</Defense>
     <Soak>1</Soak>
@@ -3066,8 +3164,11 @@ Skakoans require methane to live, and wear special pressure suits to emulate the
     <Description>[H3]Smuggler's Trenchcoat[h3]
 Every smuggler gets searched; that part of the job is inevitable. Some smugglers, however, take the tact that if they simply have enough hidden compartments, at least a few will inevitably go unsearched. The smuggler's trenchcoat addresses this strategy, and is covered with pockets, minor compartments, and pouches within pouches to confound any search.
 [P]Checks made to find anything hidden within a smuggler's trenchcoat while it is being worn are opposed by the Skulduggery of the wearer. The coat can conceal up to 2 encumbrance worth of items.</Description>
-    <Source Page="47">Fly Casual</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="47">Fly Casual</Source>
+      <Source Page="78">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Encumbrance>3</Encumbrance>
     <HP>0</HP>
@@ -3097,7 +3198,10 @@ Every smuggler gets searched; that part of the job is inevitable. Some smugglers
     <Description>[H3]"Steelskin" Anti-Concussive Armor[h3]
 Some of the heaviest non-powered personal armor on the market, Steelskin armor is illegal on most worlds and sure to draw significant attention in even the roughest of Outer Rim settlements. The sheer weight of the armor deters many potential users, and only the most physically able of warriors can wear it for any amount of time.
 [P]All Brawn and Agility based checks while wearing Steelskin armor gain [SE]. Whenever the bearer is staggered or disoriented from a weapon quality, reduce the rounds staggered or disoriented by 1.</Description>
-    <Source Page="49">Dangerous Covenants</Source>
+    <Sources>
+      <Source Page="51">Dangerous Covenants</Source>
+      <Source Page="73">Gadgets and Gear</Source>
+    </Sources>
     <Custom>CustomItem</Custom>
     <Type />
     <Categories>
@@ -3142,8 +3246,11 @@ Some of the heaviest non-powered personal armor on the market, Steelskin armor i
 Creshaldyne Industries is known throughout the galaxy as a purveyor of finely made working clothes for hunters, scouts and others who live in frontier settings. It offers multiple lines of clothing and armor in a number of proprietary colors and camouflage patterns, as well as camping and hunting gear for the discerning buyer. It also makes camping and hunting gear. One of its newer offerings is Survivalist personal armor. Similar in construction to padded armor found in police forces and paramilitary organizations throughout the galaxy, Survivalist armor is lightweight and hard wearing and performs well in nearly every environment.
 [P]A suit of Survivalist armor provides whole-body protection, with reinforcement patches at the elbows, knees and shoulders. Its integrated load-carrying system combines pouches of various sizes with attachments for external bags, backpacks, and other load-carrying systems.
 [P]Wearing a suit of Survivalist armor increases the wearer's encumbrance threshold by 1.</Description>
-    <Source Page="45">Savage Spirits</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="45">Savage Spirits</Source>
+      <Source Page="78">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Categories>
       <Category>Full Body</Category>
@@ -3267,8 +3374,11 @@ Common among outdoorsmen, scouts, and hunters, the Tracker Utility Vest from Aye
 Fiber ultramesh armor is the standard armor worn by Verpine colony guards. It is a more advanced version of Verpine fiber mesh armor, with a tighter weave and sturdier construction. Ultramesh is provided as a flexible bodysuit, rather than as a single torso piece. It gains exceptional rigidity when exposed to an electric current, which is provided by a diminutive battery pack.
 [P]The Verpine have been exporting fiber mesh and fiber ultramesh armor for centuries, making it a relatively common sight on Outer Rim worlds. Alliance agents appreciate the versatility of being able to switch between a comfortable set of armor to a more protective, albeit less comfortable set at the push of a button.
 [P]As a maneuver, the wearer may power up or power down the armor. While the armor is powered up, the wearer gains +2 defense. However, any character may spend [AD][AD] or [TR] from a Combat check against the character to cause it to run out of power; the armor becomes powered down and cannot be powered up until the end of the encounter.</Description>
-    <Source Page="109">Strongholds of Resistance</Source>
-    <Custom>DescOnly</Custom>
+    <Sources>
+      <Source Page="109">Strongholds of Resistance</Source>
+      <Source Page="79">Gadgets and Gear</Source>
+    </Sources>
+    <Custom>CustomItem</Custom>
     <Type />
     <Defense>0</Defense>
     <Soak>1</Soak>
@@ -3349,7 +3459,7 @@ The popular Wing Commander armored flight suit by Ayelixe/Krongbing Textiles Cor
     <Key>ZEPHYRSTEALTH</Key>
     <Name>Zephyr Stealth Suit</Name>
     <Description>[H3]Zephyr Stealth Suit[h3]
-Stealth suits, produced by companies like Ayelixe/Kronbing Textiles and Creshaldyne, are designed to make a wearer difficult or impossible to detect by visual or technological means. Constructed from a wide array of materials and using technologies such as optical camouflage, silhouette breakers, thermal sinks and sound deadeners, they render a wearer nearly invisible under the right circumstances. Zephyrs are a common type of such stealth wear for those who often perform covert missions, and are favored amongst urban vigilantes, criminals, and industrial spies alike. These suits have dark, muted colors with matte-finish hardware and come with gloves, boots, and a head garment that covers everything but the wearer's eyes.
+Stealth suits, produced by companies like Ayelixe/Krongbing Textiles and Creshaldyne, are designed to make a wearer difficult or impossible to detect by visual or technological means. Constructed from a wide array of materials and using technologies such as optical camouflage, silhouette breakers, thermal sinks and sound deadeners, they render a wearer nearly invisible under the right circumstances. Zephyrs are a common type of such stealth wear for those who often perform covert missions, and are favored amongst urban vigilantes, criminals, and industrial spies alike. These suits have dark, muted colors with matte-finish hardware and come with gloves, boots, and a head garment that covers everything but the wearer's eyes.
 [P]A character wearing a zephyr stealth suit upgrades the ability of any Stealth checks she makes once.</Description>
     <Source Page="44">Endless Vigil</Source>
     <Custom>DescOnly</Custom>
@@ -3410,7 +3520,7 @@ Some battlefronts are on worlds such as Mon Cala, where clone troopers must figh
     <Key>CLONERECON</Key>
     <Name>Clone Reconnaissance Armor</Name>
     <Description>[H3]Clone Reconnaissance Armor[h3]
-Often, clone troopers need to operate in environments and situations where stealth is vital. Troopers tend to use clone reconnaissance armor for such missions. Its lighter weight, increased flexibility, and enhanced sensor suite aid soldiers during independent operations. Prior to each mission in a new environment, troopers typically repaint these suits with camouflage that integrates colors and patters typical of the terrain where they expect to deploy.
+Often, clone troopers need to operate in environments and situations where stealth is vital. Troopers tend to use clone reconnaissance armor for such missions. Its lighter weight, increased flexibility, and enhanced sensor suite aid soldiers during independent operations. Prior to each mission in a new environment, troopers typically repaint these suits with camouflage that integrates colors and patterns typical of the terrain where they expect to deploy.
 [P]Characters wearing clone reconnaissance armor add [BO] to Stealth checks they make. These suits incorporate visors with integrated thermal and low-light sensors, allowing wearers to remove [SE] from visual Perception checks they make.</Description>
     <Sources>
       <Source Page="56">Collapse of the Republic</Source>

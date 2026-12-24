@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Battlecarrier[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
 [P]The enormous [I]Secutor[i]-class battlecarrier may be the biggest purpose-built starfighter carrier the Empire has, and its design goes back to the Imperial Navy's first days. Nominally one of the many types of Star Destroyer, these ships, several kilometres long, have more in common with the Republic Navy's earlier [I]Venator[i]-class carriers than with anything KDY designed in the Imperial era. Like all Star Destroyers, it has the instantly recognisable arrowhead-shaped hull with two huge ventral hangar bays. Unlike them, its command superstructure is amidships rather than aft above the ion drives, which makes these big ships stand out for more than their size.
 [P]Derived from an earlier battlecruiser design, it bristles with turbolasers, heavy ion cannons and tractor beams. Its armour is extremely thick, and its shields can soak up the fire of an entire battle group without much strain. Its cavernous hangars hold two full wings of fighters, 144 TIEs, plus many shuttles and utility craft, and it carries the usual Imperial Army complement of walkers, troops, armoured vehicles and supplies, enough to besiege a planet with ease. [I]Secutor[i]s are fairly rare in the modern Navy, but they and their battle groups still have an unwelcome habit of turning up when least expected to flatten a Rebel stronghold or support a hard-pressed Imperial battle group.</Description>
-  <Source Page="62-63">Stay on Target</Source>
+  <Sources>
+    <Source Page="62-63">Stay on Target</Source>
+    <Source Page="142">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Battlecruiser</Type>
   <Categories>
@@ -284,7 +287,4 @@
       <Count>12</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="142">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

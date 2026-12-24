@@ -7,9 +7,12 @@
 [P]One of the lesser-known members of Rothana's AT-series walker family, the AT-AA was first built in the last years of the Clone Wars. Slow and tough, it serves the Imperial Army as a mobile heavy air-defence vehicle. Unusually for a walker, it is long and low, with four short legs ending in three-toed feet that stick out from the sides of the hull rather than straight down as on an AT-AT or AT-ST, which gives it a lizard-like gait and look rather than a mammal-like one. A crew of three, the pilot, gunner and commander, sit in a cramped control pod at the front, and the rest of the vehicle holds the power, drive and fire-control systems.
 [P]It is heavily armoured for its size, slow and plodding, and better suited to rear-area, over-the-horizon artillery support and air defence than to front-line combat. Its air-defence armament is one of two turrets: a twin flak cannon or a quad concussion missile battery. With its sophisticated air-defence targeting system, a squad of AT-AAs can close off a remarkably wide stretch of sky to enemy airspeeders and starships. Its flak bursts and missiles can hold off whole squadrons, but it has no secondary weapons and is badly exposed to ground vehicles and infantry. The crew can fire their own weapons from firing ports, but it has few defences against a determined ground attack, so AT-AAs usually deploy with infantry and AT-ST support.
 [P][I]Stay on Target gives the maker as Rothana Heavy Industries; elsewhere the company is Rothana Heavy Engineering.[i] [I]This configuration carries the twin flak cannon. See also the All-Terrain Anti-Aircraft (Missiles).[i]</Description>
-  <Source Page="49">Stay on Target</Source>
+  <Sources>
+    <Source Page="49">Stay on Target</Source>
+    <Source Page="26">Starships and Speeders</Source>
+  </Sources>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Walker</Type>
   <Categories>
     <Category>Land Vehicle</Category>

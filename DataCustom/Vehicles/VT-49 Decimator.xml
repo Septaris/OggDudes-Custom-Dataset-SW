@@ -5,7 +5,10 @@
   <Description>[H3]VT-49 Decimator[h3]
 [B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Heavily armed transport and assault ship[BR][B]Operators:[b] Imperial Navy; Imperial Customs; Imperial Security Bureau
 [P]The VT-49 Decimator is a heavily armed transport and assault ship used mainly by the Imperial Navy, and smugglers and pirates who come under its guns find it a dangerous opponent. It is a versatile ship used for long-range reconnaissance, picket duty, and assaults on the ground and aboard other ships. Besides the Navy, these fast, wedge-winged attack ships are used by other quasi-military branches of the Empire, from Imperial Customs to the feared Imperial Security Bureau.</Description>
-  <Source Page="55">Fly Casual</Source>
+  <Sources>
+    <Source Page="55">Fly Casual</Source>
+    <Source Page="70">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Assault Ship</Type>
   <Categories>

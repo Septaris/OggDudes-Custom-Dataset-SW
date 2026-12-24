@@ -7,7 +7,10 @@
 [P]Borrowing freely from Corellian Engineering's styling and approach, the [I]Lancer[i]-class sits between civilian freighter and warship. It is MandalMotors' latest release, built on special commission for Black Sun, and is more an interdiction and patrol ship than an everyday cargo hauler. It is built to chase down fleeing freighters or outrun other patrol ships: fast, tough and able to take hard use with irregular maintenance. It was meant to operate, fight and survive in the galaxy's most dangerous and isolated regions while working out of badly supplied, often makeshift bases, so it is full of redundant systems and simple to maintain. It is also very modular, so it can be modified to suit almost any owner. Smugglers, bounty hunters and plenty of backwater planetary governments find it appealing as a patrol ship that is fast, cheap and well armed.
 [P]About the size of a YT-1300, the [I]Lancer[i] has a thin, saucer-like main hull that recalls many of CEC's popular ships. A narrow two-seat tandem cockpit sticks out from the front edge of the saucer, seating a pilot and co-pilot in cramped but well-arranged quarters. A bank of powerful sublight engines at the stern gives the main thrust, and two high-performance ion engines on short, squat sponsons amidships give a strong boost when needed. It is not as agile as a starfighter, but its drives give it outstanding straight-line speed, enough to catch almost anything in its class. Its shields are minimal and its armour light, but its speed and narrow profile make it hard to track and hit in battle. Its armament is modest, just two fire-linked light laser cannons, a turret with three light lasers and a tractor beam emitter, yet an advanced fire control system makes these weapons highly dangerous.
 [P][B]Mk. IV Fire Control System[b]. As a maneuver, the pilot can activate or deactivate the system. While active, the forward twin light laser cannon gains Linked 4 and Tractor 2, and it is the only weapon that can be fired. If damage or ion weapons disable the system, the ship loses all weapon control.</Description>
-  <Source Page="61">No Disintegrations</Source>
+  <Sources>
+    <Source Page="61">No Disintegrations</Source>
+    <Source Page="89">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -85,7 +88,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="89">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

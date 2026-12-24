@@ -7,7 +7,10 @@
 [P]One of the most popular freighters of the decades before the Clone Wars, the [I]Barloz[i]-class is a basic, no-frills cargo transport still used in many parts of the galaxy. It was classed as a medium freighter while in production and was the forerunner of CEC's YT series, introducing many of the features that made the YT line so successful.
 [P]It handles poorly and is lightly armed, but it has decent cargo space, reliable ion drives and a tough hull. Pilots find it fairly easy to customise, which keeps it in use with smugglers and free traders across the Mid and Outer Rim.
 [P]The same qualities make it attractive to anyone who wants to stay unnoticed on the fringes of society. Discretion is often the better part of valour, and a [I]Barloz[i] lets Guardians hide in plain sight behind a veneer of unremarkableness.</Description>
-  <Source Page="61">Keeping the Peace</Source>
+  <Sources>
+    <Source Page="61">Keeping the Peace</Source>
+    <Source Page="79">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -64,7 +67,4 @@
   </VehicleWeapons>
   <BuiltInAttachments />
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="79">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

@@ -7,7 +7,10 @@
 [P]The All Terrain Armored Cargo Transport is a heavy logistics walker based on the successful AT-AT. Like the AT-AT, it is a tall, imposing, slow four-legged walker with an elephant-like look, but there the resemblance ends. Instead of carrying troops into battle, the AT-ACT hauls munitions and supplies in support of military operations. Imperial Army engineers and the Imperial Navy's logistics corps both use them, usually at shipyards and major Imperial construction sites.
 [P]Like the AT-AT, it has a large, heavily armoured hull on four multi-jointed legs with broad round feet. The command deck sits at the end of a jointed neck and holds a cramped two-seat cockpit and the weapons. In place of the AT-AT's troop compartment and speeder bike bay is a large two-deck cargo hold with an advanced cargo-handling and inventory system that can load or unload huge amounts of material in minutes.
 [P]Its armour can withstand almost anything short of an anti-armour missile or a direct turbolaser hit, and two high-output heavy lasers give it defence and, if needed, light anti-vehicle support.</Description>
-  <Source Page="121">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="121">Dawn of Rebellion</Source>
+    <Source Page="27">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Heavy Walker</Type>
   <Categories>

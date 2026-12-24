@@ -8,8 +8,11 @@
 [P]The weapons sit on a long, thin, blade-shaped fuselage, and two small retractable S-foils rotate around a heavily armoured, egg-shaped cockpit. When deployed, its narrow cross shape and its ability to rotate out of the line of fire make it hard to hit despite its size. In combat the hull spins to bring its weapons onto target almost instantly, while the pilot's capsule stays level. In its first deployments it won as much through surprise as through firepower, as Imperial pilots were too startled, or too busy laughing at the gangly fighters, to fight back properly.
 [P]Like the older Y-wing, the B-wing is a dedicated attack fighter, built to destroy capital ships and orbital installations with ion weapons and heavy ordnance such as proton torpedoes and bombs. It is heavily armoured and shielded, and four heavy S&amp;K sublight engines of the kind usually fitted to gunboats and light capital ships give it impressive straight-line speed for its mass and awkward shape.
 [P]B-wings remain rare in Alliance squadrons. They are very expensive to build, need a lot of maintenance, partly because of a surprisingly delicate gyrostabiliser, and few pilots can fly them well. Even so, the Imperial Navy knows it is in for a hard fight when the Rebels bring B-wings.</Description>
-  <Source Page="268">Age of Rebellion Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="268">Age of Rebellion Core Rulebook</Source>
+    <Source Page="44">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
     <Category>Starship</Category>

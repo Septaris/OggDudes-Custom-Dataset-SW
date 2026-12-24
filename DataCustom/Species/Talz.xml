@@ -17,8 +17,8 @@ The Talz are a culturally and technologically primitive species native to the fr
 [P][B]Language:[b] Talz or Talzzi is the native language of the Talz species from Alzoc III. It is mainly formed by buzzes and chirps, with variable pitch being an essential feature.
 
 [P]The Talz throat and proboscis structure make them unable to speak most languages of the galaxy except for their own. Most Talz are not fluent in Basic and have no understanding of it. As Talz language is not very well-known outside Alzoc III, protocol droids are usually not fluent in that language, although they could easily be programmed to translate it.</Description>
-  <Source>Unofficial Species Menagerie</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="26">Unofficial Species Menagerie</Source>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>3</Brawn>
     <Agility>2</Agility>
@@ -47,7 +47,7 @@ The Talz are a culturally and technologically primitive species native to the fr
         <Option>
           <Key>TALZCH1OP1</Key>
           <Name>Insulated fur</Name>
-          <Description>When making skill checks, Talz remove [SETBACK] imposed due to actic or cold environmental conditions.</Description>
+          <Description>When making skill checks, Talz remove [SETBACK] imposed due to arctic or cold environmental conditions.</Description>
         </Option>
       </Options>
     </OptionChoice>

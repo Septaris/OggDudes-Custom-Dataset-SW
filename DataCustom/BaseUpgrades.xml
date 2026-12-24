@@ -389,7 +389,10 @@ Setting up one modular base structure requires an [B]Easy ([DI]) Athletics check
 [P]A center can hold roughly twenty depending on its configuration and grants the occupants [BO] on Computers, Leadership, and Vigilance checks. Only one command center can be purchased per base.
 [P]This prefabricated structure needs external power and includes utility hookups. Delvin sells separate fitting and environmental adaptation kits.
 [P][B]Rarity:[b] 2.</Description>
-    <Source Page="45">Fully Operational</Source>
+    <Sources>
+      <Source Page="45">Fully Operational</Source>
+      <Source Page="48">Lead by Example</Source>
+    </Sources>
     <Custom>AddedItem</Custom>
     <PurchaseCount>1</PurchaseCount>
     <Cost>
@@ -1131,7 +1134,10 @@ Setting up one modular base structure requires an [B]Easy ([DI]) Athletics check
 [P]Modular barracks come in many configurations for easy tailoring to a unit's specific needs. The F-221 model is a medium-sized building made to hold a platoon-sized unit and that unit's equipment. The barracks include a large common area; smaller rooms for offices, lounges, and refreshers; climate control; and an environmental sealing system proof against chemical and biological attacks.
 [P]This prefabricated structure needs external power and includes utility hookups. Delvin sells separate fitting and environmental adaptation kits.
 [P][B]Rarity:[b] 3.</Description>
-    <Source Page="45">Fully Operational</Source>
+    <Sources>
+      <Source Page="45">Fully Operational</Source>
+      <Source Page="48">Lead by Example</Source>
+    </Sources>
     <Custom>AddedItem</Custom>
     <PurchaseCount>0</PurchaseCount>
     <Cost>

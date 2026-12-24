@@ -5,9 +5,12 @@
   <Description>[H3]Bantha-II Cargo Skiff[h3]
 [B]Manufacturer:[b] Ubrikkian Industries[BR][B]Role:[b] Cargo skiff[BR][B]Operators:[b] Haulers in Hutt Space and the Outer Rim; pirates and raiders
 [P]Few cargo vehicles are as widespread in Hutt Space and the Outer Rim as the Bantha-II, an efficient, practical repulsorcraft that hauls both goods and passengers. The long, narrow, open-decked skiff is easy to operate and can haul a large load, so it is common at warehouses and spaceports. It is fairly fast and manoeuvrable but poorly suited to combat, although some pirates and raiders add armour and weapons to attack isolated settlements.</Description>
-  <Source Page="112">Lords of Nal Hutta</Source>
+  <Sources>
+    <Source Page="112">Lords of Nal Hutta</Source>
+    <Source Page="10">Starships and Speeders</Source>
+  </Sources>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Cargo Skiff</Type>
   <Categories>
     <Category>Land Vehicle</Category>

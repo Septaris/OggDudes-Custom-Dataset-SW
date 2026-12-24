@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Sienar Fleet Systems[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Medium strike fighter[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
 [P]The TIE/ag Aggressor joined the Imperial Navy shortly before the Battle of Yavin as an advanced medium strike fighter, part of a new generation of advanced TIE variants. It was developed in response to a sharp rise in smuggling and legal shipping carried out for the Alliance to Restore the Republic, and is a heavily armed fast-attack fighter for commerce raiding and interdiction. It is a two-seater and longer than a standard TIE/ln, yet it keeps much of what marks the TIE series: no shields or hyperdrive, the trademark twin ion engines, the round command pod and wide solar collector wings. Unlike the TIE/ln, its extended hull makes room for a dedicated gunner to work the dorsal turret-mounted light laser cannons, its main weapons. A pair of medium laser cannons on external hardpoints under the solar collector spars round out its heavy loadout.
 [P]Though it has only been in service a short time, it already has a name as a reliable, easy-to-fly and deadly fighter. It is flown only by experienced TIE pilots of at least lieutenant's rank, and its combination of TIE speed and manoeuvrability with heavy firepower suits its role well, much to the dismay of Rebel pilots and freighter captains who have had to face an Aggressor squadron.</Description>
-  <Source Page="58">Stay on Target</Source>
+  <Sources>
+    <Source Page="57">Stay on Target</Source>
+    <Source Page="61">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -103,7 +106,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="61">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

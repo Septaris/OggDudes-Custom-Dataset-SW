@@ -7,7 +7,10 @@
 [P]The Rebel Alliance's [I]Quasar Fire[i]-class escort carriers began as ordinary [I]Quasar Fire[i]-series bulk freighters built by SoroSuub. They are awkward-looking ships, with a small command pod at the front joined to a huge modular container hull by a broad, flat, triangular spar, and were designed to carry heavy containerised cargo on long hyperspace trade routes. A Rebel operative bought the handful of ships that would become the class at auction, seeing them as a quick and fairly easy way to get ships that could carry fighters into battle and support them with full-service hangars, instead of each squadron travelling to a fight on its own and hoping they all arrived close together. The ships were flown to a secret Rebel shipyard, stripped to the keel and, over many standard months, rebuilt as dedicated starfighter carriers.
 [P]Roughly equal in power and fighter capacity to the Imperial Navy's [I]Ton-Falk[i]-class escort carriers, they have hugely improved Alliance fighter operations. The Rebellion values them highly, and their captains and crews guard them closely; they never travel without a strong mixed escort of gunboats and cruisers to shield the fragile carriers and their precious fighters. Two of the original ships have been lost in action, but many are still active, scattered across the galaxy and brought out whenever a large force of fighters is needed in a hurry.
 [P]The class also serves in the Imperial fleet, where it carries starfighter wings and blockades worlds. Each of its four hangar bays handles one squadron and can also take shuttles and transports. The spaceframe can develop microfractures when it drops out of hyperspace, which the crew repairs between jumps.</Description>
-  <Source Page="61-62">Stay on Target</Source>
+  <Sources>
+    <Source Page="61-62">Stay on Target</Source>
+    <Source Page="122">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Carrier</Type>
   <Categories>
@@ -78,7 +81,4 @@
       <Count>2</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="122">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

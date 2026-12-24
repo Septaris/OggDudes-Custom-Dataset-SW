@@ -22,7 +22,7 @@ Klatooinians are heavily built humanoids, roughly the height of the average huma
 
 [P][B]Language:[b] Klatooinians exclusively speak Huttese on their homeworld, their own language having been purged from their formal education, even on Klatooine. Klatooinians encountered off-planet most likely speak and write Huttese and Basic. Klatooinian scholars or diplomats speak additional languages as needed.</Description>
   <Source Page="20">Dangerous Covenants</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>2</Brawn>
     <Agility>3</Agility>
@@ -45,7 +45,7 @@ Klatooinians are heavily built humanoids, roughly the height of the average huma
           <Key>KLATOC1OP1</Key>
           <Name>Additional Non-Career Skill</Name>
           <Description>
-            Klatooninians start the game with one additional rank of one non-career skill of his choice.
+            Klatooinians start the game with one additional rank of one non-career skill of his choice.
           </Description>
           <StartingSkillTraining>
             <SkillTraining>
@@ -65,7 +65,7 @@ Klatooinians are heavily built humanoids, roughly the height of the average huma
         <Option>
           <Key>KLATOC2OP1</Key>
           <Name>One Rank in Brawl</Name>
-          <Description>Klatooninians may begin the game with one rank in Brawl.</Description>
+          <Description>Klatooinians may begin the game with one rank in Brawl.</Description>
           <SkillModifiers>
             <SkillModifier>
               <Key>BRAWL</Key>
@@ -76,7 +76,7 @@ Klatooinians are heavily built humanoids, roughly the height of the average huma
         <Option>
           <Key>KLATOC2OP2</Key>
           <Name>One Rank in Ranged-Heavy</Name>
-          <Description>Klatooninians may begin the game with one rank in Ranged-Heavy.</Description>
+          <Description>Klatooinians may begin the game with one rank in Ranged-Heavy.</Description>
           <SkillModifiers>
             <SkillModifier>
               <Key>RANGHVY</Key>
@@ -87,7 +87,7 @@ Klatooinians are heavily built humanoids, roughly the height of the average huma
         <Option>
           <Key>KLATOC2OP3</Key>
           <Name>One Rank in Ranged-Light</Name>
-          <Description>Klatooninians may begin the game with one rank in Ranged-Light.</Description>
+          <Description>Klatooinians may begin the game with one rank in Ranged-Light.</Description>
           <SkillModifiers>
             <SkillModifier>
               <Key>RANGLT</Key>

@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Aratech Repulsor Company[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Patrol speeder bike[BR][B]Operators:[b] Galactic Empire (Whisper Base, Onderon)
 [P]The 74-Zb is an uncommon variant of the Aratech 74-Z speeder bike. It carries a much heavier weapon than the standard model, which lets it attack heavily armoured targets but shortens how long it can operate in the field. Whisper Base keeps eight working 74-Zbs in its garage for jungle patrols.
 [P][B]Beginner Game:[b] A check to hit the pilot rather than the bike is [B]Hard ([DI][DI][DI])[b]. The adventure profile omits Critical ratings; its weapons have Critical 3 (AoR Beginner Game Adventure Book p43).</Description>
-  <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+  <Sources>
+    <Source Page="26">Age of Rebellion Beginner Game Adventure Book</Source>
+    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Speeder Bike</Type>
   <Categories>
@@ -36,7 +39,4 @@
       <RangeValue>wrClose</RangeValue>
     </WeaponModifier>
   </WeaponModifiers>
-  <Sources>
-    <Source Page="43">Age of Rebellion Beginner Game Rulebook</Source>
-  </Sources>
 </Vehicle>

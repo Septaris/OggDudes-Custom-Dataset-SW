@@ -9,7 +9,10 @@
 [P]They are neither fast nor agile and are very vulnerable to attack. Their armour is thick and their weapons respectable, but those weapons are meant for fending off fighters and boarders rather than attacking. They are usually escorted by one or more frigates or travel within a larger battlegroup. Visiting ships' starfighters aboard can be scrambled in an emergency, but the docks are not set up to launch and recover fighters, and doing so is chaotic and dangerous.
 [P]Few of these valuable ships exist, and almost all belong to the Imperial Navy. The Alliance Navy has two: the fully operational [I]Sanctum[i], and a badly damaged recent capture, known in Imperial service as [I]Reserve[i], now being repaired and refitted at an Alliance shipyard.
 [P][I]The original Fully Operational profile names it Haven-class and gives 10 customization hard points. Starships and Speeders uses the Harbor-class name and gives it 2. The rest of the printed profile agrees. The repair frame fits complete ships of silhouette 6 or smaller, and the dock can still work on individual sections of larger ships.[i]</Description>
-  <Source Page="59">Fully Operational</Source>
+  <Sources>
+    <Source Page="59">Fully Operational</Source>
+    <Source Page="134">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Mobile Space Dock</Type>
   <Categories>
@@ -130,7 +133,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Long</SensorRange>
-  <Sources>
-    <Source Page="134">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

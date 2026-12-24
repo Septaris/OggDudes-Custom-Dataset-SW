@@ -8,8 +8,8 @@
 [P]To use one, an agent loads the data or cargo, enters the hyperspace coordinates, and launches the drone from a hangar or fighter catapult. On arrival it powers down to await pickup, holding position with automated thrusters and a simple passive sensor system.
 [P]The drone is a small, dagger-shaped craft about half the size of a typical starfighter. Its stealth coating and dull matte paint make it almost invisible to the naked eye against a starfield and hard to detect with sensors. It has no weapons, active sensors, or comms array, and no propulsion other than its hyperdrive and small ion thrusters for slowing down and keeping station.
 [P][B]Stealthy[b]. Upgrade the difficulty of checks to detect the vessel twice. If it did not move in the previous round, also add [SE][SE] to the check.</Description>
-  <Source Page="53">Cyphers and Masks</Source>
-  <Custom>DescOnly</Custom>
+  <Source Page="52">Cyphers and Masks</Source>
+  <Custom>CustomItem</Custom>
   <Type>Drone</Type>
   <Categories>
     <Category>Starship</Category>

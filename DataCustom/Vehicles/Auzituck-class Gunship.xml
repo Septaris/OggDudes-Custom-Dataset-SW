@@ -8,7 +8,10 @@
 [P]Like most gunships, it is fairly fast, well armoured and heavily armed, with a narrow profile and big engines, and it hits well above its weight. A tandem cockpit puts the pilot above and the co-pilot/gunner below and forward. Behind the cockpit, wall-mounted benches seat up to eight, whether troops or people freed from slavers. Two powerful ion drives sit on curved pylons on the rear dorsal hull, and there is a single boarding hatch at the stern.
 [P]For its patrol and anti-slaver work it carries a solid weapon load: two linked medium laser cannons on either side of the hull below the gunner's canopy, twin medium ion cannons in a dorsal turret and a single concussion missile tube in an armoured housing under the chin. This lets it disable or destroy the kinds of ships pirates and slavers use, especially when working in groups. Thick armour, strong shields, a sturdy build and redundant systems make it very hard to put out of action.
 [P][I]The armament in this profile follows the printed stat block, which differs from the description's dorsal ion turret and chin-mounted missile launcher.[i]</Description>
-  <Source Page="123">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="123">Dawn of Rebellion</Source>
+    <Source Page="42">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Gunship</Type>
   <Categories>

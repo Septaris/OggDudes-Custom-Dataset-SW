@@ -78,7 +78,7 @@
     <Key>ALTERMASTERY</Key>
     <Name>Mastery</Name>
     <Description>When the user activates this power without spending [FP] generated from [DA] results, add [LI] to all other Force power checks made within this power’s area of effect for the duration of the power.
-[P]When the user activates this power without spending [FP] generated from [LI] results, add [DA] to all other Force power checks made within this power’s area of effect for the duration fo the power.</Description>
+[P]When the user activates this power without spending [FP] generated from [LI] results, add [DA] to all other Force power checks made within this power’s area of effect for the duration of the power.</Description>
     <Source Page="42">Unlimited Power</Source>
     <Custom>DescOnly</Custom>
     <Power>Alter</Power>
@@ -238,7 +238,7 @@
     <Description>The basic power for Conjure allows the user to create an approximation of a close-combat weapon or other small object using the Force, which lasts for a short time before ceasing to exist. The power has one basic effect.
 [P]The Force user may spend [FP] to create a facsimile of a Brawl or Melee weapon with the following profile: (Brawl or Melee; Damage +3; Critical 3; Range [Engaged]; Cortosis). This item appears anywhere within short range of the user. The item functions as normal, but at the end of the user’s next turn, the item dissipates. If the item is moved beyond short range from the Force user, it also immediately dissipates. At the GM’s discretion, the user can also conjure a simple tool or other useful low-tech item that has an encumbrance of no greater than one this way. The user may not activate this multiple times.</Description>
     <Source Page="40">Unlimited Power</Source>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Conjure</Power>
     <WeaponModifiers>
       <WeaponModifier>
@@ -273,7 +273,7 @@
         </Qualities>
         <BaseMods>
           <Mod>
-            <MiscDesc>This conjured weapon disipates at the end of the Force user's next turn</MiscDesc>
+            <MiscDesc>This conjured weapon dissipates at the end of the Force user's next turn</MiscDesc>
           </Mod>
         </BaseMods>
       </WeaponModifier>
@@ -769,7 +769,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -780,7 +780,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -791,7 +791,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -802,7 +802,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -813,7 +813,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -824,7 +824,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -835,7 +835,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -846,7 +846,7 @@
       <Source Page="300">Age of Rebellion Core Rulebook</Source>
       <Source Page="290">Force and Destiny Core Rulebook</Source>
     </Sources>
-    <Custom>DescOnly</Custom>
+    <Custom>CustomItem</Custom>
     <Power>Foresee</Power>
   </ForceAbility>
   <ForceAbility>
@@ -1422,7 +1422,7 @@
   <ForceAbility>
     <Key>MOVESTRENGTH</Key>
     <Name>Strength</Name>
-    <Description>Spend [FP] to increase the maximum size of objects a character can move by a number equal to the number of Strength upgrades purchased.</Description>
+    <Description>Spend [FP] to increase the maximum silhouette of objects a character can move by a number equal to the number of Strength upgrades purchased. This may be activated multiple times, raising the silhouette by the same number each time.</Description>
     <Sources>
       <Source Page="284">Edge of the Empire Core Rulebook</Source>
       <Source Page="296">Age of Rebellion Core Rulebook</Source>
@@ -1723,7 +1723,7 @@
   <ForceAbility>
     <Key>SUPPRESSMASTERY</Key>
     <Name>Mastery</Name>
-    <Description>The user may choose an enemy within short range and attempt to disrupt that foe’s use of the Force. The user makes an a [B]Suppress power check[b] and rolls an [B]opposed Discipline vs. Discipline check[b] as part of the pool. If the user spends [FP][FP] and succeeds on the opposed Discipline check, the user causes the target Force user to immediately uncommit all committed [FO] and immediately end all ongoing effects of Force powers, Force talents, and any other effects that required committed [FO]. The user may not activate this multiple times.</Description>
+    <Description>The user may choose an enemy within short range and attempt to disrupt that foe’s use of the Force. The user makes a [B]Suppress power check[b] and rolls an [B]opposed Discipline vs. Discipline check[b] as part of the pool. If the user spends [FP][FP] and succeeds on the opposed Discipline check, the user causes the target Force user to immediately uncommit all committed [FO] and immediately end all ongoing effects of Force powers, Force talents, and any other effects that required committed [FO]. The user may not activate this multiple times.</Description>
     <Source Page="38">Keeping the Peace</Source>
     <Custom>DescOnly</Custom>
     <Power>Suppress</Power>

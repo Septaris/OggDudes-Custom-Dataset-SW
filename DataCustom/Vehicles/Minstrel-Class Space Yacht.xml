@@ -5,9 +5,12 @@
   <Description>[H3]Minstrel-Class Space Yacht[h3]
 [B]Manufacturer:[b] Ubrikkian Industries[BR][B]Role:[b] Armed luxury space yacht[BR][B]Operators:[b] Hutts
 [P]Ubrikkian Industries custom-builds these large luxury yachts for the Hutts, and they rival many corvettes and small warships in size and power. Each is built to the buyer's specifications and is usually lavishly furnished for the comfort of its passengers. It is heavily armoured and shielded, has batteries of light turbolasers and ion cannons discreetly mounted under its superstructure ridge, and can carry six starfighters in its small hangar bay, letting important Hutts and their courts travel safely and in luxury.</Description>
-  <Source Page="116">Lords of Nal Hutta</Source>
+  <Sources>
+    <Source Page="116">Lords of Nal Hutta</Source>
+    <Source Page="90">Starships and Speeders</Source>
+  </Sources>
   <Sources />
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <Type>Yacht</Type>
   <Categories>
     <Category>Capital Ship</Category>

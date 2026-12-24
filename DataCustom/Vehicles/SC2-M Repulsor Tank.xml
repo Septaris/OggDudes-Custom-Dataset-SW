@@ -8,7 +8,10 @@
 [P]The SC2-M cuts back the [I]Saber[i]'s heavy armament to make room for a third crew member and a range of optional advanced sensors, none of which are standard. Even its reduced weapons hit very hard: in salvo mode, its twin blaster cannons can shred even heavy targets.
 [P]It fills a similar role to the AT-ST, but its repulsor drive and shielding make it faster and more aggressive, ideal for hit-and-run tactics. It shrugs off most infantry weapons, and its agility makes it hard for heavier assault vehicles to pin down. Despite its cost-cutting simplifications, it shares the usual problems of repulsor tanks: long, expensive maintenance between deployments and notoriously temperamental electronics.
 [P]SC2-M tanks also serve as pickets, patrol vehicles and raiders and can challenge travellers in remote or lightly defended areas. They are less of a threat to prepared military forces than to unprepared groups.</Description>
-  <Source Page="60">Forged in Battle</Source>
+  <Sources>
+    <Source Page="60">Forged in Battle</Source>
+    <Source Page="17">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Repulsor Tank</Type>
   <Categories>
@@ -52,7 +55,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="17">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

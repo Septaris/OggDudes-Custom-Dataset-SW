@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Bulk transport[BR][B]Operators:[b] Shipping companies and freight haulers
 [P]The Action VI is the latest model in Corellian Engineering Corporation's popular Action series of bulk transports and a typical example of the type. It is heavy, slow, and cumbersome, about a hundred metres long, with an angular, lightly armoured hull that is tall and narrow in cross-section. Its two main holds, one forward and one aft, have advanced cargo-handling and security systems that can be set up for anything from large sealed shipping containers and pallets to livestock. The crew live and work in a heavily reinforced cylindrical pylon along the dorsal ridge between the two holds.
 [P]Stock Action VI transports have no weapons, little armour, and only basic shields. Like most CEC ships, though, they are very customisable and can easily be fitted with weapons, armour, and stronger shield generators.</Description>
-  <Source Page="260">Edge of the Empire Core Rulebook</Source>
+  <Sources>
+    <Source Page="260">Edge of the Empire Core Rulebook</Source>
+    <Source Page="76">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <HyperdrivePrimary>3</HyperdrivePrimary>
   <HyperdriveBackup>20</HyperdriveBackup>

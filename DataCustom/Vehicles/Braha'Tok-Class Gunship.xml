@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Dornean Braha'ket Fleetworks Conglomerate[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Anti-starfighter gunship[BR][B]Operators:[b] Rebel Alliance (Alliance Navy)
 [P]Part corvette and part gunboat, the [I]Braha'tok[i]-class gunship has only recently joined the Rebel Alliance fleet. Smaller than a CR90 corvette, it was designed by the Dorneans as a dedicated anti-starfighter ship. When Dornea joined the Alliance after the Battle of Yavin it brought a number of these ships with it, and they have made a strong impression on Alliance Navy command. Usually deployed in pairs, they are deadly to small craft and can even threaten smaller capital ships. They handle large swarms of TIE fighters with ease, and the Imperial Navy has come to respect them, if reluctantly.
 [P]They are narrow, oddly proportioned ships with a slight resemblance to the CR90. They are very heavily armed for their size, with a standard mix of concussion missiles, proton torpedoes and accurate quad laser cannons, plus two twin light turbolasers for fighting other ships. Their light armour and fairly poor handling mean they are not suited to long fights with large ships, but their hulls are very tough, and powerful, quick-cycling shield generators protect them from rapid-fire starfighter weapons.</Description>
-  <Source Page="61">Knights of Fate</Source>
+  <Sources>
+    <Source Page="61">Knights of Fate</Source>
+    <Source Page="108">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Corvette</Type>
   <Categories>
@@ -111,7 +114,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Long</SensorRange>
-  <Sources>
-    <Source Page="108">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

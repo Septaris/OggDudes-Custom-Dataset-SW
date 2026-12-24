@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Kuat Drive Yards[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Command dreadnought[BR][B]Operators:[b] Galactic Empire (Imperial Navy)
 [P]Second only to the huge [I]Executor[i]-class in size and power, the [I]Assertor[i]-class is an imposing warship built for fleet and Sector Command duties. It is the largest of a family of Imperial Navy dreadnoughts that also includes the [I]Mandator[i] and [I]Bellator[i] classes. The hull is a long, slim arrowhead; a wide ridge runs along roughly three-quarters of its upper surface, starting just forward of the tapered fantail that juts out over the main ion drives. Both the dorsal and ventral faces are crowded with laser, ion and turbolaser batteries, giving each ship almost enough firepower to destroy a planet. It is both a command ship and a powerful mobile weapons platform, designed for conventional fleet operations and Sector Command duties, with sophisticated communications and sensor suites and command and control systems that give its commander an almost unmatched view of the battle.
 [P]Kuat Drive Yards began building the first of the class, [I]Assertor[i], and her sister ship [I]Wrath[i] at some point before the Battle of Yavin. Both now serve with large battle groups supporting operations against the Alliance along the border of the Outer Rim and Mid Rim. The exact makeup of these groups is not known, but they can be assumed to include dozens of other ships: smaller dreadnoughts, [I]Imperial I[i]- and [I]Imperial II[i]-class Star Destroyers, various cruisers and many support ships.</Description>
-  <Source Page="56-57">Lead by Example</Source>
+  <Sources>
+    <Source Page="56-57">Lead by Example</Source>
+    <Source Page="126">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Dreadnought</Type>
   <Categories>
@@ -475,7 +478,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <BuiltInAttachments />
-  <Sources>
-    <Source Page="126">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

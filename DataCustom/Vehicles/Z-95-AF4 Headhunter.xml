@@ -7,8 +7,11 @@
 [P]The Z-95 was designed by Incom Corporation and Subpro Corporation together in the early days of the Clone Wars and was considered one of the most capable starfighters of its time. The small Headhunter is a lightly armoured and shielded single-seat, short-range fighter powered by an Incom 44-a5 multi-reactor. Its aerodynamic body and very high thrust-to-weight ratio make it fast and agile.
 [P]It was first classed as an interceptor and armed with wing-mounted triple blaster cannons, but it soon proved itself as a space superiority fighter. It has been redesigned many times, and most today carry twin laser cannons and concussion missile launchers.
 [P]Despite its age, the Z-95 is still popular. It is considered dated next to modern fighters such as Koensayr's Y-wing and Incom's new X-wing, which looks a lot like it, but it still sells well in the Outer Rim.</Description>
-  <Source Page="258">Edge of the Empire Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Sources>
+    <Source Page="258">Edge of the Empire Core Rulebook</Source>
+    <Source Page="73">Starships and Speeders</Source>
+  </Sources>
+  <Custom>CustomItem</Custom>
   <HyperdrivePrimary>0</HyperdrivePrimary>
   <HyperdriveBackup>0</HyperdriveBackup>
   <NaviComputer>false</NaviComputer>

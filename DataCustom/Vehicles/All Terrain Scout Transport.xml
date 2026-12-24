@@ -10,7 +10,11 @@
 [P][B]Optional mortar launcher[b] — The AT-ST may be equipped with a port-mounted, forward-firing mortar launcher. It uses personal scale (damage 12, critical 3, Long, Blast 10, Limited Ammo 6, Vicious 2).
 [P][I]Friends Like These[i] (p. 86) profiles the AT-ST without the starboard grenade launcher at 50,000 credits (Restricted), rarity 4.
 [P][B]Source discrepancy:[b] The personal-scale concussion grenade launcher reaches Long range in Starships and Speeders. Age of Rebellion and Onslaught at Arda I list Close.</Description>
-  <Source Page="265">Age of Rebellion Core Rulebook</Source>
+  <Sources>
+    <Source Page="265">Age of Rebellion Core Rulebook</Source>
+    <Source Page="32">Starships and Speeders</Source>
+    <Source Page="34, 93">Onslaught at Arda I</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Reconnaissance Walker</Type>
   <Categories>
@@ -101,8 +105,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="32">Starships and Speeders</Source>
-    <Source Page="34, 93">Onslaught at Arda I</Source>
-  </Sources>
 </Vehicle>

@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Long-range scout[BR][B]Operators:[b] Civilian Astrogation Corps; planetary militaries
 [P]Corellian Engineering's JumpMaster-class long-range scouts are small single-pilot ships designed for independent long-range scouting and reconnaissance. They are fairly fast and agile. The flat, roughly crescent-shaped hull is packed with powerful, sensitive sensors, and an offset cylindrical pod to starboard holds the cockpit, the pilot's small, basic quarters, the power generators, and the drive system. JumpMasters are lightly armoured and carry only a light laser cannon, relying on speed and sensors to avoid trouble.
 [P]Because of their strong sensors, many planetary militaries use JumpMasters as pickets and early-warning patrol craft inside their star systems. Their main operator, however, is the Civilian Astrogation Corps, the volunteer organisation of explorers, astrogators, and cartographers that keeps the galaxy's hyperspace charts up to date.</Description>
-  <Source Page="256">Edge of the Empire Core Rulebook</Source>
+  <Sources>
+    <Source Page="256">Edge of the Empire Core Rulebook</Source>
+    <Source Page="71">Onslaught at Arda I</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <HyperdrivePrimary>3</HyperdrivePrimary>
   <HyperdriveBackup>15</HyperdriveBackup>
@@ -49,7 +52,4 @@
       </FiringArcs>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="71">Onslaught at Arda I</Source>
-  </Sources>
 </Vehicle>

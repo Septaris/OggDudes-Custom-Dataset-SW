@@ -8,7 +8,10 @@
 [P]About twice the size of CEC's popular YT-series, the YV-666 stretches the idea of a light freighter. It has a tall, narrow, roughly trapezoidal hull with three internal decks and no visible viewports. From the lowest deck a long, reinforced fantail continues the keel; it houses the Quadex SuperNova II power core, the repulsorlifts and two high-output CEC Evader-GT ion drives, and carries two wide swept wings of variable pitch with downturned tips. The small flight deck is in the foremost compartment of the top deck and has an unusual windowless cockpit, where high-resolution holoprojectors give the pilot a 180-degree view. Front-line fighting is not its job, though for self-defence it has two light lasers in a forward mount and a quad laser turret that retracts into the hull.
 [P]Like other CEC ships, the YV-666 is reliable, versatile and designed with owner customisation in mind. Its three-deck hull, plentiful spare system connections and strong aftermarket make it popular with medium and heavy haulers across the galaxy.
 [P]It also has a small but devoted following among bounty hunters, who find its modular design, roomy compartments and tough hull well suited to their dangerous trade. The most famous is probably the [I]Hound's Tooth[i], a heavily modified YV-666 owned by the Trandoshan bounty hunter Bossk.</Description>
-  <Source Page="62">No Disintegrations</Source>
+  <Sources>
+    <Source Page="62">No Disintegrations</Source>
+    <Source Page="102">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Freighter</Type>
   <Categories>
@@ -64,7 +67,4 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="102">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

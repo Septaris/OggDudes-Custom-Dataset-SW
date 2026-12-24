@@ -9,7 +9,10 @@
 [P]Although nominally a non-combat ship, it is very heavily armed and armoured. Three hull-mounted medium lasers are its main weapons, backed by four linked light lasers in the forward S-foils. Its thick armour is angled to deflect blasts, projectiles and shrapnel. The heavy weapons and tough armour more than make up for its low speed and poor handling, and a good crew can shrug off or blast through most opposition.
 [P]The [I]Zeta[i]-class is fairly new, so few are in Imperial Navy service yet. Those few have quickly shown their value, and special projects bureaus and naval engineering corps have claimed most of them.
 [P][I]The listed encumbrance capacity of 750 applies without passengers.[i]</Description>
-  <Source Page="127">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="127">Dawn of Rebellion</Source>
+    <Source Page="74">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Cargo Shuttle</Type>
   <Categories>

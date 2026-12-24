@@ -8,7 +8,10 @@
 [P]Its stark, angular hull has two decks, a single vertical stabiliser and two long folding wings, like other Cygnus and Sienar shuttles, for stability in atmosphere. The upper deck holds the cockpit, a small, comfortable passenger compartment and two private staterooms. The lower deck is a secure modular hold that can be set up for almost any cargo.
 [P]It is less common than other Imperial shuttles but remains an important part of the Imperial Navy.
 [P][I]The listed encumbrance capacity of 250 applies without passengers.[i]</Description>
-  <Source Page="123">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="123">Dawn of Rebellion</Source>
+    <Source Page="45">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Shuttlecraft</Type>
   <Categories>

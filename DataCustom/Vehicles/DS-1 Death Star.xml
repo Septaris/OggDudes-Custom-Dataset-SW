@@ -9,7 +9,10 @@
 [P][B]Death Star Fire Arcs:[b] The station's shape and size make fire arcs impractical. From any angle, an attacking ship faces hundreds or thousands of turbolasers, ordnance launchers, point-defence weapons and tractor beam emitters. Except for the superlaser, its weapons therefore have no fire arcs, and combat against it should be even more narrative than usual.
 [P][B]Running a Death Star encounter:[b] One option is for the GM to describe the scene, with space around the players' ship full of turbolaser bolts, ion blasts and missile warheads, and then pick one or two specific weapon systems to target the ship. This shows the station's overall power while giving the players a concrete threat. GMs are encouraged to find their own creative (and deadly) approaches.
 [P][I]The published station is priceless and unique. OggDude's uses representative counts for the weapon banks. The full complement is listed separately below the profile.[i]</Description>
-  <Source Page="32">Dawn of Rebellion</Source>
+  <Sources>
+    <Source Page="32">Dawn of Rebellion</Source>
+    <Source Page="127">Starships and Speeders</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Mobile Battle Station</Type>
   <Categories>
@@ -116,9 +119,6 @@
   </VehicleWeapons>
   <SensorRange>Extreme</SensorRange>
   <Massive>8</Massive>
-  <Sources>
-    <Source Page="127">Starships and Speeders</Source>
-  </Sources>
   <StarFighters>7,000 starfighters, 3,600 shuttles, 2,800 AT-series walkers, and 1,860 landing craft</StarFighters>
   <WeaponModifiers>
     <WeaponModifier>

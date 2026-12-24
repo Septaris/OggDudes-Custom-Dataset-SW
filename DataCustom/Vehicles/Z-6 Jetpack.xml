@@ -72,9 +72,9 @@
       <RangeValue>wrLong</RangeValue>
     </WeaponModifier>
   </WeaponModifiers>
-  <Source Page="59">Collapse of the Republic</Source>
-  <Custom>CustomItem</Custom>
   <Sources>
+    <Source Page="59">Collapse of the Republic</Source>
     <Source Page="181">Edge of the Empire Core Rulebook</Source>
   </Sources>
+  <Custom>CustomItem</Custom>
 </Vehicle>

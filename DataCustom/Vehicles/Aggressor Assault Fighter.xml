@@ -8,7 +8,10 @@
 [P]The Aggressor's brutal acceleration forced its designers to pile on limiters and safety systems, layering inertial dampeners and similar gear so the pilot stays alive and awake through high-speed manoeuvres. These make it handle worse, but they also stop pilots from knocking themselves out while flying it.
 [P][I]No Disintegrations lists a co-pilot. The later Starships and Speeders profile lists only the pilot.[i]
 [P][B]Safety Limiters[b]. As a maneuver, the pilot can switch off the safety limiters and inertial dampers, changing Handling to +3. Each Pilot Only maneuver then causes each character aboard to suffer 3 strain. Droids, and characters with four or more cybernetic enhancements at the GM's discretion, suffer 1 strain instead.</Description>
-  <Source Page="57-58">No Disintegrations</Source>
+  <Sources>
+    <Source Page="57-58">No Disintegrations</Source>
+    <Source Page="39">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Patrol Boat</Type>
   <Categories>
@@ -77,7 +80,4 @@
   <SensorRange>Short</SensorRange>
   <EncumbranceCapacity>20</EncumbranceCapacity>
   <Passengers>8</Passengers>
-  <Sources>
-    <Source Page="39">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>

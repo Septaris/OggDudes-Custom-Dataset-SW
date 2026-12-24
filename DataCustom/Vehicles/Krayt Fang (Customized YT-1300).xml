@@ -6,7 +6,11 @@
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Era:[b] Galactic Civil War[BR][B]Role:[b] Customised light freighter[BR][B]Operators:[b] Trex (Mos Shuuta, Tatooine)
 [P]The Krayt Fang is Trex's modified YT-1300 light freighter, berthed in Landing Bay Aurek at Mos Shuuta. It has a dorsal and a ventral turret, each with a medium laser cannon. Before it can jump to hyperspace, it needs a working hypermatter reactor igniter.
 [P][I]The beginner adventure uses a single defense rating of 1 in every direction. Its rulebook gives both turrets Critical 3.[i]</Description>
-  <Source Page="26">Edge of the Empire Beginner Game Adventure Book</Source>
+  <Sources>
+    <Source Page="26">Edge of the Empire Beginner Game Adventure Book</Source>
+    <Source Page="42">Edge of the Empire Beginner Game Rulebook</Source>
+    <Source Page="12">Long Arm of the Hutt</Source>
+  </Sources>
   <Custom>AddedItem</Custom>
   <Type>Light Freighter</Type>
   <Categories>
@@ -54,8 +58,4 @@
       <Count>1</Count>
     </VehicleWeapon>
   </VehicleWeapons>
-  <Sources>
-    <Source Page="42">Edge of the Empire Beginner Game Rulebook</Source>
-    <Source Page="12">Long Arm of the Hutt</Source>
-  </Sources>
 </Vehicle>

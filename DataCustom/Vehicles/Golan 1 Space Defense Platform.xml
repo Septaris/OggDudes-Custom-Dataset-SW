@@ -8,8 +8,7 @@
 [P]Since being overtaken by the larger and far better armed Golan II and Golan III, dozens of which orbit Coruscant and other important Core Worlds, the Golan I has mostly been assigned to less critical planets and secondary sites.
 [P]The Imperial Customs Service acquired many of them, and several of their larger cousins, as system stations to coordinate its ships and personnel over wide areas. Placed in orbit around planets or along busy hyperlanes, they monitor the flow of goods and traffic through their territory.
 [P][B]Source discrepancy:[b] The heavy tractor emitters use Short range in Starships and Speeders. Fly Casual lists Medium range.
-[P][B]Sectional damage (optional):[b] The GM may let attackers disable one or two sections of the station by inflicting roughly one-quarter to one-half of its total hull trauma threshold, or by spending an appropriate number of [AD]. The station retains its printed total hull trauma threshold.</Description>
-  <Source Page="61">Fly Casual</Source>
+[P][B]Sectional damage (optional):[b] The GM may let attackers disable one or two sections of the station by inflicting roughly one-quarter to one-half of its total hull trauma threshold, or by spending an appropriate number of [TR]. The station retains its printed total hull trauma threshold.</Description>
   <Custom>CustomItem</Custom>
   <Type>Space Defense Platform</Type>
   <Categories>
@@ -359,5 +358,6 @@
   </VehicleWeapons>
   <Sources>
     <Source Page="133">Starships and Speeders</Source>
+    <Source Page="61">Fly Casual</Source>
   </Sources>
 </Vehicle>

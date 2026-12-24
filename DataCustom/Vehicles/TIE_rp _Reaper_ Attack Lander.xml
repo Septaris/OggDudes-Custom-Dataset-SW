@@ -9,7 +9,10 @@
 [P]Its advanced comms and powerful scanners are just as good for passing on orders and following the course of a battle, so it can also serve as a mobile command bunker. Used this way, its passengers may act as an officer's bodyguard.
 [P][I]This profile uses the Class 1 hyperdrive from Starships and Speeders. The earlier Knights of Fate profile lists no hyperdrive.[i]
 [P][B]Electronic Countermeasures[b]. Add [BO][BO] to checks to spoof missiles or jam enemy communications. Upgrade the difficulty of Computers checks to bypass the Reaper's jamming once.</Description>
-  <Source Page="59-60">Knights of Fate</Source>
+  <Sources>
+    <Source Page="59-60">Knights of Fate</Source>
+    <Source Page="67">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Starfighter</Type>
   <Categories>
@@ -54,8 +57,5 @@
     </VehicleWeapon>
   </VehicleWeapons>
   <SensorRange>Medium</SensorRange>
-  <Sources>
-    <Source Page="67">Starships and Speeders</Source>
-  </Sources>
   <HyperdrivePrimary>1</HyperdrivePrimary>
 </Vehicle>

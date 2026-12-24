@@ -21,7 +21,7 @@ Best known as a kindly and soft-spoken species, Kel Dors are most easily identif
 
 [P][B]Language:[b] Kel Dors learn both Kel Dorian and Basic from childhood. They speak Basic as well as any native speaker and seldom speak Kel Dorian off-world. Their native language is easier to speak and understand when they are breathing Dorin's native atmosphere.</Description>
   <Source Page="57">Force and Destiny Core Rulebook</Source>
-  <Custom>DescOnly</Custom>
+  <Custom>CustomItem</Custom>
   <StartingChars>
     <Brawn>1</Brawn>
     <Agility>2</Agility>
@@ -65,7 +65,7 @@ Best known as a kindly and soft-spoken species, Kel Dors are most easily identif
           <Key>KELDOROC2OP1</Key>
           <Name>Atmospheric Requirement</Name>
           <Description>
-            Kel Dors must wear a specialized mask to breath and see outside of their native atmosphere.  However, Kel Dor may survive in vacuum for up to five minues before suffering its effects.
+            Kel Dors must wear a specialized mask to breath and see outside of their native atmosphere.  However, Kel Dor may survive in vacuum for up to five minutes before suffering its effects.
           </Description>
         </Option>
       </Options>

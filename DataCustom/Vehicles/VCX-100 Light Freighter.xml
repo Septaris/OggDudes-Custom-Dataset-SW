@@ -6,7 +6,10 @@
 [B]Manufacturer:[b] Corellian Engineering Corporation[BR][B]Role:[b] Light freighter[BR][B]Operators:[b] Independent crews
 [P]Corellian Engineering Corporation makes many popular freighters, and the VCX-100 is another solid addition to the range. Even more than most Corellian freighters, it is easy to modify extensively and can be set up for a crew's particular needs, whether combat, mass transport, or slipping past Imperial sensors. Stock VCX-100s are rare, and some crews can be recognised just by the changes they have made, usually extra firepower. It is rarer than the likes of the YT-1300, yet plenty of spaceports count a VCX-100 or two among their regular traffic.
 [P][I]The VCX-100 can dock one VCX-series auxiliary starfighter, sold separately.[i]</Description>
-  <Source Page="63">Keeping the Peace</Source>
+  <Sources>
+    <Source Page="63">Keeping the Peace</Source>
+    <Source Page="91">Starships and Speeders</Source>
+  </Sources>
   <Custom>CustomItem</Custom>
   <Type>Light Freighter</Type>
   <Categories>
@@ -149,7 +152,4 @@
   </VehicleWeapons>
   <BuiltInAttachments />
   <SensorRange>Short</SensorRange>
-  <Sources>
-    <Source Page="91">Starships and Speeders</Source>
-  </Sources>
 </Vehicle>
