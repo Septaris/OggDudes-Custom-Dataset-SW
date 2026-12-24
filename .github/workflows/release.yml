@@ -5,12 +5,22 @@ on:
     tags:
       - "*.*.*"
 
+permissions:
+  contents: write
+
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Write release notes
+        run: |
+          previous=$(git describe --tags --abbrev=0 HEAD^)
+          git log "$previous..HEAD" --no-merges --format="## %s%n%n%b" -- DataCustom > release-notes.md
+          cat release-notes.md
       - name: Zip DataCustom folder
         run: |
           zip -r DataCustom.zip DataCustom
@@ -18,3 +28,4 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: DataCustom.zip
+          body_path: release-notes.md
