@@ -8031,7 +8031,7 @@ Ion weapons are anti-ship and anti-vehicle weapons designed to disable rather th
     <Price>10000</Price>
     <Rarity>8</Rarity>
     <Type>Vehicle</Type>
-    <SizeLow>6</SizeLow>
+    <SizeLow>8</SizeLow>
     <SizeHigh>10</SizeHigh>
     <Qualities>
       <Quality>
@@ -10097,6 +10097,43 @@ In the galaxy at large, if Lothal is known at all, it is as an Imperial world ho
       <Quality>
         <Key>VICIOUS</Key>
         <Count>2</Count>
+      </Quality>
+    </Qualities>
+  </Weapon>
+  <Weapon>
+    <Key>LTSABERWARDE</Key>
+    <Name>Warde's Lightsaber</Name>
+    <Description>[H3]Warde's Lightsaber[h3]
+Suljo Warde carried this lightsaber as a master swordsman. Its metal hilt is set with precious stone from Chandrila, his homeworld. The Dantari crystal inside is attuned to him and produces a bright green blade.
+[P]The crystal already has all of its modifications, and they are included in the profile. The hilt has no open hard points.
+[P]The wielder may spend [FP] on Force power checks to recover 2 strain.
+[P][B]Availability[b]. Not for sale.[P][I]The book prints no encumbrance or rarity. This entry uses encumbrance 1, like a basic lightsaber, and rarity 10, like other unique lightsabers.[i]</Description>
+    <Source Page="94">Chronicles of the Gatekeeper</Source>
+    <Custom>AddedItem</Custom>
+    <Type>Lightsaber</Type>
+    <Categories>
+      <Category>Lightsaber</Category>
+    </Categories>
+    <BaseMods>
+      <Mod>
+        <MiscDesc>May spend [FP] on Force power checks to recover 2 strain.</MiscDesc>
+      </Mod>
+    </BaseMods>
+    <SkillKey>LTSABER</SkillKey>
+    <Damage>9</Damage>
+    <Crit>1</Crit>
+    <RangeValue>wrEngaged</RangeValue>
+    <Encumbrance>1</Encumbrance>
+    <HP>0</HP>
+    <Rarity>10</Rarity>
+    <UniqueItem>true</UniqueItem>
+    <Qualities>
+      <Quality>
+        <Key>BREACH</Key>
+        <Count>1</Count>
+      </Quality>
+      <Quality>
+        <Key>SUNDER</Key>
       </Quality>
     </Qualities>
   </Weapon>
@@ -15945,7 +15982,7 @@ The shields used by Sith warriors in ages past can still be found, though they a
       <Category>Shield</Category>
       <Category>Bludgeoning Melee</Category>
     </Categories>
-    <Encumbrance>5</Encumbrance>
+    <Encumbrance>3</Encumbrance>
     <HP>2</HP>
     <Price>10000</Price>
     <Rarity>10</Rarity>
@@ -20046,7 +20083,7 @@ Mephilis Corporation's strength-enhancing work glove helps laborers shift cargo.
     <Name>Kyuzo Petars</Name>
     <Description>[H3]Kyuzo Petars[h3]
 Kyuzo warriors use these bladed knuckle weapons in a close-quarters fighting style built around spins and twists. Each petar has two curved blades whose edges are heated by a conductive energy field.
-[P]The listed price is for a pair. When used as a pair, the petars count as a melee weapon for Parry and gain Sunder and Defensive.</Description>
+[P]The listed price is for a pair. When used as a pair, the petars count as a melee weapon for Parry and gain Sunder and Defensive 1.</Description>
     <Source Page="38">Gadgets and Gear</Source>
     <Custom>AddedItem</Custom>
     <SkillKey>BRAWL</SkillKey>
